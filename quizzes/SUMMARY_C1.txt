@@ -1,0 +1,34 @@
+CHAPTER 1 (ESTER - LIPID - SOAP - DETERGENT) SUMMARY
+====================================================
+c1_13                |  25 Q {'part1': 0, 'part2': 25, 'part3': 0}  | 13 img |  0 note | THÍ NGHIỆM THỦY PHÂN, ĐIỀU CHẾ ESTER VDC
+c1_14                |  11 Q {'part1': 6, 'part2': 0, 'part3': 5}   |  3 img |  0 note | BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 1
+c1_15                |  28 Q {'part1': 0, 'part2': 18, 'part3': 10} | 13 img |  0 note | BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 2 (NÂNG CAO)
+c1_16                |  33 Q {'part1': 30, 'part2': 2, 'part3': 1}  | 13 img |  0 note | BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 3 (NÂNG CAO)
+c1_17                |  40 Q {'part1': 19, 'part2': 11, 'part3': 10} |  3 img |  7 note | BÀI TẬP SƠ ĐỒ BIẾN HÓA LIÊN QUAN ĐẾN ESTER-ĐỀ
+c1_21                |  21 Q {'part1': 0, 'part2': 0, 'part3': 21}  |  0 img |  0 note | BÀI TẬP VDC CHỈ SỐ CHẤT BÉO
+c1_26                | 101 Q {'part1': 60, 'part2': 20, 'part3': 21} |  6 img |  0 note | 100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 02
+c1_27                |  30 Q {'part1': 0, 'part2': 1, 'part3': 29}  |  5 img |  3 note | ĐIỀN ĐÁP ÁN NHANH CHỦ ĐỀ ESTER-LIPID
+c1_28                |  28 Q {'part1': 18, 'part2': 4, 'part3': 6}  |  1 img |  0 note | ĐỀ LUYỆN TẬP ESTER SỐ 01
+c1_29                |  28 Q {'part1': 18, 'part2': 5, 'part3': 5}  |  5 img |  0 note | ĐỀ LUYỆN TẬP ESTER SỐ 02
+c1_30                |  28 Q {'part1': 18, 'part2': 4, 'part3': 6}  |  5 img |  2 note | ĐỀ LUYỆN TẬP ESTER SỐ 03
+c1_31                |  28 Q {'part1': 18, 'part2': 4, 'part3': 6}  |  5 img |  1 note | ĐỀ LUYỆN TẬP ESTER SỐ 04
+c1_32                |  68 Q {'part1': 48, 'part2': 11, 'part3': 9} | 12 img |  3 note | 68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 01
+c1_33                |  67 Q {'part1': 43, 'part2': 15, 'part3': 9} | 10 img |  0 note | 68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 02
+c1_34                |  68 Q {'part1': 49, 'part2': 10, 'part3': 9} | 14 img |  7 note | 68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 03
+c1_35                |  68 Q {'part1': 48, 'part2': 12, 'part3': 8} | 18 img |  5 note | 68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 04
+c1_36                |  20 Q {'part1': 0, 'part2': 3, 'part3': 17}  |  3 img |  0 note | BÀI TẬP VDC CHỈ SỐ CHẤT BÉO phần 2
+c1_37                |  68 Q {'part1': 0, 'part2': 68, 'part3': 0}  | 18 img |  3 note | 68 CÂU ĐÚNG SAI CHỦ ĐỀ ESTER-CHẤT BÉO-CHẤT GIẶT RỬA
+c1_38                | 101 Q {'part1': 59, 'part2': 17, 'part3': 25} |  8 img |  6 note | TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 1
+c1_40                |  60 Q {'part1': 0, 'part2': 60, 'part3': 0}  |  6 img | 24 note | BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 1
+c1_41                |  33 Q {'part1': 0, 'part2': 33, 'part3': 0}  | 12 img |  5 note | BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 2
+c1_42                |  33 Q {'part1': 0, 'part2': 18, 'part3': 15} |  5 img |  3 note | BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 3
+c1_43                |  99 Q {'part1': 69, 'part2': 15, 'part3': 15} | 27 img |  3 note | 100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 03
+c1_44                |  28 Q {'part1': 18, 'part2': 4, 'part3': 6}  |  7 img |  3 note | ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 01
+c1_45                |  50 Q {'part1': 0, 'part2': 0, 'part3': 50}  | 11 img |  4 note | ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 02
+c1_46                |  50 Q {'part1': 0, 'part2': 0, 'part3': 50}  | 16 img |  1 note | ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 03
+c1_54                |  28 Q {'part1': 18, 'part2': 4, 'part3': 6}  |  7 img |  1 note | ĐỀ LUYỆN TẬP CHƯƠNG 1 SỐ 05 (bổ sung)
+c1_55                |  80 Q {'part1': 79, 'part2': 0, 'part3': 1}  |  7 img |  5 note | TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 1-KHÓA ĐOM ĐÓM
+c1_56                |  88 Q {'part1': 88, 'part2': 0, 'part3': 0}  |  3 img |  3 note | TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 2-KHÓA ĐOM ĐÓM
+c1_8                 | 100 Q {'part1': 70, 'part2': 20, 'part3': 10} |  4 img |  0 note | 100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER
+
+TOTAL: 30 files | 1510 questions | 260 image refs | 89 key_notes | 0 nulls | 0 missing imgs | 0 dup IDs
