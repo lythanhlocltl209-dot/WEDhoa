@@ -1,0 +1,2476 @@
+{
+  "total_kept": 119,
+  "ready_both_pdfs": 103,
+  "missing_answer": 11,
+  "missing_exam_only_answer": 3,
+  "empty_both": 2,
+  "total_skipped": 84,
+  "by_chapter": {
+    "c1": {
+      "total": 31,
+      "ready": 29,
+      "missing_answer": 1,
+      "missing_exam": 1,
+      "empty": 0
+    },
+    "c2": {
+      "total": 21,
+      "ready": 19,
+      "missing_answer": 2,
+      "missing_exam": 0,
+      "empty": 0
+    },
+    "c3": {
+      "total": 15,
+      "ready": 13,
+      "missing_answer": 2,
+      "missing_exam": 0,
+      "empty": 0
+    },
+    "c4": {
+      "total": 11,
+      "ready": 9,
+      "missing_answer": 2,
+      "missing_exam": 0,
+      "empty": 0
+    },
+    "c5": {
+      "total": 19,
+      "ready": 15,
+      "missing_answer": 2,
+      "missing_exam": 0,
+      "empty": 2
+    },
+    "c6": {
+      "total": 10,
+      "ready": 9,
+      "missing_answer": 1,
+      "missing_exam": 0,
+      "empty": 0
+    },
+    "c7": {
+      "total": 10,
+      "ready": 7,
+      "missing_answer": 1,
+      "missing_exam": 2,
+      "empty": 0
+    },
+    "c8": {
+      "total": 2,
+      "ready": 2,
+      "missing_answer": 0,
+      "missing_exam": 0,
+      "empty": 0
+    }
+  },
+  "items": [
+    {
+      "lesson_id": "c1_8",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER",
+      "output_file": "quizzes/c1_8.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1rDuF5NSf2gpWeffdzKSL4_XiaYvFzGEu/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1W3CjYMkK4O0oUU8oIiYjrn9LTaT7GkG4/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c1_11",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "CÁC PHẢN ỨNG QUAN TRỌNG VÀ BIỆN LUẬN ESTER",
+      "output_file": "quizzes/c1_11.json",
+      "status": "MISSING_EXAM",
+      "category": "bo_sung",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": null,
+      "answer_pdf_url": "https://drive.google.com/file/d/1M6qYhRfUeT_FOT2mZEAzw0qjQcPSLGO8/view?usp=sharing",
+      "note": "Bài tập chuyên biệt / dạng toán / điền đáp án nhanh"
+    },
+    {
+      "lesson_id": "c1_13",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "THÍ NGHIỆM THỦY PHÂN, ĐIỀU CHẾ ESTER VDC",
+      "output_file": "quizzes/c1_13.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1dV786tTCw4iCJkHXdSAwIe7ASXYgsfr4/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1VxwiDH1I8bvGkKL4Hhh2w6n9XpxmwFa4/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c1_14",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 1",
+      "output_file": "quizzes/c1_14.json",
+      "status": "READY",
+      "category": "bo_sung",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1yaiG-jWjrz16gj3x01a0MifvqMky0XE-/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1byex0wgwHLOOHTf55a5yrfl6vbXGLd5V/view?usp=sharing",
+      "note": "Bài tập chuyên biệt / dạng toán / điền đáp án nhanh"
+    },
+    {
+      "lesson_id": "c1_15",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 2 (NÂNG CAO)",
+      "output_file": "quizzes/c1_15.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1qASUHr98cv9bi3Ibuxh3kjzF8n92PE5h/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1jd8Ju7cjNKD9J1s_OHM97W3j22-pbqjj/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c1_16",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 3 (NÂNG CAO)",
+      "output_file": "quizzes/c1_16.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/18Sz-YMpcMlLY3cuqQRCX7Uzvj8AthW2q/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1PeYDb_AFCJdZEXiSQKzBzwtpSxFJsrWf/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c1_17",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP SƠ ĐỒ BIẾN HÓA LIÊN QUAN ĐẾN ESTER-ĐỀ",
+      "output_file": "quizzes/c1_17.json",
+      "status": "READY",
+      "category": "bo_sung",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1gChSkUk0nNNdsfrCrfQJqIlip6UAXgqa/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1oIh44oxbS8scHiDuvEjSilO6qQu935oO/view?usp=sharing",
+      "note": "Bài tập chuyên biệt / dạng toán / điền đáp án nhanh"
+    },
+    {
+      "lesson_id": "c1_21",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP VDC CHỈ SỐ CHẤT BÉO",
+      "output_file": "quizzes/c1_21.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/12VVf3SPsTPMp7cufCBoLz5GpmBCavybh/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1jiFh78l2ED7cUMbx5fE7uRNpueocg6FR/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c1_26",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 02",
+      "output_file": "quizzes/c1_26.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1F5uEEvsHtZO9qDwJs-4wnCUR8whfImZ3/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1MfqDZ60B1dkXPOm21pD9C7SRVO_NTFrh/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c1_27",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐIỀN ĐÁP ÁN NHANH CHỦ ĐỀ ESTER-LIPID",
+      "output_file": "quizzes/c1_27.json",
+      "status": "READY",
+      "category": "bo_sung",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1FNr7fmp6FcdMputKeirVxYqucuU-vzsl/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1oywG0D2vupR_TWvkTAVwrbbusS302hyC/view?usp=sharing",
+      "note": "Bài tập chuyên biệt / dạng toán / điền đáp án nhanh"
+    },
+    {
+      "lesson_id": "c1_28",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP ESTER SỐ 01",
+      "output_file": "quizzes/c1_28.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1yJLAwYKd2hhOdh6c_GYgQ40z7T8On2SG/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/156vRZpUPqV2wsuAS4wG1GBdSA-GitvIJ/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c1_29",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP ESTER SỐ 02",
+      "output_file": "quizzes/c1_29.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1x5sI_cTuMckDb8y5pPxri41iowQgII4e/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c1_30",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP ESTER SỐ 03",
+      "output_file": "quizzes/c1_30.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1fJxyIe-x0Aa9OVWu5BfccRqliCVQzq4B/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1ZEgYlsPTadRzIrpV48LuIs5L8WW_wJ_5/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c1_31",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP ESTER SỐ 04",
+      "output_file": "quizzes/c1_31.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1dz7MWmXlGaHB-neWO6QgHb2Bd70QbLLW/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1vA9znMhG6RV4xZbKoLiMs7yUdmzvzFN0/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c1_32",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 01",
+      "output_file": "quizzes/c1_32.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/10P-8rYA5SS1zKJiFLuDC4N6jOV4u-YKz/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1PfNH6cHSfUsuBSL7xH3yWpDwExAjlV0m/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c1_33",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 02",
+      "output_file": "quizzes/c1_33.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1YbWIcfTgICJla7MujiDkOpCUbbgp2Oc4/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1R7X3kULeJVPISPnCMtdK7r4S-XobF_7-/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c1_34",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 03",
+      "output_file": "quizzes/c1_34.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1zXH80Zg5wAcWjCT3Z3t7wgX1jvfNPcHN/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1ehXO3Xet2ULTzkkyqaV3M5MGUK-rsN-v/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c1_35",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 04",
+      "output_file": "quizzes/c1_35.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1-aiHd0s_iHYxMCJLB5bJfs2P4EYCq9kC/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/10js9oXn9rat9u86NB69sB-uKUhCaLD0K/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c1_36",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP VDC CHỈ SỐ CHẤT BÉO phần 2",
+      "output_file": "quizzes/c1_36.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1TGMYkmR66vd_Mon8AZx2rjdgADiGQwm1/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1JZYR85fNX-9bgavNNciOPRZdA-yDqEnJ/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c1_37",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "68 CÂU ĐÚNG SAI CHỦ ĐỀ ESTER-CHẤT BÉO-CHẤT GIẶT RỬA",
+      "output_file": "quizzes/c1_37.json",
+      "status": "READY",
+      "category": "68_cau_ds",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2",
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1dO5iQQIEQVjrwjmUi9gl2py0STuIocdY/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1gtCJZED8q6gk65PPwJCRp8nEeTjngd5y/view?usp=sharing",
+      "note": "Bộ 68 câu Đúng/Sai (kiểm tra PDF để chọn part2 hoặc single_tf)"
+    },
+    {
+      "lesson_id": "c1_38",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 1",
+      "output_file": "quizzes/c1_38.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1etBtOUKuSmk1IYLVNcTzIqBOOPOzjyMn/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1wLMbwsr63LAXgACz-ae94RWlLmbm1qXM/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c1_40",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 1",
+      "output_file": "quizzes/c1_40.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1CVTkaFOKnFX0TANv9aD_1KXYO6cU3WOE/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1QzQYUhIeOzsivVpVUU9Si_RqcbS3loHQ/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c1_41",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 2",
+      "output_file": "quizzes/c1_41.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1stjXPXAqf2rK91RmRcuvcPDw8Ym3N8bY/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1U3EFF-J9DGn3-9wC54K_Dk8U7ymwTvNX/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c1_42",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 3",
+      "output_file": "quizzes/c1_42.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/16nytSuPeNf1iYq2R9KLy8U3-DE6p4u1d/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1xe3d7hjhI0GGr_6ZdtvYKPR37qeIaHMG/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c1_43",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 03",
+      "output_file": "quizzes/c1_43.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1eCSRmeS0T95XsEqJQazHjsHbYIvwgeRP/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/179AIk6oXN4tPzDprdX-ySIAVIdH9rD9q/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c1_44",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 01",
+      "output_file": "quizzes/c1_44.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1KBv70xK5iY9mndmprpChBAqfK0Egck0d/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/13LEcPoN3WLUnk5N1xUabqqd1yqrWcXXV/view?usp=sharing",
+      "note": "Đề tổng kiểm tra Hóa Hữu cơ"
+    },
+    {
+      "lesson_id": "c1_45",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 02",
+      "output_file": "quizzes/c1_45.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1EJ42lYFiLZY2uSJxWGRu7cuH59NyrclP/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1G0mLLtju3nPYo2NB4DzfZiKQecgMKvC3/view?usp=sharing",
+      "note": "Đề tổng kiểm tra Hóa Hữu cơ"
+    },
+    {
+      "lesson_id": "c1_46",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 03",
+      "output_file": "quizzes/c1_46.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1l0sZPP8isF-Ls_PJ5SpyqV1OkNIJ8oi_/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/19RTFzdbwFwOvlMK-QmatCgs7wIuaNvuo/view?usp=sharing",
+      "note": "Đề tổng kiểm tra Hóa Hữu cơ"
+    },
+    {
+      "lesson_id": "c1_54",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 1 SỐ 05 (bổ sung)",
+      "output_file": "quizzes/c1_54.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1vwNzroIzpM40hwZgUXaCc1Jvi5gQfkZK/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1-V2E4lCzJ6qE-IHETbwgKUDeyAKkS-bg/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c1_55",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 1-KHÓA ĐOM ĐÓM",
+      "output_file": "quizzes/c1_55.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1huF9PZGzUAPpo4Mv3rcgOYXHFxe2wsFx/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1CJOmdA-_KC4zSZCBuckETsaWUI3sbVdy/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c1_56",
+      "section": "c1",
+      "section_title": "Chương 1: Ester – Lipid – Chất giặt rửa",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 2-KHÓA ĐOM ĐÓM",
+      "output_file": "quizzes/c1_56.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1-2IyFiTiP8kdrSJWqm_gGtn3CbCZhVZK/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1rSVegYkCAvID_FiPmK2EEzfscVBVVG5R/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c2_61",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ CARBOHYDRATE 01",
+      "output_file": "quizzes/c2_61.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1jvRdADvypeVdTS7GEBbx9zEa3HgdUyww/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1QtGryLlAIYKtP42PwktoOGqlP8iaD70w/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c2_67",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ CARBOHYDRATE 02",
+      "output_file": "quizzes/c2_67.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1x6U83kctLjOl0ZiBCo-qkpioJCvwjy93/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1uXh3RXccf2Hv6JsfiXVYHW8VzWT2qNfB/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c2_68",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ CARBOHYDRATE 03",
+      "output_file": "quizzes/c2_68.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1qBhRMEOF_FSq4I3_29WyS-SvI6aohDJY/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1X3L6AMwm1RJ1IIEmPrk2r3NIh_nnpNH2/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c2_70",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 01",
+      "output_file": "quizzes/c2_70.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1EyQUQji_milAKFWUXL66iBfMV63d8elp/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1frRP--t3A46b5-pl_p8vwPcU3BKn5N9L/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c2_71",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 02",
+      "output_file": "quizzes/c2_71.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1y1mmDbUfaZKvDmgS9U-hNkmgrbKTwGnh/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c2_72",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 03",
+      "output_file": "quizzes/c2_72.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1AwYHnSni3vZntfOrsyndNcQsa58Vjm67/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1wIx07IugFS2mrU5gallLvc12GDmLKXZP/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c2_73",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 04",
+      "output_file": "quizzes/c2_73.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1DbYBfl5VVINwE78iJprtmkbOMEQxzm9S/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c2_74",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "BÀI TẬP ĐÚNG SAI CARBOHYDRATE",
+      "output_file": "quizzes/c2_74.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1d7pqixxlJ9Gy__IEMvu8WC4ns--emMNC/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1CRDclPgFSdJHQ8ohRqX1_R4TJRYGPgMR/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c2_75",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 2",
+      "output_file": "quizzes/c2_75.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1hX6S0rTPWqo1RjQMVQcEzo2CDsdIG7hy/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/10H7ALs6wSpSmJMksNDcGl3AIp2KsccQI/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c2_76",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "Dạng toán chương 2-DẠNG TOÁN PHẢN ỨNG TRÁNG BẠC",
+      "output_file": "quizzes/c2_76.json",
+      "status": "READY",
+      "category": "bo_sung",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1q2MZr-BR4wsiwQqcUaKyHGNGHyB_Ft2q/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1QM3lTl-F7NSm-S7dc5W-YXhjVOPFCZ1T/view?usp=sharing",
+      "note": "Bài tập chuyên biệt / dạng toán / điền đáp án nhanh"
+    },
+    {
+      "lesson_id": "c2_77",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "Dạng toán chương 2-DẠNG TOÁN PHẢN ỨNG LÊN MEN GLUCOSE",
+      "output_file": "quizzes/c2_77.json",
+      "status": "READY",
+      "category": "bo_sung",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1I9qBVXzzuGCbA-ul-laubug42NqHKlKd/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1mAUnpkajeTh5C4dRmFmsrRRHSvRtElkF/view?usp=sharing",
+      "note": "Bài tập chuyên biệt / dạng toán / điền đáp án nhanh"
+    },
+    {
+      "lesson_id": "c2_78",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "Dạng toán chương 2-BÀI TOÁN VẬN DỤNG CAO CARBOHYDRATE",
+      "output_file": "quizzes/c2_78.json",
+      "status": "READY",
+      "category": "bo_sung",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/13hAV9D8z0wz4npUQtjckTqiV4ezBWBhp/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1EK2ppBhRtTPpf7uTAVXfmwWiKU1rrETb/view?usp=sharing",
+      "note": "Bài tập chuyên biệt / dạng toán / điền đáp án nhanh"
+    },
+    {
+      "lesson_id": "c2_79",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ CARBOHYDRATE-PHẦN 1",
+      "output_file": "quizzes/c2_79.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1F3q71TLcwzUKJH1STU60PaixSwF30ZZD/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1NOHIB51ADhsgpWTbL0ajhFdCxsdRmz5A/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c2_80",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ CARBOHYDRATE-PHẦN 2",
+      "output_file": "quizzes/c2_80.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/12nwioQy52XApLLanc4KsqlvphG1tcD1C/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1Yb0skSz4jqJfXJpepF8JnF63Nb6UbFjz/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c2_81",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP ESTER-CARBOHYDRATE",
+      "output_file": "quizzes/c2_81.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1QrK10Is8Fgc0Tbq6ET1jNNuzbabZzmdJ/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/106akF_XiRg55MdXSazlovPYfKOwQd1Fa/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c2_83",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 4",
+      "output_file": "quizzes/c2_83.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1xNLtE5KHBJGQMQ0l8EnC1iIqSE_rxBiy/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1MUNAZ_l9Sxc8YV2W5KKQdpVBvTe1MEvs/view?usp=sharing",
+      "note": "Đề tổng kiểm tra Hóa Hữu cơ"
+    },
+    {
+      "lesson_id": "c2_84",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 5",
+      "output_file": "quizzes/c2_84.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/14AqwGPZMgNZ7M3r-DdoUGeVUS6sApZJ3/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1AdhmuDtP401g99IeGobAkFkJJv8iBsN6/view?usp=sharing",
+      "note": "Đề tổng kiểm tra Hóa Hữu cơ"
+    },
+    {
+      "lesson_id": "c2_85",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 6",
+      "output_file": "quizzes/c2_85.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1K7BHcnb7t8Ulb28RRVV4zpDM9E-u4kiA/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1p-TJWJE3thVkz5r_EP6qynztTmQIEOs8/view?usp=sharing",
+      "note": "Đề tổng kiểm tra Hóa Hữu cơ"
+    },
+    {
+      "lesson_id": "c2_89",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN CARBOHYDRATE PHẦN 1-KHÓA ĐOM ĐÓM",
+      "output_file": "quizzes/c2_89.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/17ygFeMHH--3QSjZrDP7coBvHcGwenFK9/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1ZBfx17TZaR2G5rf0vg-SKYXqpfy7WH10/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c2_90",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN CARBOHYDRATE PHẦN 2-KHÓA ĐOM ĐÓM",
+      "output_file": "quizzes/c2_90.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1cs-G-N3vrUtlZPWB5c8cL4NzJL3vRwKo/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/15d0J4nDHopM2Xquf6BsEgnWzDlWZYhcz/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c2_91",
+      "section": "c2",
+      "section_title": "Chương 2: Carbohydrate",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN CARBOHYDRATE PHẦN 3-KHÓA ĐOM ĐÓM",
+      "output_file": "quizzes/c2_91.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/15YJpAXS8tMUalovOmujEe9om8W_9CjiL/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/14R90AYPQb435Kb31l2hxo4mtW3Mp3hQn/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c3_101",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 01",
+      "output_file": "quizzes/c3_101.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1FnNjzu8dv7b3iMbkNgUCmixFkqZDhIzp/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1_ssMnRMRnZZc_zg6hB7c8NAgcpto7Ba9/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c3_102",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 02",
+      "output_file": "quizzes/c3_102.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1UPiLT2WjXg3VY5Pa4JfZ-bM0SeRNgD0P/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c3_103",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 03",
+      "output_file": "quizzes/c3_103.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/138Pf57n54cefQPIEw8ZjASEfsUzvahmV/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c3_104",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 01",
+      "output_file": "quizzes/c3_104.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1UTLPAgqI8np-bdrv0q3A1ehlQTVddfnN/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1TL5MCcX0-2dSVwFh0rjIenC7cYU5LhMQ/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c3_105",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 02",
+      "output_file": "quizzes/c3_105.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/17JhWhX_dTXL9ce9yHBIIS08zaTaJTLMt/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1l5vD2w7fxQeu_qU_Gpuo6gYexWQXcvcZ/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c3_106",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 03",
+      "output_file": "quizzes/c3_106.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1Nm4oWJ1UTkKV9EqSWqa6WKa7pS-rcs9D/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1fe8C3460WiDUgcYQAxcSglYrJ3JMIQXU/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c3_108",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 01",
+      "output_file": "quizzes/c3_108.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1ZWhmPApCVejmAlS8atBcGEkPDnnDOxPs/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1C50WVfKhLQ4eSQxP0pd7KYS998zCNkC3/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c3_109",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 02",
+      "output_file": "quizzes/c3_109.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1LvMI7lUN_GOI2M3_tIkycDwc5_fIHyRM/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1kRmcjj4rd0-ThDZ33qD9LUdfwWiIsVjx/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c3_110",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 04 (bổ sung)",
+      "output_file": "quizzes/c3_110.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1XcFO6Fia70hfLdp0hPK09ZDeRLTVnhlP/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1ij_7PRKxhd0Rum7GYVFrO3qeRUvesiIy/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c3_112",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 3",
+      "output_file": "quizzes/c3_112.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1ziV9V4XyTIE-EkQuzSwj9-NULXDFGq45/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1RWpetxX7VsDhbfHXjRaPa-KJSaOBuM1w/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c3_113",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 01",
+      "output_file": "quizzes/c3_113.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1Q0pt8NnYHpqogzVjwlumImMk1LheNCTI/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/10f27WoCrReimx9xK3QeKOXKT1IUvPNdW/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c3_114",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 02",
+      "output_file": "quizzes/c3_114.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1K0XXeSfyxHQpGZGxinXUD_ytII7534Uv/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1bJNXk54x_my0O1EqAW3w-mm02PW4YlS1/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c3_115",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 03",
+      "output_file": "quizzes/c3_115.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1DVQkrRJfJjoh7q-FyOEqTobAgFoJDqgv/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1DPZibVu-hjBJ-zPNaDM3eltBQf9e3U2b/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c3_116",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 7",
+      "output_file": "quizzes/c3_116.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1CollkAjaNnZ8VHvVeuRWJbNWgFxE0oj_/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1FqJm70SJyCxkZQuyxT1Rw1oZm7H7fVk_/view?usp=sharing",
+      "note": "Đề tổng kiểm tra Hóa Hữu cơ"
+    },
+    {
+      "lesson_id": "c3_117",
+      "section": "c3",
+      "section_title": "Chương 3: Hợp chất của Nitrogen",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 8",
+      "output_file": "quizzes/c3_117.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1Aoq4Zq6wIufD6w5qaaE3q34fsoylO9i2/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1nwGv37_kl_QY7wftSblXP2QWwD9-Okfu/view?usp=sharing",
+      "note": "Đề tổng kiểm tra Hóa Hữu cơ"
+    },
+    {
+      "lesson_id": "c4_144",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 01",
+      "output_file": "quizzes/c4_144.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1TpjemiW5soCIWMu8AG5hLeSiqVnHHzAx/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1E3TV1HWDGQXBWPE0XUhfQADQz7DjigGm/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c4_145",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 02",
+      "output_file": "quizzes/c4_145.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1Co1Tjv-tVV8pLKm_UQN1x-7ijpvOZGdc/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c4_146",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 03",
+      "output_file": "quizzes/c4_146.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1xidU26xYv6ujyTnxRN-45YwFmyZbcYbz/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1Lp2X_tzwWPKQP6qP3hGKwQ0IDKQwnxTf/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c4_147",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 04",
+      "output_file": "quizzes/c4_147.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1HS-EuIlynLSIPwk2SOmnGwWcQ_nV2DA9/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c4_148",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ POLYMER",
+      "output_file": "quizzes/c4_148.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1i8L3GA6ukgdSFkprvwyb8JDyjrC7Gsu0/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1W1ns11sCe0Uwptsx5lE65k5tWU2D1Fo0/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c4_149",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "BÀI TẬP ĐÚNG SAI POLYMER",
+      "output_file": "quizzes/c4_149.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1EYKfiNJ3k206hKM1sbKe16NgrZ36LmoW/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1Q-3JbLyeSamHcERWujNda5oivkfHlv0a/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c4_151",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 4-POLYMER",
+      "output_file": "quizzes/c4_151.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1M8lmKK7kfgPs-URrqebXeyrXDDyG_lHT/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1botpSuYEv3AGoRvfuXw4A9WI25SFCqSy/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c4_152",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP HỢP CHẤT NITROGEN-POLYMER",
+      "output_file": "quizzes/c4_152.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1fD6JijQK_Dc_YxunlGm36gLzlIKWGuzw/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1I_HvDaVQq7q7VR7T3Xpe-XpC5IxFcr9I/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c4_153",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ POLYMER",
+      "output_file": "quizzes/c4_153.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/18WQiMAWwGeVb4IgdmgqmH3iJZUU4brIx/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1yOPH8-oYDE32zcfOiuyuPuDrZzi3NkSd/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c4_154",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 05 (BỔ SUNG ĐỀ NÂNG CAO)",
+      "output_file": "quizzes/c4_154.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1L7eiMKBhwkqbWstc3uDkE_5O6-HHEP8k/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1f0jw-EFvGW0layqLC3gxjP3CWD6apSUx/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c4_155",
+      "section": "c4",
+      "section_title": "Chương 4: Polymer",
+      "tab": "huu_co",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 9 (TRẢ LỜI NGẮN)",
+      "output_file": "quizzes/c4_155.json",
+      "status": "READY",
+      "category": "de_tong_kt",
+      "mode": "exam",
+      "scoring_mode": "scale_10",
+      "duration_minutes": 45,
+      "expected_parts": [
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1ondRGAWMbI-z3Jn5gHfU24Cb7yMEyzla/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1wISFZvrVex4EtA_0hAl2LnM-f-jkQ7B1/view?usp=sharing",
+      "note": "Đề tổng kiểm tra dạng trả lời ngắn"
+    },
+    {
+      "lesson_id": "c5_165",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "125 CÂU TRẮC NGHIỆM PIN ĐIỆN-ĐIỆN PHÂN",
+      "output_file": "quizzes/c5_165.json",
+      "status": "READY",
+      "category": "125_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/10upR-2CjjV0eH4MFwAmK-4hT2yqZMqlQ/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1mqIYTItZ3sb96gvipSAGbjtqqtam4_5g/view?usp=sharing",
+      "note": "Bộ 125 câu trắc nghiệm (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c5_166",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 01",
+      "output_file": "quizzes/c5_166.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1tBAPp8r3WeHSD6vuXaXIXq2Ca9ipzqHK/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1xn0UYcPH4DL0j4yc7EeZ2vQ40z_jvhV_/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c5_167",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 02",
+      "output_file": "quizzes/c5_167.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1at7-inMHfe7awJ5wp6JGarDty1OIRnoW/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c5_168",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 03",
+      "output_file": "quizzes/c5_168.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1-YtFnbJ1b0VTzlANqBq3ONbClZjwaN_I/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/16ptkweQRCIw5pkZ6notAH0zgj388GNhS/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c5_169",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 04",
+      "output_file": "quizzes/c5_169.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1un8EHzdp54CygohB-w7OFooH5ZStz9se/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c5_170",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 05",
+      "output_file": "quizzes/c5_170.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1Z-clQFbPKGKMAWqmeWi05agPb878FFwE/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1hMPdlQxrg-bCxNQSBwxsRgYSHOUxYXJC/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c5_171",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 5 SỐ 01",
+      "output_file": "quizzes/c5_171.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1-rVBgCURa9hKzHNtPI4JOppBlvXza2Z9/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1LVTx4UodcKhMgsHkHVdFeYltyulC-ju1/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c5_172",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 5 SỐ 02",
+      "output_file": "quizzes/c5_172.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1kBfNxgNcPPBfSDdjVcAfm_rgN-zB1du9/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1VQ5GolJk4W4w70hMUOIZJ-w4KSt3i-rB/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c5_173",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 5",
+      "output_file": "quizzes/c5_173.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1VKIwLlKnH5jvBorgdO-7kV4UxndHGGEj/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/17mpbhSWtzuUcoGgP2p7bQUVaN_igpXMb/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c5_174",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 01",
+      "output_file": "quizzes/c5_174.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1ccBNQsGBBcjUftRtn-AC5nlHAURoQb2B/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1quj85rXrHr6gRbKDbQ3NGQGaUHeFR8wl/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c5_175",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 02",
+      "output_file": "quizzes/c5_175.json",
+      "status": "READY",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/14q7Z4wvxparkRY9hOqAcfONXYMvht0Q-/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1mgcexbpBT8P1oV2m3REuA2iVUugkyALi/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c5_176",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 01",
+      "output_file": "quizzes/c5_176.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1vUPV5_4QwlMvUNU25vv5bQaUGR4jkOzr/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1S37hz1dYtX_6wtWNf420U_fJsvWFwMTD/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c5_177",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 02",
+      "output_file": "quizzes/c5_177.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1tx4NhwIFpPia2Rtg8HcdTMF5xqd28yiz/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1BNY5sVVgHYS3Iq8LPh0sZ6_1zARlXjB_/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c5_178",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "BÀI TẬP VDC PIN ĐIỆN-ĐIỆN PHÂN BUỔI 1",
+      "output_file": "quizzes/c5_178.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1mj7oRe2m9OMlauhOw_BHbz5uq-7lu_7P/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1kfxA321xywz-UFVoOu-EbOUKEVc4jIlU/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c5_179",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "BÀI TẬP VDC PIN ĐIỆN-ĐIỆN PHÂN BUỔI 2",
+      "output_file": "quizzes/c5_179.json",
+      "status": "EMPTY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": null,
+      "answer_pdf_url": null,
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c5_180",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "BÀI TẬP VDC PIN ĐIỆN-ĐIỆN PHÂN BUỔI 3",
+      "output_file": "quizzes/c5_180.json",
+      "status": "EMPTY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": null,
+      "answer_pdf_url": null,
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c5_181",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "BÀI TẬP MÔ HÌNH PIN ĐIỆN NÂNG CAO SỐ 01",
+      "output_file": "quizzes/c5_181.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1piEkgrwGHuR7U5rwNZ-qfVnJrMs0uYlc/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1_6I1i2IfbkTYSvjIxpBMSVWmvO62n4vg/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c5_182",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "BÀI TẬP MÔ HÌNH PIN ĐIỆN NÂNG CAO SỐ 02",
+      "output_file": "quizzes/c5_182.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1BDFAMTTUWeAAKdUkHYevmTfDL1ryK4qE/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1jWHcOi_jwmo79kESiXnXJk41vlxULiiZ/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c5_183",
+      "section": "c5",
+      "section_title": "Chương 5: Pin điện và Điện phân",
+      "tab": "vo_co",
+      "title": "BÀI TẬP MÔ HÌNH PIN ĐIỆN NÂNG CAO SỐ 03",
+      "output_file": "quizzes/c5_183.json",
+      "status": "READY",
+      "category": "nang_cao_vdc",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/10NsJSEMWs0-6IOnljWK9mdEDKggOJNot/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/13WKmGahB4YJkNBFbbDpqYekHTZmO9bJg/view?usp=sharing",
+      "note": "Bài tập vận dụng cao / nâng cao"
+    },
+    {
+      "lesson_id": "c6_213",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 01",
+      "output_file": "quizzes/c6_213.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1USAIgSyTiBtwBzdCLG0DpDb3Z81TCDCR/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1DIzpJx_ohaI0L6l4KH8LSi6ZiSoBlW85/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c6_214",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 02",
+      "output_file": "quizzes/c6_214.json",
+      "status": "MISSING_ANSWER",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1jasNSLRBX8kD17pxYrqOlBzqAVgV8Djv/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c6_215",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 03",
+      "output_file": "quizzes/c6_215.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1UVTx1GBZK9R3Pf6fPjptBT9CbTO2146s/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1RuM6bCWRYCz9CWIuyb-abGdhkndbWvew/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c6_216",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 04",
+      "output_file": "quizzes/c6_216.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/180D3WBU-22h0q9K3gW1t04A5ZsLVBrYd/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1QY7R40zuXNp3ABE2RlQzkWw11bnRmMXR/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c6_217",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "BÀI TẬP ĐÚNG SAI ĐẠI CƯƠNG KIM LOẠI PHẦN 1",
+      "output_file": "quizzes/c6_217.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1ery-ZyM_vs0P1luTX9W0QseRR9XkhdMB/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1wgNmR6ZR6N38AYqJRw3DegoajHGFDhmd/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c6_218",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "BÀI TẬP ĐÚNG SAI ĐẠI CƯƠNG KIM LOẠI PHẦN 2",
+      "output_file": "quizzes/c6_218.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1djxmALKh5SKgHaUUjTdZGz2FrAN00xKN/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1Mcf2vdTIW4lG8TKPOK_yvampD5C_dzT8/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c6_219",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "BÀI TẬP ĐÚNG SAI ĐẠI CƯƠNG KIM LOẠI PHẦN 3",
+      "output_file": "quizzes/c6_219.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1I40jJtHza4VqxKojjPpuSfFBMb-MuRrz/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1s5Y1jfBYKqH-74JxpFqoumUcA1XMdx3y/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c6_220",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 6.",
+      "output_file": "quizzes/c6_220.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1qY_lu-d2GobzxaqaW4j0EIpTOpAPt-LF/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1cxDKpEJFhxrTJs5rMOdDOTbEt8rlIpNE/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c6_222",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ĐẠI CƯƠNG KIM LOẠI PHẦN 01",
+      "output_file": "quizzes/c6_222.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1lM0z2LCDOhhOaWo6CEexRZJ3Snit4TNc/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1F6vpboXwdbGrTE0HVltPtO-k8xumyoZi/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c6_223",
+      "section": "c6",
+      "section_title": "Chương 6: Đại cương Kim loại",
+      "tab": "vo_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ĐẠI CƯƠNG KIM LOẠI PHẦN 02",
+      "output_file": "quizzes/c6_223.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1EFIPIY33s31Iqb0npeZf9369k2az7jxG/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1SnoW7Ovbn4ZFlWFnVjtyOK6HvRQIkkrR/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c7_231",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "ĐỀ 1-CĐ3-TỔNG ÔN KIM LOẠI KIỀM (68 CÂU LÝ THUYẾT KLK)",
+      "output_file": "quizzes/c7_231.json",
+      "status": "MISSING_EXAM",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": null,
+      "answer_pdf_url": "https://drive.google.com/file/d/1ZUO95mv2KNfsQ3OPoQYCoSeZu5nN5EUZ/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c7_232",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "ĐỀ 2-CĐ3-TỔNG ÔN KIM LOẠI KIỀM THỔ (68 CÂU LÝ THUYẾT KLKT)",
+      "output_file": "quizzes/c7_232.json",
+      "status": "MISSING_EXAM",
+      "category": "68_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "single_tf"
+      ],
+      "exam_pdf_url": null,
+      "answer_pdf_url": "https://drive.google.com/file/d/1BIsAfIonltqG8-e9py97It05LNwvxglv/view?usp=sharing",
+      "note": "Bộ 68 câu lý thuyết chuyên biệt (kiểm tra PDF: single_tf hoặc part1)"
+    },
+    {
+      "lesson_id": "c7_233",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 7 SỐ 01",
+      "output_file": "quizzes/c7_233.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1peqkhPfLLJ-VG226wqE3Lg1Gaf_losrc/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1iZZYz0TZgIF8pEHSHvpOQisSzpPDsI_V/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c7_234",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 7 SỐ 02",
+      "output_file": "quizzes/c7_234.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1TAeZ4cC9BLYs1OzxbGVRkMRCf7YPtZnZ/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1_HP6K44_E2vq70Xm3ntCaCJlaggw1aYe/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c7_235",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 7 SỐ 03",
+      "output_file": "quizzes/c7_235.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1_4e6E5nLe2rwq1xp5owA_5evcfCB2HiA/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1zVpHxv8QZ93f7_Tp1H3egIozvLp_0fXG/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c7_236",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "BÀI TẬP ĐÚNG SAI KIM LOẠI NHÓM IA VÀ IIA",
+      "output_file": "quizzes/c7_236.json",
+      "status": "READY",
+      "category": "dung_sai",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part2"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1JPrwpPGT8KpgMUICFTQLMD79MornhaX9/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1m7Tb4LMQTGrkFtQUxOk-0DZwzUUoRoC-/view?usp=sharing",
+      "note": "Bài tập Đúng/Sai (4 ý a/b/c/d hoặc single_tf tùy PDF)"
+    },
+    {
+      "lesson_id": "c7_238",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 7.",
+      "output_file": "quizzes/c7_238.json",
+      "status": "READY",
+      "category": "tong_on_lt",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1hSEyyWjXC1hG1Jci675pjADtej3-yLmF/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1Wmam6M15MjRZPnzjtRW9EDoNEJvn3zar/view?usp=sharing",
+      "note": "Tổng ôn kiến thức / lý thuyết cơ bản chương"
+    },
+    {
+      "lesson_id": "c7_239",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ KIM LOẠI NHÓM IA VÀ IIA PHẦN 01",
+      "output_file": "quizzes/c7_239.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1hGrVWpMp4Jsyqyb78hoOKSRhz8k_iYQ2/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1sFnmZSFh8UqNuLw0oW-GHwXJDIfYanAT/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c7_240",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ KIM LOẠI NHÓM IA VÀ IIA PHẦN 02",
+      "output_file": "quizzes/c7_240.json",
+      "status": "READY",
+      "category": "100_cau",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1evcQwmmnIOpA23Ab0Kl8jCWJcs7merZJ/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1PJ0k0g_tDaxfoFf3SlKTsSsYOl2gW8Um/view?usp=sharing",
+      "note": "Bộ 100 câu hỏi chuyên biệt (A/B/C/D)"
+    },
+    {
+      "lesson_id": "c7_241",
+      "section": "c7",
+      "section_title": "Chương 7: Kim loại nhóm IA và IIA",
+      "tab": "vo_co",
+      "title": "BÀI TẬP TRẮC NGHIỆM BỔ SUNG VỀ KIM LOẠI NHÓM IA VÀ IIA",
+      "output_file": "quizzes/c7_241.json",
+      "status": "MISSING_ANSWER",
+      "category": "bo_sung",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1zM7LakCoaASIxUWFCLCCptksz3jfRyJg/view?usp=sharing",
+      "answer_pdf_url": null,
+      "note": "Bài tập chuyên biệt / dạng toán / điền đáp án nhanh"
+    },
+    {
+      "lesson_id": "c8_254",
+      "section": "c8",
+      "section_title": "Chương 8: Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 01",
+      "output_file": "quizzes/c8_254.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1gs0TY5UAgSHJhHjlnn36OdEBcqTmRQwN/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1ku-IxiTu-3z9f3Zl9kvahHJnYQK1i6ly/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    },
+    {
+      "lesson_id": "c8_255",
+      "section": "c8",
+      "section_title": "Chương 8: Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+      "tab": "vo_co",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 02",
+      "output_file": "quizzes/c8_255.json",
+      "status": "READY",
+      "category": "de_luyen_tap",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "expected_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "exam_pdf_url": "https://drive.google.com/file/d/1l-821dzZVEdio6Hkhse2Pc-Ujd_Fs2qF/view?usp=sharing",
+      "answer_pdf_url": "https://drive.google.com/file/d/1HGvTHKclvSD6WMBls3MB0ljlIKeMRntR/view?usp=sharing",
+      "note": "Đề luyện tập theo chương chuẩn THPT"
+    }
+  ]
+}
