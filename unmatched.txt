@@ -1,0 +1,67 @@
+BÁO CÁO ĐỐI SOÁT DỮ LIỆU HÓA 12 (TỰ ĐỘNG SINH BỞI build_data.py)
+========================================================================
+Tổng số section: 29
+Tổng số bài học/đề: 506
+Số mục có YouTube nhúng: 309
+Số mục có PDF đề: 349
+Số mục có PDF đáp án: 395
+Số bài Ưu tiên học lại: 74
+
+1. BÀI CHỈ CÓ Ở FILE VIDEO (đã tự thêm vào JSON để không mất link): 0
+------------------------------------------------------------------------
+
+2. BÀI PDF CHƯA GHÉP ĐƯỢC YOUTUBE (trong các chương có ở file video): 53
+------------------------------------------------------------------------
+  [c1] R29: ĐỀ LUYỆN TẬP ESTER SỐ 02
+  [c1] R39: SÁCH BÀI TẬP BỘ KNTT-CHƯƠNG 1
+  [c2] R71: ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 02
+  [c2] R73: ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 04
+  [c2] R76: Dạng toán chương 2-DẠNG TOÁN PHẢN ỨNG TRÁNG BẠC
+  [c2] R77: Dạng toán chương 2-DẠNG TOÁN PHẢN ỨNG LÊN MEN GLUCOSE
+  [c2] R79: 68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ CARBOHYDRATE-PHẦN 1
+  [c2] R81: ĐỀ LUYỆN TẬP ESTER-CARBOHYDRATE
+  [c2] R86: HỌC LẠI TỪ ĐẦU BUỔI 1-GLUCOSE VÀ FRUCTOSE
+  [c2] R87: HỌC LẠI TỪ ĐẦU BUỔI 2-SACCHAROSE VÀ MALTOSE
+  [c3] R101: ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 01
+  [c3] R102: ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 02
+  [c3] R103: ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 03
+  [c3] R104: BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 01
+  [c3] R105: BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 02
+  [c4] R144: ĐỀ LUYỆN TẬP POLYMER SỐ 01
+  [c4] R145: ĐỀ LUYỆN TẬP POLYMER SỐ 02
+  [c4] R147: ĐỀ LUYỆN TẬP POLYMER SỐ 04
+  [c5] R167: ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 02
+  [c5] R169: ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 04
+  [c5] R170: ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 05
+  [c5] R177: 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 02
+  [hk1] R193: ĐỀ 16, 17, 18-BỘ ĐỀ ÔN THI HỌC KỲ 1 NĂM HỌC 2026-2027
+  [c6] R214: ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 02
+  [c7] R241: BÀI TẬP TRẮC NGHIỆM BỔ SUNG VỀ KIM LOẠI NHÓM IA VÀ IIA
+  [c8] R254: ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 01
+  [c8] R255: ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 02
+  [s100_hc] R261: 100 CÂU HỎI HÓA HỮU CƠ SỐ 01
+  [s100_hc] R264: 100 CÂU HỎI HÓA HỮU CƠ SỐ 04
+  [s100_hc] R265: 100 CÂU HỎI HÓA HỮU CƠ SỐ 05
+  [s100_hc] R266: 100 CÂU HỎI HÓA HỮU CƠ SỐ 06
+  [s100_hc] R267: 100 CÂU HỎI HÓA HỮU CƠ SỐ 07
+  [s100_hc] R268: 100 CÂU HỎI HÓA HỮU CƠ SỐ 08
+  [s100_hc] R269: 100 CÂU HỎI HÓA HỮU CƠ SỐ 09
+  [s100_hc] R270: 100 CÂU HỎI HÓA HỮU CƠ SỐ 10
+  [s100_hc] R273: 100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 01
+  [s100_hc] R274: 100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02
+  [s100_hc] R275: 100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 03
+  [s100_vc] R278: 100 CÂU HỎI HÓA VÔ CƠ SỐ 01
+  [s100_vc] R279: 100 CÂU HỎI HÓA VÔ CƠ SỐ 02
+  [s100_vc] R280: 100 CÂU HỎI HÓA VÔ CƠ SỐ 03
+  [s100_vc] R281: 100 CÂU HỎI HÓA VÔ CƠ SỐ 04
+  [s100_vc] R282: 100 CÂU HỎI HÓA VÔ CƠ SỐ 05
+  [s100_vc] R283: 100 CÂU HỎI HÓA VÔ CƠ SỐ 06
+  [s100_vc] R284: 100 CÂU HỎI HÓA VÔ CƠ SỐ 07
+  [s100_vc] R285: 100 CÂU HỎI HÓA VÔ CƠ SỐ 08
+  [s100_vc] R286: 100 CÂU HỎI HÓA VÔ CƠ SỐ 09
+  [s100_vc] R287: 100 CÂU HỎI HÓA VÔ CƠ SỐ 10
+  [tsa] R307: BÀI TOÁN BÌNH GAS-ĐUN SÔI NƯỚC
+  [tsa] R308: BÀI TOÁN NHIỆT LƯỢNG 01
+  [tsa] R309: BÀI TOÁN NHIỆT LƯỢNG 02
+  [tsa] R310: BÀI TOÁN VDC VỀ NHIỆT ĐỐT CHÁY HYDROCARBON-ALCOHOL
+  [tsa] R311: BÀI TẬP VDC VỀ NĂNG LƯỢNG
