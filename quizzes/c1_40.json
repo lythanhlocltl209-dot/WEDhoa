@@ -1,0 +1,1118 @@
+{
+  "lesson_id": "c1_40",
+  "section": "c1",
+  "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 1",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Ester đơn chức có công thức tổng quát như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Gốc R1 có thể là nguyên tử hydrogen hoặc gốc hydrocarbon và R2 là gốc hydrocarbon.",
+          "b": "Ester no, đơn chức, mạch hở có công thức chung là CnH2nO2 (n ≥ 2)",
+          "c": "Trên phổ hồng ngoại (IR), ester có peak đặc trưng ở các số sóng khoảng 1700 ± 50 cm–1 và 1300 – 1000 cm–1.",
+          "d": "Nếu gốc R1 là CH3 và gốc R2 là C2H5 thì ester trên có tên là ethyl acetate."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Cho ba hợp chất hữu cơ sau: C2H5OH, HCOOCH3 và CH3COOH. Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có hai chất làm giấy quỳ tím chuyển sang màu đỏ.",
+          "b": "Nhiệt độ sôi tăng dần theo chiều sau: CH3COOH < C2H5OH < HCOOCH3.",
+          "c": "Có hai chất phản ứng với kim loại Na.",
+          "d": "Ở điều kiện thường, cả ba chất trên đều là chất lỏng, tan tốt trong nước."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Cho công thức phân tử C2H4O2 (mạch hở) Hãy cho biết những phát biểu sau là đúng hay sai về công thức phân tử trên?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có hai chất phản ứng với dung dịch NaOH.",
+          "b": "Cho hai chất phản ứng phản ứng với Na sinh ra khí.",
+          "c": "Có một chất tham gia phản ứng tráng bạc với thuốc thử Tollens.",
+          "d": "Có một chất phản ứng với NaHCO3 sinh ra khí."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cho hợp chất hữu cơ đơn chức X có công thức phân tử C4H8O2. Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có 2 chất vừa phản ứng với dung dịch NaOH vừa phản ứng với Na.",
+          "b": "Có 5 công thức cấu tạo phù hợp với X.",
+          "c": "Trong một phân tử của X có 1 liên kết π.",
+          "d": "Có 4 chất phản ứng với dung dịch NaOH tạo thành alcohol bậc I."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Cho ester X có công thức phân tử C4H6O2 (mạch hở). Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có 5 đồng phân ester thỏa mãn của X.",
+          "b": "Ester X có khả năng làm mất màu nước bromine.",
+          "c": "Ester X thuộc loại ester no, đơn chức, mạch hở.",
+          "d": "Có 1 chất phản ứng với dung dịch NaOH tạo thành alcohol."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Cho ester X có công thức phân tử C8H8O2 (chứa vòng benzene) Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng carbon trong X bằng khoảng 70,59%.",
+          "b": "Có 5 công thức cấu tạo phù hợp với X.",
+          "c": "Trong phân tử của X có độ bất bão hòa k bằng 4 (k bằng tổng số liên kết π và số vòng).",
+          "d": "Có 3 ester của X phản ứng với dung dịch NaOH tạo thành alcohol. DẠNG 2: BẢNG BIỂU – BIỂU ĐỒ"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Cho X, Y, Z là được sắp xếp không theo thứ tự là CH3CH2CH2OH, CH3COOH, HCOOCH3 và giá trị nhiệt độ sôi được ghi trong bảng sau: Chất X Y Z Nhiệt độ sôi (°C) 31,5 117,9 97,2 Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Xà phòng khóa chất X thu được alcohol đơn giản nhất.",
+          "b": "Cả ba chất X, Y và Z đều phản ứng với Na sinh ra khí H2.",
+          "c": "Các chất X, Y và HO-CH2-CHO là đồng phân loại nhóm chức.",
+          "d": "Oxi hóa chất Z bằng CuO, to thu được hợp chất hữu cơ có khả năng làm mất màu nước bromine."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Ba chất A, B, C được sắp xếp không theo thứ tự là methyl acetate, propanoic acid, butan-1-ol và có nhiệt độ sôi được biểu thị như biểu đồ sau: Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": "quizzes/images/c1_40_p2_q8.png",
+        "table_html": null,
+        "items": {
+          "a": "Cho chất A phản ứng với dung dịch NaOH trong điều kiện thích hợp thu được muối C2H5COONa.",
+          "b": "Có thể sử dụng phương pháp chưng cất để tinh chế hỗn hợp chất lỏng gồm ba chất A, B và C.",
+          "c": "Chất A và chất C có cùng số nguyên tử carbon.",
+          "d": "Chất A không có đồng phân cùng nhóm chức. DẠNG 3: CÔNG THỨC CHO TRƯỚC"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Ethyl benzoate là hợp chất chính tạo mùi thơm của quả anh đào (cherry). Ethyl benzoate được tổng hợp từ carboxylic acid (X) và alcohol (Y). Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": "quizzes/images/c1_40_p2_q9.png",
+        "table_html": null,
+        "items": {
+          "a": "(X) là benzoic acid và (Y) là ethanol.",
+          "b": "Phản ứng tổng hợp ethyl benzoate từ carboxylic acid và alcohol tương ứng cần dùng H2SO4 loãng làm xúc tác.",
+          "c": "Ethyl benzoate là một ester thơm.",
+          "d": "Phần trăm khối lượng của nguyên tố oxygen trong ethyl benzoate khoảng 21,33%."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Ester sau là hợp chất chính tạo mùi thơm của hoa nhài: Hãy cho biết những phát biểu sau về ester trên là đúng hay sai?",
+        "image": "quizzes/images/c1_40_p2_q10.png",
+        "table_html": null,
+        "items": {
+          "a": "Ester trên có tên là phenyl acetate.",
+          "b": "Thủy phân hoàn toàn ester trên trong dung dịch NaOH đun nóng thu được CH3COONa và C6H5CH2OH.",
+          "c": "Công thức đơn giản nhất của ester trên là C9H10O2.",
+          "d": "Ester trên là este thơm, đa chức."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Cho công thức khung phân tử của ester sau: Hãy cho biết những phát biểu sau về ester trên là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ester trên có mùi chuối chín, được dùng làm hương liệu cho bánh kẹo.",
+          "b": "Ester trên có công thức phân tử dạng CnH2nO2.",
+          "c": "Thuỷ phân ester trên trong môi trường acid thu được CH3COOH và CH3CH2CH(CH3)CH2OH.",
+          "d": "Phổ hồng ngoại (IR) của ester trên có vùng hấp thụ với peak đặc trưng với số sóng khoảng 1700 ± 50 cm–1 và 1300 – 1000 cm–1."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "key_note": "missing skeletal image; inferred isoamyl acetate"
+      },
+      {
+        "id": 12,
+        "question": "Cho công thức khung phân tử của hai ester (X) và (Y) như sau: Hãy cho biết những phát biểu sau về hai ester trên là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hai ester trên có mùi dứa chín.",
+          "b": "Hai ester trên là đồng phân của nhau.",
+          "c": "Xà phòng hóa 2 ester trên thu được 1 muối và 2 alcohol.",
+          "d": "Phổ khối lượng (MS) của ester (X) và (Y) có giá trị m/z lớn nhất lần lượt là 116 và 102."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "key_note": "missing skeletal images; inferred ethyl butyrate/propionate"
+      },
+      {
+        "id": 13,
+        "question": "Cho công thức khung phân tử của ester sau: Hãy cho biết những phát biểu sau về ester trên là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ester trên được dùng trong tách, chiết chất hữu cơ như tách caffeine khỏi cà phê.",
+          "b": "Ester trên được điều chế từ acetic acid và ethanol.",
+          "c": "Phân tử khối của ester trên bằng 88 amu.",
+          "d": "Xà phòng hóa ester trên thu được muối và alcohol có cùng số nguyên tử carbon."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing skeletal image; inferred ethyl acetate"
+      },
+      {
+        "id": 14,
+        "question": "Cho công thức khung phân tử của ester sau: Hãy cho biết những phát biểu sau về ester trên là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ester trên có tên là methyl butanoate.",
+          "b": "Ester trên sử dụng để pha sơn tổng hợp, hòa tan cellulose nitrate tạo sơn mài.",
+          "c": "Phản ứng thủy phân ester trên trong môi trường acid là phản ứng một chiều.",
+          "d": "Ở điều kiện, ester trên là chất lỏng, hầu như không tan trong nước và nặng hơn nước."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "key_note": "missing skeletal image; inferred methyl butanoate"
+      },
+      {
+        "id": 15,
+        "question": "Cho công thức khung phân tử của ester sau: Hãy cho biết những phát biểu sau về ester trên là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ester trên có tên là benzyl methanoate.",
+          "b": "Cho 1 mol ester phản ứng tối đa với 1 mol KOH, đun nóng thu được hai muối và nước.",
+          "c": "Ester được điều chế từ phản ứng ester hóa giữa phenol và acetic acid.",
+          "d": "Ester trên có công thức đơn giản nhất là C4H4O."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "missing skeletal image; inferred phenyl acetate"
+      },
+      {
+        "id": 16,
+        "question": "Cho công thức khung phân tử của ester sau: Hãy cho biết những phát biểu sau về ester trên là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ester được dùng để tổng hợp poly(vinyl acetate) làm keo dán.",
+          "b": "Phản ứng thủy phân ester trên trong môi trường acid là phản ứng thuận nghịch.",
+          "c": "Ester trên có đồng phân hình học.",
+          "d": "Ester trên chứa khoảng 6,98% hydrogen về khối lượng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "key_note": "missing skeletal image; inferred vinyl acetate"
+      },
+      {
+        "id": 17,
+        "question": "Cho công thức cấu tạo của ester sau: CH2=C(CH3)COOCH3 Hãy cho biết những phát biểu sau về ester trên là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ester trên được dùng để tổng hợp poly(methyl methacrylate) làm thủy tinh hữu cơ như răng giả, kính áp tròng, xi măng sinh học trong chấn thương chỉnh hình.",
+          "b": "Ester trên có 1 liên kết π trong phân tử.",
+          "c": "Ester có mạch carbon không phân nhánh.",
+          "d": "Ester trên có công thức phân tử dạng CnH2n–2O2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Geranyl acetate là hợp chất chính tạo mùi thơm của hoa hồng (rose). Cho công thức khung phân tử của geranyl acetate như hình bên. Hãy cho biết những phát biểu sau về geranyl acetate là đúng hay sai?",
+        "image": "quizzes/images/c1_40_p4_q18.png",
+        "table_html": null,
+        "items": {
+          "a": "Geranyl acetate có cấu trúc dạng cis-.",
+          "b": "Geranyl acetate có thể cộng hợp với Br2 theo tỉ lệ mol 1 : 3.",
+          "c": "Thuỷ phân hoàn toàn geranyl acetate trong dung dịch NaOH thu được carboxylic acid và alcohol.",
+          "d": "Geranyl acetate có công thức phân tử là C12H20O2."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Linalyl acetate là một trong những của tinh dầu cam và mùi thơm của hoa oải hương. Cho công thức khung phân tử của linlalyl acetate như sau: Hãy cho biết những phát biểu sau về linlyl acetate là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Linalyl acetate có đồng phân hình học.",
+          "b": "Hydrogen hóa linalyl acetate bằng H2(xt, to, p) thu được ester có công thức phân tử C12H24O2.",
+          "c": "Linalyl acetate có vùng hấp thụ trên phổ hồng ngoại (IR) ở khoảng sóng với peak đặc trưng với số sóng có giá trị từ 3650 – 3200 cm–1.",
+          "d": "Phân tử linalyl acetate có 3 gốc methylene (-CH2-)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "key_note": "missing skeletal image in PDF extract"
+      },
+      {
+        "id": 20,
+        "question": "Methyl salicylate (chất X) là sản phẩm tự nhiên của rất nhiều loại cây, thường được phối hợp với các loại tinh dầu khác dùng làm thuốc bôi ngoài da, thuốc xoa bóp, cao dán giảm đau, chống viêm. Chất X có công thức cấu tạo như sau: Hãy cho biết những phát biểu sau về chất X là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của X là C8H8O3 và phân tử X chứa 31,58% oxygen về khối lượng",
+          "b": "Cho a mol X tác dụng tối đa với 2a mol NaOH.",
+          "c": "Cho a mol X tác dụng tối đa với a mol Na sinh ra a mol H2",
+          "d": "Chất X là hợp chất hữu cơ tạp chức chứa nhóm chức ester và chức alcohol."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "missing skeletal image; methyl salicylate standard"
+      },
+      {
+        "id": 21,
+        "question": "Hợp chất hữu cơ X (Methyl anthranilate) là một hóa chất không thấm nước là một thành phần của nhiều dầu thiết yếu trong tự nhiên và là một trong chất được tổng hợp và sử dụng rộng rãi trong nước hoa ngày nay. Nó còn có thể sử dụng để bảo vệ ngô, hoa hướng dương, gạo, trái cây và các sân golf. Công thức cấu tạo của X như sau: Hãy cho biết những phát biểu sau về chất X là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X là hợp chất hữu cơ tạp chức.",
+          "b": "Trong một phân tử X có 18 liên kết σ.",
+          "c": "Công thức đơn giản nhất của X là C8H9NO2.",
+          "d": "Tổng số nguyên tử trong một phân tử X bằng 20."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing skeletal image; methyl anthranilate standard"
+      },
+      {
+        "id": 22,
+        "question": "DEP (diethyl phthalatate) được dùng làm thuốc điều trị bệnh ghẻ và giảm triệu chứng sưng tấy ở vùng da bị côn trùng cắn. Công thức cấu tạo của DEP như sau: Hãy cho biết những phát biểu sau về DEP là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "DEP là hợp chất hữu cơ tạp chức.",
+          "b": "DEP có công thức phân tử là C12H12O4.",
+          "c": "DEP là có 30 liên kết  (sigma).",
+          "d": "DEP được tạo thành từ alcohol hai chức và carboxylic acid đơn chức."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "key_note": "missing skeletal image; DEP standard"
+      },
+      {
+        "id": 23,
+        "question": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống, aspirin bị thủy phân trong cơ thể tạo thành salicylic acid. Salicylic acid ức chế quá trình tổng hợp prostaglandin (chất gây đau, sốt và viêm khi nồng độ trong máu cao hơn mức bình thường). Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Aspirin và salicylic acid đều là hợp chất hữu cơ tạp chức và hơn kém nhau 1 liên kết π.",
+          "b": "Aspirin và salicylic acid đều chứa hai nhóm chức ở vị trí tương đối meta- trên vòng benzene.",
+          "c": "Aspirin và salicylic acid đều tác dụng với dung dịch NaOH theo tỉ lệ mol 1 : 2.",
+          "d": "Công thức phân tử của aspirin và salicylic acid lần lượt là C9H8O4 và C7H6O3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing skeletal image; aspirin/salicylic acid standard"
+      },
+      {
+        "id": 24,
+        "question": "Vitamin C hay còn gọi là ascorbic acid có vai trò quan trọng đối với cơ thể con người. Các chế phẩm của vitamin C giúp điều trị mệt mỏi, tăng sức đề kháng cho cơ thể, giúp cơ thể mau lành vết thương. Công thức cấu tạo của vitamin C được biểu diễn ở hình bên (biết rằng mỗi đỉnh gấp khúc là một nguyên tử C). Hãy cho biết những phát biểu sau về vitamin C là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Vitamin C là hợp chất hữu cơ tạp chức chứa 1 nhóm chức ester và 5 nhóm hydroxy.",
+          "b": "Cho a mol vitamin C tác dụng tối đa với 4a mol Na sinh ra 2a mol H2.",
+          "c": "Tổng số nguyên tử trong một phân tử vitamin C bằng 20.",
+          "d": "Vitamin C rất dễ tan trong nước."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing skeletal image; vitamin C standard"
+      },
+      {
+        "id": 25,
+        "question": "Fusidic acid (X) là hợp chất kháng khuẩn cấu trúc steroid, có hoạt tính kìm khuẩn và diệt khuẩn, được dùng để bào chế thuốc điều trị nhiễm khuẩn đa nguyên phát hoặc thứ phát do một số chủng nhạy cảm gây ra. Biết rằng fucidic acid có công thức phân tử C31H48O6. Trong công thức cấu tạo cho dưới đây, chỉ một trong các vị trí được đánh dấu (khoanh bằng đường màu đỏ) đã được làm sai: Hãy cho biết những phát biểu sau về X là đúng hay sai?",
+        "image": "quizzes/images/c1_40_p5_q25.png",
+        "table_html": null,
+        "items": {
+          "a": "Vị trí đã được làm sai là (4).",
+          "b": "Cho a mol fusidic acid phản ứng vừa đủ với Na thu được 1,5a mol H2.",
+          "c": "Fusidic acid là hợp chất hữu cơ tạp chức chứa đồng thời các nhóm chức ester, carboxylic acid và phenol.",
+          "d": "Cho a mol X có thể phản ứng tối đa a mol NaOH."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Ethyl methylphenylglycidate (gọi là chất X) có trong mùi hương của quả dâu tây (strawberry) và cũng là một hợp chất được sử dụng rộng rãi trong ngành công nghiệp nước hoa, hương liệu nhân tạo và trong mỹ phẩm. Biết ethyl methylphenylglycidate có công thức phân tử C12H14O3 và trong phân tử có 2 vòng. Trong công thức cấu tạo cho dưới đây, chỉ trong một các vị trí được dánh dấu (khoanh bằng đường màu đỏ) đã được làm sai.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Vị trí đã được làm sai là (4).",
+          "b": "Trong phân tử chất X có 1 nhóm methyl (-CH3).",
+          "c": "Chất X là hợp chất hữu cơ tạp chức chứa đồng thời nhóm chức ester và ether.",
+          "d": "Trong phân tử chất X, nguyên tố oxygen chiếm khoảng 23,30% về khối lượng. DẠNG 4: SƠ ĐỒ PHẢN ỨNG"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing skeletal image; ethyl methylphenylglycidate standard"
+      },
+      {
+        "id": 27,
+        "question": "Cho phản ứng ester hóa sau: HCOOH + CH3OH o 24H SO ®Æc, t X + H2O Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X có tên là methyl formate.",
+          "b": "Nhiệt độ sôi tăng dần theo dãy: X < HCOOH < CH3OH.",
+          "c": "Chất X có khả năng tham gia phản ứng với thuốc thử Tollens.",
+          "d": "Chất X là một ester đơn giản nhất."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 28,
+        "question": "Cho phản ứng ester hóa sau từ carboxylic acid X và alcohol Y: X + Y o 24H SO ®Æc, t C2H5OCOCH3 + H2O Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ester C2H5OCOCH3 có tên là ethyl actate.",
+          "b": "Chất X có tên thay thế là acetic acid.",
+          "c": "Chất Y có tên gốc – chức là ethanol.",
+          "d": "Từ một phản ứng hóa học, có thể điều chế chất X từ chất Y."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Cho phản ứng ester hóa sau từ carboxylic acid X và alcohol Y: X + Y o 24H SO ®Æc, t CH3COOCH3 + H2O Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "H2SO4 vừa có vai trò làm chất xúc tác, vừa có vai trò hút nước làm tăng hiệu suất phản ứng ester hóa.",
+          "b": "Chất X chiếm khoảng 2 – 5% trong giấm ăn.",
+          "c": "Chất Y ứng dụng dùng để pha chế nước giải khát, rượu bia,...",
+          "d": "Từ một phản ứng hóa học, có thể điều chế chất X từ chất Y."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 30,
+        "question": "Cho phản ứng ester hóa sau từ carboxylic acid X và alcohol Y: X + Y o 24H SO ®Æc, t HCOOC2H5 + H2O Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "HCOOC2H5 không chứa liên kết π trong phân tử.",
+          "b": "Chất X có trong nọc ong, nọc kiến lửa.",
+          "c": "Chất Y ứng dụng dùng để pha xăng sinh học (E5, E10), cồn rửa tay.",
+          "d": "Chất X và chất Y có cùng phân tử khối."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 31,
+        "question": "Cho sơ đồ phản ứng sau (X, Y, Z, T, W là các hợp chất hữu cơ khác nhau, T chỉ chứa một loại nhóm chức): Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất W có khả năng tham gia phản ứng tráng bạc với thuốc thử Tollens.",
+          "b": "Chất X có tên là methyl propionate.",
+          "c": "Chất Y và chất Z có cùng số nguyên tử carbon.",
+          "d": "Chất T là hợp chất hữu cơ đơn chức."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "key_note": "missing reaction scheme image; inferred standard C4H8O2 scheme"
+      },
+      {
+        "id": 32,
+        "question": "Cho sơ đồ phản ứng sau (X, Y, Z, T là các hợp chất hữu cơ khác nhau): + + -> -> -> -> 24 o 22 24 O NaBH men giÊm Y 24 PbCl .CuCl H SO ®Æc, tC H X Y Z T Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đun nóng hỗn hợp gồm Y và H2SO4 đặc ở 170 – 180oC thu được C2H4.",
+          "b": "Dung dịch chất Z có khả năng đổi màu giấy quỳ tím thành đỏ.",
+          "c": "Chất X có khả năng phản ứng với I2/NaOH tạo iodoform (CHI3) kết tủa màu vàng.",
+          "d": "Chất T còn có 3 chất khác là đồng phân cùng nhóm chức ."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 33,
+        "question": "Cho sơ đồ phản ứng sau (biết X, Y, Z, T là các hợp chất hữu cơ đơn chức khác nhau): + + ++ -> -> -> -> o 2 2 3 o Br H O CH OHmen r­ îu CuO, t 6 12 6 H SO ®Æc, tC H O X Y Z T Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch chứa chất lỏng Z (nồng độ 2 – 5%) có thể dùng để tẩy cặn trong ấm đun nước.",
+          "b": "Chất T có tên là methyl acetate.",
+          "c": "Chất Y có khả năng phản ứng với Cu(OH)2/NaOH đun nóng, tạo thành dung dịch màu xanh lam thẫm.",
+          "d": "Chất X có vùng hấp thụ trên phổ hồng ngoại (IR) ở khoảng sóng với peak đặc trưng có giá trị từ 3650 – 3200 cm–1."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 34,
+        "question": "Cho sơ đồ phản ứng sau (biết X, Y, Z, T là các hợp hữu cơ chất khác nhau và T chỉ chứa một loại nhóm chức): ++ -> -> -> 4 2 4 2 oo LiAlH C H (OH)CO t , xt H SO ®Æc, tX Y Z T Biết trong phân tử chất X có 1 nguyên tử carbon. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cho a mol chất X phản ứng với thuốc thử Tollens tạo ra 2a mol Ag.",
+          "b": "Chất Y có số nguyên tử carbon bằng số nguyên tử oxygen.",
+          "c": "Chất X, Y và T đều có vùng hấp thụ trên phổ hồng ngoại (IR) ở khoảng sóng với peak đặc trưng có giá trị khoảng 1700 ± 50 cm–1.",
+          "d": "Chất T có công thức cấu tạo CH3COO-CH2-CH2-COOCH3."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 35,
+        "question": "Cho sơ đồ phản ứng sau (Biết X, Y, Z, T là các hợp chất hữu cơ khác nhau): + -> -> -> 24 o 24 24 1) O (kh«ng khÝ) NaBH HCOOH 2) dung dÞch H SO H SO ®Æc, tX Y Z T Biết trong phân tử chất X có 9 nguyên tử carbon. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của chất X là C9H10.",
+          "b": "Chất Y có thể làm dung môi để rửa sơn móng tay.",
+          "c": "Phổ khối lượng (MS) của chất Z có giá trị m/z lớn nhất là 60.",
+          "d": "Chất T có công thức cấu tạo HCOOCH2CH2CH3."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 36,
+        "question": "Cho sơ đồ phản ứng sau (Biết X, Y, Z, T là các hợp chất hữu cơ khác nhau và T chỉ chứa một loại nhóm chức): + + − − -> -> -> 2 oo Ocracking propane 1,2 diol xt, t ,p H SO ®Æc, tX Y Z T Biết trong phân tử Y có 4 nguyên tử carbon. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X có thể là C5H12.",
+          "b": "Chất Y là một trong hai chất khí hóa lỏng có trong bình gas.",
+          "c": "Chất Z có khả năng với Na, NaHCO3 và CaCO3 tạo thành chất khí.",
+          "d": "Chất T có công thức cấu tạo CH3-COO-CH2-CH2-CH2-OOC-CH3."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 37,
+        "question": "Cho sơ đồ phản ứng sau (Biết X, Y, Z, T là các hợp chất hữu cơ khác nhau): + + ++ -> -> -> -> 2 2 6 5 2 oo 4 2 4 24 H O Cu(OH) /NaOH C H CH OHHCl 3HgSO .H SO t H SO ®Æc, tX CH CHO Y Z T Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X có khả năng phản ứng tráng bạc với thuốc thử Tollens.",
+          "b": "Chất Y có tên là sodium formate.",
+          "c": "Chất Z có số nguyên tử hydrogen bằng tổng số nguyên tử carbon và oxygen.",
+          "d": "Chất T có mùi chuối chín."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 38,
+        "question": "Cho sơ đồ phản ứng sau (biết X, Y, Z, T là các hợp chất hữu cơ khác nhau): +++ -> -> -> o 2 o (COOH)HCl NaOH, t 1:1 H SO ®Æc, tX Y Z T Biết X, Y, Z, T là các hợp chất hữu cơ khác nhau, trong đó X, Y và Z đều có 2 nguyên tử carbon và T là chỉ chứa một loại nhóm chức. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X có khả năng kích thích hoa quả chín.",
+          "b": "Chất Y được sử dụng làm chất giảm đau tạm thời cho chấn thương của các cầu thủ thể thao.",
+          "c": "Chất Z có khả năng hòa tan Cu(OH)2/OH- tạo dung dịch xanh lam thẫm.",
+          "d": "Trong cấu tạo của chất T không có gốc methylene (-CH2-)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 39,
+        "question": "Cho sơ đồ phản ứng sau: + + + -> -> -> 4 2 4 3 oo KMnO H SO CH OHreforming t H SO ®Æc, tX Y Z T Biết X, Y, Z, T là các hợp chất hữu cơ khác nhau trong đó Y có 7 nguyên tử carbon và có vòng benzene. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng nguyên tố hydrogen trong X bằng 16%.",
+          "b": "Chất Y ứng dụng để sản xuất nhựa PS (polystyrene).",
+          "c": "Chất Z được sử dụng như một chất bảo quản thực phẩm, sản xuất thuốc trừ sâu, dược phẩm,...",
+          "d": "Chất Z có tên là phenyl acetate. DẠNG 5: CHẤT BÉO & ACID BÉO"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 40,
+        "question": "Chất béo là các triester (ester ba chức) của glycerol với các acid béo, gọi chung là các triglyceride có công thức chung như sau: Trong đó, R1, R2 và R3 là các gốc hydrocarbon, có thể giống hoặc khác nhau. Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong một phân tử triglyceride có 6 nguyên tử oxygen.",
+          "b": "Cho a mol triglyceride phản ứng tối đa với 2a mol NaOH.",
+          "c": "Các gốc hydrocarbon R1, R2 và R3 đều có số nguyên tử carbon chẵn.",
+          "d": "Nếu R1, R2 và R3 đều là C17H31– thì một phân tử triglyceride đó có 9 liên kết π và có cấu trúc dạng trans-."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 41,
+        "question": "Cho công thức cấu tạo của chất X như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thủy phân hoàn toàn X trong dung dịch NaOH, thu được glycerol và sodium palmitate.",
+          "b": "Ở điều kiện thường, X ở trạng thái lỏng và có nhiều trong dầu thực vật.",
+          "c": "Chất X là triester của glycerol với stearic acid.",
+          "d": "Công thức cấu tạo của X có thể là (CH3[CH2]16COO)3C3H5."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing fat image; inferred tristearin"
+      },
+      {
+        "id": 42,
+        "question": "Cho công thức cấu tạo của chất béo như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hydrogen hóa hoàn toàn chất béo trên trong điều kiện thích hợp thu được tristearin.",
+          "b": "Chất béo trên có tên là glyceryl trioleate.",
+          "c": "Thủy phân hoàn toàn a mol chất béo trên cần vừa đủ 3a mol KOH thu được a mol C17H33COOK và 3a mol C3H5(OH)3.",
+          "d": "Công thức cấu tạo của chất béo trên là cis cis 3 2 4 2 2 7 3 3 5(CH [CH ] CH CHCH CH CH[CH ] COO) C H== ."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "missing fat image; inferred triolein"
+      },
+      {
+        "id": 43,
+        "question": "Cho công thức cấu tạo của chất X như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cho a mol X cộng tối đa với 2a mol H2 (xt, to, p).",
+          "b": "Thủy phân X trong môi trường thu được 3 muối của acid béo và ethylene glycol.",
+          "c": "Công thức phân tử của X là C55H100O6.",
+          "d": "Ở nhiệt độ thường, chất X nhẹ hơn nước, không tan trong nước nhưng tan trong dung môi phân cực."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "key_note": "missing fat image; inferred C55H100O6"
+      },
+      {
+        "id": 44,
+        "question": "Xà phòng hóa hoàn toàn triglyceride X trong dung dịch NaOH dư, thu được glycerol, sodium oleate, sodium stearate và sodium palmitate. Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phân tử khối của X là 860.",
+          "b": "Trong 1 phân tử X có 3 liên kết π.",
+          "c": "Hydrogen hóa hoàn toàn X thu được chất béo no có công thức phân tử C55H106O6.",
+          "d": "Có 6 công thức cấu tạo phù hợp với X."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 45,
+        "question": "Thủy phân một triglyceride X bằng dung dịch NaOH, thu được hỗn hợp muối gồm sodium palmitate, sodium linoleate (tỉ lệ mol tương ứng 1 : 2) và glycerol. Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng thủy phân X trong dung dịch NaOH là phản ứng thuận nghịch.",
+          "b": "Công thức phân tử của X là C55H102O6.",
+          "c": "Cho a mol X phản ứng tối đa với 2a mol H2 (xt, to, p).",
+          "d": "Có 2 triglyceride phù hợp với X."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 46,
+        "question": "Cho chất béo (triglyceride) có công thức khung phân tử như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất béo trên có tên là trilinolein chứa gốc acid béo omega-3.",
+          "b": "Chất béo trên để lâu ngày trong không khí thường có mùi, vị khó chịu nên gọi hiện tượng này là sự ôi mỡ.",
+          "c": "Cho a mol triglyceride trên cộng tối đa với 6a mol H2 (xt, to,p).",
+          "d": "Ở điều kiện thường, chất béo trên ở trạng thái lỏng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing fat image; inferred trilinolein"
+      },
+      {
+        "id": 47,
+        "question": "Cho chất béo (triglyceride) có công thức khung phân tử như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất béo trên có tên là tristearin.",
+          "b": "Thuỷ phân chất béo trên trong môi trường kiềm thu được acid béo và glycerol.",
+          "c": "Chất béo trên chứa khoảng 75,93% carbon về khối lượng.",
+          "d": "Ở điều kiện thường, chất béo trên ở trạng thái rắn."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "missing fat image; inferred tristearin"
+      },
+      {
+        "id": 48,
+        "question": "Cho chất béo (triglyceride) có công thức khung phân tử như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất béo trên có tên là triolein và có cấu trúc dạng cis-.",
+          "b": "Phản ứng thủy phân chất béo trên trong môi trường acid dùng để điều chế xà phòng.",
+          "c": "Có thể thực hiện phản ứng hydrogen hóa chất béo trên để thuận tiện cho việc vận chuyển và bảo quản, sản xuất xà phòng và bơ nhân tạo.",
+          "d": "Trong một phân tử chất béo trên có 42 gốc methylene (-CH2-)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "key_note": "missing fat image; inferred triolein"
+      },
+      {
+        "id": 49,
+        "question": "𝛼-Linolenic acid (ALA) là một acid béo được tìm thấy các loại các loại hạt (chia, hạnh lanh, cây gai dầu), quả hạch (đặc biệt là quả óc chó) và các loại dầu thực vật phổ biến. Đây là một trong hai acid béo cần thiết cho sức khỏe mà cơ thể không tự tổng hợp được mà có được thông qua ăn uống. ALA có công thức cấu tạo như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Một phân tử ALA chứa ba liên kết đôi C=C ở dạng cis-",
+          "b": "ALA thuộc loại acid béo omega-3",
+          "c": "Cho a mol ALA cộng tối đa 4a mol H2 (xt, to, p).",
+          "d": "Phân tử khối của ALA bằng 280 amu."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 50,
+        "question": "Linoleic acid (LA) là một acid béo không bão hòa, có dạng chất lỏng, không màu, hầu như không tan trong nước nhưng tan nhiều trong dung môi hữu cơ. LA có công thức cấu tạo như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "LA cần thiết cho sức khỏe nhưng cơ thể không tự tổng hợp được mà có được thông qua ăn uống.",
+          "b": "Công thức cấu tạo thu gọn của LA là C17H31COOH.",
+          "c": "LA thuộc loại acid béo omega-6.",
+          "d": "Trong phân tử LA, có 2 nguyên tử carbon chứa liên kết đôi dạng cis- ở các vị trí lần lượt là 6 và 9."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 51,
+        "question": "Eicosapentanoic acid (EPA) còn gọi là “chất có tính lọc máu” giúp sản xuất prostaglandin trong máu – một chất giúp giảm độ quánh của máu và ức chế tạo các tiểu cầu nhằm làm và ngăn ngừa chứng huyết khối, làm giảm cholesterol và triglycerides có trong máu. Ngoài ra EPA còn là dưỡng chất quan trọng trong việc phát triển bình thường, khỏe mạnh của thai kì và phát triển trí tuệ của trẻ nhỏ. EPA được tìm thấy chủ yếu trong các nguồn thực phẩm biển như cá, tôm, hải sản và tảo biển. EPA có công thức cấu tạo như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "EPA thuộc loại acid béo omega-6.",
+          "b": "Nếu cơ thể thiếu EPA có thể gây một số ảnh hưởng đến chức năng tim mạch, trí não và sự phát triển của thai kì.",
+          "c": "EPA có công thức cấu tạo CH3CH2CH[=CHCH2CH]5=CH[CH2]3COOH",
+          "d": "Công thức phân tử của EPA là C20H28O2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 52,
+        "question": "Arachidonic acid (ARA) là một acid béo thiết yếu với chức năng sinh học đa dạng trong cơ thể con người như tiền chất để tổng hợp eicosanoids, điều chỉnh tình trạng viêm, phản ứng hệ miễn dịch, sức khỏe tim mạch và chức năng não. ARA có công thức cấu tạo như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "ARA thuộc loại acid béo omega-6.",
+          "b": "ARA là một carboxylic acid đơn chức, mạch hở, mạch carbon phân nhánh.",
+          "c": "ARA chứa 10,53% oxygen về khối lượng.",
+          "d": "Trong phân tử ARA, có 4 nguyên tử carbon chứa liên kết đôi dạng cis- ở các vị trí lần lượt là 5, 8, 11 và 14."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 53,
+        "question": "Docosahexanoic acid (DHA) cần thiết cho sự phát triển và hoàn thiện của mắt, hệ thần kinh, giảm nguy cơ xơ vữa động mạch, nhồi máu cơ tim. DHA có nhiều trong dầu cá, cá và các loại thủy sản, ngoài ra DHA còn có trong dầu thức vật như dầu dừa, dầu ngô, dầu oliu, dầu cọ, dầu lạc, dầu hạt cải, dầu đậu tương,... DHA có công thức cấu tạo như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "DHA có công thức cấu tạo CH3CH2CH[=CHCH2CH]5=CH[CH2]3COOH.",
+          "b": "Một phân tử DHA có 55 liên kết .",
+          "c": "DHA là một acid béo omega-3 không no, đơn chức, mạch hở và có số nguyên tử carbon chẵn.",
+          "d": "Triester của glycerol với DHA có công thức phân tử C69H98O6."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 54,
+        "question": "Docosapentanoic acid (DPA) có nguồn gốc từ các nguồn thực phẩm như cá, tảo biển và gan cá. DPA có khả năng hỗ trợ sức khỏe tim mạch, giảm viêm, cải thiện tuần hoàn máu và hỗ trợ sự phát triển và duy trì sức khỏe của mạch máu. Một số nghiên cứu cho thấy DPA có thể giúp giảm nguy cơ các bệnh tim mạch, như huyết áp cao và bệnh mạch vành. DPA có công thức cấu tạo như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "DPA thuộc loại acid béo -3.",
+          "b": "Cho 1 mol DPA có thể phản ứng vừa đủ với 1 mol NaOH.",
+          "c": "DPA có thể làm mất màu nước bromine.",
+          "d": "Trong một phân tử DPA có 11 gốc methylene (-CH2-)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 55,
+        "question": "Cho bảng sau về hàm lượng % về khối lượng các gốc acid béo trong một số loại dầu thực vật và mỡ động vật: Loại chất béo Hàm lượng % về khối lượng các gốc acid béo Gốc no Gốc không no chứa 1 liên kết đôi Gốc không no chứa nhiều liên kết đôi Dầu hướng dương 11% 20% 69% Dầu oliu 14% 77% 9% Dầu đậu nành 15% 24% 61% Dầu lạc 18% 48% 35% Mỡ lợn 41% 47% 12% Mỡ bò 52% 44% 4% Chất béo từ bơ động vật 66% 30% 4% Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các chất béo chứa hàm lượng phần trăm các gốc acid béo no nhiều nhất thì chất béo thường ở dạng rắn.",
+          "b": "Các chất béo chứa hàm lượng phần trăm các gốc acid béo không no nhiều nhất thì chất béo luôn ở dạng lỏng.",
+          "c": "Trong phân tử dầu thực vật thường chứa nhiều gốc acid béo no hơn trong mỡ động vật.",
+          "d": "Các loại chất béo trên đều nhẹ hơn nước, không tan trong nước và có nhiệt độ sôi cao. DẠNG 6: XÀ PHÒNG VÀ CHẤT GIẶT RỬA"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 56,
+        "question": "Cho sơ đồ mô tả cơ chế giặt rửa của xà phòng như sau: Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": "quizzes/images/c1_40_p11_q56.png",
+        "table_html": null,
+        "items": {
+          "a": "Phần 1 là phần kị nước, phần 2 là phần ưa nước.",
+          "b": "Nếu sử dụng nước có tính cứng (chứa nhiều ion Ca2+, Mg2+) không ảnh hưởng đến chất lượng vải, đồng thời làm tăng tác dụng giặt rửa của xà phòng.",
+          "c": "Phân tử xà phòng và chất giặt rửa có khả năng xâm nhập vào vết bẩn dầu mỡ nhờ gốc kị nước.",
+          "d": "Xà phòng có cấu trúc phân tử \"vừa ưa nước, vừa ưa dầu\"."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 57,
+        "question": "Xà phòng, chất giặt rửa được dùng để loại bỏ các vết bẩn bấm trên quần áo, bề mặt các vật dụng. Cho công thức của của muối sau: Phần 1 Phần 2 Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Muối trên có trong thành phần chính của xà phòng và có tên là sodium palmitate.",
+          "b": "Có thể điều chế muối trên trên từ phản ứng giữa (C17H33COO)3C3H5 với dung dịch NaOH vừa đủ.",
+          "c": "Phần 1 là phần phân cực (đuôi dài kị nước) và phần 2 là phân không phân cực (đầu ưa nước).",
+          "d": "Trong quá điều sản xuất xà phòng, có thể thêm vào muối trên một số chất phụ gia như chất độn, chất tạo màu, chất tạo hương, chất dưỡng da, chất diệt khuẩn,..."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "missing soap image; inferred sodium palmitate"
+      },
+      {
+        "id": 58,
+        "question": "Xà phòng, chất giặt rửa được dùng để loại bỏ các vết bẩn bấm trên quần áo, bề mặt các vật dụng. Cho công thức của muối sau: Phần kị nước Phần ưa nước Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của muối trên là CH3[CH2]10C6H4SO3Na và có trong thành phần của chất giặt rửa tự nhiên.",
+          "b": "Sử dụng chất giặt rửa chứa muối trên sẽ gây ô nhiễm môi trường.",
+          "c": "Có thể tổng hợp chất trên từ alkane (paraffin) trong dầu mỏ qua nhiều giai đoạn.",
+          "d": "Khi giặt rửa vật liệu với nước, phần ưa nước quay đầu về phía dầu, mỡ và thâm nhập vào vết dầu mỡ."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "key_note": "missing detergent image; inferred sodium dodecylbenzenesulfonate"
+      },
+      {
+        "id": 59,
+        "question": "Xà phòng, chất giặt rửa được dùng để loại bỏ các vết bẩn bấm trên quần áo, bề mặt các vật dụng. Cho công thức của muối sau: Đuôi dài kị nước Đầu ưa nước Phần không phân cực Phần phân cực Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Muối trên có công thức là C15H31COOK và có trong thành phần chính của chất giặt rửa tổng hợp.",
+          "b": "Sau khi sử dụng để giặt rửa vật liệu bẩn dầu mỡ, chất giặt rửa trên gây ô nhiễm môi trường đáng kể.",
+          "c": "Trong quá trình điều chế muối trên bằng chất béo tương ứng và dung dịch KOH cũng sinh ra glycerol.",
+          "d": "Trong công nghiệp, có thể điều chế muối trên từ sơ đồ alkane lấy trong dầu mỏ."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing soap image; inferred potassium palmitate"
+      },
+      {
+        "id": 60,
+        "question": "Xà phòng, chất giặt rửa được dùng để loại bỏ các vết bẩn bấm trên quần áo, bề mặt các vật dụng. Cho công thức của muối sau: Phần 1 Phần 2 Hãy cho biết những phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần 1 không phân cực (đầu ưa nước) và phần 2 phân cực (đuôi kị nước).",
+          "b": "Chất giặt rửa chứa muối trên không dùng được với nước có tính cứng (nước chứa nhiều ion Ca2+ và Mg2+).",
+          "c": "Công thức của muối trên là C12H25OSO3Na và có trong thành phần chính của chất giặt rửa tổng hợp.",
+          "d": "Có thể tổng hợp (sản xuất) muối trên từ phản ững giữa chất béo và dung dịch kiềm."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "key_note": "missing detergent image; inferred sodium lauryl sulfate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1161 @@
+{
+  "lesson_id": "c1_56",
+  "section": "c1",
+  "title": "TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 2-KHÓA ĐOM ĐÓM",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Hãy chọn phát biểu đúng về lipid trong các phát biểu sau đây:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Lipid là chất béo.",
+          "B": "Lipid là tên gọi chung cho dầu mỡ động, thực vật.",
+          "C": "Lipid là ester của glycerol với các acid béo.",
+          "D": "Lipid là những hợp chất hữu cơ có trong tế bào sống, không hoà tan trong nước, nhưng hoà tan trong các dung môi hữu cơ không phân cực."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Chất béo là triester của acid béo với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methyl alcohol.",
+          "B": "ethylen glicol.",
+          "C": "ethyl alcohol.",
+          "D": "glycerol."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Chất không phải acid béo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "acetic acid.",
+          "B": "stearic acid.",
+          "C": "oleic acid.",
+          "D": "palmitic acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Chất nào sau đây là acid béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Palmitic acid.",
+          "B": "Acetic acid.",
+          "C": "Formic acid.",
+          "D": "Propionic acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Palmitic acid là một acid béo có trong mỡ động vật và dầu cọ. Công thức của palmitic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C3H5(OH)3.",
+          "B": "CH3COOH.",
+          "C": "C15H31COOH.",
+          "D": "C17H35 COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Công thức của oleic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOH.",
+          "B": "C17H33COOH.",
+          "C": "HCOOH.",
+          "D": "CH3COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Công thức stearic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOH.",
+          "B": "CH3COOH.",
+          "C": "C17H35COOH.",
+          "D": "HCOOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Số nguyên tử hydrogen trong phân tử oleic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "36.",
+          "B": "31.",
+          "C": "35.",
+          "D": "34."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Số nguyên tử carbon trong phân tử palmitic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "17.",
+          "B": "18.",
+          "C": "19.",
+          "D": "16."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Số nguyên tử carbon trong phân tử stearic acid là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "16.",
+          "B": "15.",
+          "C": "18.",
+          "D": "19."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Số nguyên tử hydrogen trong phân tử stearic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "33.",
+          "B": "36.",
+          "C": "34.",
+          "D": "31."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Số nguyên tử oxygen có trong phân tử triolein là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6.",
+          "B": "2",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Chất nào sau đây là chất béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Triolein.",
+          "B": "Methyl acetate.",
+          "C": "Cellulose.",
+          "D": "Glycerol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Chất nào sau đây là chất béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cellulose.",
+          "B": "Stearic acid.",
+          "C": "Glycerol.",
+          "D": "Tristearin."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Công thức nào sau đây có thể là công thức của chất béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH2C6H5.",
+          "B": "C15H31COOCH3.",
+          "C": "(C17H33COO)2C2H4.",
+          "D": "(C17H35COO)3C3H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Chất nào sau đây không phải là chất béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3COO)3C3H5.",
+          "B": "(C17H35COO)3C3H5.",
+          "C": "(C17H33COO)3C3H5.",
+          "D": "(C15H31COO)3C3H5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Công thức cấu tạo của tristearin tạo bởi glycerol và stearic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C17H33COO)3C3H5.",
+          "B": "(C17H35COO)3C3H5.",
+          "C": "(C17H31COO)3C3H5.",
+          "D": "(C15H31COO)3C3H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Công thức của tristearin là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C2H5COO)3C3H5.",
+          "B": "(C17H35COO)3C3H5.",
+          "C": "(CH3COO)3C3H5.",
+          "D": "(HCOO)3C3H5. Khóa học online-Thầy Phạm Văn Trọng Trang 2"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Công thức của triolein là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(HCOO)3C3H5.",
+          "B": "(C17H33COO)3C3H5.",
+          "C": "(C2H5COO)3C3H5.",
+          "D": "(CH3COO)C3H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "question": "Công thức của triolein là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3[CH2]14COO)3C3H5.",
+          "B": "(CH3[CH2]7CH=CH[CH2]5COO)3C3H5.",
+          "C": "(CH3[CH2]16COO)3C3H5.",
+          "D": "(CH3[CH2]7CH=CH[CH2]7COO)3C3H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 21,
+        "question": "Trong các dầu dưới đây, dầu nào không chứa ester của acid béo và glycerol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dầu lạc (đậu phộng).",
+          "B": "Dầu đậu nành.",
+          "C": "Dầu dừa.",
+          "D": "Dầu mỏ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Tính chất vật lí chung của chất béo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ít tan trong nước và nhẹ hơn nước.",
+          "B": "dễ tan trong nước và nhẹ hơn nước.",
+          "C": "ít tan trong nước và nặng hơn nước.",
+          "D": "dễ tan trong nước và nặng hơn nước."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 23,
+        "question": "Đun nóng triglyceride trong dung dịch NaOH dư đến phản ứng hoàn toàn luôn thu được chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glycerol.",
+          "B": "Ethylen glicol.",
+          "C": "Methanol.",
+          "D": "Ethanol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Thủy phân triolein có công thức (C17H33COO)3C3H5 trong dung dịch NaOH, thu được glycerol và muối X. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "CH3COONa.",
+          "C": "C2H5COONa.",
+          "D": "C17H33COONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 25,
+        "question": "Thuỷ phân tripalmitin có công thức (C15H31COO)3C3H5 trong dung dịch NaOH thu được glycerol và muối X. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C15H31COONa.",
+          "B": "C17H33COONa.",
+          "C": "HCOONa.",
+          "D": "CH3COONa."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 26,
+        "question": "Thủy phân tristearin ((C17H35COO)3C3H5) trong dung dịch NaOH, thu được muối có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H3COONa.",
+          "B": "HCOONa.",
+          "C": "C17H33COONa.",
+          "D": "C17H35COONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 27,
+        "question": "Thủy phân tristearin ((C17H35COO)3C3H5) trong dung dịch NaOH, thu được muối có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "C2H3COONa.",
+          "C": "C17H33COONa",
+          "D": "CH3COONa."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "Thuỷ phân tripalmitin ((C15H31COO)3C3H5) trong dung dịch NaOH, thu được muối có công thức",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "C2H5COONa.",
+          "C": "CH3COONa.",
+          "D": "C15H31COONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "Thủy phân hoàn toàn triglyceride X trong dung dịch NaOH thu được C17H35COONa và C3H5(OH)3. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C15H31COO)3C3H5.",
+          "B": "(C17H31COO)3C3H5.",
+          "C": "(C17H35COO)3C3H5.",
+          "D": "(C17H33COO)3C3H5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 30,
+        "question": "Thủy phân hoàn toàn triglyceride X trong dung dịch NaOH thu được C15H31COONa và C3H5(OH)3. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C15H31COO)3C3H5",
+          "B": "(C17H33COO)3C3H5.",
+          "C": "(C17H31COO)3C3H5",
+          "D": "(C17H35COO)3C3H5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "Khi xà phòng hoá tristearin ta thu được sản phẩm là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa và glycerol.",
+          "B": "C15H31COOH và glycerol.",
+          "C": "C17H35COOH và glycerol.",
+          "D": "C15H31COONa và glycerol"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "Thủy phân hoàn toàn 1 mol chất béo, thu được",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1 mol ethylen glicol.",
+          "B": "3 mol glycerol.",
+          "C": "1 mol glycerol.",
+          "D": "3 mol ethylen glicol."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 33,
+        "question": "Khi thuỷ phân chất béo trong môi trường kiềm thì thu được muối của acid béo và",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "phenol.",
+          "B": "glycerol.",
+          "C": "alcohol đơn chức.",
+          "D": "ester đơn chức. Khóa học online-Thầy Phạm Văn Trọng Trang 3"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 34,
+        "question": "Chất nào sau đây phản ứng với dung dịch NaOH sinh ra glycerol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Glucose.",
+          "C": "Methyl acetate.",
+          "D": "Tristearin."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 35,
+        "question": "Chất nào sau đây tác dụng với dung dịch NaOH sinh ra glycerol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Methyl acetate.",
+          "C": "Triolein.",
+          "D": "Saccharose"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 36,
+        "question": "Khi để lâu trong không khí, chất béo sẽ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "bị bay hơi.",
+          "B": "bị nóng chảy.",
+          "C": "có mùi khó chịu.",
+          "D": "có mùi thơm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "Để tẩy vết dầu, mỡ bám trên quần áo, sử dụng chất nào sau đây là phù hợp nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nước cất.",
+          "B": "Dung dịch sodium hydroxide.",
+          "C": "Dung dịch nước Javel.",
+          "D": "Dung dịch xà phòng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 38,
+        "question": "Thành phần chính của xà phòng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "muối của acid béo.",
+          "B": "muối của acid vô cơ.",
+          "C": "muối sodium hoặc potassium của acid béo.",
+          "D": "muối sodium hoặc potassium của acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Thành phần chính của chất giặt rửa tổng hợp thường là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "muối sodium, potassium của acid béo.",
+          "B": "muối sodium của acid vô cơ.",
+          "C": "muối sodium alkylsulfate (R-OSO3Na), sodium alkylbenzenesulfonate (R-SO3Na), …",
+          "D": "glycerol và ethylene glycol."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 40,
+        "question": "Chất nào sau đây không phải chất phụ gia trong xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Chất độn.",
+          "B": "Chất tạo màu.",
+          "C": "Chất giặt rửa tự nhiên.",
+          "D": "Chất tạo hương."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "Cấu tạo phổ biến của xà phòng và chất giặt rửa tổng hợp gồm mấy phần?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1 phần.",
+          "B": "2 phần.",
+          "C": "3 phần.",
+          "D": "4 phần."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 42,
+        "question": "Phần kị nước trong xà phòng và chất giặt rửa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfate.",
+          "C": "gốc hydrocarbon dài.",
+          "D": "nhóm sulfonate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 43,
+        "question": "Phần ưa nước trong xà phòng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfate.",
+          "C": "gốc hydrocarbon dài.",
+          "D": "nhóm sulfonate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 44,
+        "question": "Xà phòng có thể được điều chế từ nguồn nguyên liệu nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glycerol và dầu mỏ.",
+          "B": "Nước bồ hòn, bồ kết.",
+          "C": "Dầu thực vật và củ cải đường.",
+          "D": "Mỡ động vật và dầu mỏ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 45,
+        "question": "Nguyên liệu nào sau đây không dùng để điều chế xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dầu mỏ.",
+          "B": "Mỡ động vật.",
+          "C": "Dầu thực vật.",
+          "D": "Bồ kết."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 46,
+        "question": "Dung dịch nào sau đây là chất giặt rửa tự nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nước quả cam.",
+          "B": "Nước quả chanh.",
+          "C": "Nước quả bồ kết.",
+          "D": "Nước quả dâu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "Nguyên liệu nào sau đây dùng để điều chế chất giặt rửa tự nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dầu mỏ.",
+          "B": "Mỡ động vật.",
+          "C": "Gỗ.",
+          "D": "Bồ kết."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 48,
+        "question": "Chất giặt rửa tổng hợp chủ yếu được sản xuất từ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "mỡ động vật.",
+          "B": "dầu thực vật.",
+          "C": "quả bồ kết, bồ hòn.",
+          "D": "dầu mỏ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 49,
+        "question": "Trong quá trình điều chế xà phòng bằng phản ứng xà phòng hóa, nguyên liệu có thể thay thế mỡ động vật bằng hóa chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh dầu chanh sả.",
+          "B": "dầu ăn.",
+          "C": "dầu bôi trơn.",
+          "D": "dầu mỏ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 50,
+        "question": "Công dụng quan trọng nhất của xà phòng và chất giặt rửa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "làm nhiên liệu.",
+          "B": "tẩy rửa.",
+          "C": "làm đẹp.",
+          "D": "chất phụ gia."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 51,
+        "question": "Phản ứng điều chế xà phòng từ chất béo được gọi là phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "este hóa.",
+          "B": "xà phòng hóa.",
+          "C": "trung hòa.",
+          "D": "hydrate hóa. Khóa học online-Thầy Phạm Văn Trọng Trang 4"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 52,
+        "question": "Chất nào sau đây không phải là nguyên liệu để sản xuất xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "dầu thực vật.",
+          "B": "mỡ động vật.",
+          "C": "dung dịch HCl.",
+          "D": "chất phụ gia."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 53,
+        "question": "Chất nào dưới đây không phải là một nguyên liệu để điều chế xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "mỡ động vật.",
+          "B": "nước bồ hòn, bồ kết.",
+          "C": "sodium chloride.",
+          "D": "dầu thực vật."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 54,
+        "question": "Điều chế xà phòng bằng thí nghiệm nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cho chất béo tác dụng với acid.",
+          "B": "Cho chất béo tác dụng với dung dịch kiềm.",
+          "C": "Cho chất béo tác dụng với muối.",
+          "D": "Cho chất béo tác dụng với ammonia."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 55,
+        "question": "Có thể dùng chất nào thay thế cho sodium hydroxide trong phản ứng điều chế xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sodium chloride.",
+          "B": "Potassium hydroxide.",
+          "C": "Magnesium hydroxide.",
+          "D": "Barium chloride."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 56,
+        "question": "Sáp ong do ong thợ tiết ra và xây dựng tạo thành tổ ong để lưu trữ mật ong và bảo vệ ấu trùng (nhộng). Trong sáp ong có chứa thành phần chính là triacontanyl palmitate (C15H31COOC30H61). Ester này thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "không no, đơn chức.",
+          "B": "không no, đa chức.",
+          "C": "no, đơn chức.",
+          "D": "no, đa chức."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 57,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Triolein có khả năng tham gia phản ứng cộng hydrogen khi đun nóng có xúc tác, áp suất thích hợp.",
+          "B": "Các chất béo thường không tan trong nước và nhẹ hơn nước.",
+          "C": "Chất béo bị thủy phân khi đun nóng trong dung dịch kiềm.",
+          "D": "Chất béo là triester của ethylene glycol với các acid béo."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 58,
+        "question": "Triolein không tác dụng với chất (hoặc dung dịch) nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2O (xúc tác H2SO4 loãng, đun nóng).",
+          "B": "Cu(OH)2 (ở điều kiện thường).",
+          "C": "Dung dịch NaOH (đun nóng).",
+          "D": "H2 (xt, to, p)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 59,
+        "question": "Để biến một số dầu thành mỡ rắn hoặc bơ nhân tạo người ta thực hiện quá trình này sau đây:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cô cạn ở nhiệt độ cao.",
+          "B": "Hydrogen hóa (xt, to, p).",
+          "C": "Làm lạnh.",
+          "D": "Phản ứng xà phòng hóa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 60,
+        "question": "Dầu mỡ để lâu bị ôi là do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chất béo bị rữa ra.",
+          "B": "chất béo bị oxygen hoá chậm bởi oxygen không khí.",
+          "C": "liên kết đôi C=C trongchất béo bị oxi hóa chậm bởi oxygen không khí tạo chất có mùi khó chịu.",
+          "D": "chất béo bị thủy phân với nước trong không khí."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 61,
+        "question": "Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tripalmitin có khả năng tham gia phản ứng cộng hydrogen khi đun nóng có xúc tác, áp suất.",
+          "B": "Các chất béo thường không tan trong nước và nhẹ hơn nước.",
+          "C": "Chất béo bị thủy phân trong môi trường acid, không bị thủy phân trong môi trường kiềm.",
+          "D": "Chất béo là triester của ethylen glicol với các acid béo."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 62,
+        "question": "Chất nào sau đây là xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C3H5(OH)3.",
+          "B": "CH3[CH2]16COONa.",
+          "C": "CH3[CH2]4COONa.",
+          "D": "CH3[CH2]14OSO3Na."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 63,
+        "question": "Chất nào sau đây là xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3[CH2]10SO3Na.",
+          "B": "CH3[CH2]5COONa.",
+          "C": "CH3[CH2]14COOK.",
+          "D": "CH3[CH2]14OSO3Na."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 64,
+        "question": "Chất nào sau đây là thành phần chủ yếu của xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COONa.",
+          "B": "CH3(CH2)3COONa.",
+          "C": "CH2=CHCOONa.",
+          "D": "C17H35COONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 65,
+        "question": "Chất nào sau đây là chất giặt rửa tổng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C3H5(OH)3.",
+          "B": "CH3[CH2]16COONa. Khóa học online-Thầy Phạm Văn Trọng Trang 5",
+          "C": "CH3[CH2]4COONa.",
+          "D": "CH3[CH2]15SO3Na."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 66,
+        "question": "Chất nào sau đây là chất giặt rửa tổng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COONa",
+          "B": "CH3[CH2]16COOK.",
+          "C": "CH3[CH2]10CH2OSO3Na.",
+          "D": "CH3[CH2]11CO3Na."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 67,
+        "question": "Chất nào sau đây có thể là chất giặt rửa tổng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COONa",
+          "B": "CH3[CH2]16COOK.",
+          "C": "CH3[CH2]10CH2OSO3Na.",
+          "D": "CH3[CH2]11CO3Na."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 68,
+        "question": "Xà phòng và chất giặt rửa có đặc điểm chung nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Không tan trong nước.",
+          "B": "Là muối sodium hoặc potassium của acid béo.",
+          "C": "Là muối sulfonate hoặc sunfate của acid béo.",
+          "D": "Thường có cấu tạo gồm hai phần là phần không phân cực (kị nước) và phần phân cực (ưa nước)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 69,
+        "question": "Trong thực tế, người ta dùng phản ứng nào sau đây để điều chế xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đun nóng acid béo với dung dịch kiềm.",
+          "B": "Đun nóng chất béo với dung dịch kiềm.",
+          "C": "Đun nóng glycerol với các acid béo.",
+          "D": "Đun nóng acid béo hoặc chất béo với dung dịch kiềm."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 70,
+        "question": "Từ tristearin, người ta dùng phản ứng nào để điều chế xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng ester hoá.",
+          "B": "Phản ứng thuỷ phân ester trong môi trường acid.",
+          "C": "Phản ứng cộng hydrogen.",
+          "D": "Phản ứng thuỷ phân ester trong môi trường kiềm."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 71,
+        "question": "Sản phẩm của phản ứng nào sau đây dùng để sản xuất xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thủy phân tinh bột.",
+          "B": "Thủy phân ester có mạch carbon ngắn (<12C) bằng dung dịch NaOH.",
+          "C": "Thủy phân dầu thực vật hoặc mỡ động vật bằng dung dịch NaOH.",
+          "D": "Thủy phân dầu thực vật hoặc mỡ động vật trong môi trường acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 72,
+        "question": "Khi cho vài giọt dầu ăn vào dung dịch xà phòng, lắc đều. Hiện tượng quan sát được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "dầu ăn không tan và nổi lên trên.",
+          "B": "dầu ăn không tan và chìm xuống dưới.",
+          "C": "dầu ăn tan vào dung dịch xà phòng.",
+          "D": "dầu ăn kết tủa lắng xuống dưới đáy."
+        },
+        "answer": "C",
+        "key_note": "Option C says 'dầu ăn tan vào dung dịch xà phòng' (actually forms an emulsion, closest expected choice)."
+      },
+      {
+        "id": 73,
+        "question": "Xà phòng và chất giặt rửa có khả năng tẩy rửa là do phân tử của chúng có",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "hai đầu phân cực.",
+          "B": "hai đầu không phân cực.",
+          "C": "một đầu phân cực và một đầu không phân cực.",
+          "D": "một đầu kị nước và một đầu ưa dầu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 74,
+        "question": "Không nên dùng xà phòng khi giặt rửa với nước cứng vì",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cần dùng lượng nước nhiều hơn.",
+          "B": "gây ô nhiễm môi trường.",
+          "C": "ion Ca2+, Mg2+ làm giảm độ bền sợi vải.",
+          "D": "xuất hiện kết tủa làm giảm tác dụng giặt rửa của xà phòng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 75,
+        "question": "Phát biểu nào sau đây về xà phòng là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Xà phòng có thành phần chính là muối sodium hoặc potassium của carboxylic acid.",
+          "B": "Các phân tử xà phòng đều có đầu kị nước gắn với đuôi dài ưa nước.",
+          "C": "Xà phòng mất tính giặt rửa khi sử dụng với nước cứng.",
+          "D": "Nhược điểm của xà phòng là khó bị phân huỷ hoặc phân huỷ chậm, do đó gây hại cho hệ sinh thái. Khóa học online-Thầy Phạm Văn Trọng Trang 6"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 76,
+        "question": "Phát biểu nào sau đây đúng về nước bồ kết?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nước bồ kết là xà phòng dạng lỏng.",
+          "B": "Muối potassium của các acid béo không no là thà̀ nh phần chính của nước bồ kết.",
+          "C": "Nước bồ kết thuộc nhóm chất giặt rửa tự nhiên, không phải chất giặt rửa tổng hợp, cũng không phải là xà phòng.",
+          "D": "Nước bồ kết thuộc nhóm chất giặt rửa tự nhiên vì được điều chế từ các acid béo sẵn có trong tự nhiên."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 77,
+        "question": "Khi xà phòng hóa triglycerid X bằng dung dịch NaOH dư, đun nóng, thu được xà phòng gồm hỗn hợp ba muối sodium oleate, sodium stearate và sodium palmitate. Số đồng phân cấu tạo có thể có của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "1.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 78,
+        "question": "Cho các chấtsau:    3 2 2 277CH CH CH CH CH COONa= ,  3214CH CH COOK ,  3210CH CH COOK và 3CH COONa . Trong các chất nêu trên, có bao nhiêu chất có thể là thành phần chính của xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 79,
+        "question": "Trong số các vật phẩm tiêu dùng sau: xà phòng bánh, dầu gội đầu, nước bồ kết và baking soda ( )3NaHCO , số vật phẩm có thành phần chất giặt rửa tự nhiên và tổng hợp là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B",
+        "key_note": "Shampoo (synthetic) and bồ kết (natural) -> 2 (B)."
+      },
+      {
+        "id": 80,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 5 gam dầu dừa và 10 mL dung dịch NaOH 40%. Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 30 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi. Để nguội hỗn hợp. Bước 3: Rót vào hỗn hợp 15 - 20 mL dung dịch NaCl bão hòa, nóng, khuấy nhẹ rồi để yên. Phát biểu nào sau đây về thí nghiệm trên sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sau bước 3, thấy có lớp chất rắn màu trắng nổi lên là glycerol.",
+          "B": "Ở bước 3, thêm dung dịch NaCl bão hòa là để tách muối của acid béo ra khỏi hỗn hợp.",
+          "C": "Ở bước 2, việc thêm nước cất để đảm bảo phản ứng thủy phân xảy ra.",
+          "D": "Trong thí nghiệm trên, có xảy ra phản ứng xà phòng hóa chất béo."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 81,
+        "question": " − linolenic acid (ALA) và  − linolenic acid (GLA) thuộc nhóm omega-n (n là số tứ tự vị trí của liên kết đôi đầu tiên tính từ đầu nhóm methyl) là những acid béo có lợi cho sức khỏe, ngăn ngừa các bệnh về tim mạch,  − linolenic acid và  − linolenic có công thức cấu tạo dưới đây: Cho các phát biểu sau: (1)  − linolenic acid và  − linolenic acid là đồng phân của nhau. (2) Hydrogen hóa hoàn toàn  − linolenic acid và  − linolenic acid đều thu được stearic acid. (3)  − linolenic acid thuộc loại omega-6,  − linolenic acid thuộc loại omega-3. (4) Thủy phân một triglyceride X thu được hỗn hợp glycerol,  − linolenic acid và  − linolenic. Công thức phân tử của X là C57H90O6. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_56_p6_q81.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4. Khóa học online-Thầy Phạm Văn Trọng Trang 7"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 82,
+        "question": "Thông thường, nếu mạch carbon của chất giặt rửa tổng hợp không phân nhánh thì chất tẩy rửa đó dễ phân hủy sinh học hơn so với mạch carbon phân nhánh. Chất tẩy rửa nào sau đây thân thiện với môi trường nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "SO3Na",
+          "B": "SO3Na",
+          "C": "SO3Na",
+          "D": "SO3Na"
+        },
+        "answer": "A",
+        "key_note": "Missing alkyl chain structures in options A–D (all show only SO3Na)."
+      },
+      {
+        "id": 83,
+        "question": "Cho các phát biểu sau: (a) Chất béo được gọi chung là triglyceride. (b) Chất béo nhẹ hơn nước, không tan trong nước nhưng tan nhiều trong dung môi hữu cơ không phân cực. (c) Phản ứng thủy phân chất béo trong môi trường acid là phản ứng thuận nghịch. (d) Tristearin, triolein có công thức lần lượt là: (C17H33COO)3C3H5, (C17H35COO)3C3H5. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "1.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 84,
+        "question": "Khi cho một ít mỡ lợn (sau khi rán, giả sử là tristearin) vào bát sứ đựng dung dịch KOH dư, sau đó đun nóng và khuấy đều hỗn hợp một thời gian. Quan sát hiện tượng của phản ứng xảy ra. Cho các phát biểu sau: (1) Công thức của tristearin là: (C17H35COO)3C3H5. (2) Khi khuấy đều và đun sôi hỗn hợp một thời gian thì thu được hỗn hợp đồng nhất. (3) Sản phẩm của phản ứng trên là stearic acid và glycerol. (4) Sau khi phản ứng kết thúc, thêm vào một ít muối ăn, khuấy cho tan hết thấy hỗn hợp tách thành hai lớp: phía trên là chất rắn màu trắng là sodium stearate. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1",
+          "B": "3.",
+          "C": "2",
+          "D": "4"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 85,
+        "question": "Cho các phát biểu sau: (1) Phản ứng thủy phân chất béo trong môi trường kiềm được gọi là phản ứng xà phòng hóa. (2) Ethyl acetate có nhiệt độ sôi thấp hơn nhiệt độ sôi của acetic acid. (3) Trong công nghiệp người ta thực hiện phản ứng hydrogen hóa để chuyển hóa chất béo lỏng thành chất béo rắn. (4) Vinyl acetate có công thức cấu tạo là CH3COOCH=CH2. (5) Người ta điều chế isoamyl acetate từ phản ứng ester hóa giữa acetic acid và isoamyl alcohol có xúc tác H2SO4 đặc, đun nóng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "5.",
+          "C": "3.",
+          "D": "4. Khóa học online-Thầy Phạm Văn Trọng Trang 8"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 86,
+        "question": "Cho công thức của một số chất như hình Cho các phát biểu sau: (a) Có 4 chất có tính chất tẩy rửa. (b) Có 2 chất được xếp vào chất giặt rửa tổng hợp. (c) Chất số (1) thuộc vào sodium alkylsulfate. (d) Chất số (2), (3) có cùng gốc acid béo. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_56_p8_q86.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 87,
+        "question": "Khi cho một ít mỡ lợn (sau khi rán, giả sử là tristearin) vào bát sứ đựng dung dịch KOH dư, sau đó đun nóng và khuấy đều hỗn hợp một thời gian. Quan sát hiện tượng của phản ứng xảy ra. Cho các phát biểu sau: (1) Công thức của tristearin là: (C17H35COO)3C3H5. (2) Khi khuấy đều và đun sôi hỗn hợp một thời gian thì thu được hỗn hợp dạng kem mịn. (3) Sản phẩm của phản ứng trên là stearic acid và glycerol. (4) Sau khi phản ứng kết thúc, thêm vào một ít muối ăn, khuấy cho tan hết thấy hỗn hợp tách thành hai lớp: phía trên là chất rắn màu trắng có tính chất giặt rửa, dung dịch phía dưới chứa chất hữu cơ có khả năng hòa tan Cu(OH)2 tạo kết tủa đỏ gạch. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 88,
+        "question": "Cho ba chất (A), (B), (C) có cấu tạo như bên dưới, thực hiện các yêu cầu sau : Cho các phát biểu sau: (1) Chất (C) được sử dụng làm xà phòng. Chất (A), (B) được sử dụng làm chất giặt rửa. (2) Chất (C) không nên sử dụng với nước cứng (3) Chất (A), (B), (C) khó bị phân huỷ sinh học, gây ô nhiễm môi trường (4) Các chất A, B, C đều được sản xuất từ chất béo Số phát biểu đúng là",
+        "image": "quizzes/images/c1_56_p8_q88.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      }
+    ]
+  }
+}

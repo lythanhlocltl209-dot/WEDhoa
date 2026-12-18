@@ -1,0 +1,1329 @@
+{
+  "lesson_id": "c1_43",
+  "section": "c1",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 03",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Từ phổ khối lượng, phân tử khối của ester X được xác định là 74. Công thức phù hợp với X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3CH2OH.",
+          "B": "HCOOC2H5.",
+          "C": "C3H7COOH.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Phản ứng điều chế ethylacetate từ acetic acid và ethanol thuộc loại phản ứng nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "hydrate hoá.",
+          "B": "trùng ngưng.",
+          "C": "hydrogen hoá.",
+          "D": "ester hoá."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Chất hữu cơ nào sau đây thuộc loại hợp chất ester?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3CHO.",
+          "B": "CH3COOC2H5.",
+          "C": "CH3OH.",
+          "D": "HCOOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Ethyl acetate là một ester được sử dụng phổ biến làm dung môi pha sơn, mực in và nước tẩy sơn móng tay nhờ khả năng bay hơi nhanh và hòa tan tốt nhiều chất hữu cơ. Công thức của ethyl acetate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOC2H5.",
+          "B": "C2H5COOCH3.",
+          "C": "CH3COOC2H5.",
+          "D": "CH3COOCH3."
+        },
+        "answer": "C",
+        "extra_images": [
+          "quizzes/images/c1_43_p17_q4.png"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "HCOOCH3 được sử dụng làm dung môi hoà tan cellulose acetate, làm chất tạo bọt và chất xông hơi diệt khuẩn trong nông nghiệp. Tên gọi của HCOOCH3 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "ethyl formate.",
+          "C": "methyl formate.",
+          "D": "methyl acetate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Phát biểu nào sau đây đúng khi nói về cơ chế giặt rửa của xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Gốc carboxylate của xà phòng thâm nhập vào vết bẩn.",
+          "B": "Tác dụng giặt rửa của xà phòng bị giảm đi khi dùng với nước cứng.",
+          "C": "Khi xà phòng tan vào trong nước sẽ làm tăng sức căng bề mặt của dung dịch.",
+          "D": "Đuôi kị nước có xu hướng quay ra ngoài và thâm nhập vào nước."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Linalyl acetate là một trong những thành phần chính của tinh dầu cam. Cho công thức khung phân tử của linalyl acetate như hình bên. Phát biểu nào sau đây đúng?",
+        "image": "quizzes/images/c1_43_p1_q7.png",
+        "table_html": null,
+        "options": {
+          "A": "Linalyl acetate có đồng phân hình học.",
+          "B": "Khi thủy phân linalyl acetate trong môi trường acid, thu được alcohol bậc 3.",
+          "C": "Hydrogen hóa hoàn toàn (Ni, to) linalyl acetate thu được ester có công thức phân tử C12H22O2.",
+          "D": "Linalyl acetate là ester no, đơn chức, mạch hở."
+        },
+        "answer": "B",
+        "extra_images": [
+          "quizzes/images/c1_43_p18_q7.png"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Ester no, đơn chức, mạch hở có công thức chung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CnH2n-2O2 (n ≥ 2).",
+          "B": "CnH2n+2O2 (n ≥ 2).",
+          "C": "CnH2nO2 (n ≥ 1).",
+          "D": "CnH2nO2 (n ≥ 2)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Từ quả đào chín, người ta tách ra được chất A là một ester có công thức phân tử C3H6O2. Khi thuỷ phân A trong dung dịch NaOH dư, thu được sodium formate và một alcohol. Công thức của A là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOCH3.",
+          "B": "CH3COOCH3.",
+          "C": "CH3COOC2H5.",
+          "D": "HCOOC2H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Thành phần chính của chất giặt rửa tổng hợp là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C15H31COONa.",
+          "B": "(C17H35COO)2Ca.",
+          "C": "CH3[CH2]11-C6H4-SO3Na.",
+          "D": "C17H35COOK."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Thành phần chính của chất giặt rửa tổng hợp thường là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "muối sodium, potassium của acid béo.",
+          "B": "muối sodium của acid vô cơ.",
+          "C": "muối natri alkylsulfate (R-OSO3Na), natri alkylbenzensulfonate (R-SONa)...",
+          "D": "glycerol và ethylene glycol."
+        },
+        "answer": "C",
+        "extra_images": [
+          "quizzes/images/c1_43_p19_q11.png"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Phần kị nước trong xà phòng và chất giặt rửa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfate.",
+          "C": "các gốc hydrocarbon mạch dài.",
+          "D": "nhóm sulfonate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Chất ứng với công thức nào sau đây không phải là xà phòng hay chất giặt rửa?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3[CH2]14COO)3C3H5.",
+          "B": "CH3[CH2]10CH2OSO3Na.",
+          "C": "CH3[CH2]16COOK.",
+          "D": "CH3[CH2]10CH2C6H4SO3Na."
+        },
+        "answer": "A",
+        "extra_images": [
+          "quizzes/images/c1_43_p20_q13.png"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Linoleic acid có tác dụng ngăn ngừa các bệnh về tim. Công thức cấu tạo của linoleic acid như sau: Linoleic acid thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "acid béo omega-9.",
+          "B": "acid béo omega-6.",
+          "C": "acid béo no.",
+          "D": "acid béo omega-3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Xà phòng là các muối sodium hoặc potassium của…(1)... Khi dùng cùng với nước, xà phòng có tác dụng làm…(2)... sức căng bề mặt của nước làm cho nước dễ thấm ướt vào vật rắn để loại bỏ các vết bẩn bám trên vật rắn. Nội dung phù hợp điền vào chỗ trống (1), (2) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1)-amino acid; (2)-tăng.",
+          "B": "(1)-amino acid; (2)-giảm.",
+          "C": "(1)-acid béo; (2)-giảm.",
+          "D": "(1)-acid béo; (2)-tăng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Xà phòng và chất giặt rửa có điểm chung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chứa muối sodium có khả năng làm giảm sức căng bề mặt của các chất bẩn.",
+          "B": "các muối được lấy từ phản ứng xà phòng hoá chất béo.",
+          "C": "sản phẩm của công nghệ hoá dầu.",
+          "D": "có nguồn gốc từ động vật hoặc thực vật."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Trong thành phần của xà phòng và của chất giặt rửa thường có một số ester. Vai trò của các ester này là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "làm tăng khả năng giặt rửa",
+          "B": "tạo hương thơm mát, dễ chịu.",
+          "C": "tạo màu sắc hấp dẫn.",
+          "D": "làm giảm giá thành của xà phòng và chất giặt rửa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Ester methyl methacrylate là nguyên liệu để tổng hợp poly(methyl methacrylate), polymer được sử dụng để chế tạo thuỷ tinh hữu cơ plexiglas. Công thức của methyl methacrylate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "C2H5COOC2H5.",
+          "C": "CH2=CHCOOCH3.",
+          "D": "CH2=C(CH3)COOCH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 19,
+        "question": "Hình ảnh dưới đây là sơ đồ làm sạch vết bẩn của xà phòng. X có thể chứa hóa chất nào sau đây ?",
+        "image": "quizzes/images/c1_43_p2_q19.png",
+        "table_html": null,
+        "options": {
+          "A": "C15H31COOH.",
+          "B": "(C17H35COO)3C3H5",
+          "C": "C17H35COONa",
+          "D": "CH3COONa. Xà phòng (X)"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "Nguyên nhân nào làm cho bồ kết có khả năng giặt rửa?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Vì trong bồ kết có chất khử mạnh.",
+          "B": "Vì bồ kết có thành phần là ester của glycerol.",
+          "C": "Vì trong bồ kết có những chất oxi hóa mạnh .",
+          "D": "Vì bồ kết có những chất có cấu tạo kiểu đầu phân cực gắn với đuôi không phân cực."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 21,
+        "question": "Để làm xà phòng thủ công, người ta đun dầu thực vật hoặc mỡ động vật với dung dịch kiềm. Khi đó muối của kim loại kiềm với acid béo được tạo thành ở dạng keo. Các muối này được tách ra, sau đó trộn với các chất phụ gia, hương liệu, chất tạo màu, rồi ép thành bánh xà phòng mà chúng ta vẫn dang sửdụng hàng ngày. Trong quá trình làm xà phòng thủ công, phản ứng hóa học nào đóng vai trò quan trọng nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng thủy phân chất béo bằng dung dịch kiềm.",
+          "B": "Phản ứng ester hóa giữa glycerol và acid béo.",
+          "C": "Phản ứng phân hủy các hợp chất hữu cơ trong dầu thực vật.",
+          "D": "Phản ứng oxi hóa – khử giữa dầu thực vật và oxygen trong không khí."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 22,
+        "question": "Lý do nào khiến xà phòng được sử dụng để tắm, giặt, rửa tay……. ?",
+        "image": "quizzes/images/c1_43_p3_q22.png",
+        "table_html": null,
+        "options": {
+          "A": "Xà phòng xảy ra phản ứng hóa học với các vết bẩn nên làm sạch các vết bẩn.",
+          "B": "Xà phòng hòa tan vào nước, làm tăng sức căng bề mặt của nước nên dễ giặt sạch các chất bẩn.",
+          "C": "Dung dịch xà phòng ngấm vào sợi vải, phân chia vết bẩn thành các phân hạt nhỏ, dễ phân tán.",
+          "D": "Xà phòng hòa tan vào nước, ngấm vào sợi vải, phân ưa nước hướng về vết bẩn, kéo vết bẩn ra khỏi sợi vải."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "question": "Phát biểu nào dưới đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Xà phòng, chất giặt rửa tổng hợp có cấu tạo gồm phần ưa nước và kị nước.",
+          "B": "Chất giặt rửa tổng hợp là muối sodium, postassium của các acid béo.",
+          "C": "Xà phòng tan trong nước tạo dung dịch có sức căng bề mặt lớn làm cho vật cần giặt rửa dễ thấm ướt.",
+          "D": "Trong xà phòng và chất giặt rửa tổng hợp, gốc alkyl là phần ưa nước."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Phát biểu nào dưới đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Xà phòng có thể sản xuất từ chất béo hoặc từ dầu mỏ.",
+          "B": "Chất giặt rửa tổng hợp được sản xuất từ dầu mỏ.",
+          "C": "Chất giặt rửa tổng hợp được sử dụng phổ biến hơn do thân thiện với môi trường.",
+          "D": "Khi hòa tan vào nước, chất giặt rửa dễ hòa tan hơn so với xà phòng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "Vì sao chất giặt rửa tổng hợp được sử dụng phổ biến hơn xà phòng, chất giặt rửa tự nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dễ sản xuất, thân thiện với môi trường.",
+          "B": "Giá thành thấp, dùng được với nước cứng.",
+          "C": "Lành tính với da, không gây kích ứng khi sử dụng.",
+          "D": "Dễ hòa tan trong trước, dễ bị phân hủy bởi các vi sinh vật."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Lý do nào dưới đây không đúng khi giải thích cho nội dung “Không nên sử dụng xà phòng với nước cứng”?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Do xà phòng dễ bị thủy phân trong nước cứng.",
+          "B": "Do làm giảm tác dụng giặt rửa của xà phòng.",
+          "C": "Do xà phòng tạo kết tủa với các ion Ca2+, Mg2+ có trong nước cứng.",
+          "D": "Do làm ảnh hưởng đến chất lượng của sợi vải."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "Sodium dodecylbenzene sulfonate (SDBS) có công thức 12 25 6 4 3C H C H SO Na . SDBS là một loại chất hoạt động bề mặt đa năng có nhiều ứng dụng trong chất giặt rửa tổng hợp, sản phẩm làm sạch và nhiều quy trình công nghiệp khác nhau. Cho các phát biểu sau: (1) SDBS có đầu ưa nước là Na+ . (2) SDBS được sản xuất từ dầu mỏ qua nhiều giai đoạn. (3) SDBS có thể dùng giặt rửa trong nước cứng. (4) SDBS có giá thành thấp, không gây ô nhiễm môi trường. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 28,
+        "question": "Cho hợp chất hữu cơ sau đây Hãy cho biết những phát biểu sau là không đúng?",
+        "image": "quizzes/images/c1_43_p4_q28.png",
+        "table_html": null,
+        "options": {
+          "A": "Sử dụng xà phòng chứa muối trên sẽ gây ô nhiễm môi trường.",
+          "B": "Đem muối trên tác dụng dung dịch CaCl2, sẽ thu được kết tủa.",
+          "C": "Muối trên có tính năng giặt rửa.",
+          "D": "Có thể điều chế muối trên bằng phản ứng của chất béo (C17H35COO)3C3H5 với dung dịch NaOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 29,
+        "question": "Cho các phát biểu sau: (1) Phản ứng thủy phân chất béo trong môi trường kiềm được gọi là phản ứng xà phòng hóa. (2) Ethyl acetate có nhiệt độ sôi thấp hơn nhiệt độ sôi của acetic acid. (3) Trong công nghiệp người ta thực hiện phản ứng hydrogen hóa để chuyển hóa chất béo lỏng thành chất béo rắn. (4) Vinyl acetate có công thức cấu tạo là CH3COOCH=CH2. (5) Người ta điều chế isoamyl acetate từ phản ứng ester hóa giữa acetic acid và isoamyl alcohol có xúc tác H2SO4 đặc, đun nóng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "5.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "Cho các phát biểu sau: (a) Chất giặt rửa là những chất khi dùng cùng với nước thì có tác dụng làm sạch các chất bẩn bám trên các vật rắn mà không gây ra phản ứng hóa học với các chất đó. (b) Chất ưa nước là những chất tan tốt trong nước như methanol, muối sodium acetate. (c) Chất kị nước là những chất không tan trong dầu mỡ, dung môi hữu cơ. (d) Xà phòng là hỗn hợp các muối sodium, postassium của acid béo. (e) Chất tẩy rửa tổng hợp là muối sodium của acid béo. (g) Phân tử chất giặt rửa gồm 1 đầu ưa dầu mỡ gắn với 1 đuôi dài ưa nước. (h) Ưu điểm của xà phòng là dùng được với nước cứng. Số phát biểu không đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4 .",
+          "C": "5.",
+          "D": "6."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 31,
+        "question": "Cho các chất: palmitic acid, tristearin, sodium hydroxide, chlohidric acid, sodium chloride, glycerol. Số hóa chất được sử dụng trong quá trình điều chế xà phòng bằng phản ứng xà phòng hóa là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 32,
+        "question": "Xà phòng, chất giặt rửa tổng hợp là những chất có tác dụng giặt rửa, được sử dụng phổ biến trong đời sống. Cấu tạo của một xà phòng được cho ở hình dưới đây (A) (B) Cho các phát biểu sau: (a) Trong cấu tạo trên (A) là phần ưa nước , (B) là phần kị nước. (b) Tên gọi của xà phòng trên là sodium palmitate. (c) Khi thay thế ion Na+ bằng ion K+ ta vẫn thu được sản phẩm là xà phòng. (d) Khi hòa tan vào nước, phần (A) có xu hướng quay ra ngoài, thâm nhập vào nước, phần (B) hướng vào các chất bẩn, vết dầu mỡ để làm sạch các vết bẩn. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_43_p4_q32.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "question": "Cho công thức của một số chất như hình Cho các phát biểu sau: (a) Có 4 chất có tính chất tẩy rửa. (b) Có 2 chất được xếp vào chất giặt rửa tổng hợp. (c) Chất số (1) thuộc vào sodium alkylsulfate. (d) Chất số (2), (3) có cùng gốc acid béo. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_43_p5_q33.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 34,
+        "question": "Tiến hành phản ứng xà phòng hóa chất béo theo các bước sau: Bước 1: Cho khoảng 2 gam mỡ và khoảng 4 mL dung dịch NaOH 40% vào bát sứ. Bước 2: Đun hỗn hợp trong khoảng 10 phút và liên tục khuấy bằng đũa thuỷ tinh. Thỉnh thoảng cho vài giọt nước cất. Bước 3: Kết thúc phản ứng, đổ hỗn hợp vào cốc thuỷ tinh chứa khoảng 30 mL dung dịch NaCI bão hoà, khuấy nhẹ. Để nguội hỗn hợp. Cho các phát biểu sau: (a) Ở bước 1, có thể thay 2 gam mỡ bằng dầu thực vật (b) Mục đích chính của việc cho nước cất vào hỗn hợp để làm xúc tác phản ứng. (c) Sau bước 3, hỗn hợp tách thành hai lớp: phía trên là chất rắn màu trắng, phía dưới là chất lỏng. (d) Có thể thay bát sứ ở bước 1 bằng bát hoặc xoong nhôm. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "Cho ester X có công thức: Nhận định nào sau đây không đúng?",
+        "image": "quizzes/images/c1_43_p5_q35.png",
+        "table_html": null,
+        "options": {
+          "A": "X có công thức phân tử là C4H8O2.",
+          "B": "X có tên gọi là methyl propionate.",
+          "C": "X tạo thành từ acetic acid và ethyl alcohol.",
+          "D": "X bị thuỷ phân trong môi trường acid hoặc base."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 36,
+        "question": "Tiến hành thí nghiệm phản ứng xà phòng hóa theo các bước sau đây: Bước 1: Cho vào bát sứ khoảng 1 gam mỡ (hoặc dầu thực vật) và 2 - 2,5 mL dung dịch NaOH 40%. Bước 2: Đun hỗn hợp sôi nhẹ và liên tục khuấy đều bằng đũa thủy tinh. Thỉnh thoảng thêm vài giọt nước cất để giữ cho thể tích của hỗn hợp không đổi. Bước 3: Sau 8 - 10 phút, rót thêm vào hỗi hợp 4 - 5 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ. Cho các phát biểu sau: (a) Ở bước 2, xảy ra phản ứng thủy phân chất béo, tạo thành glycerol và muối sodium của acid béo. (b) Sau bước 3, glycerol sẽ tách lớp nổi lên trên. (c) Sau bước 3, thấy có một lớp dày đóng bánh màu trắng nổi lên trên, lớp này là muối của acid béo hay còn gọi là xà phòng. (d) Mục đích của việc thêm dung dịch NaCl bão hòa là làm kết tinh muối của acid béo. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "Xà phòng được điều chế bằng phản ứng xà phòng hóa. Cho các phát biểu sau: (1) Đun chất béo (mỡ động vật, dầu thực vật) với dung dịch kiềm đặc ta thu được muối của acid béo (thành phần chính của xà phòng) và glycerol. (2) Để tách lấy muối của acid béo người ta cho dung dịch HCl bão hòa vào sản phẩm. (3) Muối của acid béo sau khi tách ra đem trộn với các phụ gia rồi ép thành bánh ta thu được xà phòng. (4) Dung dịch còn lại sau khi tách lấy muối của acid béo có khả năng hòa tan Cu(OH)2 tạo dung dịch xanh lam thẫm. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2 .",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 38,
+        "question": "Trong dung dịch nước của xà phòng có thành phần chính là muối sodium sterate, xảy ra các quá trình sau: C17H35COONa(aq) → C17H35COO-(aq) + Na+(aq) C17H35COO-(aq) + H2O(l)   C17H35COOH(aq) + OH-(aq) Khi trong nước có các cation kim loại có điện tích ≥ 2+, các anion stearate sẽ tạo ra các chất kết tủa và gây ra hiện tượng đóng cục khi giặt rửa. Cho các phát biểu sau: (a) Muối sodium sterate là chất điện li mạnh và dung dịch xà phòng có môi trường base. (b) Trong điều kiện không có các ion tạo kết tủa, khả năng giặt rửa của xà phòng trong nước có môi trường acid kém hơn trong nước có môi trường trung tính. (c) Khi giặt rửa xà phòng trong nước cứng (nước có chứa nhiều Ca2+, Mg2+) sẽ tiêu tốn xà phòng hơn so với nước mềm (nước chứa ít hoặc không chứa các ion Ca2+, Mg2+). (d) Khả năng giặt rửa của dung dịch xà phòng được giải thích là do dung dịch xà phòng sức căng bề mặt lớn hơn nước làm cho nước dễ dàng tiếp xúc với các chất bẩn. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "1.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 39,
+        "question": "Cho quy trình sản xuất xà phòng như sau: Cho các phát biểu sau: (a) Tinh dầu giúp tạo hương cho xà phòng, làm cho xà phòng có mùi thơm dễ chịu. (b) Vai trò của NaCl bão hòa là để tách xà phòng ra khỏi hỗn hợp sản phẩm tốt hơn. (c) Có thể thay dầu ăn trong sản xuất xà phòng bằng dầu nhớt bôi trơn máy. (d) Ở giai đoạn thứ năm, có thể thay dung dịch NaCl bão hóa bằng dung dịch CaCl2 bão hòa Số phát biểu đúng là",
+        "image": "quizzes/images/c1_43_p6_q39.png",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "1.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 40,
+        "question": "Trong quả bồ kết có saponin. Chất này có tính chất giặt rửa. Cho 20 quả bồ kết vào nồi và thêm 1 lít nước, đun sôi nhỏ lửa khoảng 30 phút tới khi được dung dịch có màu nâu sẫm. Cho các phát biểu sau : (1) Dung dịch thu được có tính chất giặt rửa và được gọi là chất giặt rửa tự nhiên. (2) Khi tiếp xúc với nước, saponin tạo ra lớp bọt nhẹ tương tự xà phòng. (3) Thành phần chính của chất giặt rửa tự nhiên tương tự với chất giặt rửa tổng hợp. (4) Đặc điểm chung của các chất giặt rửa là phân tử luôn có phần ưa nước và phần kị nước giống như các muối của acid béo trong xà phòng. (5) Quy trình chế tạo nước giặt rửa từ quả bồ kết là phương pháp chiết lỏng – lỏng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 41,
+        "question": "Methyl salicylate (C8H8O3) dùng làm chất giảm đau được điều chế từ salicylic acid (hay 2– hydroxybenzoic acid) theo phản ứng sau: Phát biểu nào sau đây đúng?",
+        "image": "quizzes/images/c1_43_p7_q41.png",
+        "table_html": null,
+        "options": {
+          "A": "Công thức phân tử của salicylic acid là C8H6O3.",
+          "B": "Methyl salicylate thuộc loại hợp chất hữu cơ đa chức.",
+          "C": "1 mol methyl salicylate phản ứng tối đa với 2 mol NaOH trong dung dịch.",
+          "D": "Methyl salicylate không thủy phân trong môi trường kiềm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 42,
+        "question": "Cho các chất sau: Sodium stearate (X) Sodium dodecylbenzenesulfonate (Y) Cho các phát biểu sau: (a) Chất X và Y đều là thành phần chính của xà phòng. (b) Chất Y được tổng hợp từ paraffin dầu mỏ. (c) Trong X đầu ưa nước là COO–Na+ còn trong Y đầu ưa nước là gốc hydrocarbon. (d) Trong dung dịch chất X và Y đều tạo kết tủa với ion Ca2+. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_43_p7_q42.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "Một nhóm học sinh tìm hiểu về đặc điểm và tính chất giặt rửa của xà phòng. Giả thuyết của nhóm học sinh là “xà phòng làm tăng khả năng hoà tan các vết bẩn trong mọi loại nước”. Để kiểm tra giả thuyết trên, nhóm học sinh đã thực hiện thí nghiệm như sau: - Lấy 3 ống nghiệm được đánh số thứ tự từ 1 đến 3. - Ống nghiệm (1): Cho 3 mL nước cất và vài giọt dầu ô-liu (RCOO)3C3H5 vào, lắc mạnh, để yên thấy dầu ô- liu không tan, nổi lên trên mặt nước. - Ống nghiệm (2): Cho 3 mL dung dịch xà phòng sodium RCOONa và vài giọt dầu ô-liu (RCOO)3C3H5 vào, lắc mạnh, để yên thấy hỗn hợp chuyển thành nhũ tương bền màu trắng như sữa. - Ống nghiệm (3): Cho 3 mL dung dịch xà phòng sodium RCOONa và 1 mL dung dịch CaCl2 5%, thấy xuất hiện hợp chất không tan trong nước, nổi trên mặt dung dịch. (a) Xà phòng có khả năng làm tăng sức căng bề mặt của các giọt dầu ô-liu. (b) Dầu ô-liu không rửa sạch được bằng nước mà cần chất giặt rửa có hoạt tính bề mặt. (c) Hợp chất không tan trong nước, nổi trên mặt dung dịch là (RCOO)2Ca(s), theo phương trình 2RCOONa(aq) + CaCl2(aq) -> (RCOO)2Ca(s) + 2NaCl(aq). (d) Không nên dùng xà phòng để giặt rửa với nước cứng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 44,
+        "question": "Ester E có công thức phân tử C4H8O2. Khi đun nóng E với dung dịch acid loãng thu được carboxylic acid X (có phản ứng với thước thử Tollens) và alcohol Y. Oxi hóa Y bằng CuO thu được hợp chất hữu cơ Z có phản ứng iodoform. Công thức cấu tạo của E là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOCH2CH2CH3.",
+          "B": "CH3COOCH2CH3.",
+          "C": "HCOOCH(CH3)2.",
+          "D": "CH3CH2COOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "Hai chất X và Y có cùng công thức phân tử C2H4O2. Chất X phản ứng được với kim loại Na và tham gia phản ứng tráng bạc. Chất Y phản ứng được với kim loại Na và hòa tan được CaCO3. Công thức của X, Y lần lượt là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HOCH2CHO, CH3COOH.",
+          "B": "HCOOCH3, HOCH2CHO.",
+          "C": "HCOOCH3, CH3COOH.",
+          "D": "CH3COOH, HOCH2CHO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 46,
+        "question": "Monolaurin là hợp chất có tác dụng kháng khuẩn, kháng virus và kháng vi trùng khác trong ống nghiệm. Công thức cấu tạo của monolaurin như sau : Nhận xét nào sau đây không đúng về monolaurin ?",
+        "image": "quizzes/images/c1_43_p8_q46.png",
+        "table_html": null,
+        "options": {
+          "A": "Gốc acid trong monolaurin là C10H21COO-.",
+          "B": "Monolaurin có 15 nguyên tửC.",
+          "C": "Monolaurin tham gia phản ứng với dung dịch NaOH tạo ra sản phẩm có chứa glycerol.",
+          "D": "Monolaurin là hợp chất hữu cơ tạp chức. Monolaurin được tạo nên từ acid béo có công thức C11H23COOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 47,
+        "question": "Arachidonic acid (ARA) là một acid béo thiết yếu có vai trò quan trọng trong việc kích hoạt các dây thần kinh trong não và hỗ trợ cho nhiều chức năng khác như hệ miễn dịch, tạo mạch máu, phát triển xương và hoạt động của tim. ARA có công thức cấu tạo như hình sau: Phân tử khối của ARA là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "303.",
+          "B": "304.",
+          "C": "302.",
+          "D": "305."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Trong môi trường acid, phản ứng ester hóa giữa acetic acid với ethyl alcohol và phản ứng thủy phân ester ethyl acetate là thuận nghịch của nhau. Sơ đồ phản ứng thuận nghịch được biểu diễn sau: Nguyên tử oxygen trong phân tử H2O có nguồn gốc từ",
+        "image": "quizzes/images/c1_43_p9_q48.png",
+        "table_html": null,
+        "options": {
+          "A": "acetic acid.",
+          "B": "ethyl alcohol.",
+          "C": "sulfuric acid.",
+          "D": "acetic acid hoặc ethyl alcohol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 49,
+        "question": "Thủy phân hoàn toàn methyl propionate trong dung dịch NaOH, sản phẩm thu được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3CH2COONa và CH3CH2OH.",
+          "B": "CH3COONa và CH3CH2OH.",
+          "C": "CH3CH2COOH và CH3OH.",
+          "D": "CH3CH2COONa và CH3OH."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 50,
+        "question": "Cho 5 mL ethyl acetate vào ống nghiệm chứa 5 mL nước, thu được hai lớp chất lỏng (1)-phía trên và (2)-phía dưới. Nhận định nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) là ethyl acetate, (2) là nước.",
+          "B": "(1) là ethyl acetate, (2) là hỗn hợp nước và ethyl acetate.",
+          "C": "(1) là nước, (2) là ethyl acetate.",
+          "D": "(1) là hỗn hợp nước và ethyl acetate, (2) là ethyl acetate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 51,
+        "question": "Steroid (X) có trong thức ăn. X là ester của stearic acid và cholestorol (phân tử có chứa 27 nguyên tử carbon và được biểu diễn ở hình sau). Xác định phân tử khối (M) của steroid X.",
+        "image": "quizzes/images/c1_43_p9_q51.png",
+        "table_html": null,
+        "options": {
+          "A": "384.",
+          "B": "386.",
+          "C": "652.",
+          "D": "650."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 53,
+        "question": "Xà phòng hóa một triglyceride X trong dung dịch potassium hydroxide thu được hỗn hợp gồm glycerol và hai muối potassium palmitate, potassium linoleate. Có bao nhiêu công thức cấu tạo của X?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6.",
+          "B": "3.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 54,
+        "question": "Hiệu suất sử dụng nguyên tử (Atom Economy - AE) là một khái niệm quan trọng trong Hoá học Xanh, được sử dụng để đánh giá mức độ hiệu quả của một phản ứng hoá học trong việc chuyển đổi các nguyên tử từ chất phản ứng thành sản phẩm mong muốn. Công thức tính hiệu suất sử dụng nguyên tử được xác định dựa trên khối lượng mol như sau: Dựa trên công thức đã cho thì hiệu suất sử dụng nguyên tử của phản ứng tạo thành methyl propionate từ acid và alcohol tương ứng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "85,0%",
+          "B": "83,0%.",
+          "C": "80,4%.",
+          "D": "76,9%."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 55,
+        "question": "Từ phổ khối lượng, phân tử khối của ester X được xác định là 60. Công thức phù hợp với X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH.",
+          "B": "CH3COOCH3.",
+          "C": "C2H5CH2OH.",
+          "D": "HCOOCH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 56,
+        "question": "Ester methyl methanoate có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOCH3.",
+          "B": "HCOOCH3.",
+          "C": "CH3COOCH3.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 57,
+        "question": "Cho các chất: HCOOCH3, CH3COOCH3, C2H5OH và CH3COOH và nhiệt độ sôi các chất không theo thứ tự là 118 0C, 32 0C; 57 0C, 78,3 0C. Chất có nhiệt độ sôi 118 0C là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH.",
+          "B": "HCOOCH3.",
+          "C": "CH3COOCH3.",
+          "D": "CH3COOH."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 58,
+        "question": "Khảo sát phổ khối lượng (MS) của một hợp chất hữu cơ X (chứa C, H, O), người ta thu được các tín hiệu cực đại (peak) tương ứng với tỉ số của các mảnh ion như sau: Mảnh ion Tỉ số m/z Cường độ tương đối (%) [CH3O]+ 31 15 [CHO]+ 29 100 [M]+ 60 45 Dựa vào dữ liệu đã cho, công thức cấu tạo phù hợp với X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH.",
+          "B": "CH3COOCH3.",
+          "C": "CH3CH2CH2OH.",
+          "D": "HCOOCH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 59,
+        "question": "Hợp chất hữu cơ CH2=C(CH3)COOCH3 là nguyên liệu để sản xuất thuỷ tinh hữu cơ. Tên gọi của hợp chất này là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methyl methacrylate.",
+          "B": "methyl acrylate.",
+          "C": "ethyl methacrylate.",
+          "D": "propyl acetate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 60,
+        "question": "Thuỷ phân ester X trong môi trường kiềm, thu được sodium acetate và ethyl alcohol. Công thức của X là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H3COOC2H5.",
+          "B": "C2H5COOCH3.",
+          "C": "CH3COOC2H5.",
+          "D": "CH3COOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 61,
+        "question": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo trong quá trình trao đổi chất. Cho triglyceride X có công thức cấu tạo như hình sau : Cho các phát biểu sau: (a) X là ester có công thức phân tử là C55H98O6. (b) Acid béo có gốc kí hiệu (3) thuộc loại acid béo omega 3 (c) Khi đun nóng trong môi trường kiềm (NaOH hoặc KOH), X bị thủy phân tạo thành glycerol và hỗn hợp muối của các acid béo (xà phòng). (d) Hydrogen hoá hoàn toàn 854 kg X bằng hydrogen (dư) ở nhiệt độ cao và áp suất cao, Ni xúc tác được 858 kg chất béo rắn. Trong các phát biểu trên, số phát biểu đúng là",
+        "image": "quizzes/images/c1_43_p10_q61.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 62,
+        "question": "Isoamyl acetate có mùi thơm đặc trưng của chuối chín nên còn được gọi là dầu chuối. Khi đun nóng hỗn hợp gồm 9,00 gam acetic acid và 10,56 gam isoamyl alcohol với xúc tác là H2SO4 đặc, thu được 9,75 gam dầu chuối (xem như chỉ chứa isoamyl acetate). Hiệu suất của phản ứng điều chế dầu chuối trên là h%. Cho các phát biểu sau: 1. Phản ứng điều chế isoamyl acetate ở trên có đặc điểm là phản ứng một chiều. 2. Isoamyl alcohol có công thức cấu tạo thu gọn là (CH3)2CHCH2CH2OH. 3. Phản ứng điều chế isoamyl acetate ở trên còn có tên gọi là phản ứng xà phòng hoá. 4. Giá trị của h là 62,5. (Làm tròn kết quả đến hàng phần mười). Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 63,
+        "question": "Chất X có công thức phân tử C4H8O2. Khi X tác dụng với dung dịch NaOH sinh ra chất Y có công thức C2H3O2Na. Công thức cấu tạo của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOC3H7.",
+          "B": "HCOOC3H5.",
+          "C": "CH3COOC2H5.",
+          "D": "C2H5COOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 64,
+        "question": "Cho các ester: ethyl formate, vinyl acetate, triolein, phenyl acetate. Có bao nhiêu chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 65,
+        "question": "Cho các ester: Ethyl acetate, vinyl formate, iso amyl acetate; benzyl propionate, metyl acrylate và iso propyl formate. Có bao nhiêu ester khi thủy phân trong môi trường kiềm, đun nóng thu được muối và alcohol bậc 1?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "4.",
+          "C": "3.",
+          "D": "5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 66,
+        "question": "Khi nghiên cứu về ảnh hưởng của H2O đến hiệu suất phản ứng tổng hợp methyl acrylate, kết quả thu được ở hình bên cạnh : Nhận định nào sau đây là đúng khi muốn tăng hiệu suất quá trình tổng hợp methyl acrylate ?",
+        "image": "quizzes/images/c1_43_p11_q66.png",
+        "table_html": null,
+        "options": {
+          "A": "Điều kiện tốt nhất là đun nóng hỗn hợp 200 phút và nồng độ H2O là 20%.",
+          "B": "Nên tiến hành quá trình ester hóa trong môi trường không có nước.",
+          "C": "Hiệu suất phản ứng tổng hợp không bị ảnh hưởng bởi nước.",
+          "D": "Nồng độ nước càng cao thì hiệu suất tổng hợp càng lớn."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 67,
+        "question": "Ester thường được dùng làm hương liệu trong công nghiệp thực phẩm. Một ester được tạo ra từ acetic acid và methylbutan-1-ol. Tên gọi của ester đó là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sec-butyl acetate.",
+          "B": "Isoamyl acetate.",
+          "C": "Butyl acetate.",
+          "D": "Isobutyl acetate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 68,
+        "question": "Xà phòng hoá hoàn toàn triglyceride X trong dung dịch NaOH (vừa đủ) thu được sodium stearate và sodium palmitate theo tỉ lệ mol tương ứng là 2 : 1. Phân tử khối của X là bao nhiêu ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "862.",
+          "B": "878.",
+          "C": "860.",
+          "D": "876."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 69,
+        "question": "Hợp chất hữu cơ CH2=C(CH3)COOCH3 là nguyên liệu để sản xuất thuỷ tinh hữu cơ. Tên gọi của hợp chất này là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methyl methacrylate.",
+          "B": "methyl acrylate.",
+          "C": "ethyl methacrylate.",
+          "D": "propyl acetate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 70,
+        "question": "Nhiều ester có trong tự nhiên là nguyên liệu để sản xuất hương liệu, mĩ phẩm. Ester thường được điều chế bằng phản ứng ester hoá giữa carboxylic acid và alcohol với xúc tác là acid (thường dùng H2SO4 đặc) theo phương trình tổng quát như sau: Cho các phát biểu sau: (a) Có thể sử dụng phương pháp như trên (phản ứng giữa giữa carboxylic acid và alcohol với xúc tác acid) để điều chế vinyl acetate, phenyl acetate. (b) Khi thay H2SO4 đặc bằng H2SO4 loãng sẽ làm giảm hiệu suất của phản ứng ester hoá. (c) Trong phản ứng ester hóa, nguyên tử H trong nhóm -COOH của carboxylic acid được thay thế bởi gốc hydrocarbon R’. (d) Trộn a mol carboxylic acid với a mol alcohol có mặt H2SO4 đặc, rồi đun trong thời gian đủ lâu, thu được a mol ester. Trong các phát biểu trên, số phát biểu đúng là",
+        "image": "quizzes/images/c1_43_p11_q70.png",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cho các phát biểu về chất béo và acid béo.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Acid béo thường có gốc hydrocarbon mạch dài, có số nguyên tử carbon lẻ.",
+          "b": "Khi xà phòng hoá chất béo, sản phẩm thu được là glycerol và các acid đơn chức.",
+          "c": "Chất béo có nhiều gốc acid no thường ở dạng rắn, còn chất béo có nhiều gốc acid không no thường ở dạng lỏng.",
+          "d": "Acid béo omega-3 là các acid béo không no có liên kết đôi đầu tiên ở vị trí số 3 nếu đánh số từ nhóm carboxyl (–COOH)."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Xét các phát biểu về xà phòng và chất giặt rửa.",
+        "image": "quizzes/images/c1_43_p17_q2.png",
+        "table_html": null,
+        "items": {
+          "a": "Xà phòng và chất giặt rửa tổng hợp đều có phần kị nước là gốc hydrocarbon mạch dài.",
+          "b": "Xà phòng là muối của carboxylic acid với sodium, potassium.",
+          "c": "Một số chất giặt rửa tổng hợp khó phân huỷ sinh học.",
+          "d": "Khi giặt quần áo bằng nước cứng nên sử dụng chất giặt rửa tổng hợp."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Phổ khối lượng của ester E được cho dưới đây:",
+        "image": "quizzes/images/c1_43_p12_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Ester E có khối lượng phân tử là M = 60.",
+          "b": "E là ester của methyl alcohol.",
+          "c": "Nhiệt độ sôi của E cao hơn ethyl alcohol.",
+          "d": "Xà phòng hóa E bằng dung dịch NaOH thu được muối có công thức CHO2Na."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cho các chất sau:",
+        "image": "quizzes/images/c1_43_p12_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "Sodium palmitate và sodium laurylsulfate đều là thành phần chính của xà phòng.",
+          "b": "Sodium palmitate và sodium laurylsulfate đều có tính năng giặt rửa.",
+          "c": "Sodium palmitate và sodium laurylsulfate đều tạo muối khó tan trong nước cứng.",
+          "d": "Sodium palmitate và sodium laurylsulfate đều có đầu ưa nước gắn với đuôi kị nước."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "extra_images": [
+          "quizzes/images/c1_43_p17_q4.png"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Aspirin (hay acetylsalicylic acid), là một dẫn xuất của salicylic acid được sử dụng để hạ sốt và giảm đau. Cho quy trình tổng hợp Aspirin trong phòng thí nghiệm như sau: • Bước 1: Cho 69 gam salicylic acid khan và 70,0 mL acetic anhydride (d = 1,08 g/mL) vào bình cầu 250 mL; thêm 3,0 mL sulfuric acid 98% vào và lắc kĩ. Sau đó, khuấy hỗn hợp phản ứng ở 50 – 60 °C trong khoảng 45 phút cho đến khi tan hết phần chất rắn. • Bước 2: Dùng nước đá để làm lạnh hỗn hợp phản ứng đến nhiệt độ nhỏ hơn 10 °C. Thêm từ từ 750 mL nước cất và khuấy kỹ, aspirin sẽ kết tủa. Lọc lấy sản phẩm bằng phễu lọc Buchner. • Bước 3: Hòa tan aspirin thô trong 150 mL ethanol 90° (cần đun nóng để tan hoàn toàn), sau đó đổ dung dịch này từ từ vào 375 mL nước nóng khoảng 50°C. Nếu aspirin kết tủa lại thì cần đun nóng cho tan hết. Để nguội dung dịch thu được đến nhiệt độ phòng. Aspirin sẽ kết tinh dưới dạng tinh thể. Lọc và hút kiệt rồi sấy khô ở 50°C. • Bước 4: Cân sản phẩm thu được 50,4 gam aspirin. Phương trình phản ứng: HOC6H4COOH + (CH3CO)2O → CH3COOC6H4COOH + CH3COOH",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hiệu suất của phản ứng tổng hợp aspirin ở thí nghiệm trên là 56%.",
+          "b": "Ở bước 2, chất rắn thu được chưa tinh khiết; bước 3 có vai trò loại bỏ acetic acid.",
+          "c": "Có thể thay H2SO4 98% bằng dung dịch H3PO4 98%.",
+          "d": "Phương pháp tinh chế được sử dụng ở thí nghiệm trên là phương pháp kết tinh lại."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Nhiệt độ sôi và độ tan của một số ester, carboxylic acid và alcohol có cùng số nguyên tử carbon được cho trong bảng sau: Công thức Nhiệt độ sôi (0C) Độ tan ở 250C (g/100 g nước) HCOOCH3 31,5 23,0 HCOOC2H5 54,2 12,0 CH3COOH 117,9 Tan vô hạn C2H5COOH 141 Tan vô hạn C2H5OH 78,4 Tan vô hạn CH3CH2CH2OH 97,2 Tan vô hạn",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Do không tạo được liên kết hydrogen giữa các phân tử nên ester có nhiệt độ sôi thấp hơn nhiệt độ sôi của carboxylic acid và alcohol có cùng số nguyên tử carbon.",
+          "b": "Do có khả năng tạo liên kết hydrogen yếu với nước nên ester thường ít tan trong nước hơn so với carboxylic acid và alcolhol có cùng số carbon.",
+          "c": "Carboxylic acid có nhiệt độ sôi cao hơn alcohol có cùng số nguyên tử carbon.",
+          "d": "Methanol có khả năng tan vô hoạn trong nước"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Phân tích nguyên tố hợp chất hữu cơ E cho kết quả phần trăm khối lượng carbon, hydrogen và oxygen lần lượt là 54,55%; 9,09% và 36,36%. Dựa vào phương pháp phân tích khối phổ (MS) xác định được phân tử khối của E là 88. Mặt khác, phổ hồng ngoại (IR) cho thấy phân tử E không chứa nhóm –OH (peak có số sóng > 3000 cm–1) nhưng lại chứa nhóm C=O (1780 cm–1). Thuỷ phân hoàn toàn E trong dung dịch NaOH, thu được muối của carboxylic acid X và chất Y. Chất Y có nhiệt độ sôi (64,7°C) nhỏ hơn nhiệt độ sôi của ethanol (78,3°C) (nhiệt độ sôi đều đo ở áp suất 1 atm).",
+        "image": "quizzes/images/c1_43_p1_q7.png",
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch muối tạo bởi carboxylic acid X và NaOH có môi trường trung tính.",
+          "b": "Nhiệt độ sôi của E, X và Y được sắp xếp theo thứ tự như sau: X > E > Y.",
+          "c": "Chất E có thể được điều chế trực tiếp từ phản ứng ester hóa giữa chất Y với propanoic acid.",
+          "d": "Trong công nghiệp, chất Y được phổi trộn với xăng RON 92 để tạo ra xăng sinh học."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "extra_images": [
+          "quizzes/images/c1_43_p18_q7.png"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Chất béo là nguồn dinh dưỡng thiết yếu, không chỉ cung cấp năng lượng mà còn tham gia vào quá trình hấp thụ các vitamin tan trong dầu như A, D, E và K. Về mặt hóa học, chất béo chủ yếu là các triglyceride – triester tạo bởi glycerol và các acid béo. Cho một triglyceride X có công thức cấu tạo như hình sau: Tiến hành thủy phân hoàn toàn a mol X trong dung dịch NaOH, thu được a mol chất Y và hỗn hợp muối Z.",
+        "image": "quizzes/images/c1_43_p14_q8.png",
+        "table_html": null,
+        "items": {
+          "a": "Hỗn hợp muối Z có thể được sử dụng làm nguyên liệu sản xuất xà phòng.",
+          "b": "Chỉ số xà phòng hóa là tổng số miligam KOH cần để xà phòng hóa triglyceride và trung hòa acid béo tự do trong 1,0 gam chất béo. Một loại chất béo chứa 97,02% chất X và 1,41% oleic acid về khối lượng, còn lại là các tạp chất không tham gia phản ứng với KOH. Chỉ số xà phòng hoá của chất béo trên là 179,2. (Kết quả cuối cùng làm tròn đến hàng phần mười).",
+          "c": "Dung dịch chất Y khi đun nóng với copper (II) hydroxide trong môi trường base thu được kết tủa đỏ gạch.",
+          "d": "Acid béo tương ứng với gốc acid ở vị trí (3) thuộc loại acid béo omega - 3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Phản ứng thủy phân ester trong môi trường kiềm được biểu diễn như sau: R-COO-R' + NaOH → RCOONa + R'OH Một nhóm học sinh dự đoán “nồng độ NaOH càng lớn thì tốc độ phản ứng thủy phân càng lớn”. Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi (60°C) nhưng thay đổi nồng độ NaOH để kiểm tra dự đoán trên như sau: • Bước 1: Thêm 4 mL ethyl acetate (d = 0,9 g/mL) vào một ống nghiệm chứa 20 mL dung dịch NaOH nồng độ C (mol/L). Các giá trị nồng độ này không giống nhau giữa các thí nghiệm. • Bước 2: Ngâm ống nghiệm trong nồi nước nóng (nhiệt độ nước khoảng 60°C) và đo thời gian cho đến khi phần chất lỏng trong ống nghiệm trở lên đồng nhất. Kết quả thí nghiệm được cho ở bảng sau: Nồng độ NaOH (mol/L) 4,0 3,6 3,2 2,8 2,4 2,0 Thời gian hỗn hợp đồng nhất (phút) 5,2 6,0 7,0 8,2 9,5 11,0",
+        "image": "quizzes/images/c1_43_p18_q9.png",
+        "table_html": null,
+        "items": {
+          "a": "Kết quả thí nghiệm chứng tỏ dự đoán của học sinh ban đầu là chính xác.",
+          "b": "Phản ứng thủy phân ethyl acetate xảy ra ở bước 2 của các thí nghiệm.",
+          "c": "Sau bước 1, phần chất lỏng trong các ống nghiệm tách thành hai lớp.",
+          "d": "Phản ứng thủy phân hoàn toàn tại thời điểm hỗn hợp trong ống nghiệm đồng nhất."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Để nghiên cứu sự thủy phân của methyl acetate, một nhóm học sinh pha 500 mL dung dịch hỗn hợp gồm methyl acetate (có nồng độ là 0,4 M) và nước với xúc tác H2SO4. Hỗn hợp được chia vào các ống nghiệm kín (mỗi ống lấy 5 mL), đặt trong bể điều nhiệt. Tại thời điểm t = 0, một ống được lấy ra chuẩn độ ngay để xác định lượng NaOH cần dùng để trung hòa riêng xúc tác H2SO4 (kí hiệu là V0). Tại các thời điểm t tiếp theo, lấy các ống còn lại ra và chuẩn độ bằng NaOH 0,1 M (kí hiệu là Vt). Biết V0 = 2,00 mL. Kết quả thu được như sau: t (phút) 0 10 20 40 60 100 150 200 V(NaOH) (mL) 2,00 6,20 9,70 13,80 15,00 15,34 15,34 15,34 Để giải thích dữ liệu này, ba mô hình được đề xuất: • Mô hình I: Phản ứng xảy ra một chiều và hoàn toàn. • Mô hình II: Phản ứng thuận nghịch, tiến tới trạng thái cân bằng hóa học. • Mô hình III: Phản ứng một chiều nhưng dừng lại sớm do xúc tác H+ bị mất hoạt tính.",
+        "image": "quizzes/images/c1_43_p19_q10.png",
+        "table_html": null,
+        "items": {
+          "a": "Mô hình III không phù hợp vì xúc tác H+ ở trong dung dịch không bị biến tính và cũng không bị mất đi sau phản ứng.",
+          "b": "Theo Mô hình I, nếu phản ứng xảy ra hoàn toàn, thể tích dung dịch NaOH 0,1 M cần dùng tại thời điểm phản ứng kết thúc phải là 22,00 mL. Do đó mô hình I là không phù hợp.",
+          "c": "Tại thời điểm 100 phút, phản ứng đã đạt trạng thái cân bằng; lúc này nồng độ methyl acetate còn lại trong ống nghiệm là 0,153 M.",
+          "d": "Thể tích V0 = 2,00 mL là lượng NaOH cần dùng để trung hòa H2SO4 sử dụng làm chất xúc tác."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Salicylic acid là chất ức chế quá trình tạo ra chất gây đau, sốt. Để tạo ra salicylic acid trong cơ thể, một loại thuốc giảm đau có thành phần chính là aspirin được đưa vào cơ thể dưới dạng viên uống. Trong cơ thể, aspirin chuyển hoá thành salicylic acid theo phương trình phản ứng sau:",
+        "image": "quizzes/images/c1_43_p15_q11.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng (1) được gọi là phản ứng xà phòng hoá.",
+          "b": "Do salicylic acid có hai nhóm chức khác nhau nên salicylic acid là hợp chất hữu cơ tạp chức.",
+          "c": "Mức độ thuỷ phân của aspirin trong dạ dày (pH = 1,5 – 3,5) lớn hơn mức độ thuỷ phân aspirin trong máu (pH = 7,35 – 7,45).",
+          "d": "Khi tác dụng với kiềm dư, số mol kiềm (OH–) phản ứng gấp 2 lần số mol aspirin."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "extra_images": [
+          "quizzes/images/c1_43_p19_q11.png"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Ethyl cinnamate (D = 1,049 g/cm³, t°s = 271°C) là một ester sở hữu mùi hương rất độc đáo, ấm nồng giống hương quế kết hợp cùng các nốt hương trái cây dịu nhẹ. Hợp chất này chủ yếu được sản xuất thông qua hai phương pháp: • Phản ứng ester hóa trực tiếp: C6H5-CH=CH-COOH + C2H5OH ⇋ C6H5-CH=CH-COOC2H5 + H2O (H2SO4 đặc, t°) • Phản ứng ngưng tụ Claisen: C6H5-CHO + CH3COOC2H5 → C6H5-CH=CH-COOC2H5 + H2O (Na/C2H5ONa)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ethyl cinnamate khó tan trong nước, để tách nó ra khỏi hỗn hợp có thể dùng phương pháp chiết hoặc ngưng tụ, sau đó làm khô bằng CaCl2 khan.",
+          "b": "Ethyl cinnamate có phản ứng xà phòng hóa.",
+          "c": "Ethyl cinnamate là ester đơn chức, có đồng phân hình học cis – trans.",
+          "d": "Trong phương pháp ester hóa, phản ứng xảy ra không hoàn toàn nên hiệu suất cao hơn phương pháp ngưng tụ Claisen."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Aspirin (acetylsalicylic acid) được tổng hợp bằng phản ứng giữa salicylic acid và acetic anhydride. Để kiểm tra độ tinh khiết của Aspirin sau khi kết tinh, học sinh sử dụng phổ hồng ngoại (IR). Biết tín hiệu (peak) đặc trưng: Liên kết O-H (carboxylic acid) O-H (phenol) C=O (ester, carboxylic) Số sóng cm-1 3300 - 2500 3600 - 3200 1780 - 1650",
+        "image": "quizzes/images/c1_43_p15_q13.png",
+        "table_html": null,
+        "items": {
+          "a": "Trên phổ IR của Aspirin tinh khiết chắc chắn phải có tín hiệu hấp thụ mạnh ở vùng 1780 - 1650 cm-1.",
+          "b": "Nếu phổ IR của sản phẩm vẫn còn tín hiệu hấp thụ rõ nét ở vùng 3600 - 3200 cm-1, chứng tỏ sản phẩm có thể bị lẫn salicylic acid chưa phản ứng hết.",
+          "c": "Phản ứng tổng hợp Aspirin từ salicylic acid thuộc loại phản ứng trùng ngưng.",
+          "d": "Để sản xuất một lô hàng gồm 1,5 triệu viên thuốc aspirin, mỗi viên chứa 500 mg hoạt chất tinh khiết, một nhà máy dược phẩm sử dụng nguyên liệu đầu vào là salixylic acid thô có độ tinh khiết 96% (về khối lượng). Biết rằng hiệu suất của phản ứng tổng hợp đạt 85%, và quá trình tinh chế sau đó làm hao hụt 10% lượng aspirin đã tạo thành. Khối lượng salixylic acid thô tối thiểu cần dùng để sản xuất đủ lượng viên thuốc trên theo đúng quy trình là 783 kg. (Làm tròn kết quả đến hàng đơn vị)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "extra_images": [
+          "quizzes/images/c1_43_p20_q13.png"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Isoamyl acetate là một ester có mùi chuối chín. Một học sinh tiến hành tổng hợp ester này từ acetic acid và isoamyl alcohol (d = 0,81 g/mL) theo phương trình hoá học sau: Sau thí nghiệm, tách các chất hữu cơ từ hỗn hợp thu được ra khỏi nhau rồi tiến hành đo phổ hồng ngoại của từng chất.",
+        "image": "quizzes/images/c1_43_p16_q14.png",
+        "table_html": null,
+        "items": {
+          "a": "Phổ hồng ngoại có số sóng hấp thụ đặc trưng ở 3390 cm-1 là phổ của isoamyl alcohol.",
+          "b": "Phổ hồng ngoại có số sóng hấp thụ đặc trưng ở 1726 cm-1 mà không có số sóng hấp thụ đặc trưng của liên kết O-H là của isoamyl acetate.",
+          "c": "Nếu đánh dấu nguyên tử O trong isoamyl alcohol bằng đồng vị 18O thì nguyên tử 18O sẽ xuất hiện ở trong nước sinh ra từ phản ứng ester hoá.",
+          "d": "Cho 70,4 gam isoamyl alcohol tác dụng với 42,0 gam acetic acid với hiệu suất phản ứng 40% thu được 41,6 gam ester. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau: Liên kết O-H (alcohol) O-H (carboxylic acid) C=O (ester, carboxylic acid) Số sóng (cm-1) 3650 – 3200 3300 – 2500 1780 – 1650"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Khi nghiên cứu đặc điểm của phản ứng ester hoá để tổng hợp ethyl acetate, một nhóm học sinh dự đoán “nhiệt độ càng cao, hiệu suất phản ứng ester hoá càng cao”. Từ đó nhóm học sinh tiến hành thí nghiệm tổng hợp ethyl acetate với nồng độ ethyl alcohol và acetic acid không đổi nhưng thay đổi nhiệt độ phản ứng để kiểm tra dự đoán trên như sau: Bước 1: Cho 32,5 mL ethyl alcohol, 30,0 mL acetic acid và 10,5 mL H2SO4 đặc vào bình cầu, lắc đều. Bước 2: Lắp ống sinh hàn hồi lưu vào bình phản ứng và đun trên bếp cách thuỷ có điều chỉnh nhiệt độ ở nhiệt độ 600C trong 60 phút. Tắt bếp và để nguội bình phản ứng. Bước 3: Chưng cất tách hỗn hợp sản phẩm, tách ethyl acetate bằng phễu chiết, rửa sạch, làm khô bằng CaCl2 khan. Bước 4: Tiến hành chưng cất lại ethyl acetate bằng hệ sinh hàn ở khoảng nhiệt độ 770C, thu ethyl acetate và đong thể tích ethyl acetate thu được bằng ống đong. Lặp lại thí nghiệm trên, chỉ thay đổi nhiệt độ ở bước 2 lần lượt là 65; 70; 75; 80; 85. Nhóm học sinh ghi lại thể tích ethyl acetate thu được với thời gian thí nghiệm tương ứng và kết quả ở bảng sau: Nhiệt độ (0C) 60 65 70 75 80 85 Thể tích ethyl acetate (mL) 25,8 30,5 35,1 39,8 36,6 32,9",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Theo kết quả thí nghiệm trên, thể tích ethyl acetate thu được ở 700C là nhiều nhất.",
+          "b": "Với các giá trị nhiệt độ khảo sát, phản ứng ester hoá tạo ethyl acetate ở 800C có hiệu suất cao hơn ở 600C.",
+          "c": "Số liệu cho thấy phản ứng có nhiệt độ tối ưu ở 75°C, sau đó hiệu suất tổng hợp ethyl acetate giảm.",
+          "d": "Từ kết quả thí nghiệm, kết luận được khi nhiệt độ tăng thì hiệu suất phản ứng ester hoá càng tăng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 52,
+        "question": "Thành phần chính của tỉnh dầu chuối là isoamyl acetate. Ester này có thể được tổng hợp từ phản ứng ester hoá giữa acetic acid và alcohol isoamylic, được sản xuất theo phản ứng sau: CH3COOH + (CH3)2CHCH2CH2OH   CH3COOCH2CH2CH(CH3)2 + H2O Để tăng hiệu suất phản ứng điều chế dầu chuối, cần thực hiện biện pháp nào sau đây? A. Thêm chất xúc tác H2SO4 đặc. C. Thêm NaOH. B. Tăng áp suất hệ. D. Giảm nồng độ CH3COOH.",
+        "image": null,
+        "table_html": null,
+        "answer": "A",
+        "key_note": "MCQ misclassified in part3; H2SO4 đặc absorbs water to shift equilibrium forward."
+      },
+      {
+        "id": 1,
+        "question": "Có bao nhiêu hợp chất đơn chức, đồng phân cấu tạo của nhau có cùng công thức phân tử C4H8O2, đều tác dụng được với dung dịch NaOH?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 2,
+        "question": "Cho dãy các chất: (1) phenyl acetate, (2) allyl acetate, (3) methyl acetate, (4) ethyl formate, (5) tripalmitin. Hãy sắp xếp các chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": "quizzes/images/c1_43_p17_q2.png",
+        "table_html": null,
+        "answer": "2345"
+      },
+      {
+        "id": 3,
+        "question": "Isoamyl acetate thường được làm hương liệu nhân tạo. Một học sinh tiến hành điều chế isoamyl acetate theo các bước sau: - Bước 1: Cho vào bình cầu 44 mL isoamyl alcohol (d = 0,81 g/mL), 40 mL acetic acid (d = 1,049 g/mL) và 2,5 mL dung dịch H2SO4 đậm đặc, cho thêm vào bình viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu và đun nóng nhẹ trong khoảng 1,5 giờ. - Bước 2: Sau khi đun, để nguội rồi rót vào phễu chiết, thêm 50 mL nước cất vào phễu, lắc đều rồi để yên khoảng 5 phút, lúc đó chất lỏng tách thành 2 lớp, loại bỏ phần chất lỏng phía dưới, lấy phần chất lỏng phía trên. - Bước 3: Cho từ từ dung dịch Na2CO3 10% vào phần chất lỏng thu được ở bước 2 và lắc đều đến khi không còn khí thoát ra, thêm tiếp 20 mL dung dịch NaCl bão hòa rồi để yên cho đến khi chất lỏng đó tách thành hai lớp. Chiết lấy phần chất lỏng phía trên, thu được V mL isoamyl acetate (d = 0,876 g/mL). Biết tổng lượng isoamyl acetate bị thất thoát ở bước 2 và 3 là 5% so với lượng thu được ban đầu, hiệu suất phản ứng ester hóa ở bước 1 bằng 80%. Giá trị của V là bao nhiêu? (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn tới hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "45,7"
+      },
+      {
+        "id": 4,
+        "question": "Một loại chất béo có chứa 80% tristearin về khối lượng. Để sản xuất 9,2 triệu chai nước rửa tay (có chứa chất dưỡng ẩm glycerol) cần dùng tối thiểu x tấn loại chất béo trên cho phản ứng với dung dịch NaOH, đun nóng. Biết rằng trong mỗi chai nước rửa tay có chứa 6 gam glycerol. Giá trị của x là bao nhiêu? Kết quả làm tròn đến hàng đơn vị.",
+        "image": null,
+        "table_html": null,
+        "answer": "668",
+        "extra_images": [
+          "quizzes/images/c1_43_p17_q4.png"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Dầu dừa khi đun với dung dịch NaOH tạo ra muối sodium laurate (C11H23COONa). Hãy tính phân tử khối của sodium laurate.",
+        "image": null,
+        "table_html": null,
+        "answer": "222"
+      },
+      {
+        "id": 6,
+        "question": "Isoamyl acetate có mùi thơm đặc trưng của chuối chín nên còn được gọi là dầu chuối. Khi đun nóng hỗn hợp 18 g acetic acid và 17,6 g isoamyl alcohol ((CH3)2CHCH2CH2OH) với xúc tác H2SO4 đặc, thu được 13 g dầu chuối. Hiệu suất của phản ứng điều chế dầu chuối trên là bao nhiêu phần trăm?",
+        "image": null,
+        "table_html": null,
+        "answer": "50"
+      },
+      {
+        "id": 7,
+        "question": "Khi cho carboxylic acid X tác dụng với alcohol Y (H₂SO₄ đặc, đun nóng) thu được ester Z có công thức cấu tạo như sau: Cho các phát biểu sau: (1) Phản ứng tạo ra Z từ X và Y là phản ứng xà phòng hóa. (2) Khi cho 3,00 gam X tác dụng với 5,28 gam Y thu được 3,90 gam Z thì hiệu suất phản ứng tạo ra Z là 60%. (3) Y là alcohol bậc II. (4) Carboxylic acid X có tên thay thế là ethanoic acid. Liệt kê phát biểu đúng theo thứ tự tăng dần:",
+        "image": null,
+        "table_html": null,
+        "answer": "24",
+        "extra_images": [
+          "quizzes/images/c1_43_p18_q7.png"
+        ],
+        "key_note": "Stripped wrong-part duplicate image (linalyl acetate from part1 #7); ester Z deduced as isoamyl acetate from stoichiometry."
+      },
+      {
+        "id": 8,
+        "question": "Một loại dầu hướng dương có thành phần chất béo chứa hai gốc linoleate, một gốc oleate, có chỉ số ester là 168. Phần trăm khối lượng chất béo trong dầu thực vật đó là bao nhiêu? (Biết chỉ số ester là số miligam KOH dùng để xà phòng hoá hết lượng triglycerid có trong 1 gam chất béo).",
+        "image": null,
+        "table_html": null,
+        "answer": "88"
+      },
+      {
+        "id": 9,
+        "question": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế theo phản ứng sau: (CH3CO)2O + HOC6H4COOH o 2 4 ®ÆcH SO , t   CH3COOC6H4COOH + CH3COOH acetic anhydride salicylic acid aspirin Để sản xuất 4 triệu viên thuốc aspirin cần tối thiểu m kg salicylic acid. Biết rằng mỗi viên thuốc có chứa 81 mg aspirin và hiệu suất phản ứng đạt 75%. Giá trị của m bằng bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "331,2"
+      },
+      {
+        "id": 10,
+        "question": "Biodiesel (methyl ester của acid béo) là một loại nhiên liệu lỏng, thân thiện với môi trường so với diesel truyền thống. Biodiesel được sản xuất từ các loại chất béo rẻ tiền iên hoặc hoặc dầu dầu ăn ăn đã đã qua qua sử sử dụng. Một loại dầu thải có thành phần gồm: Chất (C17H35COO)3C3 H5 (C17H33COO)3C3 H5 C17H35COOH C17H33COOH Tạp chất trơ % khối lượng 28,391 56,576 5,254 8,037 1,742 Quá trình sản xuất biodiesel diễn ra qua hai giai đoạn chính: 1) Ester hóa acid béo tự do: RCOOH + CH3OH ot , p, xt   RCOOCH3 + H2O 2) Transester hóa triglyceride: (RCOO)3C3H5 + 3CH3OH ot , p, xt   3RCOOCH3 + C3H5(OH)3 Các acid béo tham gia phản ứng ester hóa với hiệu suất 91%, các triglyceride tham gia phản ứng transester hóa với hiệu suất 94%. Để sản xuất được 2 000 kg biodiesel, cần dùng bao nhiêu kg dầu thải trên? (Làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "2152"
+      },
+      {
+        "id": 11,
+        "question": "Cho chất X là thành phần chính trong một loại dầu thực vật và có cấu tạo như sau: Cho các phát biểu sau: (1) X thuộc loại chất béo không no, trong phân tử có ba liên kết π. (2) Khi sử dụng làm thực phẩm, X có thể cung cấp acid béo omega-6 cho cơ thể. (3) Ở điều kiện thường, X tồn tại ở thể lỏng và có khối lượng riêng nhỏ hơn 1 g/mL. (4) Khi để lâu trong không khí, X sẽ bị oxi hóa chậm bởi oxygen không khí tạo ra hợp chất có mùi. (5) Khi dùng nước có thể dễ dàng rửa sạch chất X bám vào bát, đĩa. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 235;…).",
+        "image": null,
+        "table_html": null,
+        "answer": "234",
+        "extra_images": [
+          "quizzes/images/c1_43_p19_q11.png"
+        ],
+        "key_note": "Stripped wrong-part duplicate image (aspirin hydrolysis from part2 #11); actual triglyceride diagram seen in c1_43_p19_q10.png."
+      },
+      {
+        "id": 12,
+        "question": "Cho các phát biểu: (a) Các chất giặt rửa đều được sản xuất bằng cách đun nóng dầu, mỡ động vật, thực vật với dung dịch kiềm. (b) Xà phòng là hỗn hợp muối sodium hoặc potassium của acid béo, không nên dùng xà phòng trong nước cứng vì tạo ra muối kết tủa. (c) Chất giặt rửa tổng hợp không phải là muối sodium của carboxylic acid và không bị kết tủa trong nước cứng. (d) Các chất giặt rửa đều có khả năng hoạt động bề mặt cao, có tác dụng làm giảm sức căng bề mặt chất bẩn, giúp vải sợi dễ thấm ướt. (e) Chất giặt rửa thường được cấu tạo gồm hai phần, một phần ưa nước và một phần kị nước. (g) Chất giặt rửa tổng họp tưong tự với xà phòng ở phần kị nước, còn phần ưa nước là các nhóm khác nhau. (h) Chất giặt rửa làm giảm sức căng bề mặt của dung dịch và tăng tính thấm ướt của vật cần giặt rửa. (i) Từ nguồn nguyên liệu dầu mỏ, có thể sản xuất được cả xà phòng và chất giặt rửa tổng hợp. Trong các phát biểu trên, có bao nhiêu phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "answer": "7"
+      },
+      {
+        "id": 13,
+        "question": "Chỉ số acid (Acid Value - AV) là số mg KOH cần để trung hòa acid béo tự do trong 1,00 g dầu/mỡ. Chỉ số này dùng để đánh giá chất lượng dầu mỡ trong thực phẩm và công nghiệp; xác định mức độ phân hủy của dầu; kiểm tra dầu có bị thủy phân tạo acid béo tự do hay không... Chỉ số acid càng cao chứng tỏ dầu càng kém chất lượng, đã bị phân hủy nhiều hoặc bảo quản không tốt. Một kỹ thuật viên tiến hành xác định chỉ số acid của một mẫu dầu ăn như sau: - Bước 1: Cân chính xác 5,00 g dầu ăn vào bình tam giác. - Bước 2: Hòa tan mẫu bằng hỗn hợp ethanol - ether trung tính rồi nhỏ thêm vài giọt phenolphtalein. - Bước 3: Chuẩn độ bằng dung dịch KOH 0,100 M đến khi dung dịch xuất hiện màu hồng nhạt bền trong 30 giây thì ghi lại kết quả. Sau ba lần chuẩn độ, thể tích dung dịch KOH trung bình đã dùng là 1,80 mL. Chỉ số acid của mẫu dầu ăn trên là bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.)",
+        "image": null,
+        "table_html": null,
+        "answer": "2,02",
+        "extra_images": [
+          "quizzes/images/c1_43_p20_q13.png"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Một loại chất béo có chứa thành phần như sau: Triglyceride Tristearin Tripalmitin Triolein Tạp chất Thành phần % khối lượng 44,50% 24,18% 26,52% 4,8% (Trong tạp chất không chứa gốc của acid béo) Một nhà mày sản xuất xà phòng bằng cách xà phòng hóa 100 kg chất béo trên bằng dung dịch NaOH với hiệu suất phản ứng của từng chất là 80%. Toàn bộ lượng muối của các acid béo được đem để sản xuất xà phòng (chứa 72% khối lượng là muối của các acid béo). Lượng xà phòng này đem đóng gói thành xà phòng thành phẩm với quy cách đóng gói mỗi bánh xà phòng có khối lượng tịnh là 90 gam. Tính số bánh xà phòng mà nhà máy sản xuất được? (Làm tròn kết quả đến hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "1213"
+      }
+    ]
+  }
+}

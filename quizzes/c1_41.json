@@ -1,0 +1,613 @@
+{
+  "lesson_id": "c1_41",
+  "section": "c1",
+  "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 2",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Dân gian có Câu ca dao: “Chẳng thơm cũng thể hoa nhài, dẫu không thanh lịch cũng người Tràng An”. Mùi thơm của hoa nhài được tạo nên từ ester X có tên gọi là benzyl acetate.",
+        "image": "quizzes/images/c1_41_p1_q1.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của ester X là C9H12O2.",
+          "b": "Phân tử chất X có độ bất bão hòa bằng 3.",
+          "c": "X có thể gọi tên theo danh pháp thay thế là benzyl methanoate.",
+          "d": "X là ester no, đơn chức."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "key_note": "attached image c1_41_p1_q1.png actually belongs to Q2 (octyl acetate)"
+      },
+      {
+        "id": 2,
+        "question": "X là một loại ester được tìm thấy trong quả cam, có công thức cấu tạo thu gọn được đưa ra như hình bên.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tên gọi theo danh pháp thay thế của ester X là octhyl acetate.",
+          "b": "Phân tử chất X có chứa 6 nhóm methylene (-CH2).",
+          "c": "Công thức phân tử của X là C9H18O2.",
+          "d": "X được tạo nên từ alcohol có tên gọi theo danh pháp thay thế là octhan-1-ol."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "structure image is attached to Q1 (octyl acetate); minor typo 'octhyl'/'octhan'"
+      },
+      {
+        "id": 3,
+        "question": "Acarol là hóa chất được bán dưới dạng thuốc trừ sâu để sử dụng trên trái cây và rau củ. Công thức hóa học của acarol như sau:",
+        "image": "quizzes/images/c1_41_p1_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong phân tử acarol có nhóm chức của ester, alcohol.",
+          "b": "Đun nóng acacrol với H2SO4 đặc xảy ra phản ứng tách nước.",
+          "c": "Công thức phân tử của acarol là C17H14O3Br2.",
+          "d": "1 mol acarol có khả năng tham gia phản ứng với 6 mol H2 (xt Ni, to)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "X, Y, Z, và T là một trong các chất khác nhau trong số 4 chất (không theo thứ tự): ethyl acetate; propan- 1-ol; acetic acid; methyl formate. Nhiệt độ sôi của chúng được ghi trong bảng sau: Chất X Y Z T Nhiệt độ sôi (oC) 31,5 77,1 118,2 97,2",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Z, T tạo được liên kết hydrogen liên phân tử.",
+          "b": "X là ethyl acetate.",
+          "c": "Y có phân tử khối lớn nhất trong 4 chất X, Y, Z, T.",
+          "d": "Z có trong giấm ăn với nồng độ từ 2% đến 5%."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Nhiều ester có trong tự nhiên là nguyên liệu để sản xuất hương liệu, mĩ phẩm. Ester thường được điều chế bằng phản ứng ester hoá giữa carboxylic acid và alcohol với xúc tác là acid (thường dùng H2SO4 đặc) theo phương trình tổng quát như sau:",
+        "image": "quizzes/images/c1_41_p1_q5.png",
+        "table_html": null,
+        "items": {
+          "a": "H2SO4 đặc đóng vai trò là chất xúc tác nhằm mục đích để tăng tốc độ phản ứng.",
+          "b": "Trong phản ứng ester hóa, nguyên tử H (trong -COOH) của carboxylic acid được thay thế bằng gốc hydorcarbon R.",
+          "c": "Sự có mặt của H2SO4 đặc làm cân bằng chuyển dịch theo chiều thuận.",
+          "d": "Các ester được gọi tên như sau: Tên gốc acid carboxylic + tên gốc R’."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Cho salicylic acid (hay 2-hydroxybenzoic acid) phản ứng với methyl alcohol có mặt sulfuric acid làm xúc tác, thu được ester X được dùng làm chất giảm đau (có trong miếng dán giảm đau khi vận động hoặc chơi thể thao).",
+        "image": "quizzes/images/c1_41_p2_q6.png",
+        "table_html": null,
+        "items": {
+          "a": "Ester X có tên gọi theo danh pháp thay thế là methyl salicylate.",
+          "b": "Công thức phân tử của X là C8H8O2.",
+          "c": "1 mol chất X tham gia phản ứng tối đa với 3 mol H2 (xt Ni, to)",
+          "d": "Trong phân tử X có chứa 18 liên kết σ."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống, aspirin bị thuỷ phân trong cơ thể tạo thành salicylic acid) Salicylic acid ức chế quá trình sinh tổng hợp prostaglandin (chất gây đau, sốt và viêm khi nồng độ trong máu cao hơn mức bình thường). Công thức hóa học của aspirin được cho ở hình bên.",
+        "image": "quizzes/images/c1_41_p2_q7.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của aspirin là C9H8O4.",
+          "b": "Thủy phân aspirin trong môi trường acid cho sản phẩm có chứa alcohol.",
+          "c": "1 mol aspirin có khả năng phản ứng tối đa với 2 mol NaOH.",
+          "d": "Aspirin có khả năng tham gia phản ứng với Na, dung dịch NaOH, dung dịch Na2CO3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Tiến hành thí nghiệm để nghiên cứu phản ứng thuỷ phân ester theo các bước như sau: Bước 1: Cho vào hai ống nghiệm (1) và (2) mỗi ống khoảng 1,0 mL ethyl acetate. Bước 2: Thêm khoảng 2 mL dung dịch H2SO4 20% vào ống nghiệm (1) và khoảng 2 mL dung dịch NaOH 30% vào ống nghiệm (2). Quan sát chất lỏng trong cả hai ống nghiệm. Bước 3: Đun cách thuỷ ống nghiệm (1) và (2) trong cốc thuỷ tinh ở nhiệt độ 60 – 70 °C) Quan sát hiện tượng xảy ra ở hai ống nghiệm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại bước 2 quan sát thấy ống nghiệm (1) có sự tách lớp chất lỏng, ống nghiệm số 2 thu được dung dịch đồng nhất.",
+          "b": "Sau bước 3 quan sát thấy ống nghiệm (2) tạo thành dung dịch đồng nhất.",
+          "c": "Sau bước 3 thể tích lớp chất lỏng phía trên ở ống nghiệm (1) giảm đi.",
+          "d": "Trong ống nghiệm (1) phản ứng xảy ra hoàn toàn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Cho hai chất hữu cơ no, mạch hở E, F (đều có công thức phân tử C4H6O4 và có 2 nhóm chức ester) tham gia phản ứng theo đúng tỉ lệ mol như sơ đồ dưới đây: E + 2NaOH ot -> 2Y + Z F + 2NaOH ot -> Y + T + X Biết: X và Z là các alcohol có số nhóm chức khác nhau; T là chất hữu cơ no, mạch hở. Cho các phát biểu sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất Z thuộc loại alcohol no, hai chức, mạch hở.",
+          "b": "Chất Y có khả năng tham gia phản ứng với thuốc thử Tollens.",
+          "c": "Chất X có nhiệt độ sôi thấp hơn ethyl alcohol.",
+          "d": "Chất T tác dụng với dung dịch HCl dư, thu được CH3COOH."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Trong phòng thí nghiệm, ethyl ethanoate có thể được điều chế bằng cách đun nóng hỗn hợp ethanol, ethanoic acid và sulfuric acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng xảy ra được gọi là phản ứng ester hóa.",
+          "b": "Công thức của ethyl ethanoate là C2H5COOC2H5.",
+          "c": "Trong phản ứng trên, sulfuric acid đặc đóng vai trò là chất xúc tác.",
+          "d": "Có thể thay thế dung dịch sulfuric acid đặc bằng dung dịch HCl đặc."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Thực hiện phản ứng phản ứng điều chế isoamyl acetate (dầu chuối) theo trình tự sau: - Bước 1: Cho 2 mL isoamyl alcohol , 2 ml acetic acid kết tinh và 2 giọt sulfuric acid đặc vào ống nghiệm. - Bước 2: Lắc đều, đun nóng hỗn hợp 8-10 phút trong nồi nước sôi. - Bước 3: Làm lạnh, rót hỗn hợp sản phẩm vào ống nghiệm chứa 3-4 mL nước lạnh.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng ester hóa giữa isoamyl alcohol với acetic acid là phản ứng một chiều.",
+          "b": "Việc cho hỗn hợp sản phẩm vào nước lạnh nhằm tránh sự thủy phân.",
+          "c": "Sau bước 3, hỗn hợp thu được tách thành 2 lớp.",
+          "d": "Có thể tách isoamyl acetate từ hỗn hợp sau bước 3 bằng phương pháp chiết."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Trong phòng thí nghiệm, ester ethyl acetate được điều chế theo các bước: Bước 1: Cho 1 mL ethanol, 1 mL acetic acid nguyên chất và 1 giọt sulfuric acid đặc vào ống nghiệm. Bước 2: Lắc đều, đồng thời đun cách thủy 5 - 6 phút trong nồi nước nóng 65 – 70 oC) Bước 3: Làm lạnh rồi rót thêm vào ống nghiệm 2 mL dung dịch NaCl bão hòa.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có thể thay dung dịch sulfuric acid đặc bằng dung dịch sulfuric acid loãng.",
+          "b": "Có thể tiến hành thí nghiệm bằng cách đun sôi hỗn hợp.",
+          "c": "Để kiểm soát nhiệt độ trong quá trình đun nóng có thể dùng nhiệt kế.",
+          "d": "Dung dịch NaCl bão hòa được thêm vào ống nghiệm để phản ứng đạt hiệu suất cao hơn."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Tiến hành thí nghiệm điều chế ester theo các bước: Bước 1: Cho 1 mL ethanol, 1 mL acetic acid nguyên chất và 1 giọt sulfuric acid đặc vào ống nghiệm. Bước 2: Lắc đều, đồng thời đun cách thủy 5 - 6 phút trong nồi nước nóng 65 – 70 oC) Bước 3: Làm lạnh rồi rót thêm vào ống nghiệm 2 mL dung dịch NaCl bão hòa.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 2, có khí mùi thơm bay lên đó là ethyl acetate.",
+          "b": "Mục đích của việc làm lạnh là tạo môi trường nhiệt độ thấp giúp cho hơi ethyl acetate ngưng tụ.",
+          "c": "Có thể thay dung dịch sulfuric acid đặc bằng dung dịch hydrochloric acid đặc.",
+          "d": "Sau bước 3, chất lỏng trong ống nghiệm tách thành hai lớp."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Tiến hành thí nghiệm điều chế ethyl acetate theo các bước sau đây: Bước 1: Cho 1 mL C2H5OH, 1 mL CH3COOH và vài giọt dung dịch H2SO4 đặc vào ống nghiệm. Bước 2: Lắc đều ống nghiệm, đun cách thủy (trong nồi nước nóng) khoảng 5 - 6 phút ở 65 – 70 oC). Bước 3: Làm lạnh, sau đó rót 2 mL dung dịch NaCl bão hòa vào ống nghiệm. Cho các phát biểu sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "H2SO4 đặc có vai trò vừa làm chất xúc tác vừa làm tăng hiệu suất tạo sản phẩm.",
+          "b": "Mục đích chính của việc thêm dung dịch NaCl bão hòa là để lớp ester tạo thành nổi lên trên.",
+          "c": "Ở bước 2, thấy có hơi mùi thơm bay ra.",
+          "d": "Sau bước 2, trong ống nghiệm không còn C2H5OH và CH3COOH."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Acid béo X có cấu tạo như hình bên thuộc nhóm omega-n (n là số thứ tự vị trí của liên kết đôi đầu tiên tính từ đầu nhóm CH3) là một trong những acid béo có lợi cho sức khỏe tim mạch, ngăn ngừa các bệnh về tim, động mạch vành.",
+        "image": "quizzes/images/c1_41_p4_q15.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức của chất béo tạo nên từ acid béo X là (C17H33COO)3C3H5.",
+          "b": "Acid béo X có cấu hình ở dạng cis.",
+          "c": "Acid béo X thuộc loại omega-6.",
+          "d": "Hydrogen hóa hoàn toàn acid béo X thu được sản phẩm có tên là palmitic acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Trong thành phần của dầu oliu có chứa một số chất béo, trong đó chủ yếu là chất X có cấu trúc như hình sau.",
+        "image": "quizzes/images/c1_41_p4_q16.png",
+        "table_html": null,
+        "items": {
+          "a": "Chất X là triester của glycerol với hai gốc oleic acid và một gốc linoleic acid.",
+          "b": "Hydrogen hóa hoàn toàn 1 mol chất béo X trong điều kiện thích hợp thấy có 7 mol H2 tham gia phản ứng.",
+          "c": "Hydrogen hóa hoàn toàn chất X thu được sản phẩm có chứa 11,56% hydrogen về khối lượng.",
+          "d": "Chất X có nhiệt độ sôi cao hơn so với tristearin trong cùng điều kiện."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Acid béo omega – n là cách gọi phổ biến của các acid béo không bão hòa (acid béo không no) trong các thực phẩm dinh dưỡng. Trong đó n là vị trí xuất hiện liên kết đôi đầu tiên trong mạch carbron khi đánh số thứ tự từ nhóm methyl. Công thức khung phân tử của một số acid béo không bão hòa được cho dưới đây. (A) (B)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất béo tạo bởi các acid béo (A), (B) dự đoán sẽ tồn tại ở trạng thái rắn.",
+          "b": "(A) là acid béo omega-3, (B) là acid béo omega-6.",
+          "c": "Omega-3 và omega-6 là các acid béo cần thiết cho cơ thể, giúp phòng ngừa nhiều loại bệnh.",
+          "d": "Acid béo (A) và (B) đều tham gia phản ứng với hydrogen dư ở điều kiện thích hợp theo cùng tỉ lệ mol."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing skeletal image in PDF extract"
+      },
+      {
+        "id": 18,
+        "question": "Một số loại dầu cá có chứa triglyceride được hình thành từ glycerol và acid béo không bão hòa A có công thức dưới đây:",
+        "image": "quizzes/images/c1_41_p4_q18.png",
+        "table_html": null,
+        "items": {
+          "a": "Acid béo A là acid béo omega – 6.",
+          "b": "Acid béo A có chứa 76,36%C về khối lượng.",
+          "c": "Triglyceride tạo nên từ acid béo A có chứa 99 nguyên tử H.",
+          "d": "Triglyceride tạo nên của acid béo A có chứa 18 liên kết pi (π)."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Chất béo là triester tạo bởi glycerol và các acid béo. Một chất béo có công thức khung phân tử như sau:",
+        "image": "quizzes/images/c1_41_p5_q19.png",
+        "table_html": null,
+        "items": {
+          "a": "Chất béo trên tồn tại ở trạng thái lỏng ở điều kiện thường.",
+          "b": "Thủy phân chất béo trên trong môi trường acid thu được 2 acid béo khác nhau.",
+          "c": "Trong phân tử chất béo trên có chứa gốc hydrocarbon của stearic acid.",
+          "d": "Công thức phân tử của chất béo trên là C53H102O6."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Chất béo là triester (ester ba chức) của glycerol với các acid béo có công thức cấu tạo chung như hình bên.",
+        "image": "quizzes/images/c1_41_p5_q20.png",
+        "table_html": null,
+        "items": {
+          "a": "Nếu các gốc R1, R2, R3 giống nhau và đều là gốc -C17H33 thì tên gọi của chất béo là trilinolein.",
+          "b": "Số nguyên tử carbon trong các gốc gốc R1, R2, R3 luôn là số lẻ.",
+          "c": "Nếu các gốc R1, R2, R3 chỉ chứa liên kết đơn C-C, C-H thì chất béo tồn tại ở trạng thái lỏng ở điều kiện thường.",
+          "d": "Các gốc R1, R2, R3 đều có mạch thẳng, không phân nhánh."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Acid béo là những carboxylic acid đơn chức, thường có mạch hở, không phân nhánh và có số nguyên tử carbon chẫn (khoảng 12-24C).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Gốc hydrocarbon của acid béo có thể no hoặc không no.",
+          "b": "Formic acid, acetic acid là các ví dụ về acid béo.",
+          "c": "Palmitic acid và stearic acid là các acid béo no.",
+          "d": "Oleic acid và linoleic acid đều là các acid béo không no chứa C=C đều ở dạng cis."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Este T có khả năng chịu được nhiệt độ cao và được phủ lên bề mặt vật liệu nhằm chống ăn mòn. Thuỷ phân T trong dung dịch NaOH thu được hợp chất X và Y (MX < MY) C O O CH2 + NaOH X + Yto",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của T là C14H24O2.",
+          "b": "X là muối của carboxylic acid và Y là alcohol.",
+          "c": "1 mol X có thể phản ứng cộng tối đa với 2 mol Br2 trong CCl4.",
+          "d": "Các nguyên tử carbon và hydrogen trong vòng của T, X và Y nằm trong cùng một mặt phẳng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "missing ring structure image in PDF extract"
+      },
+      {
+        "id": 23,
+        "question": "Ethyl salicylate (T) được sử dụng trong công nghiệp mĩ phẩm và làm hương liệu nhân tạo. Công thức cấu tạo của ethyl salicylate như sau: C O OC2H5 OH",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "T có công thức phân tử là C9H18O3.",
+          "b": "1 mol T phản ứng được với 3 mol NaOH khi đun nóng.",
+          "c": "Thuỷ phân T trong môi trường acid thu được hai hợp chất hữu cơ có cùng số nguyên tử H.",
+          "d": "Trong phân tử T có liên kết hydrogen giữa nhóm OH và nhóm C=O."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Xà phòng, chất giặt rửa tổng hợp là những chất có tác dụng giặt rửa, được sử dụng phổ biến trong đời sống. Cấu tạo của một xà phòng được cho ở hình dưới đây (A) (B)",
+        "image": "quizzes/images/c1_41_p6_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong cấu tạo trên (A) là phần ưa nước , (B) là phần kị nước.",
+          "b": "Tên gọi của xà phòng trên là sodium palmitate.",
+          "c": "Khi thay thế ion Na+ bằng ion K+ ta vẫn thu được sản phẩm là xà phòng.",
+          "d": "Khi hòa tan vào nước, phần (A) có xu hướng quay ra ngoài, thâm nhập vào nước, phần (B) hướng vào các chất bẩn, vết dầu mỡ để làm sạch các vết bẩn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Cho công thức của một số chất như hình",
+        "image": "quizzes/images/c1_41_p6_q25.png",
+        "table_html": null,
+        "items": {
+          "a": "Có 4 chất có tính chất tẩy rửa.",
+          "b": "Có 2 chất được xếp vào chất giặt rửa tổng hợp.",
+          "c": "Chất số (1) thuộc vào sodium alkylsulfate.",
+          "d": "Chất số (2), (3) có cùng gốc acid béo."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 26,
+        "question": "Tiến hành phản ứng xà phòng hóa chất béo theo các bước sau: Bước 1: Cho khoảng 2 gam mỡ và khoảng 4 mL dung dịch NaOH 40% vào bát sứ. Bước 2: Đun hỗn hợp trong khoảng 10 phút và liên tục khuấy bằng đũa thuỷ tinh. Thỉnh thoảng cho vài giọt nước cất. Bước 3: Kết thúc phản ứng, đổ hỗn hợp vào cốc thuỷ tinh chứa khoảng 30 mL dung dịch NaCI bão hoà, khuấy nhẹ. Để nguội hỗn hợp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 1, có thể thay 2 gam mỡ bằng dầu thực vật",
+          "b": "Mục đích chính của việc cho nước cất vào hỗn hợp để làm xúc tác phản ứng.",
+          "c": "Sau bước 3, hỗn hợp tách thành hai lớp: phía trên là chất rắn màu trắng, phía dưới là chất lỏng.",
+          "d": "Có thể thay bát sứ ở bước 1 bằng bát hoặc xoong nhôm."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 27,
+        "question": "Tiến hành thí nghiệm xà phòng hóa tristearin theo các bước sau: Bước 1: Cho vào bát sứ khoảng 1 gam tristearin và 2 – 2,5 ml dung dịch NaOH nồng độ 40%. Bước 2: Đun sôi nhẹ hỗn hợp khoảng 30 phút và khuấy liên tục bằng đũa thủy tinh, thỉnh thoảng thêm vài giọt nước cất để giữ cho thể tích của hỗn hợp không đổi. Bước 3: Rót thêm vào hỗn hợp 4 – 5 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ rồi để nguội.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tách hết sodium stearate ra khỏi hỗn hợp sau bước 3, thu được chất lỏng có khả năng hòa tan Cu(OH)2 thành dung dịch màu tím.",
+          "b": "Sau bước 3, hỗn hợp tách thành hai lớp: phía trên là chất rắn màu trắng, phía dưới là chất lỏng.",
+          "c": "Mục đích chính của việc thêm dung dịch NaCl là làm tăng tốc độ cho phản ứng xà phòng hóa.",
+          "d": "Sau bước 2, thu được 2 lớp chất lỏng không hòa tan vào nhau."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Cho 1 mol triglyceride X tác dụng với lượng dư dung dịch NaOH, thu được 1 mol glycerol, 2 mol sodium palmitate và 1 mol sodium oleate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phân tử X có 1 liên kết π.",
+          "b": "Có 3 đồng phân cấu tạo thỏa mãn tính chất của X.",
+          "c": "Công thức phân tử của X là C55H102O6.",
+          "d": "1 mol X làm mất màu tối đa 1 mol Br2 trong dung dịch."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Methyl methacrylate là ester được dùng để điều chế thủy tinh hữu cơ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của methyl methacrylate là CH2=C(CH3)COOCH3.",
+          "b": "Methyl methacrylate làm mất màu dung dịch bromine ở điều kiện thường.",
+          "c": "Thủy phân hoàn toàn methyl methacrylate thu được alcohol có khối lượng phân tử là 32 amu.",
+          "d": "Methyl methacrylate tan trong nước kém hơn methyl formate."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 30,
+        "question": "Cho ester X có công thức: CH3COOC2H5.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tên gọi của X là methyl propionate.",
+          "b": "Nhiệt độ sôi của X cao hơn so với butane.",
+          "c": "Cho X tác dụng với dung dịch NaOH đun nóng thu được sản phẩm là CH3COONa và C2H5OH.",
+          "d": "Thủy phân X trong môi trường acid thu được hai chất Y và Z (MY < MZ), từ Y có thể điều chế trực tiếp được Z."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 31,
+        "question": "Cho sơ đồ phản ứng theo đúng tỉ lệ mol (1) X + 2NaOH → X1 + X2 + X3 (2) X1 + HCl → X4 + NaCl (3) X2 + HCl → X5 + NaCl (4) X3 + CuO → X6 + Cu + H2O Biết X có công thức phân tử C6H10O4 và chứa hai chức ester; X1, X2 đều có hai nguyên tử carbon trong phân tử và khối lượng mol của X1 nhỏ hơn khối lượng mol của X2.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phân tử khối của X4 là 60.",
+          "b": "X5 là hợp chất hữu cơ tạp chức.",
+          "c": "X6 là acetic aldehyde.",
+          "d": "Phân tử X2 có hai nguyên tử oxygen."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 32,
+        "question": "Phân tích nguyên tố hợp chất hữu cơ mạch hở E cho kết quả phần trăm khối lượng carbon, hydrogen, oxygen lần lượt là 40,68%; 5,08%; 54,24%. Phương pháp phân tích phổ khối lượng (phổ MS) cho biết E có phân tử khối bằng 118. Từ E thực hiện sơ đồ các phản ứng sau theo đúng tỉ lệ mol: (1) E + 2NaOH -> ot X + Y + Z (2) X + HCl → F + NaCl (3) Y + HCl → T + NaCl Biết: Z là alcohol đơn chức; F và T là các hợp chất hữu cơ; MF < MT.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong Y, số nguyên tử hydrogen bằng số nguyên tử oxygen.",
+          "b": "Chất T thuộc loại hợp chất hữu cơ đa chức.",
+          "c": "Nhiệt độ sôi của Z thấp hơn nhiệt độ sôi của etanol.",
+          "d": "Chất F không có khả năng tham gia phản ứng tráng bạc."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "missing reaction scheme image in PDF extract"
+      },
+      {
+        "id": 33,
+        "question": "Xà phòng được điều chế bằng phản ứng xà phòng hóa.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đun chất béo (mỡ động vật, dầu thực vật) với dung dịch kiềm đặc ta thu được muối của acid béo (thành phần chính của xà phòng) và glycerol.",
+          "b": "Để tách lấy muối của acid béo người ta cho dung dịch HCl bão hòa vào sản phẩm.",
+          "c": "Muối của acid béo sau khi tách ra đem trộn với các phụ gia rồi ép thành bánh ta thu được xà phòng.",
+          "d": "Dung dịch còn lại sau khi tách lấy muối của acid béo có khả năng hòa tan Cu(OH)2 tạo dung dịch xanh lam thẫm."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ]
+  }
+}

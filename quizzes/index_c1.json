@@ -1,0 +1,422 @@
+{
+  "c1_13": {
+    "file": "quizzes/c1_13.json",
+    "title": "THÍ NGHIỆM THỦY PHÂN, ĐIỀU CHẾ ESTER VDC",
+    "lesson_id": "c1_13",
+    "mode": "practice",
+    "total_questions": 25,
+    "parts": {
+      "part1": 0,
+      "part2": 25,
+      "part3": 0
+    },
+    "images": 13,
+    "key_notes": 0
+  },
+  "c1_14": {
+    "file": "quizzes/c1_14.json",
+    "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 1",
+    "lesson_id": "c1_14",
+    "mode": "practice",
+    "total_questions": 11,
+    "parts": {
+      "part1": 6,
+      "part2": 0,
+      "part3": 5
+    },
+    "images": 3,
+    "key_notes": 0
+  },
+  "c1_15": {
+    "file": "quizzes/c1_15.json",
+    "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 2 (NÂNG CAO)",
+    "lesson_id": "c1_15",
+    "mode": "practice",
+    "total_questions": 28,
+    "parts": {
+      "part1": 0,
+      "part2": 18,
+      "part3": 10
+    },
+    "images": 13,
+    "key_notes": 0
+  },
+  "c1_16": {
+    "file": "quizzes/c1_16.json",
+    "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 3 (NÂNG CAO)",
+    "lesson_id": "c1_16",
+    "mode": "practice",
+    "total_questions": 33,
+    "parts": {
+      "part1": 30,
+      "part2": 2,
+      "part3": 1
+    },
+    "images": 13,
+    "key_notes": 0
+  },
+  "c1_17": {
+    "file": "quizzes/c1_17.json",
+    "title": "BÀI TẬP SƠ ĐỒ BIẾN HÓA LIÊN QUAN ĐẾN ESTER-ĐỀ",
+    "lesson_id": "c1_17",
+    "mode": "practice",
+    "total_questions": 40,
+    "parts": {
+      "part1": 19,
+      "part2": 11,
+      "part3": 10
+    },
+    "images": 3,
+    "key_notes": 7
+  },
+  "c1_21": {
+    "file": "quizzes/c1_21.json",
+    "title": "BÀI TẬP VDC CHỈ SỐ CHẤT BÉO",
+    "lesson_id": "c1_21",
+    "mode": "practice",
+    "total_questions": 21,
+    "parts": {
+      "part1": 0,
+      "part2": 0,
+      "part3": 21
+    },
+    "images": 0,
+    "key_notes": 0
+  },
+  "c1_26": {
+    "file": "quizzes/c1_26.json",
+    "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 02",
+    "lesson_id": "c1_26",
+    "mode": "practice",
+    "total_questions": 101,
+    "parts": {
+      "part1": 60,
+      "part2": 20,
+      "part3": 21
+    },
+    "images": 6,
+    "key_notes": 0
+  },
+  "c1_27": {
+    "file": "quizzes/c1_27.json",
+    "title": "ĐIỀN ĐÁP ÁN NHANH CHỦ ĐỀ ESTER-LIPID",
+    "lesson_id": "c1_27",
+    "mode": "practice",
+    "total_questions": 30,
+    "parts": {
+      "part1": 0,
+      "part2": 1,
+      "part3": 29
+    },
+    "images": 5,
+    "key_notes": 3
+  },
+  "c1_28": {
+    "file": "quizzes/c1_28.json",
+    "title": "ĐỀ LUYỆN TẬP ESTER SỐ 01",
+    "lesson_id": "c1_28",
+    "mode": "exam",
+    "total_questions": 28,
+    "parts": {
+      "part1": 18,
+      "part2": 4,
+      "part3": 6
+    },
+    "images": 1,
+    "key_notes": 0
+  },
+  "c1_29": {
+    "file": "quizzes/c1_29.json",
+    "title": "ĐỀ LUYỆN TẬP ESTER SỐ 02",
+    "lesson_id": "c1_29",
+    "mode": "exam",
+    "total_questions": 28,
+    "parts": {
+      "part1": 18,
+      "part2": 5,
+      "part3": 5
+    },
+    "images": 5,
+    "key_notes": 0
+  },
+  "c1_30": {
+    "file": "quizzes/c1_30.json",
+    "title": "ĐỀ LUYỆN TẬP ESTER SỐ 03",
+    "lesson_id": "c1_30",
+    "mode": "exam",
+    "total_questions": 28,
+    "parts": {
+      "part1": 18,
+      "part2": 4,
+      "part3": 6
+    },
+    "images": 5,
+    "key_notes": 2
+  },
+  "c1_31": {
+    "file": "quizzes/c1_31.json",
+    "title": "ĐỀ LUYỆN TẬP ESTER SỐ 04",
+    "lesson_id": "c1_31",
+    "mode": "exam",
+    "total_questions": 28,
+    "parts": {
+      "part1": 18,
+      "part2": 4,
+      "part3": 6
+    },
+    "images": 5,
+    "key_notes": 1
+  },
+  "c1_32": {
+    "file": "quizzes/c1_32.json",
+    "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 01",
+    "lesson_id": "c1_32",
+    "mode": "practice",
+    "total_questions": 68,
+    "parts": {
+      "part1": 48,
+      "part2": 11,
+      "part3": 9
+    },
+    "images": 12,
+    "key_notes": 3
+  },
+  "c1_33": {
+    "file": "quizzes/c1_33.json",
+    "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 02",
+    "lesson_id": "c1_33",
+    "mode": "practice",
+    "total_questions": 67,
+    "parts": {
+      "part1": 43,
+      "part2": 15,
+      "part3": 9
+    },
+    "images": 10,
+    "key_notes": 0
+  },
+  "c1_34": {
+    "file": "quizzes/c1_34.json",
+    "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 03",
+    "lesson_id": "c1_34",
+    "mode": "practice",
+    "total_questions": 68,
+    "parts": {
+      "part1": 49,
+      "part2": 10,
+      "part3": 9
+    },
+    "images": 14,
+    "key_notes": 7
+  },
+  "c1_35": {
+    "file": "quizzes/c1_35.json",
+    "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 04",
+    "lesson_id": "c1_35",
+    "mode": "practice",
+    "total_questions": 68,
+    "parts": {
+      "part1": 48,
+      "part2": 12,
+      "part3": 8
+    },
+    "images": 18,
+    "key_notes": 5
+  },
+  "c1_36": {
+    "file": "quizzes/c1_36.json",
+    "title": "BÀI TẬP VDC CHỈ SỐ CHẤT BÉO phần 2",
+    "lesson_id": "c1_36",
+    "mode": "practice",
+    "total_questions": 20,
+    "parts": {
+      "part1": 0,
+      "part2": 3,
+      "part3": 17
+    },
+    "images": 3,
+    "key_notes": 0
+  },
+  "c1_37": {
+    "file": "quizzes/c1_37.json",
+    "title": "68 CÂU ĐÚNG SAI CHỦ ĐỀ ESTER-CHẤT BÉO-CHẤT GIẶT RỬA",
+    "lesson_id": "c1_37",
+    "mode": "practice",
+    "total_questions": 68,
+    "parts": {
+      "part1": 0,
+      "part2": 68,
+      "part3": 0
+    },
+    "images": 18,
+    "key_notes": 3
+  },
+  "c1_38": {
+    "file": "quizzes/c1_38.json",
+    "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 1",
+    "lesson_id": "c1_38",
+    "mode": "practice",
+    "total_questions": 101,
+    "parts": {
+      "part1": 59,
+      "part2": 17,
+      "part3": 25
+    },
+    "images": 8,
+    "key_notes": 6
+  },
+  "c1_40": {
+    "file": "quizzes/c1_40.json",
+    "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 1",
+    "lesson_id": "c1_40",
+    "mode": "practice",
+    "total_questions": 60,
+    "parts": {
+      "part1": 0,
+      "part2": 60,
+      "part3": 0
+    },
+    "images": 6,
+    "key_notes": 24
+  },
+  "c1_41": {
+    "file": "quizzes/c1_41.json",
+    "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 2",
+    "lesson_id": "c1_41",
+    "mode": "practice",
+    "total_questions": 33,
+    "parts": {
+      "part1": 0,
+      "part2": 33,
+      "part3": 0
+    },
+    "images": 12,
+    "key_notes": 5
+  },
+  "c1_42": {
+    "file": "quizzes/c1_42.json",
+    "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 3",
+    "lesson_id": "c1_42",
+    "mode": "practice",
+    "total_questions": 33,
+    "parts": {
+      "part1": 0,
+      "part2": 18,
+      "part3": 15
+    },
+    "images": 5,
+    "key_notes": 3
+  },
+  "c1_43": {
+    "file": "quizzes/c1_43.json",
+    "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 03",
+    "lesson_id": "c1_43",
+    "mode": "practice",
+    "total_questions": 99,
+    "parts": {
+      "part1": 69,
+      "part2": 15,
+      "part3": 15
+    },
+    "images": 27,
+    "key_notes": 3
+  },
+  "c1_44": {
+    "file": "quizzes/c1_44.json",
+    "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 01",
+    "lesson_id": "c1_44",
+    "mode": "exam",
+    "total_questions": 28,
+    "parts": {
+      "part1": 18,
+      "part2": 4,
+      "part3": 6
+    },
+    "images": 7,
+    "key_notes": 3
+  },
+  "c1_45": {
+    "file": "quizzes/c1_45.json",
+    "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 02",
+    "lesson_id": "c1_45",
+    "mode": "exam",
+    "total_questions": 50,
+    "parts": {
+      "part1": 0,
+      "part2": 0,
+      "part3": 50
+    },
+    "images": 11,
+    "key_notes": 4
+  },
+  "c1_46": {
+    "file": "quizzes/c1_46.json",
+    "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 03",
+    "lesson_id": "c1_46",
+    "mode": "exam",
+    "total_questions": 50,
+    "parts": {
+      "part1": 0,
+      "part2": 0,
+      "part3": 50
+    },
+    "images": 16,
+    "key_notes": 1
+  },
+  "c1_54": {
+    "file": "quizzes/c1_54.json",
+    "title": "ĐỀ LUYỆN TẬP CHƯƠNG 1 SỐ 05 (bổ sung)",
+    "lesson_id": "c1_54",
+    "mode": "exam",
+    "total_questions": 28,
+    "parts": {
+      "part1": 18,
+      "part2": 4,
+      "part3": 6
+    },
+    "images": 7,
+    "key_notes": 1
+  },
+  "c1_55": {
+    "file": "quizzes/c1_55.json",
+    "title": "TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 1-KHÓA ĐOM ĐÓM",
+    "lesson_id": "c1_55",
+    "mode": "practice",
+    "total_questions": 80,
+    "parts": {
+      "part1": 79,
+      "part2": 0,
+      "part3": 1
+    },
+    "images": 7,
+    "key_notes": 5
+  },
+  "c1_56": {
+    "file": "quizzes/c1_56.json",
+    "title": "TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 2-KHÓA ĐOM ĐÓM",
+    "lesson_id": "c1_56",
+    "mode": "practice",
+    "total_questions": 88,
+    "parts": {
+      "part1": 88,
+      "part2": 0,
+      "part3": 0
+    },
+    "images": 3,
+    "key_notes": 3
+  },
+  "c1_8": {
+    "file": "quizzes/c1_8.json",
+    "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER",
+    "lesson_id": "c1_8",
+    "mode": "practice",
+    "total_questions": 100,
+    "parts": {
+      "part1": 70,
+      "part2": 20,
+      "part3": 10
+    },
+    "images": 4,
+    "key_notes": 0
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "lesson_id": "c1_54",
+  "section": "c1",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 1 SỐ 05 (bổ sung)",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Chất nào sau đây không thuộc loại acid béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3[CH2]16COOH.",
+          "B": "CH3[CH2]14COOH.",
+          "C": "CH3CH2COOH.",
+          "D": "CH3[CH2]10COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Giải thích nào sau đây về các hiện tượng trong thực tế là không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Xà phòng có tính chất giặt, rửa là do phần kị nước trong xà phòng thâm nhập vào vết bẩn, phân chia vết bẩn thành các hạt nhỏ và phân tán vào nước.",
+          "B": "Khi chế biến giấm ăn bằng phương pháp lên men rượu, cần sử dụng rượu chứa ethanol có nồng độ trên 40 % Vol để đạt hiệu suất cao.",
+          "C": "Nước đun quả bồ kết do có chứa saponin là chất giặt rửa tự nhiên nên dùng để gội sạch đầu.",
+          "D": "Giấm ăn có chứa acetic acid nên có thể dùng để loại bỏ chất cặn vôi trong bình đun nước, vách kính, gương nhà tắm."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Ester nào sau đây là ester no, đơn chức, mạch hở?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3COO)2C2H4.",
+          "B": "CH3COOCH = CH2.",
+          "C": "CH3COOC2H5.",
+          "D": "CH2=CHCOOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Chất nào sau đây được sử dụng làm chất giặt rửa tổng hợp",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C15H31COONa.",
+          "B": "C15H31COOCH3.",
+          "C": "CH3[CH2]11OSO3Na.",
+          "D": "CH3COOK."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Hợp chất 2-methylbutyl ethanoate là một trong các pheromone \"báo động\" được ong tiết ra để cảnh báo các con ong khác trong đàn về mối nguy hiểm và kêu gọi tập trung tấn công kẻ xâm nhập. Hợp chất này có công thức cấu tạo như sau: Nhận định nào sau đây về 2-methylbutyl ethanoate không đúng?",
+        "image": "quizzes/images/c1_54_p1_q5.png",
+        "table_html": null,
+        "options": {
+          "A": "Tạo được liên kết hydrogen mạnh với nước.",
+          "B": "Bị thuỷ phân trong môi trường acid và môi trường base.",
+          "C": "Thuộc loại ester no, đơn chức, có công thức phân tử là 7 14 2C H O .",
+          "D": "Tổng hợp được trong phòng thí nghiệm từ acetic acid và 2-methybutanol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Ethyl acetate (EA) là dung môi hữu cơ phổ biến, ứng dụng rộng rãi nhất trong sơn, mực in, keo dán nhờ đặc tính bay hơi nhanh và mùi dễ chịu. Nó còn dùng trong dược phẩm (chiết xuất), thực phẩm (khử caffeine, hương liệu), mỹ phẩm (sơn móng tay) và ngành bảo quản côn trùng nghiên cứu. Ethyl acetate có công thức cấu tạo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "HCOOC2H5.",
+          "C": "HCOOCH3.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Chất nào sau đây không làm mất màu nước bromine?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Palmitic acid.",
+          "B": "Vinyl acetate.",
+          "C": "Phenol.",
+          "D": "Triolein."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Isopropyl formate là một ester có trong cà phê Arabica (còn gọi là cà phê chè). Công thức của isopropyl formate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3)2CHCOOCH3.",
+          "B": "HCOOC2H5.",
+          "C": "HCOOCH2CH2CH3.",
+          "D": "HCOOCH(CH3)2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Khảo sát phổ khối lượng (MS) của một hợp chất hữu cơ X (chứa C, H, O), người ta thu được các tín hiệu cực đại (peak) tương ứng với tỉ số của các mảnh ion như sau: Mảnh ion Tỉ số m/z Cường độ tương đối (%) [CH3O]+ 31 15 [CHO]+ 29 100 [M]+ 60 45 Dựa vào dữ liệu đã cho, công thức cấu tạo phù hợp với X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH.",
+          "B": "CH3COOCH3.",
+          "C": "CH3CH2CH2OH.",
+          "D": "HCOOCH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Cho hợp chất hữu cơ sau đây Hãy cho biết những phát biểu sau là không đúng?",
+        "image": "quizzes/images/c1_54_p2_q10.png",
+        "table_html": null,
+        "options": {
+          "A": "Sử dụng xà phòng chứa muối trên sẽ gây ô nhiễm môi trường.",
+          "B": "Đem muối trên tác dụng dung dịch CaCl2, sẽ thu được kết tủa.",
+          "C": "Muối trên có tính năng giặt rửa.",
+          "D": "Có thể điều chế muối trên bằng phản ứng của chất béo (C17H35COO)3C3H5 với dung dịch NaOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "DHA (Docosahexaenoic acid) là một acid béo rất cần thiết cho sự phát triển trí não, thị giác của con người, giúp tăng khả năng miễn dịch và giảm nguy cơ phát triển dị ứng của trẻ. Oleic acid rất tốt cho việc hỗ trợ các vấn đề tim mạch, kiểm soát lượng đường nạp vào trong cơ thể, đồng thời cũng là chất chống oxy hóa hiệu quả. Cho cấu trúc của DHA và olecic aicd như hình sau: DHA (nhiệt độ nóng chảy -44 oC) Oleic acid (nhiệt độ nóng chảy 14 oC) Chọn phát biểu đúng.",
+        "image": "quizzes/images/c1_54_p2_q11.png",
+        "table_html": null,
+        "options": {
+          "A": "DHA có nhiệt độ nóng chảy thấp hơn oleic acid do có tương tác van der Waals yếu hơn.",
+          "B": "DHA thuộc nhóm acid béo omega-3, oleic acid thuộc nhóm acid béo omega-6.",
+          "C": "Phần trăm khối lượng nguyên tố carbon trong oleic acid là 80,49%.",
+          "D": "Phân tử DHA có cấu hình trúc dạng trans, oleic acid có trúc dạng cis."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Linoleic acid (có cấu tạo như hình dưới) là một trong những acid béo có lợi cho sức khỏe tim mạch ngăn ngừa các bệnh về tim, động mạch vành. OH O Linoleic acid thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "omega – 3.",
+          "B": "acid béo no.",
+          "C": "omega – 6.",
+          "D": "omega – 9."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Aspirin là một dược chất có tác dụng giảm đau, hạ sốt, được điều chế theo phản ứng sau: Phản ứng trên thuộc loại nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng tách.",
+          "B": "Phản ứng trao đổi.",
+          "C": "Phản ứng cộng.",
+          "D": "Phản ứng thế."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào bát sứ nhỏ khoảng 1 gam dầu thực vật và 3 mL dung dịch NaOH 40%. Bước 2: Đun sôi nhẹ và khuấy liên tục hỗn hợp bằng đũa thủy tinh. Thỉnh thoảng nhỏ thêm vài giọt nước cất để giữ thể tích hỗn hợp phản ứng không đổi. Bước 3: Sau 8 – 10 phút, rót thêm vào hỗn hợp 4 – 5 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ. Sau đó để yên hỗn hợp 5 phút, lọc tách riêng phần dung dịch và chất rắn. Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sau bước 1, chất lỏng trong bát sứ tách thành hai lớp.",
+          "B": "Ở bước 3, NaCl có vai trò làm cho phản ứng xảy ra hoàn toàn.",
+          "C": "Ở bước 2, xảy ra phản ứng thủy phân chất béo.",
+          "D": "Dung dịch thu được sau bước 3 có khả năng hòa tan Cu(OH)2"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Trong môi trường acid, phản ứng ester hóa giữa acetic acid với ethyl alcohol và phản ứng thủy phân ester ethyl acetate là thuận nghịch của nhau. Sơ đồ phản ứng thuận nghịch được biểu diễn sau: Nguyên tử oxygen trong phân tử H2O có nguồn gốc từ",
+        "image": "quizzes/images/c1_54_p3_q15.png",
+        "table_html": null,
+        "options": {
+          "A": "acetic acid.",
+          "B": "ethyl alcohol.",
+          "C": "sulfuric acid.",
+          "D": "acetic acid hoặc ethyl alcohol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Thủy phân methyl acetate trong môi trường acid hiện tượng quan sát được sau khi kết thúc phản ứng như thế nào nếu tỉ lệ các chất tham gia phản ứng là vừa đủ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Hỗn hợp vẫn tách 2 lớp.",
+          "B": "Hỗn hợp thu được đồng nhất.",
+          "C": "Sinh ra kết tủa.",
+          "D": "Sinh ra chất khí."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Phản ứng ester hóa được coi là một trong những phản ứng hóa học quan trọng trong công nghiệp. Các ester của acrylic acid có nhiều ứng dụng trong công nghiệp như để sản xuất lớp phủ và mực, chất kết dính, dệt may, nhựa và chất đàn hồi. Trong một phương pháp tổng hợp methyl acrylate, người ta đun hồi lưu acid và alcohol tương ứng với xúc tác là H2SO4. Trong một thí nghiệm điều chế ester này, người ta lắp đặt dụng cụ như ở hình 1. Các chất phản ứng được cho vào hình cầu 3 cổ (đặt trên máy khuấy từ - vị trí 5). Các vị trí còn lại (đánh số 1, 2 3, 4 đang thiếu thông tin). Hình 1: Sơ đồ thí nghiệm điều chế methyl acrylate từ acid và alcohol tương ứng. Khi nghiên cứu về ảnh hưởng của H2O đến hiệu suất phản ứng tổng hợp methyl acrylate, kết quả thu được ở hình 2. Hình 2: Ảnh hưởng của nước trong hỗn hợp phản ứng đến hiệu suất chuyển hóa acrylci acid thành ester Cho các phát biểu sau: (1) Các chất phản ứng (CH2=CH-COOH, CH3OH và H2SO4 đặc) được đưa vào ở vị trí số 4. (2) Nên tiến hành quá trình ester hóa trong môi trường không có nước. (3) Phản ứng ester hóa xảy ra hoàn toàn khi dùng dư lượng acrylic acid và methyl alcohol. (4) Có thể thay H2SO4 bằng bất kỳ acid vô cơ nào như HCl, HNO3 mà hiệu suất phản ứng không thay đổi. (5) Dùng H2SO4 có nồng độ cao sẽ cho hiệu suất tổng hợp giống như là dùng H2SO4 nồng độ thấp. (6) Điều kiện tốt nhất là đun nóng hỗn hợp 200 phút và nồng độ H2O là 20%. Số phát biểu đúng là?",
+        "image": "quizzes/images/c1_54_p3_q17.png",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho các ester: ethyl formate, vinyl acetate, triolein, phenyl acetate. Có bao nhiêu chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Khi cho carboxylic acid X tác dụng với alcohol Y (H₂SO₄ đặc, đun nóng) thu được ester Z có công thức cấu tạo như sau:",
+        "image": "quizzes/images/c1_54_p4_q1.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng tạo ra Z từ X và Y là phản ứng xà phòng hóa.",
+          "b": "Khi cho 3,00 gam X tác dụng với 5,28 gam Y thu được 3,90 gam Z thì hiệu suất phản ứng tạo ra Z là 60%.",
+          "c": "Y là alcohol bậc II.",
+          "d": "Carboxylic acid X có tên thay thế là ethanoic acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Trong quá trình tổng hợp methyl salicylate từ salicylic acid (o-HOC6H4COOH) và methanol, học sinh ghi lại phổ hồng ngoại của các chất. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau: Liên kết O-H (phenol) C=O (carboxylic acid) C=O (ester) Số sóng (cm-1) 3500 - 3200 1725 - 1700 1750 - 1735",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phổ hồng ngoại của methyl salicylate không có số sóng hấp thụ đặc trưng của liên kết O-H (phenol).",
+          "b": "Dựa vào phổ hồng ngoại có thể phân biệt được salicylic acid và methyl salicylate.",
+          "c": "Methyl salicylate tác dụng tối đa với nước bromine theo tỉ lệ mol 1 : 3.",
+          "d": "Khi cho methyl salicylate tác dụng hoàn toàn với dung dịch NaOH (dư 10% so với lượng phản ứng thu được dung dịch X. Khối lượng chất tan có trong dung dịch X gấp 1,25 lần khối lượng methyl salicylate ban đầu."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Một thí nghiệm điều chế ester E được tiến hành như sau: • Bước 1: Cho 64 mL butyl alcohol; 50 mL acetic acid “băng” (nguyên chất, liquid) vào bình cầu 200 mL, sau đó cho cẩn thận, từ từ 10 mL dung dịch H2SO4 đậm đặc vào thu được hỗn hợp X. • Bước 2: Cho “cá tử” vào bình cầu, lắp sinh hàn như hình 1, đun nóng bằng bếp đun có khuấy từ trong thời gian 3 giờ. • Bước 3: Cho toàn bộ hỗn hợp trong bình cầu vào phễu chiết, cho tiếp 50 mL nước cất vào phễu chiết, lắc đều phễu chiết, để yên vài phút để hỗn hợp tách lớp, sau đó chiết bỏ lớp dưới. Lặp lại một lần nữa. • Bước 4: Cho 50 mL dung dịch bão hòa sodium hydrogencarbonate vào phễu chiết sau bước 3, lắc đều phễu chiết nhiều lần, loại bỏ lớp bên dưới. Lặp lại một lần nữa Cho phần còn lại vào cốc 150 mL. • Bước 5: Cho khoảng 2 muỗng nhỏ calcium chloride khan vào cốc sau bước 4, lắc đều. • Bước 6: Tách phần hữu cơ sau bước 5 (hỗn hợp Y), cho vào bình cầu và lắp sinh hàn như hình 2. Tiến hành chưng cất thì thu được ester E có khối lượng là 68,1 gam. Cho các dữ kiện về các chất: Chất Butyl alcohol Acetic acid (liquid) Butyl acetate Khối lượng riêng (g/cm³) 0,81 1,05 0,88",
+        "image": "quizzes/images/c1_54_p4_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Vai trò của calcium chloride khan ở bước 5 là loại bỏ hoàn toàn nước có trong hỗn hợp.",
+          "b": "Hiệu suất của phản ứng ester hóa này là 67,1%. (đã làm tròn kết quả đến hàng phần chục)",
+          "c": "Ester E có tên thay thế là butyl acetate, chất này nhẹ hơn nước và ít tan trong nước.",
+          "d": "Ở bước 2, lắp sinh hàn như hình 1 để hạn chế sự thất thoát các hóa chất; còn ở bước 6, lắp sinh hàn như hình 2 là để tinh chế ester."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo trong quá trình trao đổi chất. Cho triglyceride X có công thức cấu tạo như hình sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Xà phòng hóa hoàn toàn 170,8 kg triglyceride X bằng NaOH thu được 176,4 kg muối.",
+          "b": "Triglyceride X công thức phân tử C55H98O6.",
+          "c": "Triglyceride X làm mất màu dung dịch bromine.",
+          "d": "Acid béo có gốc kí hiệu (2) thuộc loại acid béo omega-3."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "key_note": "Missing triglyceride X structure image; solved using standard C55H98O6 (palmitic/oleic/linolenic) structure matching 170,8 -> 176,4 kg."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cần bao nhiêu mol H2 phản ứng với 1 mol trilinolein (C3H5(OOCC17H31)3) tạo ra chất béo no?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 2,
+        "question": "Để điều chế isoamyl acetate trong phòng thí nghiệm, một học sinh đã đun nóng 4 mL acetic acid (D = 1,05 g.mL-1) với 8 mL isoamyl alcohol (CH3)2CHCH2CH2OH (D = 0,81 g.mL-1), có dung dịch H2SO4 đặc làm xúc tác, Hiệu suất của phản ứng là 60%. Thể tích dung dịch isoamyl acetate (D = 0,88 g.mL-1) thu được là bao nhiêu mL (làm tròn đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "6,2"
+      },
+      {
+        "id": 3,
+        "question": "Số đồng phân cấu tạo của C5H10O2 tác dụng với dung dịch NaOH tạo ra sản phẩm gồm muối và alcohol mạch nhánh là",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Biodiesel B10 là hỗn hợp gồm 10% biodiesel và 90% dầu diesel truyền thống về thể tích. Biodiesel được sản xuất từ các nguồn tài nguyên sinh học như dầu thực vật hoặc mỡ động vật đã qua sử dụng thông qua phản ứng giữa chất béo với các alcohol mạch ngắn (thường là methyl alcohol) với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol: (RCOO)3C3H5 + 3CH3OH → 3RCOOCH3 + C3H5(OH)3. Một nhà máy sử dụng 1 tấn dầu ăn đã qua sử dụng chứa 91% chất béo (phân tử khối trung bình của chất béo là 860, các tạp chất không có khả năng chuyển hóa thành biodiesel) với hiệu suất của quá trình sản xuất là 85% thì sản xuất được bao nhiêu L biodiesel B10 (biết D biodiesel = 890 g/L)? (Chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "8731"
+      },
+      {
+        "id": 5,
+        "question": "Chỉ số acid là số miligam KOH dùng để trung hòa vừa hết lượng acid tự do có trong 1 gam chất béo. Một loại chất béo trong tự nhiên gồm các triglyceride và các acid béo tự do có chỉ số acid bằng 7. Xà phòng hóa 200 gam chất béo trên cần vừa đủ V mL dung dịch NaOH 1M đun nóng sau khi các phản ứng xảy ra hoàn toàn thêm tiếp dung dịch NaCl bão hòa vào hỗn hợp sản phẩm và để nguội thu được 207,27 gam muối của acid béo (giả thiết muối của acid béo tách ra hết). Giá trị của V bằng bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "745"
+      },
+      {
+        "id": 6,
+        "question": "Biodiesel (methyl ester của acid béo) là một loại nhiên liệu lỏng, thân thiện với môi trường so với diesel truyền thống. Biodiesel được sản xuất từ các loại chất béo rẻ tiền hoặc dầu ăn đã qua sử dụng. Một loại dầu thải có thành phần gồm: Chất (C17H35COO)3C3H5 (C17H33COO)3C3H5 C17H35COOH C17H33COOH tạp chất trơ % khối lượng 28,391 56,576 5,254 8,037 1,742 Quá trình sản xuất biodiesel diễn ra qua hai giai đoạn chính: 1. Este hóa acid béo tự do: RCOOH + CH3OH   RCOOCH3 + H2O 2. Transester hóa triglyceride: (RCOO)3C3H5 + 3CH3OH   3RCOOCH3 + C3H5(OH)3 Các acid béo tham gia phản ứng ester hóa với hiệu suất 91%, các triglyceride tham gia phản ứng transester hóa với hiệu suất 94%. Để sản xuất được 2000 kg biodiesel, cần dùng bao nhiêu kg dầu thải trên (làm tròn đến hàng đơn vị)?",
+        "image": null,
+        "table_html": null,
+        "answer": "2152"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1297 @@
+{
+  "lesson_id": "c1_26",
+  "section": "c1",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 02",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "verified",
+  "key_note": "Thiếu phương án/ảnh PDF: P1 Q37 (thiếu A-D), P1 Q59 (thiếu ảnh), P3 Q16 đầu (thiếu sơ đồ). Đánh lại số ID trùng P3 Q16 thứ hai → Q21. P3 Q20 lỗi đề in 'chỉ số iod' (thực tế là chỉ số xà phòng hóa 173,6 mg KOH/g; acid 5,6 → 96,2 g omega-3). Đã gỡ ảnh trùng sai phần.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Hãy chọn phát biểu đúng về lipid trong các phát biểu sau đây:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Lipid là chất béo.",
+          "B": "Lipid là tên gọi chung cho dầu mỡ động, thực vật.",
+          "C": "Lipid là ester của glycerol với các acid béo.",
+          "D": "Lipid là những hợp chất hữu cơ có trong tế bào sống, không hoà tan trong nước, nhưng hoà tan trong các dung môi hữu cơ không phân cực."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Chất béo là triester của acid béo với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methyl alcohol.",
+          "B": "ethylen glicol.",
+          "C": "ethyl alcohol.",
+          "D": "glycerol."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Chất không phải acid béo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "acetic acid.",
+          "B": "stearic acid.",
+          "C": "oleic acid.",
+          "D": "palmitic acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Chất nào sau đây là acid béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Palmitic acid.",
+          "B": "Acetic acid.",
+          "C": "Formic acid.",
+          "D": "Propionic acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Palmitic acid là một acid béo có trong mỡ động vật và dầu cọ. Công thức của palmitic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C3H5(OH)3.",
+          "B": "CH3COOH.",
+          "C": "C15H31COOH.",
+          "D": "C17H35 COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Công thức của oleic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOH.",
+          "B": "C17H33COOH.",
+          "C": "HCOOH.",
+          "D": "CH3COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Công thức stearic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOH.",
+          "B": "CH3COOH.",
+          "C": "C17H35COOH.",
+          "D": "HCOOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Số nguyên tử hydrogen trong phân tử oleic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "36.",
+          "B": "31.",
+          "C": "35.",
+          "D": "34."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Số nguyên tử carbon trong phân tử palmitic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "17.",
+          "B": "18.",
+          "C": "19.",
+          "D": "16."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Số nguyên tử carbon trong phân tử stearic acid là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "16.",
+          "B": "15.",
+          "C": "18.",
+          "D": "19."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Số nguyên tử hydrogen trong phân tử stearic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "33.",
+          "B": "36.",
+          "C": "34.",
+          "D": "31."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Số nguyên tử oxygen có trong phân tử triolein là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6.",
+          "B": "2",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Chất nào sau đây là chất béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Triolein.",
+          "B": "Methyl acetate.",
+          "C": "Cellulose.",
+          "D": "Glycerol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Chất nào sau đây là chất béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cellulose.",
+          "B": "Stearic acid.",
+          "C": "Glycerol.",
+          "D": "Tristearin."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Công thức nào sau đây có thể là công thức của chất béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH2C6H5.",
+          "B": "C15H31COOCH3.",
+          "C": "(C17H33COO)2C2H4.",
+          "D": "(C17H35COO)3C3H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Chất nào sau đây không phải là chất béo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3COO)3C3H5.",
+          "B": "(C17H35COO)3C3H5.",
+          "C": "(C17H33COO)3C3H5.",
+          "D": "(C15H31COO)3C3H5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Công thức cấu tạo của tristearin tạo bởi glycerol và stearic acid là",
+        "table_html": null,
+        "options": {
+          "A": "(C17H33COO)3C3H5.",
+          "B": "(C17H35COO)3C3H5.",
+          "C": "(C17H31COO)3C3H5.",
+          "D": "(C15H31COO)3C3H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Công thức của tristearin là",
+        "table_html": null,
+        "options": {
+          "A": "(C2H5COO)3C3H5.",
+          "B": "(C17H35COO)3C3H5.",
+          "C": "(CH3COO)3C3H5.",
+          "D": "(HCOO)3C3H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Công thức của triolein là",
+        "table_html": null,
+        "options": {
+          "A": "(HCOO)3C3H5.",
+          "B": "(C17H33COO)3C3H5.",
+          "C": "(C2H5COO)3C3H5.",
+          "D": "(CH3COO)C3H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "question": "Công thức của triolein là",
+        "table_html": null,
+        "options": {
+          "A": "(CH3[CH2]14COO)3C3H5.",
+          "B": "(CH3[CH2]7CH=CH[CH2]5COO)3C3H5.",
+          "C": "(CH3[CH2]16COO)3C3H5.",
+          "D": "(CH3[CH2]7CH=CH[CH2]7COO)3C3H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 21,
+        "question": "Trong các dầu dưới đây, dầu nào không chứa ester của acid béo và glycerol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dầu lạc (đậu phộng).",
+          "B": "Dầu đậu nành.",
+          "C": "Dầu dừa.",
+          "D": "Dầu mỏ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Tính chất vật lí chung của chất béo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ít tan trong nước và nhẹ hơn nước.",
+          "B": "dễ tan trong nước và nhẹ hơn nước.",
+          "C": "ít tan trong nước và nặng hơn nước.",
+          "D": "dễ tan trong nước và nặng hơn nước."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 23,
+        "question": "Đun nóng triglyceride trong dung dịch NaOH dư đến phản ứng hoàn toàn luôn thu được chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glycerol.",
+          "B": "Ethylen glicol.",
+          "C": "Methanol.",
+          "D": "Ethanol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Thủy phân triolein có công thức (C17H33COO)3C3H5 trong dung dịch NaOH, thu được glycerol và muối X. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "CH3COONa.",
+          "C": "C2H5COONa.",
+          "D": "C17H33COONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 25,
+        "question": "Thuỷ phân tripalmitin có công thức (C15H31COO)3C3H5 trong dung dịch NaOH thu được glycerol và muối X. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C15H31COONa.",
+          "B": "C17H33COONa.",
+          "C": "HCOONa.",
+          "D": "CH3COONa."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 26,
+        "question": "Thủy phân tristearin ((C17H35COO)3C3H5) trong dung dịch NaOH, thu được muối có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H3COONa.",
+          "B": "HCOONa.",
+          "C": "C17H33COONa.",
+          "D": "C17H35COONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 27,
+        "question": "Thủy phân tristearin ((C17H35COO)3C3H5) trong dung dịch NaOH, thu được muối có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "C2H3COONa.",
+          "C": "C17H33COONa",
+          "D": "CH3COONa."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "Thuỷ phân tripalmitin ((C15H31COO)3C3H5) trong dung dịch NaOH, thu được muối có công thức",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "C2H5COONa.",
+          "C": "CH3COONa.",
+          "D": "C15H31COONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "Thủy phân hoàn toàn triglyceride X trong dung dịch NaOH thu được C17H35COONa và C3H5(OH)3. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C15H31COO)3C3H5.",
+          "B": "(C17H31COO)3C3H5.",
+          "C": "(C17H35COO)3C3H5.",
+          "D": "(C17H33COO)3C3H5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 30,
+        "question": "Thủy phân hoàn toàn triglyceride X trong dung dịch NaOH thu được C15H31COONa và C3H5(OH)3. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C15H31COO)3C3H5",
+          "B": "(C17H33COO)3C3H5.",
+          "C": "(C17H31COO)3C3H5",
+          "D": "(C17H35COO)3C3H5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "Khi xà phòng hoá tristearin ta thu được sản phẩm là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa và glycerol.",
+          "B": "C15H31COOH và glycerol.",
+          "C": "C17H35COOH và glycerol.",
+          "D": "C15H31COONa và glycerol"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "Thủy phân hoàn toàn 1 mol chất béo, thu được",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1 mol ethylen glicol.",
+          "B": "3 mol glycerol.",
+          "C": "1 mol glycerol.",
+          "D": "3 mol ethylen glicol."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 33,
+        "question": "Khi thuỷ phân chất béo trong môi trường kiềm thì thu được muối của acid béo và",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "phenol.",
+          "B": "glycerol.",
+          "C": "alcohol đơn chức.",
+          "D": "ester đơn chức."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 34,
+        "question": "Chất nào sau đây phản ứng với dung dịch NaOH sinh ra glycerol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Glucose.",
+          "C": "Methyl acetate.",
+          "D": "Tristearin."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 35,
+        "question": "Chất nào sau đây tác dụng với dung dịch NaOH sinh ra glycerol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Methyl acetate.",
+          "C": "Triolein.",
+          "D": "Saccharose"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 36,
+        "question": "Khi để lâu trong không khí, chất béo sẽ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "bị bay hơi.",
+          "B": "bị nóng chảy.",
+          "C": "có mùi khó chịu.",
+          "D": "có mùi thơm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "Chất nào sau đây thuộc loại acid béo omega-3?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "A"
+      },
+      {
+        "id": 38,
+        "question": "Sáp ong do ong thợ tiết ra và xây dựng tạo thành tổ ong để lưu trữ mật ong và bảo vệ ấu trùng (nhộng). Trong sáp ong có chứa thành phần chính là triacontanyl palmitate (C15H31COOC30H61). Ester này thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "không no, đơn chức.",
+          "B": "không no, đa chức.",
+          "C": "no, đơn chức.",
+          "D": "no, đa chức."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Triolein có khả năng tham gia phản ứng cộng hydrogen khi đun nóng có xúc tác, áp suất thích hợp.",
+          "B": "Các chất béo thường không tan trong nước và nhẹ hơn nước.",
+          "C": "Chất béo bị thủy phân khi đun nóng trong dung dịch kiềm.",
+          "D": "Chất béo là triester của ethylene glycol với các acid béo."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 40,
+        "question": "Triolein không tác dụng với chất (hoặc dung dịch) nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2O (xúc tác H2SO4 loãng, đun nóng).",
+          "B": "Cu(OH)2 (ở điều kiện thường).",
+          "C": "Dung dịch NaOH (đun nóng).",
+          "D": "H2 (xt, to, p)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 41,
+        "question": "Để biến một số dầu thành mỡ rắn hoặc bơ nhân tạo người ta thực hiện quá trình này sau đây:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cô cạn ở nhiệt độ cao.",
+          "B": "Hydrogen hóa (xt, to, p).",
+          "C": "Làm lạnh.",
+          "D": "Phản ứng xà phòng hóa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 42,
+        "question": "Dầu mỡ để lâu bị ôi là do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chất béo bị rữa ra.",
+          "B": "chất béo bị oxygen hoá chậm bởi oxygen không khí.",
+          "C": "liên kết đôi C=C trongchất béo bị oxi hóa chậm bởi oxygen không khí tạo chất có mùi khó chịu.",
+          "D": "chất béo bị thủy phân với nước trong không khí."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 43,
+        "question": "Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tripalmitin có khả năng tham gia phản ứng cộng hydrogen khi đun nóng có xúc tác, áp suất.",
+          "B": "Các chất béo thường không tan trong nước và nhẹ hơn nước.",
+          "C": "Chất béo bị thủy phân trong môi trường acid, không bị thủy phân trong môi trường kiềm.",
+          "D": "Chất béo là triester của ethylen glicol với các acid béo."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 44,
+        "question": "Cho glyceryl trioleate (hay triolein) lần lượt vào mỗi ống nghiệm chứa riêng biệt: Na, Cu(OH)2, CH3OH, dung dịch Br2, dung dịch NaOH. Trong điều kiện thích hợp, số phản ứng xảy ra là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "5.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 45,
+        "question": "Cho sơ đồ chuyển hoá: Triolein o 2+H d­ (Ni, t ) -> X o+ NaOH d­, t -> Y + HCl -> Z. Tên gọi của Z là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oleic acid.",
+          "B": "acid linoleic.",
+          "C": "stearic acid.",
+          "D": "palmitic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 46,
+        "question": "Cho các phát biểu sau: (a) Chất béo được gọi chung là triglyceride. (b) Chất béo nhẹ hơn nước, không tan trong nước nhưng tan nhiều trong dung môi hữu cơ. (c) Phản ứng thủy phân chất béo trong môi trường acid là phản ứng thuận nghịch. (d) Tristearin, triolein có công thức lần lượt là: (C17H33COO)3C3H5, (C17H35COO)3C3H5. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "1.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 47,
+        "question": "Xà phòng hóa hoàn toàn a mol tripalmitin (C15H31COO)3C3H5 bằng KOH dư, đun nóng thu được 46 gam glycerol. Giá trị của a là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "0,5.",
+          "B": "1,0.",
+          "C": "1,5.",
+          "D": "2,0."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 48,
+        "question": "Thủy phân hoàn toàn 89 gam tristearin (C17H35COO)3C3H5 trong dung dịch NaOH dư, đun nóng, thu được dung dịch chứa b gam muối. Giá trị của b là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "92,6.",
+          "B": "85,3.",
+          "C": "104,5.",
+          "D": "91,8."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 49,
+        "question": "Hydrogen hóa hoàn toàn 17,68 gam triolein cần vừa đủ V lít khí H2 (đkc). Giá trị của V là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4,032.",
+          "B": "0,4958.",
+          "C": "1,4874.",
+          "D": "2,688."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 50,
+        "question": "Xà phòng hóa hoàn toàn 17,8 gam chất béo X cần vừa đủ dung dịch chứa 0,06 mol NaOH. Cô cạn dung dịch sau phản ứng thu được m gam muối khan. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "19,12.",
+          "B": "18,36.",
+          "C": "19,04.",
+          "D": "14,68."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 51,
+        "question": "Để tác dụng hết với a mol triolein cần tối đa 0,6 mol H2. Giá trị của a là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "0,12.",
+          "B": "0,15.",
+          "C": "0,30.",
+          "D": "0,20."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 52,
+        "question": "Thủy phân hoàn toàn m gam chất béo bằng dung dịch NaOH, đun nóng thu được 9,2 gam glycerol và 91,8 gam muối. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "89.",
+          "B": "101.",
+          "C": "85.",
+          "D": "93."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 53,
+        "question": "Chất béo là một trong ba nhóm chất dinh dưỡng đa lượng chính trong chế độ ăn uống của con người, cùng với carbohydrate và protein, và các thành phần chính của các sản phẩm thực phẩm thông thường như sữa, bơ, mỡ động vật, mỡ lợn, thịt xông khói và dầu ăn. Chất béo là triester của glycerol với các acid béo nên cũng có phản ứng thủy phân tương tự như ester. Cho các nhận định sau: (a) Phản ứng thủy phân trong môi trường acid H+ là phản ứng một chiều. (b) Phản ứng thủy phân trong môi trường base (Phản ứng xà phòng hóa) là phản ứng một chiều. (c) Thủy phân chất béo trong môi trường acid hay base thì luôn thu được glycerol. (d) Muối của các acid béo như sodium palmitate, sodium stearate,… được dùng để sản xuất xà phòng. Các nhận định đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (b).",
+          "C": "(a), (b), (c).",
+          "D": "(a), (b), (d)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 54,
+        "question": "Trong công nghiệp, hydro hóa chất béo không no thành chất béo no để sản xuất các loại bơ nhân tạo. Chất béo X có công thức phân tử là C55H100O6. Hydro hóa hoàn toàn chất béo X (xúc tác Ni, t°) thu được chất béo Y. Công thức phân tử của Y là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C55H104O6.",
+          "B": "C55H110O6.",
+          "C": "C55H106O6.",
+          "D": "C55H108O6."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 55,
+        "question": "Tiến hành thí nghiệm theo các bước sau: - Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 5 gam mỡ lợn và 10 mL dung dịch NaOH 40%. - Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 30 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi, để nguội hỗn hợp. - Bước 3: Rót thêm vào hỗn hợp 15 – 20 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ, để yên hỗn hợp. Cho các phát biểu sau: (a) Sau bước 3 thấy có lớp chất rắn màu trắng chứa muối sodium của acid béo nổi lên. (b) Vai trò của dung dịch NaCl bão hòa ở bước 3 là để tách muối sodium của acid béo ra khỏi hỗn hợp. (c) Ở bước 2, nếu không thêm nước cất, hỗn hợp bị cạn khô thì phản ứng thủy phân không xảy ra. (d) Ở bước 1, nếu thay mỡ lợn bằng dầu nhớt thì hiện tượng thí nghiệm sau bước 3 vẫn xảy ra tương tự. (e) Trong công nghiệp, phản ứng ở thí nghiệm trên được ứng dụng để sản xuất xà phòng và glycerol. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "5.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 56,
+        "question": "Linoleic acid (LA) có công thức cấu tạo như hình dưới, thuộc nhóm omega-n (n là số thứ tự vị trí của liên kết đối đầu tiên tính từ đầu nhóm CH3) là một trong những axit béo có lợi cho sức khỏe tim mạch, ngăn ngừa các bệnh về tim, động mạch vành. Cho các phát biểu sau : a. Trong phân tử linoleic acid có 2 liên kết đôi C=C ở các vị trí số 6 và 9 tính từ nhóm CH3. b. Linoleic acid có 3 đồng phân hình học cis-trans. c. Công thức phân tử của linoleic acid là C18H32O2. d. Linoleic acid thuộc loại omega-6. Số phát biểu đúng là :",
+        "image": "quizzes/images/c1_26_p5_q56.png",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "1.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 57,
+        "question": "𝛼-Linolenic acid (ALA) là một acid béo được tìm thấy các loại các loại hạt (chia, hạnh lanh, cây gai dầu), quả hạch (đặc biệt là quả óc chó) và các loại dầu thực vật phổ biến. Đây là một trong hai acid béo cần thiết cho sức khỏe mà cơ thể không tự tổng hợp được mà có được thông qua ăn uống. ALA có công thức cấu tạo như sau: Cho các phát biểu sau: (a) ALA có 18 nguyên tử carbon. (b) Phản ứng của ALA với ethyl alcohol là phản ứng thuận nghịch. (c) Chất béo chứa 3 gốc ALA có phân tử khối là 878. (d) Để hoá rắn 1 mol chất béo có cấu tạo gồm 3 gốc của ALA cần 8 mol H2. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "1.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 58,
+        "question": "Arachidonic acid (AA hay ARA) được ứng dụng rộng rãi, đặc biệt là trong ngành sản xuất mỹ phẩm và chăm sóc sắc đẹp. Công thức của AA như sau: Cho các nhận định sau: (a) Arachidonic acid có công thức phân tử là C20H32O2. (b) Arachidonic acid thuộc nhóm acid béo omega-6. (c) Arachidonic acid là một chất béo lỏng. (d) Một phân tử Arachidonic acid tác dụng tối đa với năm phân tử hydrogen ở điều kiện thích hợpHH. Các nhận định đúng là",
+        "image": "quizzes/images/c1_26_p5_q58.png",
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (b).",
+          "C": "(a), (b), (c).",
+          "D": "(a), (b), (d)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 59,
+        "question": "Cho chất béo (triglyceride) X có công thức khung phân tử như sau: Cho các nhận định sau: (a) Ở điều kiện thường, X ở trạng thái lỏng. (b) Cho a mol X cộng tối đa được với 6a mol H2 (xt, to, p). (c) X để lâu trong không khí, các gốc acid béo không no bị khử chậm bởi oxygen tạo hợp chất có mùi khó chịu. (d) X có chứa gốc acid béo omega-3. Các nhận định đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (b).",
+          "C": "(a), (b), (c).",
+          "D": "(a), (b), (d)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 60,
+        "question": "Cho các phát biểu sau: (a) Trong một phân tử triolein (glyceryl trioleate) có 3 liên kết π. (b) Muối sodium, potassium của acid hữu cơ là xà phòng. (c) Khi đun chất béo lỏng với hydro dư có xúc tác Ni trong nồi hấp thì chúng chuyển thành chất béo rắn. (d) Chất béo lỏng là các triglyceride chứa gốc acid béo không no trong phân tử. (e) Lipid là chất béo. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Lipid là chất hữu cơ có trong tế bào sống.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Lipid không tan trong nước.",
+          "b": "Lipid tan trong dung môi hữu cơ không phân cực.",
+          "c": "Lipid là một loại chất béo.",
+          "d": "Lipid bao gồm chất béo, sáp, steroid, phospholipid, …"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Chất béo là triester (ester ba chức) của glycerol với các acid béo.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Acid béo là những carboxylic acid đa chức, thường có mạch hở, không phân nhánh và có số nguyên tử carbon chẵn (khoảng 12 – 24C).",
+          "b": "Công thức của glycerol là C3H5(OH)3.",
+          "c": "Công thức chung của chất béo tạo bởi glycerol với 1 acid béo RCOOH là (RCOO)3C3H5.",
+          "d": "Chất béo còn được gọi là glyceride."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Acid béo là những carboxylic acid đơn chức, thường có mạch hở, không phân nhánh và có số nguyên tử carbon chẵn (khoảng 12 – 24C).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Gốc hydrocarbon của acid béo có thể no hoặc không no chứa hay nhiều liên kết đôi C=C.",
+          "b": "Formic acid, acetic acid là các ví dụ về acid béo.",
+          "c": "Palmitic acid và stearic acid là các acid béo no.",
+          "d": "Oleic acid và linoleic acid đều là các acid béo không no chứa C=C đều ở dạng cis."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Các acid béo thường gặp gồm palmitic acid, stearic acid, oleic acid, linoleic acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Palmitic acid là một acid béo có công thức CH3[CH2]14COOH (C15H31COOH).",
+          "b": "Stearic acid là một acid béo không no.",
+          "c": "Oleic acid là một acid béo có công thức CH3[CH2]7CH cis = CH[CH2]7COOH (C17H33COOH).",
+          "d": "Linoleic acid là một acid béo không no có chứa 1 liên kết đôi C=C trong phân tử."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Stearic acid là một acid béo.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức cấu tạo thu gọn của stearic acid là CH3[CH2]15COOH.",
+          "b": "Stearic acid thuộc loại acid béo no.",
+          "c": "Công thức chất béo tạo bởi stearic acid và glycerol viết gọn là (C17H35COO)3C3H5.",
+          "d": "Stearic acid thuộc cùng dãy đồng đẳng với palmitic acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Linoleic acid là một acid béo.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức linoleic có thể viết gọn là C17H33COOH.",
+          "b": "Trong phân tử linoleic acid có chứa 2 liên kết đôi C=C đều ở dạng cis.",
+          "c": "Linoleic acid thuộc loại acid béo không no, 1C=C, đơn chức, mạch hở.",
+          "d": "Linoleic acid là acid béo thuộc nhóm omega – 6."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Chất béo có nhiều tính chất vật lí quan trọng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở điều kiện thường, chất béo ở trạng thái lỏng hoặc rắn.",
+          "b": "Chất béo nhẹ hơn nước và không tan trong nước, dễ tan trong các dung môi hữu cơ ít phân cực hoặc không phân cực.",
+          "c": "Chất béo có chứa nhiều gốc acid béo không no ở trạng thái rắn điều kiện thường như mỡ lợn, mỡ bò, mỡ cừu, …",
+          "d": "Chất béo có chứa nhiều gốc acid béo no ở trạng thái lỏng điều kiện thường như dầu lạc, dầu vừng, dầu cá, …"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Chất béo có nhiều tính chất hóa học quan trọng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thủy phân chất béo trong môi trường acid thu được muối acid béo và glycerol.",
+          "b": "Phản ứng thủy phân chất béo trong môi trường kiềm là phản ứng một chiều.",
+          "c": "Để chuyển chất béo lỏng thành chất béo rắn người ra dùng phản ứng hydrogen hóa.",
+          "d": "Hiện tượng dầu mỡ bị ôi là do nhóm -COO- trong phân tử chất béo bị oxi hóa chậm bởi oxygen trong không khí."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Chất hữu cơ G được dùng phổ biến trong lĩnh vực mĩ phẩm và phụ gia thực phẩm. Khi thủy phân hoàn toàn bất kì chất béo nào cũng đều thu được G.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tên gọi của G là glycerol.",
+          "b": "Công thức của G là C2H4(OH)2.",
+          "c": "G thuộc loại hợp chất hữu cơ đa chức.",
+          "d": "G có khả năng tác dụng với Na và NaOH."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Phản ứng hóa học đặc trưng của chất béo là phản ứng thủy phân.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thủy phân tripalmitin trong môi trường acid thu được palmitic acid và ethylene glycol.",
+          "b": "Cho tristearin tác dụng với dung dịch NaOH đun nóng thu được stearic acid và glycerol.",
+          "c": "1 mol triolein phản ứng tối đa với 3 mol KOH, đun nóng.",
+          "d": "Thủy phân hoàn toàn 1 mol trilinolein trong dung dịch NaOH dư, đun nóng thu được 1 mol muối và 3 mol glycerol."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Cho 1 mol triglyceride X tác dụng với dung dịch NaOH dư, thu được 1 mol glycerol, 1 mol sodium stearate, 1 mol sodium palmitate và 1 mol sodium linoleate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phân tử X có 4 liên kết π.",
+          "b": "Có 3 đồng phân cấu tạo thỏa mãn tính chất của X.",
+          "c": "Công thức phân tử chất X là C55H102O6.",
+          "d": "1 mol X phản ứng tối đa 2 mol H2 ở điều kiện thích hợp."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Cho 1 mol triglyceride X tác dụng với dung dịch NaOH dư, thu được 1 mol glycerol, 1 mol sodium palmitate và 2 mol sodium oleate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phân tử X có 5 liên kết π.",
+          "b": "Có 2 đồng phân cấu tạo thỏa mãn tính chất của X.",
+          "c": "Công thức phân tử chất X là C52H96O6.",
+          "d": "1 mol X phản ứng tối đa 2 mol H2 ở điều kiện thích hợp."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Chất béo và acid béo có nhiều ứng dụng quan trọng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất béo là nguồn cung cấp và dự trữ năng lượng ở người và động vật.",
+          "b": "Trong công nghiệp, chất béo dùng để chế biến thực phẩm, sản xuất xà phòng và glycerol, …",
+          "c": "Acid béo omega – 3 và omega – 6 là các acid béo không no với liên kết đôi đầu tiên ở vị trí số 3 và só 6 khi đánh số từ nhóm COOH.",
+          "d": "Acid béo omega – 3 và omega – 6 đều có vai trò quan trọng đối với cơ thể, giúp phòng ngừa nhiều bệnh như bệnh về tim, động mạch vành, …"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Xét các phát biểu về chất béo.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các chất béo thường không tan trong nước và nhẹ hơn nước.",
+          "b": "Chất béo là triester của glycerol với các acid đơn chức.",
+          "c": "Cho dầu ăn vào nước, lắc đều, sau đó thu được dung dịch đồng nhất.",
+          "d": "Phản ứng hydrogen hoá chất béo dùng để chuyển gốc acid béo không no thành gốc acid béo no."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Xét các phát biểu về chất béo.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các acid béo là acid hữu cơ, có công thức chung là RCOOH trong đó R là hydrogen hoặc gốc hydrocarbon.",
+          "b": "Phản ứng thuỷ phân ester trong môi trường acid là, phản ứng thuận nghịch.",
+          "c": "Bơ nhân tạo được điều chế bằng phản ứng hydrogen hoá chất béo có trong mỡ động vật.",
+          "d": "Các chất béo dạng rắn ở nhiệt độ phòng chứa chủ yếu các gốc acid béo no."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Biodiesel (diesel sinh học) là một loại nhiên liệu lỏng, thân thiện hơn với môi trường so với diesel truyền thống. Thông qua phản ứng giữa chất béo với các alcohol mạch ngắn (thường là methanol), với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol. Một nhà máy sản xuất biodiesel thực hiện 2 giai đoạn: • Giai đoạn 1: ester hoá acid tự do bằng acid H2SO4 với methanol (acid-catalyzed esterification) để giảm lượng acid tự do. • Giai đoạn 2: transester hoá theo phương trình phản ứng tổng quát sau: (RCOO)3C3H5 + 3CH3OH (NaOH) → 3RCOOCH3 + C3H5(OH)3",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Biodiesel và chất béo có cùng thành phần nguyên tố.",
+          "b": "Biodiesel là loại nhiên liệu hoá thạch, dầu mỡ đã qua chiên rán có thể dùng để tái chế thành biodiesel.",
+          "c": "Biodiesel kém bền trong môi trường acid và môi trường kiềm.",
+          "d": "Biodiesel cũng có đầu ưa nước và đuôi dài kị nước giống với xà phòng nên có tác dụng giặt rửa như xà phòng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Dầu hướng dương được chiết suất từ hạt hướng dương, có chứa nhiều loại triglyceride khác nhau, mang lại lợi ích cho tim mạch và được sử dụng phổ biến trong chế biến thực phẩm và mĩ phẩm. Một số loại triglyceride phổ biến có trong một loại dầu hướng dương và hàm lượng phần trăm về khối lượng tương ứng như sau: Chất béo Hàm lượng (%) (CH3[CH2]4CH cis = CHCH2CH cis = CH[CH2]7COO)3C3H5 trilinolein hay glyceryl trilinoleate 50 - 70 (CH3[CH2]7CH cis = CH[CH2]7COO)3C3H5 triolein hay glyceryl trioleate 20 - 30 (CH3[CH2]14COO)3C3H5 tripalmitin hay glyceryl tripalmitate 5 - 10 (CH3[CH2]16COO)3C3H5 tristearin hay glyceryl tristearate 1 - 5",
+        "table_html": null,
+        "items": {
+          "a": "Dầu hướng dương chứa chủ yếu các gốc acid béo không no.",
+          "b": "Dầu hướng dương không bị oxi hóa ngoài không khí khi sử dụng lâu dài.",
+          "c": "Hydrogen hóa hoàn toàn dầu hướng dương thu được bơ thực vật có thành phần chính là glyceryl tristearate.",
+          "d": "Linoleic acid tạo nên trilinolein trong dầu hướng dương là một acid béo omega – 9."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Cho hai chất X và Y có cấu trúc lần lượt như sau : CH2-OOC(CH2)16CH3 | CH-OOC(CH2)7CH=CH(CH2)7CH3 | CH2-OOC(CH2)14CH3 CH2-OOC(CH2)14CH3 | CH-OOC(CH2)7CH=CH(CH2)7CH3 | CH2-OOC(CH2)7CH=CHCH2CH=CH(CH2)4CH3",
+        "table_html": null,
+        "items": {
+          "a": "Cả X và Y đều là nguồn cung cấp cho cơ thể acid béo omega-6 có tác dụng giảm huyết áp, giảm chlolesterol trong máu và ngăn chặn sự hình thành các mảng triglyceride bám trên động mạch, giúp giảm nguy cơ gây xơ vữa động mạch.",
+          "b": "Số liên kết π trong một phân tử X và Y lần lượt là 4 và 5.",
+          "c": "Thực hiện phản ứng hydrogen hóa hai chất X và Y trên thu được cùng một sản phẩm.",
+          "d": "X và Y đều là chất béo."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Công thức cấu tạo thu gọn của một loại triglyceride (X) được biểu diễn như sau:",
+        "image": "quizzes/images/c1_26_p9_q19.png",
+        "table_html": null,
+        "items": {
+          "a": "Để chuyển 6,405 tấn X thành chất béo no (bơ nhân tạo) thì thể tích H2 (đkc) cần dùng là 929,625 m3. Biết lượng H2 cần dùng dư 20% so với lượng cần phản ứng.",
+          "b": "Khi thủy phân hoàn toàn X trong môi trường acid, đun nóng thu được sản phẩm có chứa các acid béo omega- 3 và omega-9.",
+          "c": "X có nhiệt độ nóng chảy cao hơn tristearin vì trong phân tử có chứa hai gốc acid béo không no.",
+          "d": "Khi để lâu trong không khí, X bị oxi hoá chậm bởi oxygen tạo thành hợp chất có mùi khó chịu."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Chất béo đóng vai trò là nguồn cung cấp năng lượng cho cơ thể và được xem là nguồn dinh dưỡng quan trọng. Thành phần chính của chất béo là triglyceride. Một triglyceride X có công thức cấu tạo như hình sau: Thuỷ phân hoàn toàn a mol X trong dung dịch NaOH thu được a mol chất Y và hỗn hợp muối Z.",
+        "image": "quizzes/images/c1_26_p9_q20.png",
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch chất Y khi đun nóng với copper (II) hydroxide trong môi trường base sinh kết tủa đỏ gạch",
+          "b": "Acid béo tương ứng với gốc acid ở vị trí (3) thuộc loại acid béo omega-3",
+          "c": "Hỗn hợp muối Z có thể được sử dụng làm chất giặt rửa tổng hợp",
+          "d": "Nhiều vitamin như A, D, E và K hoà tan tốt trong chất béo, nên chúng được vận chuyển và hấp thụ cùng với chất béo."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch KOH, sản phẩm thu được có chứa muối potassium stearate (C17H35COOK). Phân tử khối của potassium stearate là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "322"
+      },
+      {
+        "id": 2,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch NaOH, sản phẩm thu được có chứa muối sodium palmitate (C15H31COONa). Phân tử khối của sodium palmitate là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "278"
+      },
+      {
+        "id": 3,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch NaOH, sản phẩm thu được có chứa muối sodium oleate (C17H33COONa). Phân tử khối của sodium oleate là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "304"
+      },
+      {
+        "id": 4,
+        "question": "Khi xà phòng hóa triglyceride X bằng dung dịch NaOH dư, đun nóng, thu được sản phẩm gồm glycerol, sodium oleate, sodium stearate và sodium palmitate. Có bao nhiêu đồng phân cấu tạo thỏa mãn tính chất trên của X?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Thủy phân một triglyceride X bằng dung dịch NaOH, thu được hỗn hợp muối gồm sodium oleate, sodium stearate (có tỉ lệ mol tương ứng là 1: 2) và glycerol. Có bao nhiêu triglyceride X thỏa mãn tính chất trên?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 6,
+        "question": "Thủy phân một triglyceride X bằng dung dịch NaOH, thu được hỗn hợp muối gồm sodium palmitate, sodium stearate và glycerol. Có bao nhiêu triglyceride X thỏa mãn tính chất trên?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 7,
+        "question": "Từ palmitic acid, oleic acid và glycerol có thể tạo được tối đa bao nhiêu chất béo?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 8,
+        "question": "Cho dãy các chất: (1) phenyl acetate, (2) allyl acetate, (3) methyl acetate, (4) ethyl formate, (5) tripalmitin. Hãy sắp xếp các chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "2345"
+      },
+      {
+        "id": 9,
+        "question": "Cho các ester: (1) ethyl formate, (2) vinyl acetate, (3) triolein, (4) methyl acrylate, (5) phenyl acetate. Hãy sắp xếp các chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 10,
+        "question": "Cho các phát biểu sau: (1) Ester có nhiệt độ sôi thấp hơn so với carboxylic acid có cùng số nguyên tử carbon. (2) Khi thủy phân ester no, đơn chức, mạch hở trong dung dịch kiềm luôn thu được muối và alcohol. (3) Chất béo nặng hơn nước, không tan trong nước nhưng tan nhiều trong dung môi hữu cơ. (4) Phản ứng thủy phân chất béo trong môi trường acid là phản ứng thuận nghịch. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 123, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 11,
+        "question": "Cho các phát biểu sau: (1) Công thức phân tử chung của ester no, đơn chức, mạch hở là CnH2nO2 (n ≥ 1). (2) Phản ứng giữa alcohol với carboxylic acid được gọi là phản ứng xà phòng hóa. (3) Dầu thực vật là một loại chất béo trong đó có chứa chủ yếu các gốc acid béo không no. (4) Số nguyên tử carbon trong một phân tử chất béo là một số chẵn. Hãy sắp xếp các phát biểu sai theo số thứ tự tăng dần (ví dụ 12, 123, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "12"
+      },
+      {
+        "id": 12,
+        "question": "Cho các phát biểu sau: (1) Các phân tử ester ethyl acetate không có khả năng tạo liên kết hydrogen với nhau. (2) Một số ester có mùi thơm đặc trưng như: isoamyl acetate có mùi chuối chín, benzyl formate có mùi hoa nhài, … (3) Chất béo là triester của glixerol và carboxylic acid. (4) Trong phân tử triolein có chứa 3 liên kết pi có khả năng cộng H2 (xt, to, p). Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 123, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 13,
+        "question": "Cho các phát biểu sau: (1) Một số ester có mùi thơm, không độc như benzyl formate, ethyl formate, … được dùng làm chất tạo hương trong công nghệ thực phẩm. (2) Khi thủy phân các ester no, mạch hở trong môi trường kiềm đều thu được muối và alcohol. (3) Tripanmitin và triolein đều tồn tại trạng thái rắn ở điều kiện thường. (4) Dầu mỡ để lâu bị ôi do liên kết đôi C=C trong dầu mỡ bị oxi hóa chậm bởi oxygen trong không khí. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 123, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 14,
+        "question": "Khi thủy phân triglyceride X trong dung dịch sodium hydroxide, thu được glycerol và hỗn hợp hai muối gồm sodium stearate và sodium oleate có tỉ lệ mol tương ứng là 2: 1. Phân tử khối của X là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "888"
+      },
+      {
+        "id": 15,
+        "question": "Docosahexaenoic acid (DHA) là một acid béo không no, mạch hở, có công thức phân tử là C22H32O2. DHA thuộc loại acid béo omega-3, có vai trò quan trọng trong cơ thể, chiếm hàm lượng cao trong tổng lượng acid béo không no trong não và võng mạc. Số liên kết đôi C=C trong DHA bằng bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 16,
+        "question": "Cho sơ đồ chuyển hoá: Phân tử khối của Z là bao nhiêu amu?",
+        "image": null,
+        "table_html": null,
+        "answer": "284"
+      },
+      {
+        "id": 21,
+        "question": "Vị trí liên kết đôi đầu tiên tính từ nhóm CH3 trong acid béo là n thì acid béo đó gọi là omega-n. Trong các acid béo sau: CH3(CH2)4CH=CH(CH2)6COOH CH3CH2CH=CHCH2CH=CHCH2CH=CHCH2CH=CHCH2CH=CH(CH2)3COOH CH3(CH2)4CH=CHCH2CH=CHCH2CH=CH(CH2)6COOH CH3(CH2)4CH=CHCH2CH=CH(CH2)7COOH CH3(CH2)7CH=CH(CH2)7COOH Có bao nhiêu omega-6?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 17,
+        "question": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo trong quá trình trao đổi chất. Cho triglyceride X có công thức cấu tạo như hình sau: Các kí hiệu (1), (2), (3) lần lượt là các gốc hydrocarbon trong cấu tạo của triglyceride X Cho các phát biểu: (1) Hydrogen hóa hoàn toàn 427 kg X bằng hydrogen (dư) ở nhiệt độ cao và áp suất cao, Ni xúc tác thu được 432 kg chất béo rắn. (2) Acid béo có gốc kí hiệu (2) thuộc loại acid béo omega-9. (3) Các gốc của acid béo không no trong phân tử X đều có cấu hình cis-. (4) Công thức phân tử của X là C55H98O6. Liệt kê các phát biểu đúng theo thứ tự tăng dần:",
+        "image": "quizzes/images/c1_26_p12_q17.png",
+        "table_html": null,
+        "answer": "234"
+      },
+      {
+        "id": 18,
+        "question": "Cho sơ đồ phản ứng sau: Cho biết: - X1, X2 và X5 là các hợp chất hữu cơ chỉ chứa một loại nhóm chức. - Trong chuyển hoá (b), X phản ứng với H2 (xúc tác Ni, đun nóng) thu được hỗn hợp sản phẩm trong đó có X3. - Ở phản ứng (c), enzyme β-lipase chỉ xúc tác cho sự thuỷ phân nhóm chức ester liên kết với nguyên tử carbon số 2 của gốc glycerol. Cho các nhận xét sau: (1) X1 là glycerol. (2) X2 tan vô hạn trong nước. (3) Để tạo thành X3, 1 phân tử X cần phản ứng với 2 phân tử H2. (4) X4 là hợp chất hữu cơ không no, mạch hở. (5) Thuỷ phân hoàn toàn 1 mol X4 bằng dung dịch NaOH dư thu được 2 mol X5. (6) Có 2 công thức cấu tạo của X3 thỏa mãn sơ đồ phản ứng trên. Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+        "image": "quizzes/images/c1_26_p12_q18.png",
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 19,
+        "question": "Biodiesel (diesel sinh học) là một loại nhiên liệu lỏng, thân thiện hơn với môi trường so với diesel truyền thống. Biodiesel được sản xuất thông qua phản ứng giữa chất béo trong dầu đã qua sử dụng (dầu thải) với các alcohol mạch ngắn (thường là methanol), với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol. Phương trình phản ứng tổng quát như sau: (RCOO)3C3H5 + 3CH3OH 3NaOCH -> 3RCOOCH3 + C3H5(OH)3 Cho các phát biểu sau: (1) Biodiesel có thành phần nguyên tố giống dầu diesel truyền thống. (2) Phương pháp trên giúp tận dụng dầu ăn đã qua sử dụng, giảm ô nhiễm môi trường do dầu ăn thải gây ra. (3) Trong công nghiệp, từ 500 kg một loại dầu ăn đã qua sử dụng có chứa 86% chất béo (phân tử khối trung bình của chất béo là 860 amu), còn lại là tạp chất không có khả năng chuyển hoá thành biodiesel, có thể tạo tối đa 432 kg biodiesel dạng methyl ester với hiệu suất chuyển hoá là 90%. (4) Phân tích thành phần của 100 gam biodiesel cho kết quả như sau: Chất C15H31COOCH3 C17H33COOCH3 C17H35COOCH3 Khối lượng (gam) 21 26 53 Biết rằng: Khi đốt cháy hoàn toàn 1 lít biodiesel (khối lượng riêng 0,880 kg/L) thu được 34,6 MJ (megaJoule) nhiệt lượng; hệ số phát thải (kí hiệu EF) của nhiên liệu là tỉ số của khối lượng CO2 tạo thành (gam) trên lượng nhiệt tạo thành khi cháy (MJ). Giá trị EF của loại biodiesel trên là 71,3 (chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng phần mười). Liệt kê các phát biểu đúng theo thứ tự tăng dần:",
+        "table_html": null,
+        "answer": "24"
+      },
+      {
+        "id": 20,
+        "question": "Các acid béo omega-3 trong cơ thể DHA (docosahexaenoic acid) và EPA (eicosapentaenoic acid) là hai loại omega-3 chuỗi dài có nhiều lợi ích cho cơ thể. Omega-3 và omega-6 có cấu trúc và vai trò khác nhau trong cơ thể và tỷ lệ thích hợp đối với 2 nhóm acid béo này là omega-6 = 1/1 hoặc 2/1. Chỉ số iod của chất béo là số miligam KOH cần dùng để trung hòa acid béo tự do có trong 1 gam chất béo. Chỉ số xà phòng hóa là tổng số miligam KOH cần để trung hòa acid béo tự do và xà phòng hóa triglyceride trong 1 gam chất béo. Chất béo E gồm các triglyceride có thành phần DHA và EPA và chỉ số iod là 173,6 và chỉ số acid là 5,6. Khi sử dụng 100 gam E làm thức ăn thì cung cấp tối đa cho cơ thể bao nhiêu gam acid béo omega-3? (chỉ làm tròn số ở phép tính cuối cùng và làm tròn số đến hàng phần mười).",
+        "table_html": null,
+        "answer": "96,2"
+      }
+    ]
+  }
+}

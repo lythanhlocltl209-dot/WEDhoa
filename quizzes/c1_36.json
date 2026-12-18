@@ -1,0 +1,189 @@
+{
+  "lesson_id": "c1_36",
+  "section": "c1",
+  "title": "BÀI TẬP VDC CHỈ SỐ CHẤT BÉO phần 2",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 9,
+        "question": "Chất béo đóng vai trò là nguồn cung cấp năng lượng cho cơ thể và được xem là nguồn dinh dưỡng quan trọng. Nhiều vitamin như A, D, E và K hoà tan tốt trong chất béo, nên chúng được vận chuyển và hấp thụ cùng với chất béo. Thành phần chính của chất béo là triglyceride. Cho triglyceride X có công thức cấu tạo như hình sau: Thuỷ phân hoàn toàn a mol X trong dung dịch NaOH thu được a mol chất Y và hỗn hợp muối Z.",
+        "image": "quizzes/images/c1_36_p3_q9.png",
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch chất Y và dung dịch glucose đều hoà tan được copper (II) hydroxide ở nhiệt độ thường tạo dung dịch xanh lam.",
+          "b": "Acid béo tương ứng với gốc acid ở vị trí (2) thuộc loại acid béo omega – 9.",
+          "c": "Chất Y được sử dụng làm chất giữ ẩm, chất chống lão hoá trong mỹ phẩm, làm hương vị trong thực phẩm",
+          "d": "Chỉ số xà phòng hoa là tổng số miligam KOH cần để xà phòng hóa triglyceride và trung hòa acid béo tự do trong 1,0 gam chất béo. Một loại chất béo chứa 88,2% chất X và 3,408% stearic acid về khối lượng, còn lại là các tạp chất không tham gia phản ứng với KOH. Chỉ số xà phòng hoá của chất béo trên: 174,72."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Dầu cá chứa 2 loại acid béo chủ yếu là Docosahexaenoic (DHA) và Eicosa pentaenoic (EPA) (công thức cấu tạo như hình vẽ dưới đây) được các bác sĩ dùng để điều trị các bệnh: xơ vữa động mạch, rối loạn nhịp tim, bổ mắt, tăng cường thị lực.",
+        "image": "quizzes/images/c1_36_p4_q14.png",
+        "table_html": null,
+        "items": {
+          "a": "Các acid béo trên đều thuộc loại omega-3.",
+          "b": "Số nguyên tử carbon trong EPA là 22.",
+          "c": "Cho DHA tác dụng với hydrogen (xt, to, p) thì a mol DHA cộng tối đa 6a mol H2.",
+          "d": "Thuỷ phân hoàn toàn 100 gam một loại chất béo X (chứa 8,86% tạp chất trơ về khối lượng) bằng một lượng vừa đủ dung dịch NaOH thu được sản phẩm hữu cơ gồm 8,280 gam glycerol và 93,935 gam muối sodium của hai acid EPA và DHA. Chỉ số acid của loại chất béo này bằng 7. Biết rằng chỉ số acid của chất béo là số miligam KOH cần để trung hoà acid béo tự do có trong 1 gam chất béo."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Mức độ không bão hòa tương đối trong chất béo hoặc dầu là được biểu thị dưới dạng chỉ số iodine. Ví dụ, dầu ô liu là có độ không bão hòa cao và có chỉ số iodine là 172, trong khi bơ có chỉ số iodine là 37. Chỉ số iodine được định nghĩa là số gam I2 hấp thụ trên 100 gam chất béo, chỉ số iodine dựa trên cặp carbon-carbon liên kết đôi trong chất béo và dầu trải qua phản ứng với I2. Để xác định chỉ số iodine, một lượng đã biết chất béo được xử lý bằng một lượng đã biết I2. Khi phản ứng kết thúc (khoảng 1 giờ), lượng dư còn lại được xác định bằng cách chuẩn độ theo phương trình Biết cả lượng thêm vào ban đầu và lượng còn lại sau phản ứng, chỉ số iodine có thể được tính toán. Giả sử cho phép sử dụng 0,500 g chất béo sữa mẹ phản ứng với 25,0 ml dung dịch 0,200M I2 và cần 81,99 mL 0,100M Na2S2O3 để phản ứng hoàn toàn với lượng dư I2.",
+        "image": "quizzes/images/c1_36_p6_q16.png",
+        "table_html": null,
+        "items": {
+          "a": "Dầu ô liu có nhiều liên kết đôi carbon-carbon hơn trong bơ.",
+          "b": "Bản chất phản ứng của liên kết đôi carbon-carbon với iodine là phản ứng thế.",
+          "c": "Chỉ số iodine của chất béo sữa mẹ trên là 46 (làm tròn tới hàng đơn vị)",
+          "d": "Giả sử khối lượng phân tử trung bình của chất béo sữa mẹ trên là 800 amu thì số liên kết đôi carbon- carbon trung bình có trong một phân tử chất béo sữa mẹ là 1,44 (làm tròn tới hàng phần trăm)"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Để xà phòng hóa hoàn 1,51 gam một chất béo cần dùng 45ml dung dịch KOH 0,1 M. Chỉ số xà phòng hóa chất béo là (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "167"
+      },
+      {
+        "id": 2,
+        "question": "Để xà phòng hoàn toàn 100 gam chất béo có chỉ số acid bằng 7 người ta dùng hết 0,32 mol KOH. Khối lượng (g) xà phòng thu được là (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "108"
+      },
+      {
+        "id": 3,
+        "question": "Chỉ số xà phòng hóa (Saponification value, viết tắt là SAP): Lượng KOH cần thiết (tính bằng milligam) để phản ứng hết với 1 gam dầu, mỡ theo phản ứng xà phòng hóa và trung hòa hết carboxylic acid tự do có trong dầu, mỡ. Cho chỉ số xà phòng hóa của dầu olive là 190. Hãy tính khối lượng của KOH (g) cần thiết để phản ứng hết với 200 gam dầu, mỡ. (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "38"
+      },
+      {
+        "id": 4,
+        "question": "Chỉ số xà phòng hoá là số miligam KOH cần để xà phòng hoá 1 g chất béo. Theo TCVN 6044:2013. CODEX STAN 211-1999, chỉ số xà phòng hoá trung bình của chất béo trong mỡ bò là 195. Khi xà phòng hoàn toàn 600 kg mỡ bò thu được trong quá trình chế biến thực phẩm để nấu xà phòng, lượng NaOH cần lấy ít nhất là bao nhiêu kg? Biết mỡ bò chứa 96% chất béo. (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "80,2"
+      },
+      {
+        "id": 5,
+        "question": "Từ cây oliu (tên khoa học oleaceae) người ta tách ra được dầu oliu chứa nhiều omega –3 với omega –6 acid. Các món ăn chế biến từ dầu oliu rất thơm ngon và mang đậm phong cách Ý. Nếu trong dầu oliu có 0,8% khối lượng linolenic acid (C18H30O2) thì khối lượng KOH cần để trung hòa 1,00 g dầu này là bao nhiêu mg? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm).",
+        "image": null,
+        "table_html": null,
+        "answer": "1,61"
+      },
+      {
+        "id": 6,
+        "question": "Một loại dầu hướng dương chứa chất béo (gồm hai gốc linoleate, một gốc oleate) có chỉ số ester là 175. Phần trăm khối lượng chất béo trong dầu thực vật trên là a%. Tính a. (Phép tính trung gian không làm tròn, chỉ làm tròn phép tính cuối cùng đến hàng đơn vị). (Biết chỉ số ester là số miligam KOH dùng để xà phòng hoá hết lượng triglyceride có trong 1 gam chất béo).",
+        "image": null,
+        "table_html": null,
+        "answer": "92"
+      },
+      {
+        "id": 7,
+        "question": "Số miligam KOH dùng để xà phòng hoá hết lượng triglyceride có trong 1 g chất béo được gọi là chỉ số ester hoá của loại chất béo đó. Tính chỉ số ester của một loại chất béo chứa 65% tristearin và 23% triolein.(Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "166"
+      },
+      {
+        "id": 8,
+        "question": "Chỉ số acid (Acid Value - AV) là số mg KOH cần để trung hòa acid béo tự do trong 1,00 g dầu/mỡ. Chỉ số này dùng để đánh giá chất lượng dầu mỡ trong thực phẩm và công nghiệp; xác định mức độ phân hủy của dầu; kiểm tra dầu có bị thủy phân tạo acid béo tự do hay không... Chỉ số acid càng cao chứng tỏ dầu càng kém chất lượng, đã bị phân hủy nhiều hoặc bảo quản không tốt. Một kỹ thuật viên tiến hành xác định chỉ số acid của một mẫu dầu ăn như sau: - Bước 1: Cân chính xác 5,00 g dầu ăn vào bình tam giác. - Bước 2: Hòa tan mẫu bằng hỗn hợp ethanol - ether trung tính rồi nhỏ thêm vài giọt phenolphtalein. - Bước 3: Chuẩn độ bằng dung dịch KOH 0,100 M đến khi dung dịch xuất hiện màu hồng nhạt bền trong 30 giây thì ghi lại kết quả. Sau ba lần chuẩn độ, thể tích dung dịch KOH trung bình đã dùng là 1,80 mL. Chỉ số acid của mẫu dầu ăn trên là bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.)",
+        "image": null,
+        "table_html": null,
+        "answer": "2,02"
+      },
+      {
+        "id": 10,
+        "question": "Một loại chất béo (A) gồm hỗn hợp các triglyceride, acid béo tự do và có 3,9% tạp chất trơ. Cho 100kg chất béo (A) tác dụng hoàn toàn với dung dịch NaOH. Sản phẩm hữu cơ tạo thành gồm có 9,2kg glycerol và 99,45kg muối sodium của acid béo. Cho biết: chỉ số acid của chất béo là số mg KOH cần dùng để trung hòa acid tự do có trong 1g chất béo. Chỉ số acid của chất béo (A) là? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười.)",
+        "image": null,
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 11,
+        "question": "Nhà máy sản xuất xà phòng life buoy, trong một ngày sản xuất được 8677 bánh xà phòng 72% muối của acid béo, tổng lượng NaOH đã tham gia phản ứng là 140 kg NaOH. Mỗi bánh xà phòng nặng 120 gam, hiệu suất các phản ứng là 70% tính theo chất béo. Hỏi phải cần bao nhiêu tấn chất béo (có chỉ số acid bằng 7) chứa 5% tạp chất, cần dùng để sản xuất số bánh xà phòng trên trong 1 ngày? Biết chỉ số acid là số mg KOH cần dùng để trung hòa hết lượng acid béo tự do có trong 1 gam chất béo (làm tròn kết quả đến chữ số thập phân thứ hai)",
+        "image": null,
+        "table_html": null,
+        "answer": "1,08"
+      },
+      {
+        "id": 12,
+        "question": "Chỉ số acid là số miligam KOH dùng để trung hòa vừa hết lượng acid tự do có trong 1 gam chất béo. Một loại chất béo trong tự nhiên gồm các triglyceride và các acid béo tự do có chỉ số acid bằng 7. Xà phòng hóa 200 gam chất béo trên cần vừa đủ V mL dung dịch NaOH 1M đun nóng sau khi các phản ứng xảy ra hoàn toàn thêm tiếp dung dịch NaCl bão hòa vào hỗn hợp sản phẩm và để nguội thu được 207,27 gam muối của acid béo (giả thiết muối của acid béo tách ra hết). Giá trị của V bằng bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "745"
+      },
+      {
+        "id": 13,
+        "question": "Xà phòng hóa hoàn toàn 600 gam chất béo A với lượng vừa đủ dung dịch chứa 2 mol KOH. Sản phẩm thu được sau phản ứng gồm muối carboxylate và 58,88 gam glycerol. Sau khi thêm các chất phụ gia cần thiết thì thu được xà phòng (các muối carboxylate trong xà phòng chiếm 60% khối lượng xà phòng). Biết mỗi bánh xà phòng có trọng lượng là 90g, số bánh xà phòng sản xuất được là bao nhiêu? (Kết quả làm tròn ở phép tính cuối cùng đến hàng phần nguyên).",
+        "image": null,
+        "table_html": null,
+        "answer": "12"
+      },
+      {
+        "id": 15,
+        "question": "Chỉ số iodine (Iodine Value – IV) là đại lượng dùng để đánh giá mức độ không bão hòa của chất béo, được đo bằng số gam I2 có thể cộng vào liên kết đôi C=C có trong 100 gam chất béo. Một nhóm học sinh tiến hành xác định chỉ số iodine của dầu ô liu bằng phương pháp Wijs trong phòng thí nghiệm. • Bước 1: Cân chính xác 0,5 g dầu ô liu vào bình nón khô và chuẩn bị một mẫu trắng (không có dầu). • Bước 2: Thêm cùng một lượng dư dung dịch iodine monochloride (ICl) trong dung môi CHCl3 vào mẫu dầu và mẫu trắng, để phản ứng trong tối 30 phút. (Các liên kết đôi trong dầu phản ứng với ICl giống Br2). • Bước 3: Thêm dung dịch KI dư để chuyển lượng ICl còn dư thành I2: ICl + KI → KCl + I2 (*) • Bước 4: Chuẩn độ lượng I2 sinh ra bằng dung dịch Na2S2O3 0,1 M với chỉ thị hồ tinh bột: I2 + 2Na2S2O3 → 2NaI + Na2S4O6 (**) Kết quả thực nghiệm được cho trong bảng sau: Thí nghiệm Thể tích Na2S2O3 0,1 M cần dùng Mẫu trắng 27,80 mL Mẫu dầu ô liu 18,40 mL (1) Phản ứng giữa dầu ô liu và ICl là phản ứng cộng electrophile (E+). (2) Số mol ICl đã phản ứng với các liên kết đôi trong dầu ô liu là 4,70 × 10-4 mol. (3) Số mol liên kết pi (trong liên kết C=C) của chất béo là số mol Na2S2O3 phản ứng ở mẫu có dầu ô liu. (4) Chì số iodine là 23,9 (kết quả làm tròn đến hàng phần mười). (5) Phản ứng (**) là phản ứng oxi hóa khử. (6) Phương pháp Wijs dùng ICl thay cho I2 vì phân tử ICl kém phân cực hơn I2. Hãy liệt kê số nhận định đúng theo thứ tự tăng dần. (Ví dụ: 134, 126, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "1245"
+      },
+      {
+        "id": 17,
+        "question": "Để đánh giá chất lượng của chất béo người ta sử dụng các chỉ số chất lượng, trong đó có chỉ số acid và chỉ số xà phòng hóa. Chỉ số acid của chất béo là số miligam KOH cần dùng để trung hòa acid béo tự do có trong 1,0 gam chất béo, còn chỉ số xà phòng hóa là tổng số miligam KOH cần để xà phòng hóa hết lượng triglyceride và trung hòa acid béo tự do trong 1,0 gam chất béo. Chất béo E gồm có chỉ số xà phòng hóa là 190,96 và chỉ số acid là 6,16 được sử dụng để sản xuất xà phòng. Khi đun 1,0 kg E trong dung dịch NaOH dư thì thu được m gam muối. Từ m gam muối này người ta sản xuất được k bánh xà phòng (xà phòng có chứa 72% muối của acid béo về khối lượng). Biết rằng mỗi bánh xà phòng có khối lượng tịnh 90 gam và giả sử hiệu suất toàn bộ quá trình là 100%. Xác định giá trị của k? (Làm tròn đến hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "16"
+      },
+      {
+        "id": 18,
+        "question": "Chỉ số acid là một chỉ số quan trọng trong phân tích chất lượng của chất béo. Chi số acid của chất béo được định nghũa là số miligam KOH cần thiết để trung hoà các acid béo tự do có trong 1 gam chất béo. Dầu ăn được sử dụng làm thực phẩm khi có chỉ số acid không quá 2, nếu chỉ số acid lớn hơn 2 thì dầu ăn có thể đã bị ôi hoặc bị phân huỷ đáng kể và không còn phù hợp để sử dụng làm thực phẩm. Tiến hành thí nghiệm xác định chỉ số acid của một loại dầu ăn X theo các bước sau: • Bước 1: Hoà tan 1,5 gam dầu ăn X vào 20 mL hỗn hợp dung môi ethanol - ether, thêm vài giọt chỉ thị phenolphthalein. • Bước 2: Tiến hành chuẩn độ acid béo trong toàn bộ dung dịch ở bước 1 bằng dung dịch chuẩn NaOH 0,05 M đến khi dung dịch có màu hồng bền trong ít nhất 20 giây thì kết thúc chuẩn độ. Thể tích trung bình của dung dịch NaOH sau ba lần chuẩn độ là 2,2 mL. Cho các phát biểu sau : (1) Chỉ số acid của dầu ăn X là 2,9. (Kết quả làm tròn đến hàng phần mười) (2) Dầu ăn X phù hợp để sử dụng làm thực phẩm. (3) Ở bước 2, có thể thay NaOH bằng NaCl. (4) Trong công nghiệp dầu ăn X được lên men để điều chế ethanol. Các phát biểu không đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; …)",
+        "image": null,
+        "table_html": null,
+        "answer": "1234"
+      },
+      {
+        "id": 19,
+        "question": "Xà phòng hoá hoàn toàn 300 gam chất béo A cần dùng vừa đủ 500 mL dung dịch KOH 2 M. Sau phản ứng, sản phẩm thu được gồm muối và 29,44 gam glycerol. Tính khối lượng (g) xà phòng thu được sau phản ứng, cho biết các muối carboxylate trong xà phòng chiếm 70% khối lượng.(Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "465"
+      },
+      {
+        "id": 20,
+        "question": "Chỉ số xà phòng hoá là số miligam KOH dùng để xà phòng hoá hết triglyceride và trung hoà hết lượng acid tự do trong 1 g chất béo. Một chất béo chứa 3,55% stearic acid và 89% tristearin về khối lượng, còn lại là các chất không tham gia phản ứng với KOH. Tính chỉ số xà phòng hoá của chất béo trên.(Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "175"
+      }
+    ]
+  }
+}

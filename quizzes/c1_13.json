@@ -1,0 +1,464 @@
+{
+  "lesson_id": "c1_13",
+  "section": "c1",
+  "title": "THÍ NGHIỆM THỦY PHÂN, ĐIỀU CHẾ ESTER VDC",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "verified",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Xét phản ứng tổng hợp methyl salicylate (dầu xoa bóp) từ salicylic acid và methanol: OH OH O + CH3OH H2SO4 ñaëc, t o OH O O + H2O Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng như sau: Liên kết O-H (alcohol) O-H (carboxylic acid) C=O (ester, carboxylic acid) Số sóng (cm-1) 3650-3200 3300-2500 1780- 1650",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng này là phản ứng thế nhóm -OH của salicylic acid bằng nhóm -OCH3.",
+          "b": "Phản ứng này được gọi là phản ứng xà phòng hóa.",
+          "c": "Trên phổ IR, methyl salicylate có peak hấp thụ mạnh ở khoảng 1700 cm-1.",
+          "d": "Trên phổ IR, salicylic acid có peak ở khoảng 3300-2500 cm-1."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Một học sinh tiến hành tổng hợp ethyl acetate từ acetic acid và ethyl alcohol theo phương trình hóa học sau: CH3COOH + C2H5OH o 24H SO ñ,t CH3COOC2H5 + H2O Sau thí nghiệm, tiến hành phân tách sản phẩm. Ghi phổ hồng ngoại của acetic acid, ethyl alcohol và ethyl acetate. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng như sau: Liên kết O-H (alcohol) O-H (carboxylic acid) C=O (ester, carboxylic acid) Số sóng (cm-1) 3650-3200 3300-2500 1780- 1650",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng trên là xảy ra hoàn toàn.",
+          "b": "Để tăng hiệu suất phản ứng, có thể dùng dư acetic acid hoặc ethanol.",
+          "c": "Trên phổ IR, ethyl acetate (CH3COOC2H5) không có peak hấp thụ ở vùng 3650-3200 cm-1.",
+          "d": "Trên phổ IR, acetic acid (CH3COOH) có peak hấp thụ ở vùng 1780-1650 cm-1 và 3650-3200 cm-1."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Trong phòng thí nghiệm, ethyl acetate được điều chế từ acetic acid và ethanol, xúc tác H2SO4 đặc, theo mô hình thí nghiệm sau : Biết nhiệt độ trong bình cầu (4) giữ ở mức 65-70°C, nhiệt độ trong ống sinh hàn (3) duy trì ở 25°C. Sau thí nghiệm, tiến hành phân tách sản phẩm. Ghi phổ hồng ngoại của acetic acid, ethanol và ethyl acetate. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau : Liên kết O-H (alcohol) O-H (carboxylic acid) C=O (ester, carboxylic acid) Số sóng (cm-1) 3650 - 3200 3300 - 2500 1780 - 1650",
+        "image": "quizzes/images/c1_13_p4_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Chất lỏng trong bình hứng (5) có ethyl acetate.",
+          "b": "Vai trò của ống sinh hàn (3) để ngưng tụ hơi, tránh bị thất thoát; nước vào từ (1), nước ra ở (2).",
+          "c": "Nhiệt độ phản ứng ở bình cầu (4) càng cao thì phản ứng điều chế ethyl acetate xảy ra càng nhanh.",
+          "d": "Dựa vào phổ hồng ngoại, phân biệt được acetic acid, ethanol và ethyl acetate."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Ethyl benzoate là hợp chất chính tạo mùi thơm của quả anh đào (cherry). Một học sinh tiến hành tổng hợp ethyl benzoate từ benzoic acid và ethyl alcohol theo phương trình hoá học sau: Sau thí nghiệm, tiến hành phân tách sản phẩm. Ghi phổ hồng ngoại của ethyl benzoate, benzoic acid và ethyl alcohol. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau: Liên kết O-H (alcohol) O-H (carboxylic acid) C=O (ester, carboxylic acid) Số sóng (cm-1) 3650 - 3200 3300 – 2500 1780 - 1650",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phổ hồng ngoại có số sóng hấp thụ đặc trưng ở 3391 cm-1 là phổ của ethyl alcohol.",
+          "b": "Phổ hồng ngoại có số sóng hấp thụ đặc trưng ở 1726 cm-1 mà không có số sóng hấp thụ đặc trưng của liên kết O-H là của ethyl benzoate.",
+          "c": "Dựa vào phổ hồng ngoại phân biệt được benzoic acid, ethyl alcohol và ethyl benzoate.",
+          "d": "Phản ứng ester hoá ở trên có sự tách nguyên tử H từ phân tử benzoic acid và nhóm OH từ phân tử ethyl alcohol."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Khi đun nóng ester của acetic acid trong dung dịch NaOH xảy ra phản ứng hoá học sau: CH3COOR + NaOH → CH3COONa + ROH (*) Cơ chế của phản ứng xảy ra như sau:",
+        "image": "quizzes/images/c1_13_p5_q5.png",
+        "table_html": null,
+        "items": {
+          "a": "Giai đoạn (2) có sự thay thế nhóm OH bằng nhóm OR.",
+          "b": "Giai đoạn (3), acid nhường proton.",
+          "c": "Phản ứng (*) là phản ứng thuỷ phân ester trong môi trường kiềm.",
+          "d": "Giai đoạn (1) có sự phá vỡ liên kết π hình thành liên kết σ."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Khi nghiên cứu về ảnh hưởng của H2O đến hiệu suất phản ứng tổng hợp ethyl acrylate, kết quả thu được ở hình bên.",
+        "image": "quizzes/images/c1_13_p5_q6.png",
+        "table_html": null,
+        "items": {
+          "a": "Điều kiện tốt nhất là đun nóng hỗn hợp 200 phút và nồng độ H2O là 20%.",
+          "b": "Nên tiến hành quá trình ester hóa trong môi trường không có nước.",
+          "c": "Hiệu suất phản ứng tổng hợp không bị ảnh hưởng bởi nước.",
+          "d": "Nồng độ nước càng cao thì hiệu suất tổng hợp càng lớn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Cho bảng nhiệt độ sôi (°C) đo ở áp suất 1 atm như sau: Chất C2H5OH CH3COOH H2O CH3COOHC2H5 H2SO4 t° sôi 78,3 118 100 77 337 Ethyl acetate được điều chế bằng cách đun nóng hỗn hợp gồm acetic acid, ethanol và dung dịch H2SO4 98%, đựng trong bình cầu có nhánh. Nhiệt độ bếp được thiết lập ở 80°C. Mô hình điều chế và tách ethyl acetate được thực hiện như sau:",
+        "image": "quizzes/images/c1_13_p6_q7.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng điều chế ethyl acetate từ các nguyên liệu trên được gọi là phản ứng ester hóa.",
+          "b": "H2SO4 đặc có vai trò làm chất xúc tác và hút nước để làm tăng hiệu suất phản ứng.",
+          "c": "Trong quá trình phản ứng, phần hơi tách ra từ bình cầu có nhánh sang bình hứng chủ yếu gồm ethyl acetate và nước.",
+          "d": "Nếu thiết lập nhiệt độ bếp ở 150°C sẽ thu được nhiều sản phẩm ester hơn ở bình hứng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Tiến hành thí nghiệm theo các bước sau: - Bước 1: Cho vào cốc thủy tính chịu nhiệt khoảng 5 gam dầu dừa và 10 mL dung dịch NaOH 4%. - Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tỉnh khoảng 30 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi. Để nguội hỗn hợp. - Bước 3: Rót vào hỗn hợp 15 – 20 mL dung dịch NaCl bão hòa, nóng, khuấy nhẹ rồi để yên.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 3 thấy có lớp chất rắn màu trắng nổi lên là glycerol.",
+          "b": "Vai trò của dung dịch NaCl bão hòa ở bước 3 là để tách muối sodium của acid béo ra khỏi hỗn hợp.",
+          "c": "Ở bước 2, nếu không thêm nước cất thì hỗn hợp bị cạn khô thì phản ứng thủy phân không xảy ra.",
+          "d": "Trong công nghiệp, phản ứng ở thí nghiệm trên được ứng dụng để sản xuất xà phòng và glycerol."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Thực hiện thí nghiệm theo các bước như sau : Bước 1: Thêm 4 mL isoamyl alcohol và 4 mL acetic acid và khoảng 2 mL H2SO4 đậm đặc vào một ống nghiệm (1) khô. Lắc đều. Bước 2: Đưa ống nghiệm (1) vào nồi nước sôi từ 10-15 phút. Sau đó lấy ống nghiệm (1) ra. Bước 3: Cho ống nghiệm (1) vào một ống nghiệm (2) lớn hơn chứa 10 mL nước lạnh.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại bước 2 xảy ra phản ứng ester hóa.",
+          "b": "Sau bước 3, hỗn hợp chất lỏng thu được có mùi chuối chín.",
+          "c": "Sau bước 3, hỗn hợp chất lỏng trong ống nghiệm (1) tách thành 2 lớp.",
+          "d": "H2SO4 đặc đóng vai trò chất xúc tác và hút nước để chuyển dịch cân bằng theo chiều thuận."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Đun nóng hỗn hợp gồm ethyl alcohol, acetic acid và sulfuric acid đặc ở điều kiện thích hợp để tổng hợp ra ester E. Sau một thời gian phản ứng thì thu được hỗn hợp X. Tiến hành tách được chất E từ X. Cho các thông số tính chất vật lý sau: Chất Khối lượng riêng (g.mL-1) Độ tan trong 100 g nước(g) Nhiệt độ sôi (oC) H2O 1,00 100 C2H5OH 0,79 ∞ 78 CH3COOH 1,05 ∞ 118 CH3COOC2H5 0,90 2 77",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng ester hóa giữa ethyl alcohol và acetic acid là phản ứng một chiều.",
+          "b": "Để tách E ra khỏi X, sử dụng phương pháp chưng cất sẽ phù hợp hơn phương pháp chiết.",
+          "c": "Phổ IR của E có peak hấp thụ đặc trưng của liên kết C=O và C-O.",
+          "d": "Ở phản ứng trên có sự tách OH từ phân tử acetic acid và H từ phân tử ethyl alcohol."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Ethyl propionate là một hợp chất hữu cơ có mùi như mùi quả dứa, một số quả như quả kiwi và quả dâu tây tự nhiên có chứa ethyl propionate với một lượng nhỏ. Để điều chế ethyl propionate trong phòng thí nghiệm, một học sinh đã thực hiện các bước sau: Bước 1: Cho vào ống nghiệm 2 mL dung dịch ethyl alcohol và 2 mL propionic acid. Sau đó, lắc đều ống nghiệm, sau đó cho thêm từ 5 đến 10 giọt dung dịch sulfuric acid đặc vào. Bước 2: Lắc đều ống nghiệm trên rồi tiến hành đun cách thủy khoảng phút ở 65°C. Bước 3: Làm lạnh, sau đó cho thêm khoảng 2 mL dung dịch sodium chloride bão hòa vào ống nghiệm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 3, có thể thay dung dịch sodium chloride bão hòa bằng dung dịch sodium hydroxide bão hòa.",
+          "b": "Thí nghiệm trên có thể dùng điều chế ethyl fomate từ ethyl alcohol và formic acid.",
+          "c": "Kết thúc thí nghiệm, thu được dung dịch đồng nhất.",
+          "d": "Ở bước 2, xảy ra phản ứng ester hóa."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Quá trình điều chế isoamyl acetate trong phòng thí nghiệm từ acid và alcohol tương ứng được minh họa ở Hình (a). Sau đó, sản phẩm ester được tách biệt bằng phương pháp chiết theo sơ đồ Hình (b).",
+        "image": "quizzes/images/c1_13_p7_q12.png",
+        "table_html": null,
+        "items": {
+          "a": "Ban đầu, bình (A) chứa isoamyl alcohol, acetic acid và sulfuric acid đặc.",
+          "b": "Ở ống sinh hàn, nước lạnh được dẫn đi vào (2) và chảy ra ở (1).",
+          "c": "Chất lỏng thu được ở (B) là một dung dịch đồng nhất.",
+          "d": "Kết thúc thí nghiệm, isoamyl acetate được thu ở bình (C)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Tiến hành các thí nghiệm theo các bước sau: Bước 1: Cho vào hai ống nghiệm (1) và (2) mỗi ống 1 mL ethyl acetate. Bước 2: Thêm 2 mL dung dịch H2SO4 20% vào ống nghiệm (1); 2 mL dung dịch NaOH 30% vào ống nghiệm (2). Bước 3: Đun cách thủy ống nghiệm (1) và (2) trong cốc thủy tinh ở nhiệt độ 60 – 70 oC khoảng 5 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 2, chất lỏng trong ống nghiệm (1) phân lớp, chất lỏng trong ống nghiệm (2) đồng nhất.",
+          "b": "Sau bước 3, chất lỏng trong cả hai ống nghiệm đều đồng nhất.",
+          "c": "Sau bước 3, sản phẩm phản ứng thủy phân trong cả hai ống nghiệm đều tan tốt trong nước.",
+          "d": "Phản ứng thủy phân ester trong môi trường kiềm xảy ra tốt hơn so với môi trường acid."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Isoamylacetate (tnc = -78 oC; tos = 142 oC; D = 0,876 g/cm3; độ tan 0,30 g/100 g nước) là một chất có mùi thơm của chuối chín và được sử dụng làm hương liệu thực phẩm. Một nhóm học sinh tiến hành thí nghiệm nhằm minh họa cho khả năng thủy phân của dầu chuối (isoamyl acetate) trong các điều kiện khác nhau. Các học sinh đã thực hiện các bước thí nghiệm sau: Bước 1: Lấy 3 ống nghiệm, một ống đựng 10 mL nước (ống số 1); một ống đựng 10 mL dung dịch H2SO4 1M (ống số 2); một ống đựng 10 mL dung dịch NaOH 2M (ống số 3); Bước 2: Thêm vào mỗi ống 2 mL isoamyl acetate, lắc đều chất lỏng trong các ống nghiệm thấy chất lỏng đều tách thành hai lớp. Thể tích phần chất lỏng phía trên ở 3 ống nghiệm bằng nhau. Bước 3: Đặt các ống nghiệm vào cốc nước nóng, dùng đũa thủy tinh khuấy đều phần chất lỏng trong các ống nghiệm đó trong khoảng thời gian 20 phút. Bước 4: Lấy các ống nghiệm đó ra và quan sát được hiện tượng như hình bên.",
+        "image": "quizzes/images/c1_13_p8_q14.png",
+        "table_html": null,
+        "items": {
+          "a": "Dựa vào quan sát có thể kết luận rằng: phản ứng thủy phân isoamyl acetate đã xảy ra ở ống số (2) và (3).",
+          "b": "Phản ứng thủy phân isoamyl acetate trong ống số (3) biểu diễn được bởi phương trình sau:",
+          "c": "Phản ứng thủy phân isoamyl acetate (trong ống số (2) và số (3)) không xảy ra ở nhiệt độ thường nhưng xảy ra khi đun nóng chứng tỏ rằng phản ứng thủy phân là phản ứng thu nhiệt.",
+          "d": "Các kết quả thí nghiệm trên có thể kết luận rằng: khi pH của dung dịch nước càng lớn, mức độ thủy phân của ester càng lớn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Một nhóm học sinh đã thực hiện phản ứng điều chế ethyl acetate từ nguyên liệu ban đầu từ acetic acid và ethanol trong phòng thí nghiệm. Khi phản ứng kết thúc, nhóm đã thu được hỗn hợp sản phẩm gồm ethyl acetate và acetic acid, ethanol dư theo phương trình hóa học: oH ,t+ 3 2 5 3 2 5 2CH COOH + C H OH CH COOC H + H O Vì ethyl acetate không phân cực, còn acetic acid và ethanol đều phân cực nên nhóm đã dùng dung môi hữu cơ không phân cực diethyl ether (C2H5OC2H5) để chiết ethyl acetate ra khỏi hỗn hợp sau phản ứng theo sơ đồ sau",
+        "image": "quizzes/images/c1_13_p8_q15.png",
+        "table_html": null,
+        "items": {
+          "a": "Diethyl ether là dung môi chiết lí tưởng trong thí nghiệm trên vì ethyl acetate tan tốt trong dung môi này, còn acetic acid và ethanol lại tan tốt trong dung môi nước.",
+          "b": "Bằng phương pháp chưng cất đơn giản, ta có thể tách ethyl acetate ra khỏi dung môi diethyl ether sau khi chiết.",
+          "c": "Do diethyl ether có nhiệt độ sôi thấp hơn nhiều so với ethyl acetate (34,6oC so với 77,1oC) nên có thể thu được ethyl acetate sau khi chiết bằng cách dùng đèn cồn đun nhẹ cho dung môi diethyl ether bay hơi.",
+          "d": "Để an toàn, ta có thể dùng nước nóng liên tục tưới lên bình cầu trong phương pháp chưng cất đơn giản để tách ethyl acetate ra khỏi dung môi diethyl ether sau khi chiết."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Phản ứng thủy phân ester trong môi trường kiềm được biểu diễn như sau: R-COO-R' + NaOH → RCOONa + R'OH Một nhóm học sinh dự đoán “nồng độ NaOH càng lớn thì tốc độ phản ứng thủy phân càng lớn”. Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi (60°C) nhưng thay đổi nồng độ NaOH để kiểm tra dự đoán trên như sau: • Bước 1: Thêm 4 mL ethyl acetate (d = 0,9 g/mL) vào một ống nghiệm chứa 20 mL dung dịch NaOH nồng độ C (mol/L). Các giá trị nồng độ này không giống nhau giữa các thí nghiệm. • Bước 2: Ngâm ống nghiệm trong nồi nước nóng (nhiệt độ nước khoảng 60°C) và đo thời gian cho đến khi phần chất lỏng trong ống nghiệm trở lên đồng nhất. Kết quả thí nghiệm được cho ở bảng sau: Nồng độ NaOH (mol/L) 4,0 3,6 3,2 2,8 2,4 2,0 Thời gian hỗn hợp đồng nhất (phút) 5,2 6,0 7,0 8,2 9,5 11,0",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1, phần chất lỏng trong các ống nghiệm tách thành hai lớp.",
+          "b": "Phản ứng thủy phân ethyl acetate xảy ra ở bước 2 của các thí nghiệm.",
+          "c": "Phản ứng thủy phân hoàn toàn tại thời điểm hỗn hợp trong ống nghiệm đồng nhất.",
+          "d": "Kết quả thí nghiệm chứng tỏ dự đoán của học sinh ban đầu là chính xác."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Isoamyl acetate có mùi chuối chính nên được dùng làm hương liệu nhân tạo. Trong ngành sơn, isoamyl acetate được dùng làm dung môi vecni, dung môi sơn mài, … Isoamyl acetate được điều chế theo các bước sau: Bước 1: Cho vào bình cầu 15 mL isoamyl alcohol (d = 0,81 g/mL), 10 mL acetic acid (d = 1,049 g/ mL) và 7 mL H2SO4 đậm đặc, cho thêm vào bình vài viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu. Sau đó đun bình cầu trong khoảng 1 giờ. Bước 2: Sau khi đun, để nguội rồi rót sản phẩm vào phễu chiết, lắc đều rồi để yên khoảng 5 phút, chất lỏng tách thành hai lớp, loại bỏ phần chất lỏng phía dưới, lấy phần chất lỏng phía trên. Bước 3: Cho từ từ dung dịch Na2CO3 10% vào phần chất lỏng thu lấy ở bước 2 và lắc đều đến khi không còn khí thoát ra, thêm tiếp 20 mL dung dịch NaCl bão hòa rồi để yên khi đó chất lỏng tách thành hai lớp. Chiết lấy phần chất lỏng phía trên, làm khan ta thu được isoamyl acetate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Isoamyl acetate rất ít tan trong nước và có khối lượng riêng nhỏ hơn khối lượng riêng của nước.",
+          "b": "Thêm dung dịch Na2CO3 ở bước 3 nhằm mục đích loại bỏ acid lẫn trong isoamyl acetate.",
+          "c": "Ở bước 1, xảy ra phản ứng thế nhóm -OH của (CH3)2CH – CH2 – CH2OH bằng gốc CH3COO-.",
+          "d": "Nếu hiệu suất phản ứng ester hóa là 60% và lượng isoamyl acetate bị hao hụt mất 5% thì khối lượng isoamyl acetate thu được là 10,23 gam. (Kết quả làm tròn đến hàng phần trăm)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống, aspirin bị thủy phân trong cơ thể tạo thành salicylic acid, chất này làm ức chế quá trình tạo ra chất gây đau, sốt. Trong phòng thí nghiệm, một nhóm học sinh tiến hành nghiên cứu quá trình thủy phân aspirin theo phản ứng: Kết quả xác định nồng độ aspirin theo thời gian được thể hiện ở bảng dưới đây: Thời gian (phút) 0 15 30 45 60 75 90 120 150 180 Nồng độ aspirin 0,100 0,085 0,072 0,060 0,051 0,044 0,039 0,034 0,032 0,032",
+        "image": "quizzes/images/c1_13_p10_q18.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng thủy phân aspirin là phản ứng thuận nghịch.",
+          "b": "Hiệu suất của phản ứng thủy phân khi đạt trạng thái cân bằng là 68%.",
+          "c": "Ở giai đoạn đầu tốc độ phản ứng nhanh hơn ở giai đoạn cuối.",
+          "d": "Aspirin có độ tan trong nước cao hơn salicylic acid."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 19,
+        "question": "Isoamyl acetate (d=0,876 g/mL) có mùi chuối nên được dùng làm hương liệu nhân tạo. Trong ngành sơn, isoamyl acetate được dùng làm dung môi vecni, dung môi sơn mài. Isoamyl acetate được điều chế theo các bước sau: Bước 1. Cho vào bình cầu 15 mL isoamyl alcohol (d=0,810 g/mL), 10 mL acetic acid (d = 1,049 g/mL) và 7,0 mL H2SO4 đậm đặc, cho thêm vào bình vài viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu. Sau đó đun nóng bình cầu trong khoảng 1 giờ. Bước 2. Sau khi đun, để nguội rồi rót sản phẩm vào phễu chiết, lắc đều rồi để yên khoảng 5 phút, chất lỏng tách thành hai lớp, loại bỏ phần chất lỏng phía dưới, lấy phần chất lỏng phía trên. Bước 3. Cho từ từ dung dịch Na2CO3 10% vào phần chất lỏng thu lấy ở bước 2 và lắc đều cho đến khi không còn khí thoát ra, thêm tiếp 20 mL dung dịch NaCl bão hoà rồi để yên khi đó chất lỏng tách thành hai lớp. Chiết lấy phần chất lòng phía trên, làm khan, ta thu được isoamyl acetate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Isoamyl acetate rất ít tan trong nước và nhẹ hơn nước nên nổi lên trên.",
+          "b": "Nếu hiệu suất phản ứng ester hoá là 60% và lượng isoamyl acetate bị hao hụt mất 6% so với lượng sinh ra từ phản ứng thì thể tích isoamyl acetate thu được là 11,6 mL. (Làm tròn kết quả đến hàng phần mười)",
+          "c": "Có thể dùng phương pháp phổ IR để phân biệt isoamyl alcohol, acetic acid và isoamyl acetate.",
+          "d": "Ở bước 1, xảy ra phản ứng thế nguyên tử H trong nhóm –OH của alcohol bằng gốc CH3COO-."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 20,
+        "question": "Biodiesel (diesel sinh học) là một loại nhiên liệu lỏng, thân thiện hơn với môi trường so với diesel truyền thống. Biodiesel được sản xuất thông qua phản ứng giữa chất béo với các alcohol mạch ngắn (thường là methanol), với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol Một nhà máy tái chế dầu ăn đã qua sử dụng để sản xuất biodiesel theo phương trình phản ứng tổng quát sau: (RCOO)3C3H5 + 3CH3OH -> NaOH 3RCOOCH3 + C3H5(OH)3 (1)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Biodiesel có thành phần nguyên tố giống dầu diesel truyền thống.",
+          "b": "Phản ứng (1) là phản ứng thủy phân ester trong môi trường kiềm.",
+          "c": "Phương pháp trên giúp tận dụng dầu ăn đã qua sử dụng, giảm ô nhiễm môi trường do dầu ăn thải gây ra.",
+          "d": "Từ 500 kg một loại dầu ăn đã qua sử dụng có chứa 86% chất béo (phân tử khối trung bình của chất béo là 860 amu), còn lại là tạp chất không có khả năng chuyển hóa thành biodiesel, có thể tạo tối đa 432 kg biodiesel dạng methyl ester với hiệu suất chuyển hóa là 90%."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Aspirin (hay acetylsalicylic acid), là một dẫn xuất của salicylic acid được sử dụng để hạ sốt và giảm đau nhẹ đến trung bình do tình trạng đau nhức cơ, răng, cảm lạnh đau đầu và sưng tấy do viêm khớp. Một nhóm học sinh thực hiện tổng hợp Aspirin trong phòng thí nghiệm như sau: Bước 1: Cho 75,0 gam salicylic acid khan và 105,0 ml acetic anhydride (d=1,08 g/mL) vào bình cầu 250 ml; thêm 4,0 ml sulfuric acid đặc vào và lắc kĩ. Sau đó, khuấy khối phản ứng ở 50-60oC trong khoảng 45 phút cho đến khi tan hết phần chất rắn. Bước 2: Dùng nước đá để làm lạnh hỗn hợp phản ứng đến nhiệt độ nhỏ hơn 10oC. Cho hỗn hợp vào cốc lớn, thêm từ từ 750 ml nước cất và khuấy kỹ, aspirin sẽ kết tủa. Lọc lấy sản phẩm bằng phễu lọc Buchner. Bước 3: Hòa tan aspirin thô trong 200 ml ethanol 90°, đun nóng để tan hoàn toàn, sau đó đổ dung dịch này từ từ vào 450 ml nước nóng khoảng 50oC, đun nóng nhẹ cho chất rắn tan hết. Để nguội dung dịch thu được đến nhiệt độ phòng. Aspirin kết tinh dưới dạng tinh thể, lọc và hút hết nước, sấy khô ở 50oC. Bước 4: Cân sản phẩm thu được 83,1 gam aspirin. Biết phương trình hóa học điều chế aspirin từ salicylic acid được biểu diễn như sau:",
+        "image": "quizzes/images/c1_13_p11_q21.png",
+        "table_html": null,
+        "items": {
+          "a": "Phương pháp tách và tinh chế aspirin ở trên là phương pháp kết tinh.",
+          "b": "Aspirin tan trong nước nhiều hơn salicylic acid.",
+          "c": "Hiệu suất của quá trình tổng hợp aspirin ở thí nghiệm trên đạt khoảng 85%.",
+          "d": "Aspirin là hợp chất hữu cơ tạp chức, trong đó có chức ester và chức phenol."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Diethylphthalate (DEP) là chất lỏng không màu, có vị đắng và mùi khó chịu được dùng để sản xuất thuốc diệt côn trùng bảo vệ cho vật nuôi. Từ naphthalene điều chế DEP qua 2 bước sau:",
+        "image": "quizzes/images/c1_13_p11_q22.png",
+        "table_html": null,
+        "items": {
+          "a": "Có thể thu được 109,35 kg thuốc DEP từ 192 kg naphthalene. Biết hiệu suất các phản ứng (1) và (2) lần lượt là 75% và 60%.",
+          "b": "Công thức phân tử của DEP là C12H16O4.",
+          "c": "DEP thuộc loại hợp chất ester 2 chức.",
+          "d": "Phản ứng (2) thuộc loại phản ứng ester hóa. salicylic acid acetic anhydride acetylsalicylic acid acetic acid"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Điều chế ethyl acetate trong phỏng thí nghiệm được tiến hành như sau: - Cho khoảng 2 ml ethanol và 2 ml acetic acid tuyệt đối vào ống nghiệm, lắc đều hỗn hợp. - Thêm khoảng 1 ml dung dịch H2SO4 đặc, lắc nhẹ để các chất trộn đều với nhau. - Kẹp ống nghiệm vào kẹp gỗ rồi đặt ống nghiệm vào cốc nước nóng (khoảng 60°C – 70°C) trong khoảng 5 phút, thỉnh thoảng lắc đều hỗn hợp. Sau đó lấy ống nghiệm ra khỏi cốc nước nóng, để nguội hỗn hợp rồi rót sang ống nghiệm khác chứa 5 ml dung dịch muối ăn bão hòa thì thấy chất lỏng trong ống nghiệm tách thành hai lớp, lớp trên có mùi thơm đặc trưng. Phản ứng xảy ra trong thí nghiệm theo phương trình hoá học sau : CH3COOH + C2H5OH ⇋ CH3COOC2H5 + H2O (1); Kc = 4 Cho phổ IR của hai hợp chất hữu cơ trong phản ứng trên như hình dưới đây. Hình 1: Hình 2: Số sóng (cm-1) Số sóng (cm-1) Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau: Liên kết O-H (alcohol) O-H (carboxylic acid) C=O (ester, carboxylic acid) C-O (ester) Số sóng (cm-1) 3650 - 3200 3300 - 2500 1780 - 1650 1300 - 1000",
+        "image": "quizzes/images/c1_13_p12_q23.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng hóa học xảy ra trong thí nghiệm trên là phản ứng thủy phân ester.",
+          "b": "Phổ IR trong hình 1 là phổ IR của CH3COOH, hình 2 là phổ IR của C2H5OH.",
+          "c": "Sulfuric acid đặc có vai trò vừa là chất xúc tác, vừa có tác dụng hút nước, do đó góp phần làm tăng hiệu suất tạo ester.",
+          "d": "Ban đầu, các chất phản ứng được lấy với số mol bằng nhau, chưa có sản phẩm sinh ra, khi phản ứng (1) đạt đến trạng thái cân bằng thì % số mol C2H5OH bị ester hoá là 66,67%."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Phân tích phần trăm khối lượng các nguyên tố của ester X cho thấy X chứa 60% carbon, 8% hydrogen, còn lại là oxygen. Thủy phân X trong môi trường acid thu được methyl alcohol (Y) và carboxylic acid Z. Phổ khối lượng và phổ hồng ngoại của X được cho trong hình dưới đây:",
+        "image": "quizzes/images/c1_13_p12_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Khối lượng phân tử của X là 100.",
+          "b": "Tổng số nguyên tử hydrogen và oxygen trong phân tử X là 12.",
+          "c": "Tín hiệu hấp thụ đặc trưng cho liên kết C=O (ester) của X trên phổ hồng ngoại là điểmB.",
+          "d": "Điều chế X trong phòng thí nghiệm bằng cách đun nóng 0,099 mol alcohol Y với 8,00 mL carboxylic acid Z (D = 1,02 g/mL), có dung dịch H2SO4 đặc làm xúc tác, thu được 5,58 gam ester X. Hiệu suất của phản ứng ester hóa là 50% (kết quả làm tròn đến hàng đơn vị). Cho H = 1, C = 12, O = 16."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Triglyceride X phổ biến trong dầu thực vật, có thể được xác định thông qua phân tích phổ Mass Spectrometry (MS) và phổ Infrared (IR). Phổ MS có thể cung cấp thông tin về khối lượng phân tử của X bằng cách xác định các ion phân tử và các ion mảnh vỡ, từ đó giúp xác định cấu trúc và thành phần phân tử của nó. Mặt khác, phổ IR có thể tiết lộ các nhóm chức như carbonyl, hydroxy và các nhóm chức khác có mặt trong X, giúp xác định cấu trúc hóa học tổng thể của nó. Biết trong phân tử X chứa một loại gốc accid béo, thành phần phần trăm về khối lượng các nguyên tố C, H, O lần lượt là %C=77,38, %H=11,76, %O=10,86. Hình dưới đây thể hiện phổ IR và phổ MS của X. Hình 1. Phổ IR của phân tử X. Hình 2. Phổ MS của phân tử X. Bằng sự kết hợp thông tin từ cả hai phổ, có thể hiểu rõ hơn về cấu trúc và tính chất hóa học của X, từ đó cung cấp một cách tiếp cận toàn diện trong việc nghiên cứu và ứng dụng của chất này trong lĩnh vực thực phẩm, y học và công nghiệp.",
+        "image": "quizzes/images/c1_13_p13_q25.png",
+        "table_html": null,
+        "items": {
+          "a": "X có công thức là (C17H33COO)3C3H5.",
+          "b": "Đun nóng X với dung dịch H2SO4 loãng thu được dung dịch đồng nhất",
+          "c": "Dựa trên phổ IR ta xác định được X chứa nhóm chức ester có bước sóng hấp thụ khoảng 1740 cm-1.",
+          "d": "Trong phổ IR của X, ngoài nhóm chức ester còn thể hiện các nhóm chức OH và C=C."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      }
+    ]
+  }
+}

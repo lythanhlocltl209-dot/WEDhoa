@@ -1,0 +1,376 @@
+{
+  "lesson_id": "c1_31",
+  "section": "c1",
+  "title": "ĐỀ LUYỆN TẬP ESTER SỐ 04",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "verified",
+  "key_note": "P1 Q10 thiếu ảnh sơ đồ từ PDF gốc; đã gỡ ảnh trùng sai phần.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Thuỷ phân hoàn toàn m gam methyl acetate bằng dung dịch NaOH đun nóng thu được 8,2 gam muối. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6,0.",
+          "B": "7,4.",
+          "C": "8,2.",
+          "D": "8,8."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Triolein là tên gọi của chất béo nào dưới đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C15H31COO)3C3H5.",
+          "B": "(C17H31COO)3C3H5.",
+          "C": "(C17H35COO)3C3H5.",
+          "D": "(C17H33COO)3C3H5."
+        },
+        "answer": "D",
+        "extra_images": [
+          "quizzes/images/c1_31_p4_q2.png"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Methyl acrylate là một chất kích thích mạnh, có thể gây chóng mặt, đau đầu, hoa mắt và khó thở khi tiếp xúc với da hoặc hít phải, ester này có công thức cấu tạo thu gọn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "CH3COOCH3.",
+          "C": "C2H5COOCH3.",
+          "D": "CH2=CHCOOCH3"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Đun 12 gam acetic acid với 13,8 gam ethanol (có H2SO4 đặc làm xúc tác) đến khi phản ứng đạt tới trạng thái cân bằng, thu được 11 gam ester. Hiệu suất của phản ứng ester hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "55%.",
+          "B": "50%.",
+          "C": "62,5%.",
+          "D": "75%."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Ester được tạo thành từ 3CH COOH và 25C H OH có công thức cấu tạo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "33CH COOCH .",
+          "B": "3 2 5CH COOC H .",
+          "C": "2 5 3C H COOCH .",
+          "D": "25HCOOC H ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Một hợp chất hữu cơ X đơn chức có công thức phân tử là 3 6 2C H O . X không tác dụng với kim loại Na nhưng tác dụng được với dung dịch NaOH khi đun nóng. Chất X thuộc dãy đồng đẳng của loại hợp chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Alcohol.",
+          "B": "Ester.",
+          "C": "Aldehyde.",
+          "D": "Carboxylic acid"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Để biến một số dầu thành mỡ rắn, hoặc bơ nhân tạo người ta thực hiện quá trình nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Làm lạnh",
+          "B": "Xà phòng hóa.",
+          "C": "Hydrogen hóa (có xúc tác Ni)",
+          "D": "Cô cạn ở nhiệt độ cao."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Số đồng phân ester ứng với công thức phân tử C4H8O2 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Cho các chất sau: (1) CH3COOH, (2) CH3COOCH3, (3) C2H5OH, (4) C2H5COOH. Chiều tăng dần nhiệt độ sôi (từ trái sang phải) là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2), (3), (4).",
+          "B": "(2), (3), (1), (4).",
+          "C": "(4), (3), (2), (1).",
+          "D": "(3), (1), (2), (4)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Cho sơ đồ chuyển hoá giữa các hợp chất hữu cơ: Công thức cấu tạo của Z là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3 COOH.",
+          "B": "CH3 COONH4 .",
+          "C": "CH3 CHO.",
+          "D": "HOCH2 CHO."
+        },
+        "answer": "C",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      },
+      {
+        "id": 11,
+        "question": "Thuỷ phân ester E có công thức phân tử 4 8 2C H O với xúc tác acid vô cơ loãng, thu được hai sản phẩm hữu cơ ,XY (chỉ chứa các nguyên tử C, H,O ). Từ X có thể điều chế trực tiếp ra Y bằng một phản ứng duy nhất. Chất X là chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Acetic acid",
+          "B": "Ethyl alcohol.",
+          "C": "Ethyl acetate.",
+          "D": "Formic acid"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 5 gam dầu dừa và 10 mL dung dịch NaOH 40%. Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 30 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi. Để nguội hỗn hợp. Bước 3: Rót vào hỗn hợp 15 - 20 mL dung dịch NaCl bão hòa, nóng, khuấy nhẹ rồi để yên. Phát biểu nào sau đây về thí nghiệm trên sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sau bước 3, thấy có lớp chất rắn màu trắng nổi lên là glycerol.",
+          "B": "Ở bước 3, thêm dung dịch NaCl bão hòa là để tách muối của acid béo ra khỏi hỗn hợp.",
+          "C": "Ở bước 2, việc thêm nước cất để đảm bảo phản ứng thủy phân xảy ra.",
+          "D": "Trong thí nghiệm trên, có xảy ra phản ứng xà phòng hóa chất béo."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế theo phản ứng sau: (CH3CO)2O + HOC6H4COOH o 2 4 ®ÆcH SO , t CH3COOC6H4COOH + CH3COOH acetic anhydride salicylic acid aspirin Để sản xuất 2 triệu viên thuốc aspirin cần tối thiểu m kg salicylic acid. Biết rằng mỗi viên thuốc có chứa 81 mg aspirin và hiệu suất phản ứng đạt 75%. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "184,5.",
+          "B": "165,6.",
+          "C": "124,2.",
+          "D": "114,6."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Từ ester E (C5H8O2 ) thực hiện sơ đồ các phản ứng: Cho các phát biểu sau: (a) Z là ammonium propionate. (b) T là propionic acid. (c) E là vinyl propionate. (d) X là sodium acetate. Số phát biểu đúng là?",
+        "image": "quizzes/images/c1_31_p2_q14.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây KHÔNG đúng về hợp chất dưới đây?",
+        "image": "quizzes/images/c1_31_p2_q15.png",
+        "table_html": null,
+        "options": {
+          "A": "Có phản ứng hydrogen hoá khi có mặt Ni, đun nóng.",
+          "B": "Thuỷ phân trong môi trường acid thu được glycerol.",
+          "C": "Tồn tại ở thể rắn ở nhiệt độ phòng.",
+          "D": "Mạch carbon của acid béo đều ở dạng cis-."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Chất nào sau đây có thể là chất giặt rửa tổng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COONa",
+          "B": "CH3[CH2]16COOK.",
+          "C": "CH3[CH2]10CH2OSO3Na.",
+          "D": "CH3[CH2]11CO3Na."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Cho chất béo X có công thức cấu tạo như sau: CH2 CH CH2 O O O CO CO [CH2]7 [CH2]16 CH3 CH CH [CH2]7 CH3 CO [CH2]7 CH CH CH2 CH CH [CH2]4 CH3 Khi cho X tác dụng lần lượt với: Cu(OH)2/ OH-; dung dịch KOH (đun nóng); dung dịch Br2; H2 (xúc tác Ni, đun nóng); O2. Số trường hợp có phản ứng xảy ra là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Xà phòng và chất giặt rửa có nhiều ưu nhược điểm. Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Xà phòng và chất giặt rửa tự nhiên khó bị phân hủy sinh học nên gây ô nhiễm môi trường.",
+          "B": "Không nên dùng xà phòng với nước cứng do tạo kết tủa bám trên bề mặt vải, làm hỏng vải.",
+          "C": "Chất giặt rửa tổng hợp dùng được với nước cứng.",
+          "D": "Chất giặt rửa tổng hợp khó bị phân hủy sinh học, gây ô nhiễm môi trường"
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Ethyl propionate là một ester có mùi dứa chín.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của ethyl propionate là CH3COOC2H5.",
+          "b": "Ở điều kiện thường, ethyl propionate là chất khí.",
+          "c": "Phản ứng thủy phân ethyl propionate trong môi trường acid là phản ứng thuận nghịch.",
+          "d": "Ethyl propionate được điều chế từ propanoic acid và ethyl alcohol."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Công thức hóa học của aspirin được cho ở hình bên.",
+        "image": "quizzes/images/c1_31_p3_q2.png",
+        "table_html": null,
+        "items": {
+          "a": "Aspirin có chứa nhóm chức của ester và carboxylic acid.",
+          "b": "Aspirin tham gia phản ứng với dung dịch NaHCO3 giải phóng khí CO2.",
+          "c": "1 mol aspirin phản ứng với tối đa 2 mol NaOH",
+          "d": "Công thức phân tử của aspirin là C9H8O4."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "extra_images": [
+          "quizzes/images/c1_31_p4_q2.png"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Hợp chất hữu cơ X (chứa một loại nhóm chức) có thành phần nguyên tố gồm: 54,54% C; 9,10% H và 36,36% O. Cho phổ khối lượng và phổ IR của X như sau: Biết peak cơ bản có m/z = 43 (peak có cường độ cao nhất) trên phổ khối lượng của X ứng với ion [CH3CO]+.",
+        "image": "quizzes/images/c1_31_p3_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "X có công thức phân tử là C4H8O2",
+          "b": "Đặc trưng cho các liên kết trong nhóm chức trong X là 2 peak ở vùng gần khu vực 3000 cm-1 và 1700 cm-1",
+          "c": "X có mùi thơm và dễ tan trong nước",
+          "d": "Thủy phân hoàn toàn X trong môi trường kiềm thu được chất hữu cơ ở thể lỏng có M= 46 amu."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Đun nóng hỗn hợp ethylene glycol và carboxylic acid X (hai chức, mạch carbon phân nhánh) với xúc tác H2SO4 đặc, thu được sản phẩm hữu cơ chứa chất Y mạch hở, có công thức phân tử là C6H8O5 .",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X có 4 nguyên tử hydrogen trong phân tử.",
+          "b": "Y có đồng phân hình học.",
+          "c": "Y có chứa một chức ester.",
+          "d": "X có 3 liên kết 𝜋 trong phân tử."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Thực hiện phản ứng ester hóa giữa HOOC – COOH với hỗn hợp CH3OH và C2H5OH thu được tối đa bao nhiêu ester hai chức?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Quan sát hình sau. Hình 1. Minh hoạ phương pháp điều chế isoamyl acetate trong phòng thí nghiệm Cho các phát biểu liên quan tới Hình 1 như sau: (1) Hỗn hợp chất lỏng trước phản ứng trong bình cầu có nhánh gồm isoamyl alcohol, acetic acid và sulfuric acid đặc. (2) Trong phễu chiết, lớp chất lỏng nặng hơn có thành phần chính là isoamyl acetate. (3) Nhiệt kế dùng để kiểm soát nhiệt độ trong bình cầu có nhánh. (4) Phễu chiết dùng để tách isoamyl acetate ra khỏi hỗn hợp sau phản ứg. (5) Nước làm lạnh cho chảy vào ống sinh hàn ở vị trí (1) và chảy ra ở vị trí (2). (6) Để hiệu suất phản ứng cao hơn nên dùng dung dịch acetic acid 15%. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "answer": "4",
+        "extra_images": [
+          "quizzes/images/c1_31_p4_q2.png"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Tại một cơ sở sản xuất xà phòng, người ta đun nóng 51,6 kg dầu thực vật (giả thiết chỉ chứa chất béo) với 36 lít dung dịch NaOH 6 M (dùng dư 20% so với lượng cần thiết). Toàn bộ lượng muối tạo thành sản xuất được tối đa k bánh xà phòng thơm, mỗi bánh nặng 90 g và có chứa 80% khối lượng muối của acid béo. Giá trị của k là",
+        "image": null,
+        "table_html": null,
+        "answer": "740"
+      },
+      {
+        "id": 4,
+        "question": "Thủy phân một triglyceride X bằng dung dịch NaOH, thu được hỗn hợp muối gồm sodium palmitate, sodium stearate và glycerol. Có bao nhiêu triglyceride X thỏa mãn tính chất trên?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 5,
+        "question": "Dựa vào các thông tin cung cấp dưới đây để trả lời câu hỏi: Vào những năm 1980, các nhà nghiên cứu phát hiện ra rằng mặc dù cùng có chế độ ăn sử dụng nhiều thực phẩm chứa hàm lượng chất béo cao nhưng tỷ lệ mắc bệnh tim ở người Inuit (Greenland) thấp hơn nhiều so với người Hoa Kỳ. Điều gì đã tạo nên sự khác biệt? Các kết quả nghiên cứu đã chỉ ra rằng sự khác biệt này là do nguồn gốc của các chất béo được sử dụng. Chế độ ăn của người Inuit sử dụng các chất béo có chứa nhiều acid béo omega-3, trong khi đó người Hoa Kỳ sử dụng chất béo có chứa nhiều acid béo omega-6. Acid béo omega-3 (acid béo không no với liên kết đôi đầu tiên ở vị trí số 3 khi đánh số từ nhóm methyl) là chất dinh dưỡng thiết yếu mà cơ thể cần được bổ sung. Sự có mặt acid béo omega-3 trong cơ thế giúp giảm nguy cơ mắc bệnh huyết áp, giảm viêm do viêm khớp dạng thấp. Các loại thực phẩm chứa nhiều omega–3 bao gồm dầu hạt lanh, dầu hạt cải, cá hồi, cá trích, cá mòi …. Để bổ sung đầy đủ hàm lượng omega-3 cho cơ thể, cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) khuyến nghị người trưởng thành trung bình nên ăn hai khẩu phần cá nặng 6 ounce (tương đương khoảng 170 gram) mỗi tuần. Một số loại acid béo thiết yếu cần thiết cho cơ thể Một loại acid béo thiết yếu khác cũng rất cần thiết cho cơ thể là omega-6. Sự có mặt của omega-6 cũng góp phần giảm đi các bệnh lí về tim mạch. Tuy nhiên khác với omega-3 việc bổ sung quá nhiều omega-6 có thể làm các triệu chứng viêm trở nên nặng hơn. Tỷ lệ sử dụng các thực phẩm chứa acid béo omega-6 và omega- 3 không quá 4 : 1 được coi là tốt nhất cho sức khỏe. (Nguồn: General Organic and Biological Chemistry An Integrated Approach by Kenneth W. Raymond) Cho các phát biểu sau: (1) Sử dụng thực phẩm giàu omega-3 có thể làm giảm nguy cơ mắc bệnh về tim mạch. (2) Acid béo thiết yếu là acid béo cần thiết mà cơ thể con người có thể tự tổng hợp được. (3) Có thể bổ sung omega-6 từ dầu hạt lanh, dầu hạt cải, cá hồi, cá trích, cá mòi….. (4) Linolenic acid là acid béo omega-3; Arachidonic acid là acid béo omega -6. (5) Không nên bổ sung quá nhiều các nguồn thực phẩm có chứa omega-6 (6) Tỉ lệ omega-6 được bổ sung nên gấp 4 lần omega-3 để tốt cho sức khỏe. (7) Các acid béo omega đều có khả năng tham gia phản ứng cộng hydrogen trong điều kiện thích hợp. Số phát biểu đúng là?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 6,
+        "question": "Xét phản ứng oxi hoá tristearin: Cho biết nhiệt tạo thành chuẩn của các chất: Giả thiết trong cơ thể, tristearin bị oxi hoá để giải phóng năng lượng theo phản ứng trên. Năng lượng (kJ) cung cấp cho cơ thể bởi 1 g chất béo tristearin là a (kJ). Tính a? (làm tròn đến giá trị số nguyên gần nhất).",
+        "image": "quizzes/images/c1_31_p6_q6.png",
+        "table_html": null,
+        "answer": "40"
+      }
+    ]
+  }
+}

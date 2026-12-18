@@ -1,0 +1,540 @@
+{
+  "lesson_id": "c1_17",
+  "section": "c1",
+  "title": "BÀI TẬP SƠ ĐỒ BIẾN HÓA LIÊN QUAN ĐẾN ESTER-ĐỀ",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "verified",
+  "key_note": "P1 Q11/Q16/Q19 và P3 Q31/Q32/Q34/Q40 thiếu ảnh sơ đồ từ PDF gốc.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Cho sơ đồ chuyển hóa giữa các hợp chất hữu cơ: Tripalmitin 0NaOH, t+ -> X HCl+ -> Y 2 4(d ) CH OH H SO , t -> Z. Tên gọi của Z là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methyl palmitate.",
+          "B": "methyl linoleate.",
+          "C": "ethyl palimitate.",
+          "D": "methyl oleate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Cho sơ đồ chuyển hóa sau: C4H8O2 → X → Y → Z → C2H6. Công thức phân tử của X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3CH2CH2OH và C2H5COONa.",
+          "B": "CH3CH2OH và CH3COONa.",
+          "C": "CH3CH2CH2OH và C2H5COOH.",
+          "D": "CH3CH2OH và CH3COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Cho sơ đồ chuyển hóa sau : + -> -> -> -> -> 2 3 2H O [Ag(NH ) ]OHCuO HCl A 24C H A B C D E Các chất A, B, C, D, E trong sơ đồ lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH, CH3CHO, CH3COONH4, CH3COOH, CH3COOC2H5",
+          "B": "C2H5OH, CH3COOH, CH3CHO, CH3COO-C2H5",
+          "C": "CH3CHO, C2H5OH, CH3COOH, CH3COOC2H5",
+          "D": "CH3COOH, CH3CHO, C2H5OH, CH3COOC2H5"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Cho sơ đồ phản ứng sau: C2H6O→ X→ acetic acid 3CH OH+ -> Y. CTCT của X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3CHO, CH3COOCH3",
+          "B": "CH3CHO, C2H5COOH.",
+          "C": "CH3CHO, HCOOC2H5",
+          "D": "CH3CHO, HOCH2CH2CHO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Ester X ( C4H8O2) thỏa mãn điều kiện: X 2H O;H+ -> Y1 + Y2 ; Y1 2O ;xt -> Y2 . X có tên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "isopropyl formate",
+          "B": "Propyl formate",
+          "C": "Methyl propionate",
+          "D": "Ethyl acetate"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Cho chuỗi phản ứng sau đây : C2H2 → X → Y → Z → CH3COOC2H5 .X, Y, Z lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H4, CH3COOH, C2H5OH.",
+          "B": "CH3CHO, C2H4, C2H5OH.",
+          "C": "CH3CHO, CH3COOH, C2H5OH.",
+          "D": "CH3CHO, C2H5OH, CH3COOH"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Cho sơ đồ chuyển hóa sau (mỗi mũi tên là một phương trình phản ứng): Tinh bột → X → Y → Z → methyl acetate. Các chất Y, Z trong sơ đồ trên lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH, CH3COOH.",
+          "B": "CH3COOH, CH3OH.",
+          "C": "CH3COOH, C2H5OH.",
+          "D": "C2H4, CH3COOH"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Cho sơ đồ phản ứng: (1) X + O2 oxt, t -> carboxylic acid Y1 (2) X + H2 oxt, t -> alcohol Y2 (3) Y1 + Y2 oxt, t -> ⎯⎯⎯ Y3 + H2O Biết Y3 có công thức phân tử C6H10O2. Tên gọi của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "acrylic aldehyde.",
+          "B": "propionic aldehyde.",
+          "C": "methacrylic aldehyde.",
+          "D": "acetic aldehyde."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Chất A (C5H8O2) tham gia được phản ứng sau: C5H8O2 + NaOH(aq) 0t -> C3H5O2Na + X Nhận xét nào sau đây không đúng về các chất trong phản ứng trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Một đồng phân khác của A tham gia được phản ứng: C5H8O2 + NaOH(aq) 0t -> C3H3O2Na + C2H5OH.",
+          "B": "(X) là acetaldehyde (CH3CHO).",
+          "C": "(X) là acetylene (C2H2).",
+          "D": "(A) là vinyl propanoate (CH3CH2COOC2H3)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Cho sơ đồ chuyển hóa sau (mỗi mũi tên là một phương trình phản ứng): Tinh bột -> X -> Y -> Z -> methyl acetate. Các chất Y, Z trong sơ đồ trên lần lượt là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH, CH3COOH.",
+          "B": "CH3COOH, CH3OH.",
+          "C": "CH3COOH, C2H5OH.",
+          "D": "C2H4, CH3COOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Cho sơ đồ chuyển hoá giữa các hợp chất hữu cơ: Công thức cấu tạo của Z là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3 COOH.",
+          "B": "CH3 COONH4 .",
+          "C": "CH3 CHO.",
+          "D": "HOCH2 CHO."
+        },
+        "answer": "C",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      },
+      {
+        "id": 12,
+        "question": "Từ ester E (C5H8O2 ) thực hiện sơ đồ các phản ứng: Cho các phát biểu sau: (a) Z là ammonium propionate. (b) T là propionic acid. (c) E là vinyl propionate. (d) X là sodium acetate. Số phát biểu đúng là?",
+        "image": "quizzes/images/c1_17_p2_q12.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Hợp chất hữu cơ mạch hở X có công thức phân tử C5H10O. Chất X không phản ứng với Na, thỏa mãn sơ đồ chuyển hóa sau: + CH COOH+ H H SO ,đacNi,tXY -> -> Ester có mùi muối chín. Tên của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "pentanal.",
+          "B": "2 – methylbutanal.",
+          "C": "2,2 – dimethylpropanal.",
+          "D": "3 – methylbutanal."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Cho sơ đồ chuyển hoá: Triolein o 2+H d­ (Ni, t ) -> X o+ NaOH d­, t -> Y + HCl -> Z. Tên gọi của Z là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oleic acid.",
+          "B": "acid linoleic.",
+          "C": "stearic acid.",
+          "D": "palmitic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Cho các chất hữu cơ X, Y, Z, T, E thoả mãn các phản ứng hoá học sau: X + NaOH → C6H5ONa + Y + CH3CHO + H2O (1) Y + NaOH → T + Na2CO3 (2) CH3CHO + [Ag(NH3)2]OH → Z + … (3) Z + NaOH → E + … (4) E + NaOH → T + Na2CO3 (5) Cho biết khi cân bằng tỉ lệ mol giữa Y và NaOH trong (2) là 1 : 2. Công thức phân tử của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C11H12O4.",
+          "B": "C11H10O4.",
+          "C": "C12H20O6.",
+          "D": "C12H14O4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Hợp chất hữu cơ X (chứa C, H, O), trong đó oxygen chiếm 50% khối lượng. Từ chất X thực hiện chuyển hoá sau: Phát biểu nào sau đây là không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Chất T có thể phản ứng được với NaOH trong dung dịch theo tỉ lệ mol 1 : 2.",
+          "B": "Hai chất X và Y đều tan vô hạn trong nước ở điều kiện thường.",
+          "C": "Chất Z tác dụng được với kim loại Na và dung dịch NaOH đun nóng.",
+          "D": "Hai chất Y và Z đều hòa tan được Cu(OH)2 ở nhiệt độ thường."
+        },
+        "answer": "B",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      },
+      {
+        "id": 17,
+        "question": "Cho sơ đồ các phản ứng (theo đúng tỉ lệ mol): (1) X + 2NaOH → X1 + X2 + X3 (2) X1 + HCl → X4 + NaCl (3) X2 + HCl → X5 + NaCl (4) X3 + CuO → X6 + Cu + H2O Biết X có công thức phân tử C5H8O4 và chứa hai chức ester. Phân tử khối X3 = X4 < X5. Cho các phát biểu sau: (a) Dung dịch X3 hòa toàn được Cu(OH)2. (b) X5 là hợp chất hữu cơ tạp chức. (c) Khi có enzyme xúc tác, glucose bị lên men có thể thu được X3. (d) Các chất X4 và X6 có phản ứng tráng bạc. (e) Cho a mol X2 phản ứng với Na dư thu được a mol H2 Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Cho E (C3H6O3) và F (C4H6O5) là các chất hữu cơ mạch hở. Trong phân tử chất F chứa đồng thời các nhóm -OH, -COO- và -COOH. Cho các chuyển hóa sau : (1) E + NaOH (t°) → X + Y (2) F + NaOH (t°) → X + H2O (3) X + HCl → Z + NaCl Biết X, Y, Z là các hợp chất hữu cơ. Cho các phát biểu sau: (a) Chất X có số nguyên tử oxygen bằng số nguyên tử hydrogen. (b) Phân tử chất E chứa đồng thời nhóm -OH và nhóm -COOH. (c) Trong công nghiệp, chất Y được điều chế trực tiếp từ ethylene. (d) Nhiệt độ sôi của chất Y nhỏ hơn nhiệt độ sôi của ethyl alcohol. (e) 1 mol chất Z tác dụng với Na dư thu được tối đa 1 mol khí H2. Số phát biểu đúng là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Cho sơ đồ phản ứng sau: Biết X, Y, Z, T là các hợp chất hữu cơ. Cho các phát biểu sau: (1) Chất T chỉ chứa một nhóm -CH3. (2) Ở điều kiện thường, X và T hòa tan được Cu(OH)2 tạo thành dung dịch phức màu xanh lam. (3) X, Z, T đều tác dụng với kim loại Na. (4) T tác dụng được với Na, NaHCO3 và NaOH. (5) Khi đun nóng, Y và T phản ứng được với Cu(OH)2 tạo kết tủa màu đỏ gạch. (6) Trong công nghiệp, X là nguyên liệu để sản xuất PE Số phát biểu đúng là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "3.",
+          "C": "6.",
+          "D": "4."
+        },
+        "answer": "D",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      }
+    ],
+    "part2": [
+      {
+        "id": 20,
+        "question": "Cho sơ đồ phản ứng sau (biết X, Y, Z, T là các hợp chất hữu cơ đơn chức khác nhau): + + ++ -> -> -> -> o 2 2 3 o Br H O CH OHmen r­ îu CuO, t 6 12 6 H SO ®Æc, tC H O X Y Z T Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch chứa chất lỏng Z (nồng độ 2 – 5%) có thể dùng để tẩy cặn trong ấm đun nước.",
+          "b": "Chất T có tên là methyl acetate.",
+          "c": "Chất Y có khả năng phản ứng với Cu(OH)2/NaOH đun nóng, tạo thành dung dịch màu xanh lam thẫm.",
+          "d": "Chất X có vùng hấp thụ trên phổ hồng ngoại (IR) ở khoảng sóng với peak đặc trưng có giá trị từ 3650 – 3200 cm–1."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Ester no, đơn chức, mạch hở (X) là dung môi hữu cơ được sử dụng nhiều trong công nghiệp hóa chất. Trên phổ MS của X thấy xuất hiện peak ion phân tử có giá trị m/z = 88. Trong đời sống, X2 được điều chế từ quá trình lên men tinh bột và là một thành phần của xăng E5. Cho các phương trình hóa học sau: (1) X + NaOH ot -> X1 + X2 (2) X2 + CuO ot -> X3 + Cu + H2O (3) X3 + Br2 + H2O → X4 + HBr Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X tan tốt trong nước hơn X1 và X2.",
+          "b": "X và X4 là hai chất đồng phân.",
+          "c": "Có thể thực hiện phản ứng theo sơ đồ chuyển hóa X2 → X4 → X.",
+          "d": "Thứ tự nhiệt độ sôi được sắp xếp theo chiều X3 < X2 < X4."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Cho sơ đồ phản ứng sau (Biết X, Y, Z, T là các hợp chất hữu cơ khác nhau): + -> -> -> 24 o 24 24 1) O (kh«ng khÝ) NaBH HCOOH 2) dung dÞch H SO H SO ®Æc, tX Y Z T Biết trong phân tử chất X có 9 nguyên tử carbon. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của chất X là C9H10.",
+          "b": "Chất Y có thể làm dung môi để rửa sơn móng tay.",
+          "c": "Phổ khối lượng (MS) của chất Z có giá trị m/z lớn nhất là 60.",
+          "d": "Chất T có công thức cấu tạo HCOOCH2CH2CH3."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 23,
+        "question": "Cho sơ đồ phản ứng sau (Biết X, Y, Z, T là các hợp chất hữu cơ khác nhau): + + ++ -> -> -> -> 2 2 6 5 2 oo 4 2 4 24 H O Cu(OH) /NaOH C H CH OHHCl 3HgSO .H SO t H SO ®Æc, tX CH CHO Y Z T Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X có khả năng phản ứng tráng bạc với thuốc thử Tollens.",
+          "b": "Chất Y có tên là sodium formate.",
+          "c": "Chất Z có số nguyên tử hydrogen bằng tổng số nguyên tử carbon và oxygen.",
+          "d": "Chất T có mùi chuối chín."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 24,
+        "question": "Cho sơ đồ phản ứng sau: Biết rằng X, Y, Z, T, W là các hợp chất hữu cơ khác nhau; T chỉ chứa một loại nhóm chức. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": "quizzes/images/c1_17_p5_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Y có trong thành phần của giấm ăn.",
+          "b": "Z có trong thành phần của nước rửa tay khô có tác dụng diệt khuẩn.",
+          "c": "Phần trăm khối của O trong T là 36,36%.",
+          "d": "Công thức phân tử của W là C2H4O2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Chất X có công thức phân tử C6H8O4. Cho 1 mol X phản ứng hết với dung dịch NaOH, thu được chất Y và 2 mol chất Z. Đun Z với dung dịch H2SO4 đặc, thu được dimethyl ether. Chất Y phản ứng với dung dịch H2SO4 loãng (dư), thu được chất T. Cho T phản ứng với HBr, thu được hai sản phẩm là đồng phân cấu tạo của nhau. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất T không có đồng phân hình học.",
+          "b": "Chất X phản ứng với H2 (Ni, t0) theo tỉ lệ mol 1: 3.",
+          "c": "Chất Y có công thức phân tử C4H4O4Na2.",
+          "d": "Chất Z làm mất màu nước bromine."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Cho sơ đồ phản ứng theo đúng tỉ lệ mol (1) X + 2NaOH → X1 + X2 + X3 (2) X1 + HCl → X4 + NaCl (3) X2 + HCl → X5 + NaCl (4) X3 + CuO → X6 + Cu + H2O Biết X có công thức phân tử C6H10O4 và chứa hai chức ester; X1, X2 đều có hai nguyên tử carbon trong phân tử và khối lượng mol của X1 nhỏ hơn khối lượng mol của X2. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phân tử khối của X4 là 60.",
+          "b": "X5 là hợp chất hữu cơ tạp chức.",
+          "c": "X6 là acetic aldehyde.",
+          "d": "Phân tử X2 có hai nguyên tử oxygen."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 27,
+        "question": "Cho sơ đồ phản ứng sau (X, Y, Z, T là các hợp chất hữu cơ khác nhau): + + -> -> -> -> 24 o 22 24 O NaBH men giÊm Y 24 PbCl .CuCl H SO ®Æc, tC H X Y Z T Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đun nóng hỗn hợp gồm Y và H2SO4 đặc ở 170 – 180oC thu được C2H4.",
+          "b": "Dung dịch chất Z có khả năng đổi màu giấy quỳ tím thành đỏ.",
+          "c": "Chất X có khả năng phản ứng với I2/NaOH tạo iodoform (CH3I) kết tủa màu vàng.",
+          "d": "Chất T còn có 3 chất khác là đồng phân cùng nhóm chức ."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 28,
+        "question": "Diethylphthalate (DEP) là chất lỏng không màu, có vị đắng và mùi khó chịu được dùng để sản xuất thuốc diệt côn trùng, bảo vệ mùa màng, vật nuôi. Từ naphthalene điều chế DEP qua 2 bước sau :",
+        "image": "quizzes/images/c1_17_p6_q28.png",
+        "table_html": null,
+        "items": {
+          "a": "Có thể thu được 109,35 kg thuốc DEP từ 192 kg naphthalene. Biết hiệu suất các phản ứng (1) và (2) lần lượt là 75% và 60%.",
+          "b": "Công thức phân tử của DEP là C12H16O4.",
+          "c": "DEP thuộc loại hợp chất ester 2 chức.",
+          "d": "Phản ứng (2) thuộc loại phản ứng ester hóa."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Cho sơ đồ phản ứng sau (biết X, Y, Z, T là các hợp hữu cơ chất khác nhau và T chỉ chứa một loại nhóm chức): ++ -> -> -> 4 2 4 2 oo LiAlH C H (OH)CO t , xt H SO ®Æc, tX Y Z T Biết trong phân tử chất X có 1 nguyên tử carbon. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cho a mol chất X phản ứng với thuốc thử Tollens tạo ra 2a mol Ag.",
+          "b": "Chất Y có số nguyên tử carbon bằng số nguyên tử oxygen.",
+          "c": "Chất X, Y và T đều có vùng hấp thụ trên phổ hồng ngoại (IR) ở khoảng sóng với peak đặc trưng có giá trị khoảng 1700 ± 50 cm–1.",
+          "d": "Chất T có công thức cấu tạo CH3COO-CH2-CH2-COOCH3."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Phân tích nguyên tố hợp chất hữu cơ mạch hở E cho kết quả phần trăm khối lượng carbon, hydrogen, oxygen lần lượng là 40,68%; 5,08%; 54,24%. Phương pháp phân tích phổ khối lượng (phổ MS) cho biết E có phân tử khối bằng 118. Từ E thực hiện sơ đồ các phản ứng sau theo đúng tỉ lệ mol: (1) E + 2NaOH ot -> X + Y + Z (2) X + HCl → F + NaCl (3) Y + HCl → T + NaCl Biết: Z là alcohol đơn chức, F và T là các hợp chất hữu cơ; MF < MT. Hãy cho biết những nhận xét sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất T thuộc loại hợp chất hữu cơ tạp chức.",
+          "b": "Chất F có khả năng tham gia phản ứng tráng bạc.",
+          "c": "Trong Y, số nguyên tử carbon bằng số nguyên tử oxygen.",
+          "d": "Nhiệt độ sôi của Z thấp hơn nhiệt độ sôi của ethanol."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 31,
+        "question": "Thực hiện sơ đồ phản ứng sau: (1) (2) (3) (4) T 0,,t p xt -> polyethylene Phân tử khối của X là bao nhiêu ?",
+        "image": null,
+        "table_html": null,
+        "answer": "28",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      },
+      {
+        "id": 32,
+        "question": "Thực hiện sơ đồ phản ứng: Phân tử khối của X là?",
+        "image": null,
+        "table_html": null,
+        "answer": "88",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      },
+      {
+        "id": 33,
+        "question": "Cho E (C3H6O3) và F (C4H6O4) là hai chất hữu cơ mạch hở đều tạo từ cacboxylic acid và alcohol. Từ E và F thực hiện sơ đồ các phản ứng sau (1) E + NaOH → X + Y (2) F + NaOH → X + Y (3) X + HCl → Z + NaCl Biết X, Y, Z là các chất hữu cơ, trong đó phân tử Y không có nhóm -CH3. Cho các phát biểu sau: (a) Chất E là hợp chất hữu cơ đơn chức. (b) Chất Y là đồng đẳng của ethyl alcohol. (c) Chất E và F đều có khả năng tham gia phản ứng tráng bạc. (d) Nhiệt độ sôi của chất Z cao hơn nhiệt độ sôi của acetic acid. (e) 1 mol chất F tác dụng được tối đa với 2 mol NaOH trong dung dịch. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 34,
+        "question": "Cho sơ đồ chuyển hoá: Phân tử khối của Z bằng bao nhiêu amu?",
+        "image": null,
+        "table_html": null,
+        "answer": "180",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      },
+      {
+        "id": 35,
+        "question": "Cho sơ đồ phản ứng: Ester X (C4HnO2) +NaOH t -> Y +AgNO /NH t -> Z +NaOH t -> C2H3O2Na. Giá trị của n là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 36,
+        "question": "Cho sơ đồ các phản ứng theo đúng tỉ lệ mol: (1) X + 4AgNO3 + 6NH3 + 2H2O -> ot X1 + 4Ag + 4NH4NO3 (2) X1 + 2NaOH -> X2 + 2NH3 + 2H2O (3) X2 + 2HCl -> X3 + 2NaCl (4) X3 + C2H5OH o 24H SO ®Æc,t -> ⎯⎯⎯⎯⎯ X4 + H2O Biết X là hợp chất hữu cơ no, mạch hở, chỉ chứa một loại nhóm chức. Khi đốt cháy hoàn X2, sản phẩm thu được chỉ gồm CO2 và Na2CO3. Phân tử khối của X4 là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "146"
+      },
+      {
+        "id": 37,
+        "question": "Cho các sơ đồ phản ứng: (1) E + NaOH → X + Y; (2) F + NaOH → X + Z; (3) Y + HCl → T + NaCl Biết E, F đều là các hợp chất hữu cơ no, mạch hở, chỉ chứa nhóm chức ester (được tạo thành từ cacboxylic acid và alcohol) và trong phân tử có số nguyên tử carbon bằng số nguyên tử oxygen; E và Z có cùng số nguyên tử carbon; ME < MF < 175. Cho các phát biểu sau: (a) Nhiệt độ sôi của E thấp hơn nhiệt độ sôi của CH3COOH (b) Có hai công thức cấu tạo của F thỏa mãn sơ đồ trên. (c) Hai chất E và T có cùng công thức đơn giản nhất (d) Đốt cháy hoàn toàn Z, thu được Na2CO3, CO2 và H2O. (e) Từ X điều chế trực tiếp được CH3COOH. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 38,
+        "question": "Cho các sơ đồ phản ứng xảy ra theo đúng tỉ lệ mol: E + 2NaOH → Y + 2Z. F+ 2NaOH → Z + T + H2O Biết E, F đều là các hợp chất hữu cơ no, mạch hở, có công thức phân tử C4H6O4, được tạo thành từ cacboxylic acid và alcohol. Cho các phát biểu sau: (a) Chất T là muối của cacboxylic acid hai chức, mạch hở. (b) Chất Y tác dụng với dung dịch HCl sinh ra acetic acid. (c) Chất F là hợp chất hữu cơ tạp chức. (d) Từ chất Z điều chế trực tiếp được acetic acid. (đ) Chất E có khả năng tham gia phản ứng tráng bạc. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 39,
+        "question": "Cho E (C3H6O3) và F (C4H6O4) là hai chất hữu cơ mạch hở đều tạo từ cacboxylic acid và alcohol. Từ E và F thực hiện sơ đồ các phản ứng sau: (1) E + NaOH → X + Y (2) F + NaOH → X + Y (3) X + HCl → Z + NaCl Biết X, Y, Z là các chất hữu cơ, trong đó phân tử Y không có nhóm -CH3. Cho các phát biểu sau: (a) Chất E và F đều là các ester đa chức. (b) Có hai công thức cấu tạo phù hợp với chất E. (c) Chất X có khả năng tham gia phản ứng tráng bạc. (d) Nhiệt độ sôi của chất Z cao hơn nhiệt độ sôi của ethyl alcohol. (e) Cho a mol chất E tác dụng với Na dư thu được a mol khí H2. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 40,
+        "question": "X là hợp chất hữu cơ đơn chức. Cho X tác dụng với NaOH thu được Y và Z. Biết Z không tác dụng được với Na và có sơ đồ chuyển hóa sau: alkane đơn giản nhất Thành phần phần trăm theo khối lượng của carbon trong X là a %. Tính a (làm tròn sau dấu phảy một chữ số)",
+        "image": null,
+        "table_html": null,
+        "answer": "54,5",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      }
+    ]
+  }
+}

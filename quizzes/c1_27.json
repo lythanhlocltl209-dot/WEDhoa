@@ -1,0 +1,240 @@
+{
+  "lesson_id": "c1_27",
+  "section": "c1",
+  "title": "ĐIỀN ĐÁP ÁN NHANH CHỦ ĐỀ ESTER-LIPID",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "verified",
+  "key_note": "P2 Q24 là câu đếm (5 ý đúng); P3 Q28 thiếu ảnh sơ đồ; P3 Q29 nghi lỗi PDF CTPT.",
+  "parts": {
+    "part2": [
+      {
+        "id": 24,
+        "question": "Hình vẽ sau minh họa phương pháp điều chế isoamyl acetate trong phòng thí nghiệm Cho các phát biểu:",
+        "image": "quizzes/images/c1_27_p5_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Lúc đầu lấy vào bình cầu hỗn hợp gồm alcohol isoamylic, acetic acid và sulfuric acid đặc.",
+          "b": "Trong phễu chiết lớp chất lỏng nặng hơn có thành phần chính là isoamyl acetate.",
+          "c": "Nhiệt kế dùng để kiểm soát nhiệt độ trong bình cầu.",
+          "d": "Phễu chiết dùng tách các chất lỏng không tan vào nhau ra khỏi nhau. e. Isoamyl acetate tinh khiết có thể được sử dụng làm hương liệu phụ gia cho thực phẩm. f. Để hiệu suất phản ứng cao hơn nên dùng dung dịch acetic acid 15%. g. Nước trong ống sinh hàn được lắp cho chảy vào (1) và ra (2). Số phát biểu đúng là bao nhiêu ?"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "key_note": "Câu đếm bị phân loại vào part2: a,c,d,e,g đúng; b,f sai -> tổng 5 phát biểu đúng."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Hợp chất hữu cơ X đơn chức có CTPT C4H8O2 . Số đồng phân có thể có của X có phản ứng tráng bạc là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 2,
+        "question": "Cho các ester: benzyl formate (1); vinyl acetate (2); ethyl propionate (3); methyl acrylate (4); phenyl acetate (5). Có bao nhiêu ester phản ứng được với NaOH (đun nóng) sinh ra alcohol ?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Ester X có công thức phân tử C8H8O2. Cho X tác dụng với dung dịch NaOH, thu được sản phẩm có hai muối. Có bao nhiêu công thức cấu tạo của X thỏa mãn tính chất trên?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Hydrogen hóa chất béo lỏng (C17H33COO)3C3H5 thành chất béo rắn. Số nguyên tử hydrogen trong chất béo rắn là?",
+        "image": null,
+        "table_html": null,
+        "answer": "110"
+      },
+      {
+        "id": 5,
+        "question": "Hầu hết các triglyceride trong tự nhiên đều chứa glycerol liên kết với hai hoặc ba acid béo khác nhau. Thủy phân chất béo X trong môi trường acid thu được sản phẩm có chứa hai acid béo là stearic acid và oleic acid. Có tối đa bao nhiêu công thức cấu tạo của chất béo X thỏa mãn.",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 6,
+        "question": "Omega-3 là một loại acid béo không no thiết yếu cho cơ thể con người, đóng vai trò quan trọng trong nhiều chức năng sinh học quan trọng. Chúng được tìm thấy chủ yếu trong các loại cá béo như cá hồi, cá thu, cá ngừ, cá trích, cá mòi,... và một số nguồn thực vật như hạt lanh, hạt chia, quả óc chó. Omega-3 là acid béo không no, trong phân tử chứa nhóm C=C . Hãy cho biết nhóm C=C đầu tiên ở vị trí carbon số mấy (tính từ nhóm -CH3)?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 7,
+        "question": "Cho các chất: CH3 [CH2]14COONa, CH3[CH2]10CH2OSO3Na, CH3[CH2]16COOK, CH3[CH2]11C6H4SO3Na, CH3COONa, CH3[CH2]3COONa, (C15H31COO)3C3H5. Có bao nhiêu chất là xà phòng?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 8,
+        "question": "Cho glycerol phản ứng với hỗn hợp gồm C17H35COOH, C17H33COOH, C17H31COOH và C15H31COOH; số loại chất béo (chứa đồng thời 3 gốc acid béo khác nhau) tối đa có thể tạo thành là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "12"
+      },
+      {
+        "id": 9,
+        "question": "Sodium Dodecylbenzenesulfonate (SDBS) là một chất hoạt động bề mặt anion mạnh mẽ được sử dụng rộng rãi trong nhiều lĩnh vực khác nhau, đặc biệt là trong ngành công nghiệp tẩy rửa. Công thức cấu tạo của SDBS như hình bên. Tổng số nguyên tử hydrogen trong phân tử SDBS là bao nhiêu?",
+        "image": "quizzes/images/c1_27_p2_q9.png",
+        "table_html": null,
+        "answer": "29"
+      },
+      {
+        "id": 10,
+        "question": "Cho các phát biểu sau: (1) Một số ester có mùi thơm nên dùng làm chất tạo hương trong công nghiệp thực phẩm, mĩ phẩm. (2) Chất béo là triester của glycerol với acid béo. (3) Chất béo tan tốt trong nước. (4) Mỡ động vật, dầu thực vật có thể được dùng làm nguyên liệu để sản xuất xà phòng. (5) Phản ứng thuỷ phân ester trong môi trường acid luôn là phản ứng một chiều. Có bao nhiêu phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 11,
+        "question": "Acid alpha-linolenic (ALA) là một acid béo omega-3 thiết yếu, cơ thể chúng ta không thể tự tổng hợp được chất này và cần phải nạp vào thông qua chế độ ăn uống. ALA đóng vai trò quan trọng trong việc duy trì sức khỏe tổng thể và có thể mang lại nhiều lợi ích. Công thức khung của ALA có dạng như sau: Trong công thức cấu tạo của ALA có bao nhiêu liên kết đôi C=C ở dạng cis?",
+        "image": "quizzes/images/c1_27_p2_q11.png",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 12,
+        "question": "Cho các phát biểu sau: (1) Ester no, đơn chức, mạch hở có công thức phân tử CnH2nO2, với n ≥ 2. (2) Số nguyên tử hydrogen trong phân tử ester đơn và đa chức luôn là một số chẵn. (3) Ester vinyl acetate có đồng phân hình học. (4) HCOOCH3 có nhiệt độ sôi cao hơn C2H5OH do có phân tử khối lớn hơn. (5) Có 2 ester đơn chức X đều có tỉ khối hơi so với H2 bằng 30. (6) Thủy phân vinyl acetate trong môi trường kiềm thu được muối và aldehyde. (7) Phản ứng thủy phân ester trong môi trường kiềm là phản ứng một chiều. (8) Phản ứng thủy phân ester trong môi trường acid gọi là phản ứng xà phòng hóa (9) Các ester đều được điều chế từ cacboxylic acid và alcohol. (10) Sản phẩm trùng hợp của methyl methacrylate được dùng làm thủy tinh hữu cơ. Có bao nhiêu phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 13,
+        "question": "Có bao nhiêu hợp chất hữu cơ no, đơn chức, mạch hở, có cùng công thức phân tử C5H10O2, phản ứng được với dung dịch NaOH nhưng không có phản ứng tráng bạc?",
+        "image": null,
+        "table_html": null,
+        "answer": "9"
+      },
+      {
+        "id": 14,
+        "question": "Chất hữu cơ X có công thức phân tử C4H6O4 tác dụng với dung dịch NaOH (đun nóng) theo phương trình phản ứng: C4H6O4 + 2NaOH → 2Z + Y. Để oxi hoá hết a mol Y thì cần vừa đủ 2a mol CuO (đun nóng), sau phản ứng tạo thành a mol chất T (biết Y, Z, T là các hợp chất hữu cơ). Khối lượng phân tử của T là bao nhiêu amu?",
+        "image": null,
+        "table_html": null,
+        "answer": "58"
+      },
+      {
+        "id": 15,
+        "question": "Cho sơ đồ phản ứng: (1) E + NaOH → X + Y; (2) F + NaOH → X + Z; (3) Y + HCl → T + NaCl Biết E, F đều là hợp chất hữu cơ no, mạch hở, chỉ chứa nhóm chức ester (được tạo thành từ carboxylic acid và alcohol) và trong phân tử có số nguyên tử carbon bằng số nguyên tử oxygen, E và Z có cùng số nguyên tử carbon, ME < MF < 175. Cho các phát biểu sau: (a) Có hai công thức cấu tạo của F thỏa mãn sơ đồ trên. (b) Hai chất E và F có cùng công thức đơn giản nhất. (c) Đốt chay hoàn toàn Z, thu được Na2CO3, CO2 và H2O. (d) Từ X điều chế trực tiếp được CH3COOH. (e) Nhiệt độ sôi của T cao hơn nhiệt độ sôi của C2H5OH. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 16,
+        "question": "Cho các phát biểu sau: (1) Chất béo là ester của glycerol và các acid béo. (2) Chất béo nhẹ hơn nước, không tan trong nước nhưng tan nhiều trong dung môi hữu cơ. (3) Phản ứng thủy phân chất béo trong môi trường acid là phản ứng thuận nghịch. (4) Chất béo được gọi chung là triglyceride. (5) Hydrogen hoá hoàn toàn triolein thu được tristearin. (6) Tristearin, triolein có công thức lần lượt là (C17H33COO)3C3H5, (C17H35COO)3C3H5. (7) Chất béo bị thủy phân khi đun nóng trong dung dịch kiềm. (8) Triolein có khả năng tham gia phản ứng cộng hydrogen khi đun nóng có xúc tác, nhiệt độ và áp suất. (9) Sản phẩm của phản ứng xà phòng hoá chất béo là acid béo và glycerol. (10) Trong công nghiệp có thể chuyển hoá chất béo lỏng thành chất béo rắn. Có bao nhiêu phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "answer": "8"
+      },
+      {
+        "id": 17,
+        "question": "Thủy phân một triglyceride X bằng dung dịch NaOH, thu được hỗn hợp muối gồm sodium oleate, sodium stearate (có tỉ lệ mol tương ứng là 1: 2) và glycerol. Có bao nhiêu triglyceride X thỏa mãn tính chất trên?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 18,
+        "question": "Cho các phát biểu sau: (a) Ester có nhiệt độ sôi thấp hơn so với carboxylic acid có cùng số nguyên tử carbon. (b) Khi thủy phân ester no, đơn chức, mạch hở trong dung dịch kiềm luôn thu được muối và alcohol. (c) Chất béo nặng hơn nước, không tan trong nước nhưng tan nhiều trong dung môi hữu cơ. (d) Phản ứng thủy phân chất béo trong môi trường acid là phản ứng thuận nghịch. Số phát biểu đúng là bao nhiêu ?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 19,
+        "question": "Hợp chất hữu cơ X có công thức phân tử là C4H8O2. Cho phổ IR và phổ MS của X? Hỏi nếu thủy phân X trong môi trường kiềm được alcohol có phân tử khối là bao nhiêu?",
+        "image": "quizzes/images/c1_27_p4_q19.png",
+        "table_html": null,
+        "answer": "32"
+      },
+      {
+        "id": 20,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 5 gam mỡ lợn và 10 mL dung dịch NaOH 40%. Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 30 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi. Để nguội hỗn hợp. Bước 3: Rót thêm vào hỗn hợp 15 – 20 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ. Để yên hỗn hợp. Cho các phát biểu sau: (1) Sau bước 3 thấy có lớp chất rắn màu trắng nổi lên là glycerol. (2) Vai trò của dung dịch NaCl bão hòa ở bước 3 là để tách muối sodium của acid béo ra khỏi hỗn hợp. (3) Ở bước 2, nếu không thêm nước cất, hỗn hợp bị cạn khô thì phản ứng thủy phân không xảy ra. (4) Ở bước 1, nếu thay mỡ lợn bằng dầu dừa thì hiện tượng thí nghiệm sau bước 3 vẫn xảy ra tương tự. (5) Trong công nghiệp, phản ứng ở thí nghiệm trên được ứng dụng để sản xuất xà phòng và glycerol. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 21,
+        "question": "Cho tất cả các đồng phân đơn chức, mạch hở, có cùng công thức phân tử C2H4O2 lần lượt tác dụng với: Na, NaOH, NaHCO3. Có bao nhiêu phản ứng hóa học xảy ra?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 22,
+        "question": "Cho E (C3H6O3) và F (C4H6O4) là hai chất hữu cơ mạch hở đều tạo từ carboxylic acid và alcohol. Từ E và F thực hiện sơ đồ các phản ứng sau: (1) E + NaOH → X + Y (2) F + NaOH → X + Y (3) X + HCl → Z + NaCl Biết X, Y, Z là các chất hữu cơ, trong đó phân tử Y không có nhóm -CH3. Cho các phát biểu sau: (a) Chất E và F đều là các ester đa chức. (a) Có hai công thức cấu tạo phù hợp với chất E. (a) Chất X có khả năng tham gia phản ứng tráng bạc. (a) Nhiệt độ sôi của chất Z cao hơn nhiệt độ sôi của ethyl alcohol. (a) Cho a mol chất E tác dụng với Na dư thu được a mol khí H2. Số phát biểu đúng trong các phát biểu trên là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 23,
+        "question": "Thủy phân ester X mạch hở có công thức phân tử C4H6O2, sản phẩm thu được có khả năng tráng gương. Có bao nhiêu đồng phân ester có cùng công thức phân tử C4H6O2 thỏa mãn tính chất trên?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 25,
+        "question": "Methyl salicylate dùng làm thuốc xoa bóp giảm đau, được điều chế bằng phản ứng giữa salicylic acid ( o-hydroxy benzoic acid) và methanol. Cho các nhận định sau: (1) Methyl salicylate tác dụng tối đa với NaOH trong dung dịch theo tỉ lệ mol 1 : 2. (2) Methyl salicylate tác dụng tối đa với dung dịch Br2 theo tỉ lệ mol 1 : 3. (3) Methyl salicylate tác dụng tối đa với H2 (xt Ni, t°) theo tỉ lệ mol 1 : 3. (4) Số liên kết π trong salicylic acid là 5. (5) Methyl salicylate là hợp chất hữu cơ đa chức. Số phát biểu đúng là bao nhiêu ?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 26,
+        "question": "Cho các phát biểu sau: (a) Một số ester có mùi thơm, không độc như benzyl formate, ethyl formate, … được dùng làm chất tạo hương trong công nghệ thực phẩm. (b) Khi thủy phân các ester no, mạch hở trong môi trường kiềm đều thu được muối và alcohol. (c) Tripanmitin và triolein đều tồn tại trạng thái rắn ở điều kiện thường. (d) Dầu mỡ để lâu bị ôi do liên kết đôi C=C trong dầu mỡ bị oxi hóa chậm bởi oxygen trong không khí. Số phát biểu đúng là bao nhiêu ?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 27,
+        "question": "Hợp chất hữu cơ X (chứa một loại nhóm chức) có thành phần nguyên tố gồm: 54,54% C; 9,10% H và 36,36% O. Cho phổ IR và MS của X như sau Biết peak cơ bản có m/z = 43 (peak có cường độ cao nhất) trên phổ khối lượng của X ứng với ion [CH3CO]+. Nếu cho X phản ứng với NaOH vửa đủ thì thu được sản phẩm hữu cơ ở thể lỏng có phân tử khối là bao nhiêu amu?",
+        "image": "quizzes/images/c1_27_p6_q27.png",
+        "table_html": null,
+        "answer": "46"
+      },
+      {
+        "id": 28,
+        "question": "Thực hiện sơ đồ chuyển hoá: Phân tử khối của Z là bao nhiêu amu?",
+        "image": null,
+        "table_html": null,
+        "answer": "180",
+        "key_note": "Thiếu ảnh sơ đồ phản ứng từ PDF gốc."
+      },
+      {
+        "id": 29,
+        "question": "Đun nóng hợp chất hữu cơ E (C6H10O3, mạch hở) với dung dịch NaOH dư. Sau khi phản ứng xảy ra hoàn toàn, thu được ethylene glycol và muối của một carboxylic acid đơn chức. Số công thức cấu tạo phù hợp với E là",
+        "image": null,
+        "table_html": null,
+        "answer": "2",
+        "key_note": "Nghi lỗi PDF: C6H10O3 thiếu 1 O so với diester C6H10O4."
+      },
+      {
+        "id": 30,
+        "question": "Cho hai chất hữu cơ mạch hở E, F có cùng công thức đơn giản nhất là CH2O. Các chất E, F, X tham gia phản ứng theo đúng tỉ lệ mol như sơ đồ dưới đây: E + NaOH → X + Y F + NaOH → X + Z X + HCl → T + NaCl Biết: X, Y, Z, T là các chất hữu cơ và ME < MF < 100. Cho các phát biểu sau: (a) Chất X có khả năng tham gia phản ứng tráng bạc. (b) Từ chất Y điều chế trực tiếp được acetic acid. (c) Oxi hóa Z bằng CuO, thu được acetic aldehyde. (d) Chất F làm quỳ tím chuyển thành màu đỏ. (e) Chất T có nhiệt độ sôi lớn hơn ethyl alcohol. Số phát biểu đúng là bao nhiêu ?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      }
+    ]
+  }
+}

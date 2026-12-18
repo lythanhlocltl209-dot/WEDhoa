@@ -1,0 +1,451 @@
+{
+  "lesson_id": "c1_16",
+  "section": "c1",
+  "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 3 (NÂNG CAO)",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "verified",
+  "key_note": "P2 Q9 (MCQ B; e=Đ, f=S), P2 Q26 (MCQ C) và P3 Q8 (MCQ A) bị phân loại nhầm từ PDF.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Đun sôi hỗn hợp gồm ethyl alcohol và acetic acid (có acid H2SO4 đặc xúc tác) sẽ xảy ra phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "trùng ngưng.",
+          "B": "trùng hợp.",
+          "C": "ester hóa.",
+          "D": "xà phòng hóa."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Ester X được tạo bởi ethyl alcohol và acetic acid. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "HCOOC2H5.",
+          "C": "HCOOCH3.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Ester X được tạo bởi methyl alcohol và acetic acid. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOC2H5.",
+          "B": "CH3COOC2H5.",
+          "C": "CH3COOCH3.",
+          "D": "HCOOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Sản phẩm của phản ứng ester hóa giữa methyl alcohol và propionic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "propyl propionate.",
+          "B": "methyl propionate.",
+          "C": "propyl formate.",
+          "D": "methyl acetate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Este được tạo thành từ phản ứng este hóa giữa CH3COOH và C2H5OH có công thức nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3OC2H5.",
+          "B": "CH3COOCH3",
+          "C": "CH3COOC2H5.",
+          "D": "C2H5COOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Thực hiện phản ứng ester hóa giữa HOOC – COOH với hỗn hợp CH3OH và C2H5OH thu được tối đa bao nhiêu ester hai chức?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Thực hiện phản ứng ester hóa giữa HOCH2CH2OH với hỗn hợp CH3COOH và C2H5COOH thu được tối đa bao nhiêu ester hai chức?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3",
+          "B": "2",
+          "C": "1",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Thực hiện phản ứng ester hoá sau: cho 0,1 mol alcohol tác dụng với 0,1 mol carboxylic acid, có mặt H2SO4 đặc làm xúc tác. Đồ thị nào sau đây biểu diễn sự thay đổi số mol (n) alcohol theo thời gian (t)?",
+        "image": "quizzes/images/c1_16_p1_q10.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Ester thường được điều chế bằng cách đun hỗn hợp carboxylic acid, alcohol và dung dịch sulfuric acid đặc. Khi đó xảy ra phản ứng ester hóa. Cho các phát biểu sau: (1) Dung dịch sulfuric acid đặc đóng vai trò là chất xúc tác cho phản ứng ester hóa. (2) Phản ứng ester hóa là phản ứng 1 chiều. (3) Methyl formate được điều chế từ formic acid và methyl alcohol. (4) Trong phản ứng ester hóa, nguyên tử H (RCOOH) được thế bởi R’ (R’OH). Số phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Một số ester được điều chế bằng phương pháp khác. Chẳng hạn, vinyl acetate có thể được tổng hợp từ acetic acid và acetylene, sử dụng zinc acetate làm xúc tác theo phương trình hóa học sau: CH3COOH + CH≡CH -> CH3COOCH=CH2 (1) Cho các phát biểu sau: (1) Phản ứng (1) được gọi là phản ứng ester hóa. (2) Vinyl acetate còn được tổng hợp từ acetic acid và ethanol. (3) Vinyl acetate tác dụng với H2 dư (Ni, to) thu được ethyl acetate. (4) Vinyl acetate còn được điều chế từ acetic acid, ethylene và oxygen Số phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Hoàn thành các phương trình phản ứng theo sơ đồ (X, Y, Z, T, W là các hợp chất hữu cơ khác nhau; T chỉ chứa một loại nhóm chức): Tổng phân tử khối của T và W là?",
+        "image": "quizzes/images/c1_16_p2_q13.png",
+        "table_html": null,
+        "options": {
+          "A": "207.",
+          "B": "218.",
+          "C": "278.",
+          "D": "292."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Một học sinh tiến hành tổng hợp isoamyl acetate (thành phần chính của dầu chuối) từ acetic acid và isoamyl alcohol theo phương trình hóa học sau: Sau thí nghiệm, tiến hành phân tách sản phẩm. Ghi phổ hồng ngoại của acetic acid, isoamyl alcohol và isoamyl acetate. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng như sau: Liên kết O-H (alcohol) O-H (carboxylic acid) CO= (ester, carboxylic acid) Số sóng (cm-1) 3650-3200 3300-2500 1780-1650 Cho các phát biểu sau: (a) Phản ứng tổng hợp trong thí nghiệm này là phản ứng thủy phân ester. (b) Phổ hồng ngoại có số sóng hấp thụ ở 13350 cm− là phổ của isoamyl alcohol. (c) Phổ hồng ngoại có số sóng hấp thụ ở 1750 cm-1 mà không có số sóng hấp thụ đặc trưng của liên kết OH− là phổ của isoamyl acetate. (d) Dựa vào phổ hồng ngoại, phân biệt được acetic acid, isoamyl alcohol và isoamyl acetate. Số phát biểu đúng?",
+        "image": "quizzes/images/c1_16_p2_q14.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Isoamyl acetate được dùng để tạo mùi chuối trong thực phẩm. Chất này cũng được dùng làm dung môi vecni và sơn mài cũng như dùng làm chất dẫn dụ các đàn ong mật đến một địa điểm nhỏ. Trong phòng thí nghiệm, isoamyl acetate được điều chế từ acetic acid và isoamyl alcohol với xúc tác H2SO4 đặc, ở nhiệt độ khoảng 145 °C theo mô hình thí nghiệm sau: Sau thí nghiệm, tiến hành phân tách sản phẩm. Ghi phổ hồng ngoại của acetic acid, isoamyl alcohol và isoamyl acetate. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau: Liên kết O–H (alcohol) O–H (carboxylic acid) C=O (ester, carboxylic acid) C–O (ester) Số sóng (cm–1) 3 650 – 3 200 3 300 – 2 500 1 780 – 1 650 1 300 – 1 000 Biết nhiệt độ sôi của các chất acetic acid, isoamyl alcohol và isoamyl acetate lần lượt là 117,9 °C; 131,1 °C và 142 °C. Cho các phát biểu sau: (1) Không thể dùng phương pháp chưng cất phân đoạn để tách các chất lỏng trong hỗn hợp sau phản ứng. (2) Dựa vào phổ hồng ngoại, có thể phân biệt được acetic acid, isoamyl alcohol và isoamyl acetate. (3) Chất lỏng trong bình hứng chỉ có isoamyl acetate. (4) Vai trò của ống sinh hàn để ngưng tụ chất lỏng, nước vào ở (1) và nước ra ở (2). Số phát biểu đúng?",
+        "image": "quizzes/images/c1_16_p3_q15.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Một học sinh tiến hành tổng hợp isoamyl acetate (thành phần chính của dầu chuối, khối lượng riêng 0,88 gam/mL) từ acetic acid và isoamyl alcohol với xúc tác H2SO4 đặc, ở nhiệt độ khoảng 145°C. Trước tiên, cho vào bình cầu 5 mL isoamyl alcohol 90%, 6 mL acetic acid 99% và vài giọt H₂SO₄ đặc làm xúc tác. Sau đó, lắp ống sinh hàn và đun hỗn hợp ở khoảng 145°C trong vòng 30–45 phút để phản ứng diễn ra. Khi phản ứng kết thúc, để nguội hỗn hợp rồi rót vào phễu chiết có chứa khoảng 20 mL nước cất. Tiến hành chiết để thu lấy isoamyl acetate theo mô hình thí nghiệm sau: Cho biết nhiệt độ sôi của các chất như sau: Chất acetic acid isoamyl alcohol isoamyl acetate Nhiệt độ sôi (0C) 117,9 131,1 142,0 Cho các phát biểu sau: (a) Phản ứng tổng hợp trong thí nghiệm trên là phản ứng ester hóa. (b) Không dùng được phương pháp chưng cất phân đoạn để tách các chất lỏng trong hỗn hợp sau phản ứng. (c) Chất lỏng sinh ra có mùi dầu chuối nên trong bình hứng chỉ có isoamyl acetate. (d) Bộ dụng cụ chiết (được mô tả ở hình trên) dùng để tách các chất lỏng không tan vào nhau.Trong trường hợp này, isoamyl acetate là lớp chất lỏng nhẹ hơn và được thu sau cùng. Số phát biểu đúng?",
+        "image": "quizzes/images/c1_16_p3_q16.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Quan sát hình sau: Cho các phát biểu liên quan như sau: (a) Hỗn hợp chất lỏng trước phản ứng trong bình cầu có nhánh gồm isoamyl alcohol, acetic acid và sulfuric acid đặc. (b) Trong phễu chiết, lớp chất lỏng nặng hơn có thành phần chính là isoamyl acetate. (c) Nhiệt kế dùng để kiểm soát nhiệt độ trong bình cầu có nhánh. (d) Phễu chiết dùng để tách isoamyl acetate ra khỏi hỗn hợp sau phản ứng. (e) Nước làm lạnh cho chảy vào ống sinh hàn ở vị trí số (1) và chảy ra ở vị trí số (2). Phát biểu đúng là",
+        "image": "quizzes/images/c1_16_p4_q17.png",
+        "table_html": null,
+        "options": {
+          "A": "(a), (b), (d).",
+          "B": "(b), (c), (d), (e).",
+          "C": "(a), (c), (d), (e).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Tiến hành thí nghiệm điều chế isoamyl acetate (có mùi chuối chín) theo thứ tự các bước sau đây: Bước 1. Cho 3 mL isoamyl alcohol, 4 mL acetic acid và 5 mL H2SO4 đặc vào bình cầu, lắc đều và đun nhẹ trong khoảng 7-8 phút. Bước 2. Để nguội chất lỏng ở bình hứng, thêm 10 mL dung dịch NaCl bão hoà và cho sang phễu chiết để tách sản phẩm thu được. Cho các phát biểu sau: (1) Việc thêm dung dịch NaCl bão hoà giúp tách isoamyl acetate dễ dàng hơn. (2) Trong phễu chiết, lớp chất lỏng phía dưới có thành phần chính là isoamyl acetate. (3) Phản ứng điều chế isoamyl acetate trong thí nghiệm trên là phản ứng ester hoá. (4) Vai trò của H2SO4 đặc là chất xúc tác và hút nước để tăng hiệu suất phản ứng thuận và phản ứng xảy ra nhanh hơn. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_16_p4_q18.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 19,
+        "question": "Isoamyl acetate (d = 0,876 g/mL) có mùi chuối nên được dùng làm hương liệu nhân tạo. Trong ngành sơn, isoamyl acetate được dùng làm dung môi sơn mài. Isoamyl acetate được điều chế theo các bước sau: Bước 1. Cho vào bình cầu 15 mL isoamyl alcohol (d = 0,810 g/mL), 10 mL acetic acid (d = 1,049 g/mL) và 7,0 mL H2SO4 đậm đặc, cho thêm vào bình vài viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu. Sau đó đun nóng bình cầu trong khoảng 1 giờ. Bước 2. Sau khi đun, để nguội rồi rót sản phẩm vào phễu chiết, lắc đều rồi để yên khoảng 5 phút, chất lỏng tách thành hai lớp, loại bỏ phần chất lỏng phía dưới, lấy phần chất lỏng phía trên. Bước 3. Cho từ từ dung dịch Na2CO3 10% vào phần chất lỏng thu lấy ở bước 2 và lắc đều cho đến khi không còn khí thoát ra, thêm tiếp 20 mL dung dịch NaCl bão hòa rồi để yên khi đó chất lỏng tách thành hai lớp. Chiết lấy phần chất lỏng phía trên, làm khan, ta thu được isoamyl acetate. Cho các phát biểu sau: (1) Isoamyl acetate rất ít tan trong nước vì có khối lượng riêng nhỏ hơn khối lượng riêng của nước. (2) Ở bước 3, không thể thay dung dịch Na2CO3 bằng dung dịch NaOH dư. (3) Ở bước 1, xảy ra phản ứng thế nhóm -OH của alcohol bằng gốc CH3COO-. (4) Nếu hiệu suất phản ứng este hóa là 54% và lượng isoamyl acetate bị hao hụt tối đa 6% thì thể tích isoamyl acetate thu được là 10,4 mL. (Làm tròn kết quả đến hàng phần mười). Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "question": "Methyl butanoate là ester có mùi táo, thu được khi cho butanoic acid tác dụng với methyl alcohol có mặt H2SO4 đặc làm xúc tác. Cho các phát biểu sau: (1) Phản ứng điều chế ester ở trên là phản ứng thuận nghịch. (2) Phản ứng trên có tên gọi là phản ứng xà phòng hoá. (3) Hiệu suất phản ứng có thể đạt tối đa là 100%. (4) Khi hệ đạt tới trạng thái cân bằng, nếu thêm nước thì lượng ester thu được sẽ tăng lên. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 21,
+        "question": "Điều chế ethyl acetate trong phòng thí nghiệm theo các bước sau: + Bước 1: Cho 1 mL cồn 900, 1 mL CH3COOH nguyên chất và vài giọt dung dịch H2SO4 đặc vào ống nghiệm. + Bước 2: Lắc đều ống nghiệm, đun nóng nhẹ trên ngọn lửa đèn cồn (hoặc đun cách thủy) khoảng 5 - 6 phút ở khoảng 65 – 700C. + Bước 3: Làm lạnh, sau đó rót 2 mL dung dịch NaCl bão hòa vào ống nghiệm. Các phát biểu liên quan đến thí nghiệm trên được đưa ra như sau: (a) H2SO4 đặc có vai trò vừa làm chất xúc tác vừa làm tăng hiệu suất tạo sản phẩm. (b) Mục đích chính của việc thêm dung dịch NaCl bão hòa là để tránh phân hủy sản phẩm. (c) Sau bước 2, trong ống nghiệm vẫn còn C2H5OH và CH3COOH. (d) Sau bước 3, chất lỏng trong ống nghiệm tách thành hai lớp. (e) Để tăng hiệu suất phản ứng ta thay CH3COOH nguyên chất bằng dung dịch CH3COOH 30% Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "Đun nóng hỗn hợp gồm ethyl alcohol, acetic acid và sulfuric acid đặc ở điều kiện thích hợp để tổng hợp ra ester E. Sau một thời gian phản ứng thì thu được hỗn hợp X. Tiến hành tách được chất E từ X. Cho các thông số tính chất vật lý sau: Chất Khối lượng riêng (g/mL) Độ tan Nhiệt độ sôi (°C) H2O 1,00 100 C2H5OH 0,79 ∞ 78 CH3COOH 1,05 ∞ 118 CH3COOC2H5 0,90 2 77 Cho các phát biểu sau: (1) Phản ứng ester hóa giữa ethyl alcohol và acetic acid là phản ứng một chiều. (2) Để tách E ra khỏi X, sử dụng phương pháp chưng cất sẽ phù hợp hơn phương pháp chiết. (3) Phổ IR của E có peak hấp thụ đặc trưng của liên kết C=O và C-O. (4) Ở phản ứng trên có sự tách OH từ phân tử acetic acid và H từ phân tử ethyl alcohol. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "question": "Tiến hành thí nghiệm điều chế etyl axetat theo các bước sau đây: • Bước 1: Cho 1 ml C2H5OH, 1 ml CH3COOH và vài giọt dung dịch H2SO4 đặc vào ống nghiệm. • Bước 2: Lắc đều ống nghiệm, đun cách thủy (trong nồi nước nóng) khoảng 5 – 6 phút ở 65 – 70°C. • Bước 3: Làm lạnh, sau đó rót 2 ml dung dịch NaCl bão hòa vào ống nghiệm. Cho các phát biểu sau: (1) H2SO4 đặc có vai trò vừa làm chất xúc tác vừa làm tăng hiệu suất tạo sản phẩm. (2) Mục đích chính của việc thêm dung dịch NaCl bão hòa là để tránh phân hủy sản phẩm. (3) Sau bước 2, trong ống nghiệm vẫn còn C2H5OH và CH3COOH. (4) Sau bước 3, chất lỏng trong ống nghiệm tách thành hai lớp. (5) Thí nghiệm trên có thể dùng để điều chế phenyl acetate từ phenol và acetic acid. (6) Có thể thay H2SO4 đặc bằng HNO3 đặc. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "5.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 24,
+        "question": "Để khảo sát ảnh hưởng của nhiệt độ đến quá trình tổng hợp ethyl acrylate, một loạt thí nghiệm được tiến hành với hỗn hợp phản ứng gồm acrylic acid và ethanol theo tỉ lệ mol 1: 1 và H2SO4 đặc được sử dụng làm chất xúc tác với nồng độ cố định. Quá trình phản ứng được thực hiện dưới điều kiện đun hồi lưu liên tục trong thời gian 6 giờ ở các mức nhiệt độ khác nhau (50 °C – 80 °C). Sau khi kết thúc phản ứng, hỗn hợp được làm nguội và xử lý nhằm tách sản phẩm, sau đó tiến hành phân tích để đánh giá hiệu suất tạo thành ethyl acrylate ở từng điều kiện nhiệt độ. Kết quả thí nghiệm được thể hiện như bảng dưới đây. Nhiệt độ sôi (oC) 50 55 60 65 70 75 80 Hàm lượng ethyl acrylate 78,65 80,60 82,59 85,05 86,48 85,08 82,15 Cho các thông số tính chất vật lý sau: Chất Khối lượng riêng (g.mL–1) Độ tan trong 100 g nước (g) Nhiệt độ sôi (oC) H2O 1,00 – 100 CH2=CHCOOH 1,05 Vô hạn 141 C2H5OH 0,79 Vô hạn 78,4 CH2=CHCOOC2H5 0,92 2,00 99,0 Cho các phát biểu sau: (a) Phản ứng tổng hợp trong thí nghiệm này là phản ứng thủy phân ester. (b) Với các giá trị nhiệt độ khảo sát, hiệu suất tổng hợp ethyl acrylate tăng nhiều nhất trong khoảng nhiệt độ từ 60 °C đến 65 °C. (c) Để tách ester ra khỏi hỗn hợp, sử dụng phương pháp chưng cất sẽ phù hợp hơn phương pháp chiết. (d) Từ kết quả thí nghiệm trên, phản ứng có nhiệt độ tối ưu ở 70 oC và kết luận được khi nhiệt độ tăng thì hiệu suất phản ứng càng tăng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "question": "Một nhóm học sinh đã thực hiện phản ứng điều chế ethyl acetate từ nguyên liệu ban đầu từ acetic acid và ethanol trong phòng thí nghiệm. Khi phản ứng kết thúc, nhóm đã thu được hỗn hợp sản phẩm gồm ethyl acetate và acetic acid, ethanol dư theo phương trình hóa học: oH ,t+  3 2 5 3 2 5 2CH COOH + C H OH CH COOC H + H O Vì ethyl acetate không phân cực, còn acetic acid và ethanol đều phân cực nên nhóm đã dùng dung môi hữu cơ không phân cực diethyl ether (C2H5OC2H5) để chiết ethyl acetate ra khỏi hỗn hợp sau phản ứng theo sơ đồ sau Cho các phát biểu sau về thí nghiệm của nhóm: (a) Diethyl ether là dung môi chiết lí tưởng trong thí nghiệm trên vì ethyl acetate tan tốt trong dung môi này, còn acetic acid và ethanol lại tan tốt trong dung môi nước. (b) Bằng phương pháp chưng cất đơn giản, ta có thể tách ethyl acetate ra khỏi dung môi diethyl ether sau khi chiết. (c) Do diethyl ether có nhiệt độ sôi thấp hơn nhiều so với ethyl acetate (34,6oC so với 77,1oC) nên có thể thu được ethyl acetate sau khi chiết bằng cách dùng đèn cồn đun nhẹ cho dung môi diethyl ether bay hơi. (d) Để an toàn, ta có thể dùng nước nóng liên tục tưới lên bình cầu trong phương pháp chưng cất đơn giản để tách ethyl acetate ra khỏi dung môi diethyl ether sau khi chiết. Phát biểu đúng là",
+        "image": "quizzes/images/c1_16_p7_q25.png",
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (d).",
+          "C": "(a), (b), (d).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 27,
+        "question": "Một trong những phương pháp điều chế ester là đun hồi lưu hỗn hợp ethanol, acetic acid và H2SO4 đặc trong bình cầu 1 có chứa đá bọt trong một khoảng thời gian nhất định. Sau đó chưng cất để thu được ester ở nhiệt độ thích hợp như hình bên: Cho các phát biểu sau: (1) Nếu tiến hành thí nghiệm với 46,0 gam ethanol và 60,0 gam acetic acid, sau một thời gian thu được 22,0 gam chất lỏng ở bình hứng, thì kết luận rằng hiệu suất phản ứng ester hóa đúng bằng 25% (không làm tròn) là hoàn toàn chính xác. (2) Phản ứng giữa ethanol và acetic acid khi có mặt xúc tác H2SO4 gọi là phản ứng ester hóa. (3) Ngoài sản phẩm ester và nước thì trong quá trình thí nghiệm còn sinh ra một số sản phẩm phụ. (4) Ethyl acetate hoặc ethyl ethanoate đều là tên gọi đúng của ester sinh ra trong thí nghiệm trên. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_16_p8_q27.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 28,
+        "question": "Thực hiện thí nghiệm theo các bước như sau: Bước 1: Thêm 4 ml benzyl alcohol và 4 ml acetic acid kết tinh và khoảng 2 ml H2SO4 đặc vào ống nghiệm khô. Lắc đều. Bước 2: Đưa ống nghiệm vào nồi nước sôi từ 10-15 phút. Sau đó lấy ra và làm lạnh. Bước 3: Cho hỗn hợp trong ống nghiệm vào một ống nghiệm lớn hơn chứa 10 ml nước đá lạnh. Cho các phát biểu sau: (a) Tại bước 2 xảy ra phản ứng xà phòng hóa. (b) Sau bước 3, hỗn hợp chất lỏng đồng nhất. (c) Có thể thay nước lạnh trong ống nghiệm lớn ở bước 3 bằng dung dịch NaCl bão hòa. (d) Sau bước 3, hỗn hợp chất lỏng thu được có mùi hoa nhài. (e) H2SO4 đặc đóng vai trò chất xúc tác và hút nước để chuyển dịch cân bằng. (f) Mặt khác, tiến hành ester hóa 1 mol alcohol benzyl alcohol với 1 mol acetic acid. Sau mỗi lần 2 giờ, lấy hỗn hợp phản ứng để xác định lượng axit còn lại. Kết quả thu được cho ở bảng sau: Thời gian (giờ) 2 4 6 8 10 12 14 16 Acid còn lại (mol) 0,571 0,422 0,370 0,343 0,333 0,320 0,320 0,320 Từ bảng trên, kỹ thuật viên kết luận rằng lượng este lớn nhất thu được là 102 gam Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6.",
+          "B": "5.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 29,
+        "question": "“Aspirin 81” là một loại thuốc chống đột quỵ, trong mỗi viên có chứa 81 mg aspirin. Aspirin được tổng hợp bằng cách đun hỗn hợp salicylic acid và anhydride acetic khi có mặt xúc tác sulfuric acid đặc theo phương trình hóa học sau: Hỗn hợp sau phản ứng được làm lạnh để tạo tinh thể aspirin. Sau đó tiến hành lọc, rửa, làm khô sản phẩm. Cho các phát biểu sau: (1) Phản ứng tổng hợp aspirin là phản ứng ester hóa. (2) Sử dụng phương pháp kết tinh để tách aspirin ra khỏi hỗn hợp sau phản ứng. (3) 1 mol aspirin tác dụng tối đa với 2 mol NaOH trong dung dịch. (4) Để tổng hợp aspirin đủ sản xuất 1 triệu viên “aspirin 81” cần dùng ít nhất 62,1 kg salicylic acid. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_16_p8_q29.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "Methyl salicylate (chất X) thường được kết hợp với các loại tinh dầu khác dùng làm thuốc bôi ngoài da, thuốc xoa bóp, cao dán giảm đau, chống viêm. X được tổng hợp từ salicylic acid và methanol theo phản ứng sau: o-HO-C6H4-COOH + CH3OH o 24H SO , t   o-HO-C6H4-COOCH3 + H2O (1) Cho các phát biểu sau: (1) Công thức phân tử của X là C8H7O3. (2) 1 mol X phản ứng tối đa với 1 mol KOH. (3) X là hợp chất hữu cơ tạp chức. (4) Để sản xuất được 3,04 triệu miếng dán salonpas (mỗi miếng chứa 1,8 mg methyl salicylate) thì khối lượng salicylic acid cần dùng là 6,21 kg. Biết hiệu suất tổng hợp tính theo salicylic acid là 80%. Số phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 31,
+        "question": "Ethanol và propanoic acid phản ứng với nhau tạo thành ethyl propanoate theo phản ứng hoá học sau: C2H5OH (l) + C2H5COOH(l) o 24H SO , t   C2H5COOC2H5 (l) + H₂O(l) Ở 50 oC, giá trị hằng số cân bằng KC của phản ứng trên là 7,5. (Coi tổng thể tích của hệ phản ứng không đổi). Cho các phát biểu sau: (1) Tăng nồng độ của C2H5COOH hoặc C2H5OH làm tăng hiệu suất phản ứng. (2) Giảm nồng độ của C2H5COOC2H5, cân bằng chuyển dịch sang bên phải. (3) Nên dùng dung dịch H2SO4 loãng để xúc tác cho phản ứng trên (4) Phản ứng trên có thể xảy ra hoàn toàn. (5) Trạng thái cân bằng của phản ứng là trạng thái ở đó phản ứng dừng lại. (6) Nếu thực hiện phản ứng ở 700C thì hằng số cân bằng KC của phản ứng trên là 7,5 (7) Nếu cho 23,0 g ethanol phản ứng với 37,0 g propanoic acid ở 50 oC thì khối lượng của ethyl propanoate thu được trong hỗn hợp ở trạng thái cân bằng là 37,332 gam. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "6.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 32,
+        "question": "Hợp chất hữu cơ (E) có kết quả đo phổ khối lượng (MS) và phổ hồng ngoại (IR) của hợp chất (E) được cho như hình bên dưới: Ethanol phản ứng với E trong môi trường H2SO4 đặc tạo thành chất hữu cơ F theo phương trình hoá học sau: C2H5OH(l) + E(l) o 24H SO , t   F(l) + H2O(l) Ở 50°C, giá trị Kc của phản ứng trên là 7,5. Nếu cho 23,0 g ethanol phản ứng với 30,0 g E ở 50°C thì khối lượng F thu được trong hỗn hợp ở trạng thái cân bằng là bao nhiêu? (Coi tổng thể tích của hệ phản ứng không đổi). Làm tròn kết quả đến hàng phần chục",
+        "image": "quizzes/images/c1_16_p9_q32.png",
+        "table_html": null,
+        "options": {
+          "A": "32,2.",
+          "B": "26,4.",
+          "C": "44,0.",
+          "D": "36,3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 33,
+        "question": "Điều chế ethyl acetate trong phòng thí nghiệm được tiến hành như sau: Bước 1: Cho khoảng 5 mL ethanol và 5 mL acetic acid tuyệt đối vào ống nghiệm, lắc đều hỗn hợp. Bước 2: Thêm khoảng 2 mL dung dịch H2SO4 đặc, lắc nhẹ để các chất trộn đều với nhau. Bước 3: Đặt ống nghiệm vào cốc nước nóng (khoảng 60 °C – 70 °C) trong khoảng 5 phút, thỉnh thoảng lắc đều hỗn hợp. Sau đó lấy ống nghiệm ra khỏi cốc nước nóng, để nguội hỗn hợp rồi rót sang ống nghiệm khác chứa 10 mL dung dịch muối ăn bão hòa thì thấy chất lỏng trong ống nghiệm tách thành hai lớp, lớp trên có mùi thơm đặc trưng. Phản ứng xảy ra trong thí nghiệm theo phương trình hoá học sau: CH3COOH(l) + C2H5OH (l) o 24H SO , t   CH3COOC2H5(l) + H2O(l) KC = 4 Cho phổ IR của hai hợp chất hữu cơ trong phản ứng trên như hình dưới đây. Hình 1: Hình 2: Số sóng (cm-1) Số sóng (cm-1) Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau: Liên kết O-H (alcohol) O-H (carboxylic acid) C=O (ester, carboxylic acid) C-O (ester) Số sóng (cm-1) 3650 -3200 3300 - 2500 1780 - 1650 1300 - 1000 Cho các phát biểu sau: (a) Phổ IR trong hình 1 là của C2H5OH, hình 2 là của CH3COOH. (b) Sulfuric acid đặc vừa là chất xúc tác, vừa có tác dụng hút nước, làm tăng hiệu suất tạo ester. (c) Ban đầu, nếu cho 0,625 mol acetic acid tác dụng với 1 mol ethanol thì khi đạt đến trạng thái cân bằng, hiệu suất phản ứng ester hóa là 75%. (d) Dung dịch NaCl bão hoà giúp ester tạo thành tách lớp nổi lên trên tốt hơn. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_16_p10_q33.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 9,
+        "question": "Ester là hợp chất hữu cơ dễ bay hơi, một số ester được sử dụng làm chất tạo mùi thơm cho các loại bánh, thực phẩm. Phản ứng điều chế ester là một phản ứng thuận nghịch: Khi chịu tác động những yếu tố sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "tăng nồng độ C2H5OH,",
+          "b": "giảm nồng độ CH3COOH,",
+          "c": "giảm nồng độ CH3COOC2H5,",
+          "d": "tăng áp suất, e) Thêm sulfuric acid đặc vào hệ, f) giảm nhiệt độ phản ứng về nhiệt độ phòng. Có bao nhiêu tác động làm cân bằng trên chuyển dịch theo chiều thuận A. 2. B. 3. C. 4. D. 5."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Methyl cinnmate là một ester có công thức phân tử C10H10O2 và có mùi thơm của dâu tây (strawberry) được sử dụng trong ngành công nghiệp hương liệu và nước hoa. Để điều chế 16,2 gam ester methyl cinnmate người ta cho 29,6 gam cinnamic acid phản ứng với lượng dư methyl alcohol (CH3OH). Cho các phát biểu sau:",
+        "image": "quizzes/images/c1_16_p7_q26.png",
+        "table_html": null,
+        "items": {
+          "a": "Methyl cinnmate có đồng phân hình học.",
+          "b": "Methyl cinnmate có công thức cấu tạo là CH3COO-CH=CH- C6H5.",
+          "c": "Methyl cinnmate phản ứng với NaOH với tỉ lệ 1: 2.",
+          "d": "Hiệu suất phản ứng ester hóa trong trường hợp này là 50%. Số phát biểu đúng là A. 1. B. 3. C. 2. D. 4."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 8,
+        "question": "Thành phần chính của tỉnh dầu chuối là isoamyl acetate. Ester này có thể được tổng hợp từ phản ứng ester hoá giữa acetic acid và alcohol isoamylic, được sản xuất theo phản ứng sau: CH3COOH + (CH3)2CHCH2CH2OH   CH3COOCH2CH2CH(CH3)2 + H2O Để tăng hiệu suất phản ứng điều chế dầu chuối, cần thực hiện biện pháp nào sau đây? A. Thêm chất xúc tác H2SO4 đặc. C. Thêm NaOH. B. Tăng áp suất hệ. D. Giảm nồng độ CH3COOH.",
+        "image": null,
+        "table_html": null,
+        "answer": "A"
+      }
+    ]
+  }
+}

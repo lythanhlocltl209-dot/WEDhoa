@@ -1,0 +1,905 @@
+{
+  "lesson_id": "c1_34",
+  "section": "c1",
+  "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 03",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Thủy phân triolein có công thức (C17H33COO)3C3H5 trong dung dịch NaOH, thu được glycerol và muối X. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "CH3COONa.",
+          "C": "C17H33COONa.",
+          "D": "C2H5COONa."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Methyl acetate có công thức cấu tạo thu gọn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "CH3COOCH3.",
+          "C": "C2H5COOCH3.",
+          "D": "CH2=CHCOOCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Ester X có công thức phân tử C4H8O2. Thủy phân X trong dung dịch NaOH vừa đủ, thu được sản phẩm gồm sodium propionate và alcohol Y. Số nguyên tử H trong phân tử Y là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "5.",
+          "D": "7."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Xà phòng có thể chứa chủ yếu chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3[CH2]14COONa.",
+          "B": "CH3[CH2]10CH2OSO3Na.",
+          "C": "CH3[CH2]10CH2C6H4SO3Na.",
+          "D": "C3H5(OH)3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Thủy phân chất béo trong môi trường kiềm luôn thu được alcohol có công thức cấu tạo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3OH.",
+          "B": "C2H4(OH)2.",
+          "C": "C3H5(OH)3.",
+          "D": "C2H5OH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Một acid béo có công thức cấu tạo là : Acid béo này thuộc loại omega nào sau đây ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Omega-6.",
+          "B": "Omega-3.",
+          "C": "Omega-9.",
+          "D": "Omega-5."
+        },
+        "answer": "A",
+        "key_note": "missing structure image in PDF extract"
+      },
+      {
+        "id": 7,
+        "question": "Hợp chất X có công thức phân tử là C9H10O2 (phân tử có chứa vòng benzene). Đun nóng X với dung dịch sodium hydroxide dư, thu được hỗn hợp hai muối. Công thức cấu tạo của X là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOCH2C6H4CH3.",
+          "B": "CH3CH2COOC6H5.",
+          "C": "HCOOCH2CH2C6H5.",
+          "D": "CH3COOCH2C6H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Cho dãy các chất: phenyl acetate, allyl acetate, methyl acetate, ethyl formate, tripalmitin. Số chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "2.",
+          "C": "5.",
+          "D": "3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể người. Trung bình 1 gam chất béo cung cấp năng lượng là 38 kJ và năng lượng từ chất béo đóng góp 20% tổng năng lượng cần thiết trong ngày. Một ngày, một học sinh trung học phổ thông cần năng lượng 9120 kJ thì cần ăn bao nhiêu gam chất béo cho phù hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "50 gam.",
+          "B": "48 gam.",
+          "C": "80 gam.",
+          "D": "72 gam."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Ester X có mùi đặc trưng giống mùi táo và có công thức phân tử C5H10O2. Thuỷ phân X trong dung dịch NaOH, thu được sodium butanoate và một alcohol. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH2CH2CH3.",
+          "B": "CH3CH2COOCH2CH3.",
+          "C": "CH3CH2CH2COOCH3.",
+          "D": "(CH3)2CHCOOCH2CH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Thành phần chính của chất giặt rửa tổng hợp có công thức cấu tạo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C17H35COO-)2Ca2+.",
+          "B": "C17H35COO-K+.",
+          "C": "C15H31COO-Na+.",
+          "D": "CH3[CH2]11C6H4SO3 −Na+."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Sáp ong do ong thợ tiết ra, xây dựng thành tổ ong để lưu trữ mật ong và bảo vệ ấu trùng. Sáp ong có thành phần chính là triacontanyl palmitate (C15H31COOC30H61). Ester này thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "không no, đa chức.",
+          "B": "không no, đơn chức.",
+          "C": "no, đơn chức.",
+          "D": "no, đa chức."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Sodium lauryl sulfate là một trong những chất giặt rửa tổng hợp phổ biến có công thức cấu tạo như sau : Đặc điểm của nhóm được khoanh tròn trong công thức trên là gì ?",
+        "image": "quizzes/images/c1_34_p2_q13.png",
+        "table_html": null,
+        "options": {
+          "A": "Kị nước.",
+          "B": "Tạo kết tủa với nước cứng.",
+          "C": "Không phân cực.",
+          "D": "Ưa nước."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Benzyl acetate là ester tạo nên mùi thơm của hoa nhài có công thức cấu tạo thu gọn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH2C6H5.",
+          "B": "CH3COOC6H5.",
+          "C": "CH3COOC6H4CH3.",
+          "D": "C6H5COOCH3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Linoleic acid (có cấu tạo như hình bên) là một trong những acid béo có lợi cho sức khỏe tim mạch, ngăn ngừa các bệnh về tim, động mạch vành. Phát biểu nào sau đây sai ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong phân tử linoleic acid có 3 liên kết π.",
+          "B": "Ở điều kiện thích hợp, 1 mol trilinolein tác dụng được tối đa với 2 mol H2.",
+          "C": "Công thức của chất béo trilinolein là (C17H31COO)3C3H5.",
+          "D": "Linoleic acid thuộc loại omega-6."
+        },
+        "answer": "B",
+        "key_note": "missing structure image; linoleic acid formula standard"
+      },
+      {
+        "id": 16,
+        "question": "Vị trí liên kết đôi đầu tiên tính từ nhóm CH3 trong acid béo là n thì acid béo đó gọi là omega-n. Trong các acid béo sau: CH3(CH2)4CH=CH(CH2)6COOH CH3CH2CH=CHCH2CH=CHCH2CH=CHCH2CH=CHCH2CH=CH(CH2)3COOH CH3(CH2)4CH=CHCH2CH=CHCH2CH=CH(CH2)6COOH CH3(CH2)4CH=CHCH2CH=CH(CH2)7COOH CH3(CH2)7CH=CH(CH2)7COOH Có bao nhiêu omega-6?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Vào mùa mưa khí hậu ẩm ướt, đặc biệt ở các vùng mưa lũ dễ phát sinh một số bệnh như ghẻ lờ. Người bị bệnh khi đó được khuyên nên bôi vào các vị trí ghẻ lở một loại thuốc thông dụng là DEP. Thuốc DEP có thành phần hóa học quan trọng là diethyl phthalate. O O O O Phản ứng của cặp chất nào sau đây thu được diethyl phthalate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "COOH COOH và CH3OH.",
+          "B": "COOH COOH và C2H5OH.",
+          "C": "OH OH và CH3COOH.",
+          "D": "OH OH và C2H5COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Linoleic acid (có cấu tạo như hình dưới) là một trong những acid béo có lợi cho sức khỏe tim mạch ngăn ngừa các bệnh về tim, động mạch vành. OH O Nhận xét nào sau đây đúng về linoleic acid",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong phân tử linoleic acid có ba liên kết pi(  )",
+          "B": "Linoleic acid thuộc loại omega -9",
+          "C": "tên thay thế của linoleic acid là trans,trans-9,12- octadecadienoic acid",
+          "D": "linoleic có 17 nguyên tử cacbon trong phân tử."
+        },
+        "answer": "A",
+        "key_note": "missing structure image; linoleic acid formula standard"
+      },
+      {
+        "id": 19,
+        "question": "cho các chất có công thức cấu tạo thu gọn sau: (1) CH3COONa, (2) CH3(CH2)11OSO3Na, (3) CH3(CH2)14COONa, (4) CH3(CH2)11C6H4SO3Na, (5) CH3(CH2)16COOH. Số chất có thể là thành phần chính của xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4",
+          "B": "3",
+          "C": "1",
+          "D": "2"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "Hợp chất hữu cơ X có công thức cấu tạo như sau: Phát biểu nào sau đây không đúng?",
+        "image": "quizzes/images/c1_34_p3_q20.png",
+        "table_html": null,
+        "options": {
+          "A": "X thuộc loại muối sodium alkylbenzenesulfonate.",
+          "B": "X có công thức phân tử là C18H29SO3Na.",
+          "C": "X có đầu ưa nước và đuôi kị nước.",
+          "D": "X được sử dụng để sản xuất xà phòng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 21,
+        "question": "Alpha-linolenic acid (ALA) là một acid béo thiết yếu, cơ thể chúng ta không thể tự tổng hợp được chất này. ALA đóng vai trò quan trọng trong việc duy trì sức khỏe tổng thể. Công thức của ALA như hình sau: Phát biểu nào sau đây đúng?",
+        "image": "quizzes/images/c1_34_p3_q21.png",
+        "table_html": null,
+        "options": {
+          "A": "ALA có số liên kết pi 3=",
+          "B": "Trên phổ hồng ngoại của ALA có peak đặc trưng tại số sóng 13300 2500 cm−−",
+          "C": "Công thức phân tử của ALA là 17 35C H COOH",
+          "D": "Trong phân tử ALA có 2 liên kết đôi dạng cis và 1 liên kết đôi dạng trans"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "Cho 1 mol triglyceride X tác dụng với lượng dư dung dịch NaOH, thu được 1 mol glycerol, 2 mol sodium panmitate và 1 mol sodium oleate. Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phân tử X có 3 liên kết π.",
+          "B": "Có 3 đồng phân cấu tạo thỏa mãn tính chất của X.",
+          "C": "Công thức phân tử của X là C55H102O6.",
+          "D": "1 mol X làm mất màu tối đa 1 mol Br2 trong dung dịch."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 23,
+        "question": "Cho các chất giặt rửa ở cột (I) và các ưu điểm và nhược điểm ở cột (II) sau Cột (I) Cột (II) 1) Xà phòng a) Ưu điểm: lành tính với da, dễ phân hủy bởi vi sinh vật nên không gây ô nhiễm môi trường. Nhược điểm: Giá thành cao, khó sản xuất ở quy mô công nghiệp. 2) Chất giặt rửa tổng hợp b) Ưu điểm: Dùng được với nước cứng. Giá thành thấp. Nhược điểm: có gốc hydrocarbon phân nhánh hoặc chứa vòng benzene sẽ gây ô nhiễm môi trường do chúng rất khó bị vi sinh vật phân hủy. 3) Chất giặt rửa tự nhiên c) Ưu điểm: có thể bị phân hủy bởi vi sinh vật nên ít gây ô nhiễm môi trường. Nhược điểm: khi dùng với nước cứng tạo ra kết tủa bám trên bề mặt vải, ảnh hưởng đến chất lượng vải, đồng thời làm giảm tác dụng giặt rửa. Hãy lựa chọn các ghép cặp phù hợp với chất giặt rửa phù hợp và ưu điểm, nhược điểm của chúng.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1-c); 2-b); 3-a).",
+          "B": "1-a); 2-b); 3-c).",
+          "C": "1-b); 2-c); 3-a).",
+          "D": "1-a); 2-c); 3-b)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Tổng hợp ethyl acetate trong phòng thí nghiệm từ nhóm hóa chất nào sau đây sẽ đạt hiệu quả cao nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Acetic acid nguyên chất; cồn 90o; dung dịch H2SO4 98%.",
+          "B": "Dung dịch CH3COOH 5%; ethanol nguyên chất, dung dịch H2SO4 98%.",
+          "C": "Acetic acid nguyên chất; cồn 96o, dung dịch HCl 36,5%.",
+          "D": "Acetic acid nguyên chất; ethanol nguyên chất, dung dịch H2SO4 98%."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 25,
+        "question": "Arachidonic acid (AA hay ARA) được ứng dụng rộng rãi, đặc biệt là trong ngành sản xuất mỹ phẩm và chăm sóc sắc đẹp. Công thức của AA như sau: Cho các nhận định sau: (a) Arachidonic acid có công thức phân tử là C20H32O2. (b) Arachidonic acid thuộc nhóm acid béo omega-6. (c) Arachidonic acid là một chất béo lỏng. (d) Một phân tử Arachidonic acid tác dụng tối đa với năm phân tử hydrogen ở điều kiện thích hợpHH. Các nhận định đúng là",
+        "image": "quizzes/images/c1_34_p4_q25.png",
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (b).",
+          "C": "(a), (b), (c).",
+          "D": "(a), (b), (d)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Chất béo là các triester (ester ba chức) của ...(1)... với các ...(2)…, gọi chung là các triglyceride. Nội dung phù hợp trong các ô trống (1), (2) lần lượt là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethylene glycol, acid béo.",
+          "B": "glycerol, acid béo.",
+          "C": "glycerol, carboxylic acid.",
+          "D": "ethylene glycol, carboxylic acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 27,
+        "question": "Xung quanh chúng ta có rất nhiều kiến thức hóa học thú vị. Câu giải thích nào sau đây không đúng ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Để làm rượu gạo, gạo cần được làm nguội tránh tình trạng C2H5OH bay hơi.",
+          "B": "Các mẫu sinh vật được bảo quản trong formol (thường 37 – 40% HCHO), vì nó có khả năng ức chế vi sinh vật, ngăn chặn sự phân hủy của xác động thực vật do vi khuẩn và nấm gây ra.",
+          "C": "Dung dịch xà phòng để làm sạch dầu mỡ nhà bếp, vi xà phòng có thể phân tán vết dầu mỡ.",
+          "D": "Dùng acetic acid để loại bỏ chất cặn CaCO3 trong bình đun nước, vì tính acid của CH3COOH mạnh hơn H2CO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "Hợp chất hữu cơ X có công thức cấu tạo như sau : Phát biểu nào sau đây không đúng ?",
+        "image": "quizzes/images/c1_34_p5_q28.png",
+        "table_html": null,
+        "options": {
+          "A": "X thuộc loại muối sodium alkylbenzenesulfonate.",
+          "B": "X có công thức phân tử là C18H29SO3Na.",
+          "C": "X có đầu ưa nước và đuôi kị nước.",
+          "D": "X được sử dụng để sản xuất xà phòng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "Omega-3 là một loại acid béo mang lại nhiều lợi ích cho sức khỏe con người như thanh lọc máu, ngăn ngừa sự lão hóa ở não bộ, phát triển thị lực... Có ba loại acid béo omega-3 chính là DHA, EPA và ALA. Có thể bổ sung omega-3 cho cơ thể bằng cách sử dụng dầu cá. Một loại dầu cá có hàm lượng 1000mg/viên, mỗi viên chứa 300mg Omega-3 (180 mg EPA, 120mg DHA). Cho biết EPA và HDA có công thức như sau: Cho các phát biểu sau: (1) EPA, DHA đều có lợi cho sức khỏe tim mạch, ngăn ngừa các bệnh về tim, động mạch vành... (2) EPA, DHA đều là acid béo không thiết yếu, cơ thể tự tổng hợp được. (3) 1500 lọ dầu cá (loại 90 viên/lọ) chứa 24,3 kg EPA. (4) Số liên kết 𝜋 trong EPA và DHA lần lượt là 5 và 6 Số phát biểu đúng là :",
+        "image": "quizzes/images/c1_34_p5_q29.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "Trong quả bồ kết có saponin. Chất này có tính chất giặt rửa. Cho 20 quả bồ kết vào nồi và thêm 1 lít nước, đun sôi nhỏ lửa khoảng 30 phút tới khi được dung dịch có màu nâu sẫm. Cho các phát biểu sau : (1) Dung dịch thu được có tính chất giặt rửa và được gọi là chất giặt rửa tự nhiên. (2) Khi tiếp xúc với nước, saponin tạo ra lớp bọt nhẹ tương tự xà phòng. (3) Thành phần chính của chất giặt rửa tự nhiên tương tự với chất giặt rửa tổng hợp. (4) Đặc điểm chung của các chất giặt rửa là phân tử luôn có phần ưa nước và phần kị nước giống như các muối của acid béo trong xà phòng. (5) Quy trình chế tạo nước giặt rửa từ quả bồ kết là phương pháp chiết lỏng – lỏng. Số phát biểu đúng là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "5.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "Omega 3 (acid béo không no) là một trong những loại thực phẩm chức năng (dầu cá) có lợi cho sức khỏe tim mạch, ngăn ngừa các bệnh về tim, động mạch vành, giảm mỡ trong gan, phát triển não bộ và cải thiện thị lực, ngăn ngừa ung thư. rất cần thiết bổ sung cho cơ thể bởi con người không thể tự tổng hợp và tạo ra Omega 3. Đối với người có bệnh về tim, liều dùng Omega 3 là 850 mg hỗn hợp gồm Docosahexaenoic acid (DHA) và Eicosapentaenoic acid (EPA) mỗi ngày. Mỗi viên dầu cá chứa 180 mg EPA và 120 mg DHA. Vậy người có bệnh về tim dùng bao nhiêu viên dầu cá trên cho mỗi ngày? (giả thuyết các nguồn thức ăn hằng ngày đã cung cấp khoảng 250 mg hỗn hợp gồm DHA và EPA).",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 32,
+        "question": "Tiến hành thí nghiệm xà phòng hóa theo các bước sau : • Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 2 gam mỡ lợn và 5 mL dung dịch NaOH 40%. • Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh và thỉnh thoảng thêm nước cất để tránh hỗn hợp phản ứng bị cạn. • Bước 3: Sau khoảng 10 phút thì dừng đun và rót thêm vào hỗn hợp 10 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ. Để nguội hỗn hợp. Phát biểu nào sau đây là đúng ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sau bước 3, thấy có lớp chất rắn màu trắng nổi lên trên.",
+          "B": "Nếu thay thế mỡ lợn bằng dầu dừa thì phản ứng xà phòng hóa không diễn ra.",
+          "C": "Mục đích chính của việc thêm dung dịch NaCl bão hòa là để làm tăng tốc độ phản ứng xà phòng hóa.",
+          "D": "Trong hỗn hợp sản phẩm của phản ứng trên không chứa alcohol đa chức."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 33,
+        "question": "Thủy phân ethyl acetate bằng nước nặng, người ta tìm thấy nguyên tử đồng vị ¹⁸O có mặt trong acid theo sơ đồ phản ứng sau: Kí hiệu các nhóm: CH3CO là Ac, CH3CH2 là Et, CH3 là Me. Phản ứng thủy phân ethyl acetate trên làm đứt liên kết hóa học nào șau đây?",
+        "image": "quizzes/images/c1_34_p6_q33.png",
+        "table_html": null,
+        "options": {
+          "A": "Ac-O.",
+          "B": "O-Et.",
+          "C": "C=O.",
+          "D": "Me-CO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 34,
+        "question": "Linoleic acid là acid béo thiết yếu cần thiết nhất trong cơ thể người do có thể bị chuyển hoá tạo ra nhiều acid béo omega-6 khác như arachidonic acid, docosatetraenoic acid. Arachidonic acid chiếm khoảng 10 – 20% hàm lượng acid béo phospholipid trong cơ xương và có cấu tạo như sau : Số nguyên tử hydrogen trong một phân tử arachidonic acid là :",
+        "image": "quizzes/images/c1_34_p6_q34.png",
+        "table_html": null,
+        "options": {
+          "A": "30.",
+          "B": "34.",
+          "C": "20.",
+          "D": "32."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 35,
+        "question": "Cho các chất: (1) CH3[CH2]14COONa, (2) CH3[CH2]10CH2OSO3Na, (3) CH3[CH2]11C6H4SO3Na Cho các phát biểu sau: 1. Chất số (1) là xà phòng. 2. Chất số (2), (3) là chất giặt rửa. 3. Cả ba chất trên đều có khả năng giặt rửa, làm sạch vết bẩn. 4. Cả ba chất trên đều không tan trong nước. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 36,
+        "question": "Cho các phát biểu sau : (1) Thủy phân ester trong môi trường NaOH thu được muối đơn chức dạng RCOONa. (2) Người ta không thể chuyển chất béo lỏng thành chất béo rắn. (3) Dầu máy và dầu ăn có chung thành phần nguyên tố. (4) Cho acid hữu cơ tác dụng với glycerol thu được ester ba chức gọi là chất béo. (5) Chất béo nhẹ hơn nước và không tan trong nước. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 37,
+        "question": "Xà phòng được điều chế bằng phản ứng xà phòng hóa. Cho các phát biểu sau: 1. Đun chất béo (mỡ động vật, dầu thực vật) với dung dịch kiềm đặc ta thu được muối của acid béo (thành phần chính của xà phòng) và glycerol. 2. Để tách lấy muối của acid béo người ta cho dung dịch HCl bão hòa vào sản phẩm. 3. Muối của acid béo sau khi tách ra đem trộn với các phụ gia rồi ép thành bánh ta thu được xà phòng. 4. Dung dịch còn lại sau khi tách lấy muối của acid béo có khả năng hòa tan Cu(OH)2 tạo dung dịch xanh lam thẫm. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 38,
+        "question": "Chất béo là triester (ester ba chức) của glycerol với các acid béo. Cho các phát biểu sau: 1. Acid béo là những carboxylic acid đa chức, thường có mạch hở, không phân nhánh và có số nguyên tử carbon chẵn (khoảng 12 – 24C). 2. Công thức của glycerol là C3H5(OH)3. 3. Công thức chung của chất béo tạo bởi glycerol với 1 acid béo RCOOH là (RCOO)3C3H5. 4. Chất béo còn được gọi là glyceride. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Linoleic acid là một acid béo. Cho các phát biểu sau: 1. Công thức linoleic có thể viết gọn là C17H33COOH. 2. Trong phân tử linoleic acid có chứa 2 liên kết đôi C=C đều ở dạng cis. 3. Linoleic acid thuộc loại acid béo không no, 1C=C, đơn chức, mạch hở. 4. Linoleic acid là acid béo thuộc nhóm omega – 6. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 40,
+        "question": "Phản ứng hóa học đặc trưng của chất béo là phản ứng thủy phân. Cho các phát biểu sau: 1. Thủy phân tripalmitin trong môi trường acid thu được palmitic acid và ethylene glycol. 2. Cho tristearin tác dụng với dung dịch NaOH đun nóng thu được stearic acid và glycerol. 3. 1 mol triolein phản ứng tối đa với 3 mol KOH, đun nóng. 4. Thủy phân hoàn toàn 1 mol trilinolein trong dung dịch NaOH dư, đun nóng thu được 1 mol muối và 3 mol glycerol. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 41,
+        "question": "Công thức của triolein là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3[CH2]14COO)3C3H5.",
+          "B": "(CH3[CH2]7CH cis = CH[CH2]5COO)3C3H5.",
+          "C": "(CH3[CH2]16COO)3C3H5.",
+          "D": "(CH3[CH2]7CH cis = CH[CH2]7COO)3C3H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 42,
+        "question": "Nguyên liệu nào sau đây dùng để điều chế chất giặt rửa tự nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dầu mỏ.",
+          "B": "Mỡ động vật.",
+          "C": "Gỗ.",
+          "D": "Bồ kết."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 43,
+        "question": "Trong quá trình chuyển hóa lipid trong cơ thể (thành phần chính là triglyceride), các triglyceride được thủy phân thành các chất nhỏ hơn là glycerol và các acid béo, sau đó các chất này được sử dụng cho nhiều mục đích khác nhau trong cơ thể. Triglyceride X có công thức cấu tạo như hình sau: Cho các phát biểu sau: (a) X có gốc hydrocarbon lớn, do đó khi để lâu ngoài không khí không bị oxi hóa bởi oxygen. (b) Công thức phân tử của X là C57H98O6. (c) Acid béo có gốc kí hiệu (3) thuộc loại acid béo omega-3. (d) Đun nóng X với dung dịch NaOH đặc hoặc KOH đặc, thu được sản phẩm có tính chất giặt rửa. (e) Các gốc acid béo không no trong phân tử X đều có cấu hình dạng cis-. (g) Trong điều kiện thích hợp, X có thể phản ứng với hydrogen tạo thành chất béo chứa gốc acid béo no. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_34_p7_q43.png",
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 44,
+        "question": "Trong phòng thí nghiệm, phản ứng xà phòng hóa chất béo được một nhóm học sinh tiến hành như sau: Bước 1: Cho vào bát sứ 2 mL dầu ăn và 5 mL dung dịch NaOH. Bước 2: Đun hỗn hợp sôi nhẹ và liên tục khuấy đều. Bước 3: Sau 10 phút, ngừng đun, để nguội. Thêm 5 mL dung dịch NaCl bão hòa vào, khuấy nhẹ. Để yên và quan sát. Kết thúc thí nghiệm, nhóm học sinh đó đã ghi lại những phát biểu: (1) Thay dầu ăn bằng mỡ động vật thì phản ứng vẫn xảy ra tương tự. (2) Dung dịch NaCl bão hòa dẫn nhiệt tốt nên được dùng để tăng hiệu suất phản ứng xà phòng hóa chất béo. (3) Có thể thay dung dịch NaCl bão hòa bằng dung dịch CaCl2 bão hòa cũng có tác dụng tương tự. (4) Liên tục khuấy đều để tăng khả năng tiếp xúc của chất béo với oxygen trong không khí, giúp phản ứng xảy ra nhanh hơn. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "1.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 45,
+        "question": "Xà phòng và chất giặt rửa tổng hợp đều có khả năng làm sạch bụi bẩn, dầu mỡ bám trên bề mặt. Cho các phát biểu sau: (a) Phân tử xà phòng và phân tử chất giặt rửa tổng hợp đều có cấu tạo gồm đầu ưa nước chứa nhóm - COO- và đuôi kị nước là gốc hydrocarbon có mạch carbon dài. (b) Có thể sử dụng chất giặt rửa tổng hợp với cả nước cứng, do chất giặt rửa tổng hợp không tạo muối khó tan với Ca2+, Mg2+. (c) Chất giặt rửa tổng hợp khó bị phân hủy sinh học bởi các vi sinh vật, do đó gây ô nhiễm môi trường. (d) Từ sản phẩm của dầu mỏ, điều chế được cả xà phòng và chất giặt rửa tổng hợp. (e) Xà phòng và chất giặt rửa tổng hợp làm sạch chất bẩn trên bề mặt vật rắn là nhờ xảy ra các phản ứng hoá học. Số phát biểu đúng là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "2.",
+          "D": "5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 46,
+        "question": "Acid béo omega-3; omega-6 và omega-9 đều là những acid béo quan trọng đối với cơ thể người. Một loại sữa trên thị trường có thành phần dinh dưỡng như sau: Từ thông tin đã cung cấp ở trên, có các nhận định sau: (a) Các acid béo trên đều không no và mạch không phân nhánh. (b) Các acid béo trên đều có cùng số nguyên tử carbon. (c) Omega-3 và omega-6 là những acid béo có liên kết đôi ở vị trí thứ 3 và 6 so với nhóm -COOH. (d) Phân tử omega-9 có ít hơn một liên kết pi (π) so với phân tử omega-6. (e) Vitamin A hòa tan tốt trong chất béo nên chúng được vận chuyển và hấp thụ cùng chất béo. (f) Dầu cá biển chứa nhiều omega-6; dầu thực vật chứa omega-3. Số nhận định đúng là",
+        "image": "quizzes/images/c1_34_p8_q46.png",
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "4.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 47,
+        "question": "Xà phòng và chất giặt rửa tổng hợp đều có khả năng làm sạch bụi bẩn, dầu mỡ bám trên bề mặt. Cho các phát biểu sau: (a) Xà phòng dễ tan trong nước hơn chất giặt rửa tổng hợp, do đó được sử dụng phổ biến. (b) Có thể sử dụng chất giặt rửa tổng hợp với cả nước cứng, do chất giặt rửa tổng hợp không tạo muối khó tan với Ca2+, Mg2+. (c) Chất giặt rửa tổng hợp khó bị phân hủy sinh học bởi các vi sinh vật, do đó gây ô nhiễm môi trường. (d) Không nên dùng xà phòng trong nước cứng (chứa nhiều ion Ca2+, Mg2+) do muối của các kim loại này với các acid béo ít tan,…và gây hại cho quần áo sau khi giặt. (e) Trong quá điều sản xuất xà phòng, có thể thêm vào muối trên một số chất phụ gia như chất độn, chất tạo màu, chất tạo hương, chất dưỡng da, chất diệt khuẩn,. Số phát biểu đúng là ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Cho các phát biểu sau: (1) Đun chất béo với dung dịch kiềm đặc ta thu được muối của acid béo (thành phần chính của xà phòng) và glycerol. (2) Thủy phân hoàn toàn 442 kg chất béo (có chứa 75% triolein về khối lượng) trong dung dịch KOH dư thu được 500 kg xà phòng chứa 75% potassium oleate về khối lượng. (3) Trong phân tử linoleic acid có chứa 2 liên kết đôi C=C đều ở dạng cis. (4) Chất giặt rửa tổng hợp có thể sử dụng được với nước cứng, xà phòng thì không nên vì tạo kết tủa và gây hỏng quần áo. (5) Xà phòng và chất giặt rửa tự nhiên khó bị phân hủy sinh học nên gây ô nhiễm môi trường. (6) Khi hòa tan xà phòng hoặc chất giặt rửa tổng hợp vào nước sẽ tạo dung dịch có sức căng bề mặt lớn làm cho vật cần giặt dễ thấm ướt. Có bao nhiêu phát biểu đúng ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "6."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 50,
+        "question": "Ethyl acetate là một ester có thể được tổng hợp bằng phản ứng giữa ethanoic acid (acetic acid) với ethanol: CH3COOH(l) + CH3CH2OH(l) (H+, t°) ⇋ CH3COOCH2CH3(l) + H2O(l). Ở nhiệt độ 25°C, hằng số cân bằng Kc của phản ứng này là 2,2. Để so sánh và dự đoán chiều của phản ứng người ta thường sử dụng thương số phản ứng (Q). Biểu thức Q được tính theo nồng độ các chất ở điều kiện bất kì như sau: (Tính giá trị Q làm tròn tới hàng phần mười) Các mẫu khác nhau đã được phân tích và nồng độ mỗi chất được liệt kê ở bảng sau: Mẫu Nồng độ (mol/L) CH3COOH C2H5OH CH3COOC2H5 H2O (1) 0,10 0,10 0,10 0,10 (2) 0,084 0,13 0,16 0,28 (3) 0,14 0,21 0,33 0,20 (4) 0,063 0,11 0,15 0,17 Cho các nhận định sau (a) Mẫu (1) Q < Kc hệ chưa đạt cân bằng và tiếp tục chuyển dịch theo chiều thuận. (b) Mẫu (2) Q > Kc hệ chưa đạt cân bằng và tiếp tục chuyển dịch theo chiều thuận. (c) Mẫu (3) Q = Kc hệ đạt cân bằng và không chuyển dịch theo chiều nào. (d) Mẫu (4) Q < Kc hệ chưa đạt cân bằng và tiếp tục chuyển dịch theo chiều nghịch. Trong số các nhận định trên, có bao nhiêu nhận định đúng?",
+        "image": "quizzes/images/c1_34_p10_q50.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 49,
+        "question": "Trong dung dịch nước của xà phòng có thành phần chính là muối sodium sterate, xảy ra các quá trình sau: C17H35COONa(aq) → C17H35COO-(aq) + Na+(aq) C17H35COO-(aq) + H2O(l) C17H35COOH(aq) + OH-(aq) Khi trong nước có các cation kim loại có điện tích ≥ 2+, các anion stearate sẽ tạo ra các chất kết tủa và gây ra hiện tượng đóng cục khi giặt rửa. Cho các phát biểu:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Muối sodium sterate là chất điện li mạnh và dung dịch xà phòng có môi trường base.",
+          "b": "Trong điều kiện không có các ion tạo kết tủa, khả năng giặt rửa của xà phòng trong nước có môi trường acid kém hơn trong nước có môi trường trung tính.",
+          "c": "Khi giặt rửa xà phòng trong nước cứng (nước có chứa nhiều Ca2+, Mg2+) sẽ tiêu tốn xà phòng hơn so với nước mềm (nước chứa ít hoặc không chứa các ion Ca2+, Mg2+).",
+          "d": "Khả năng giặt rửa của dung dịch xà phòng được giải thích là do dung dịch xà phòng sức căng bề mặt lớn hơn nước làm cho nước dễ dàng tiếp xúc với các chất bẩn. Số phát biểu đúng là A. 1. B. 3. C. 2. D. 4."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 51,
+        "question": "Benzyl butyrate là một chất có mùi của quả Sơ ri. Nó là một chất lỏng không màu, tan tốt trong ethyl alcohol và ether, không tan trong nước. Có thể tách benzyl butyrate từ thực vật bằng phương pháp chưng cất lôi cuốn hơi nước rồi ngưng tụ sẽ thu được hỗn hợp dạng nhũ tương (benzyl butyrate bị phân tán trong nước).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của benzyl butyrate là C11H12O2.",
+          "b": "Phổ IR của benzyl butyrate không có tín hiệu của nhóm hydroxyl (-OH).",
+          "c": "Để tách benzyl butyrate từ hỗn hợp dạng nhũ tương trên, người ta dùng phương pháp chiết bởi dung môi ethyl alcohol.",
+          "d": "Khi cho benzyl butyrate tác dụng hoàn toàn với dung dịch NaOH (dư 20% so với lượng phản ứng), sau đó cô cạn dung dịch thì được chất rắn có khối lượng gấp 59/89 lần khối lượng benzyl butyrate ban đầu."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 52,
+        "question": "α-linoleic acid (ALA) và γ-linoleic acid (GLA) thuộc nhóm omega-n (n là số thứ tự vị trí của liên kết đôi đầu tiên tính từ đầu nhóm methyl) là những acid béo có lợi cho sức khỏe, ngăn ngừa các bệnh về tim mạch. α-linoleic acid và γ-linoleic acid có công thức cấu tạo như hình dưới đây: (α-linoleic) (γ-linoleic)",
+        "image": "quizzes/images/c1_34_p11_q52.png",
+        "table_html": null,
+        "items": {
+          "a": "α-linoleic acid và γ-linoleic acid là đồng phân của nhau.",
+          "b": "α-linoleic acid thuộc loại omega-6, γ-linoleic acid thuộc loại omega-3.",
+          "c": "Hydrogen hóa hoàn toàn α-linoleic acid và γ-linoleic acid đều thu được stearic acid.",
+          "d": "Thủy phân một triglyceride X thu được hỗn hợp glycerol, α-linoleic acid và γ-linoleic acid. Công thức phân tử của X là C57H92O6."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 53,
+        "question": "Biodiesel (diesel sinh học) là một loại nhiên liệu lỏng, thân thiện hơn với môi trường so với diesel truyền thống. Biodiesel được sản xuất thông qua phản ứng giữa chất béo với các alcohol mạch ngắn (thường là methanol), với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol. Một nhà máy tái chế dầu ăn đã qua sử dụng để sản xuất biodiesel theo phương trình phản ứng tổng quát sau: NaOH 3 3 5 3 3 3 5 3(RCOO) C H 3CH OH 3RCOOCH C H (OH) (1)+ -> +",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Biodiesel có thành phần nguyên tố giống dầu diesel truyền thống.",
+          "b": "Phương pháp trên giúp tận dụng dầu ăn đã qua sử dụng, giảm ô nhiễm môi trường do dầu ăn thải gây ra.",
+          "c": "Phản ứng (1) là phản ứng thủy phân ester trong môi trường kiềm.",
+          "d": "Từ 500 kg một loại dầu ăn đã qua sử dụng có chứa 86% chất béo (phân tử khối trung bình của chất béo là 860 amu), còn lại là tạp chất không có khả năng chuyển hóa thành biodiesel, có thể tạo tối đa 432 kg biodiesel dạng methyl ester với hiệu suất chuyển hóa là 90%."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 54,
+        "question": "Acid béo omega – n là cách gọi phổ biến của các acid béo không bão hòa (acid béo không no) trong các thực phẩm dinh dưỡng. Trong đó n là vị trí xuất hiện liên kết đôi đầu tiên trong mạch carbron khi đánh số thứ tự từ nhóm methyl. Công thức khung phân tử của một số acid béo không bão hòa được cho dưới đây. (A) (B)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất béo tạo bởi các acid béo (A), (B) dự đoán sẽ tồn tại ở trạng thái rắn.",
+          "b": "(A) là acid béo omega-3, (B) là acid béo omega-6.",
+          "c": "Omega-3 và omega-6 là các acid béo cần thiết cho cơ thể, giúp phòng ngừa nhiều loại bệnh.",
+          "d": "Acid béo (A) và (B) đều tham gia phản ứng với hydrogen dư ở điều kiện thích hợp theo cùng tỉ lệ mol."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "missing structure image in PDF extract"
+      },
+      {
+        "id": 55,
+        "question": "Acid béo X có cấu tạo như hình bên thuộc nhóm omega-n (n là số thứ tự vị trí của liên kết đôi đầu tiên tính từ đầu nhóm CH3) là một trong những acid béo có lợi cho sức khỏe tim mạch, ngăn ngừa các bệnh về tim, động mạch vành.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của chất béo tạo nên từ acid béo X là (C17H33COO)3C3H5.",
+          "b": "Acid béo X có cấu hình ở dạng cis.",
+          "c": "Acid béo X thuộc loại omega-6.",
+          "d": "Hydrogen hóa hoàn toàn acid béo X thu được sản phẩm có tên gọi là palmitic acid."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "missing structure image in PDF extract; assumed oleic acid"
+      },
+      {
+        "id": 56,
+        "question": "Chất béo là triester của glycerol với acid béo, gọi chung là triglyceride. Chất béo là nguồn cung cấp và dự trữ năng lượng ở người và động vật. Trong quá trình chuyển hoá, các triglyceride được thủy phân thành các chất nhỏ hơn là glycerol và các acid béo, sau đó các chất này được sử dụng cho nhiều mục đích khác nhau trong cơ thể. Cho triglyceride X có công thức cấu tạo như hình bên:",
+        "image": "quizzes/images/c1_34_p12_q56.png",
+        "table_html": null,
+        "items": {
+          "a": "Tổng số liên kết π (pi) trong phân tử X là 7.",
+          "b": "Công thức phân tử của X là C55H96O6.",
+          "c": "Acid béo có gốc kí hiệu (3) thuộc loại acid béo omega-3.",
+          "d": "Trong điều kiện thích hợp, X có thể phản ứng với hydrogen tạo thành chất béo Y chứa gốc acid béo no. Chất béo Y để sản xuất bơ nhân tạo, chất giặt rửa tổng hợp, …"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 58,
+        "question": "Hydrocarbon là nguồn nguyên liệu trong tổng hợp hữu cơ. Một trong các chuyển hóa hydrocarbon được biết đến là quá trình sản xuất xà phòng từ hydrocarbon no, mạch dài không phân nhánh. Quá trình được mô tả theo sơ đồ sau: R-CH2-CH2-R + O2 → RCOOH + H2O (1) RCOOH + NaOH → RCOONa + H2O (2)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong phản ứng (1), số mol O2 phản ứng gấp 2,5 lần số mol hydrocarbon phản ứng.",
+          "b": "Trong phản ứng (2), có thể thay NaOH bằng Na2CO3 thì muối thu được không thay đổi.",
+          "c": "Muối sodium stearate có khả năng giặt rửa là do nhóm -COO- dễ xâm nhập vào các vết dầu mỡ.",
+          "d": "Nếu hiệu suất quá trình là 90% thì cần 1 tấn hydrocarbon để sản xuất được 1 tấn sodium stearate."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 59,
+        "question": "Acid béo là thành phần quan trọng trong một chế độ ăn uống lành mạnh. Cho acid béo oleic acid và linoleic acid với công thức, kèm theo nhiệt độ nóng chảy: Oleic acid (t°nc = 13°C): Linoleic acid (t°nc = -5°C):",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Oleic acid và linoleic acid đều có khả năng làm mất màu dung dịch bromine.",
+          "b": "Oleic acid và linoleic acid đều ở dạng đồng phân cis.",
+          "c": "Oleic acid và linoleic acid đều là các acid béo omega-6.",
+          "d": "Một loại mỡ động vật chứa 50% triolein, 30% tripalmitin và 20% tristearin về khối lượng. Khối lương muối RCOONa điều chế từ 100 kg loại mỡ trên là 110,25 kg. (Cho hiệu suất phản ứng là 100%, kết quả làm tròn, lấy đến hàng phần trăm)"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 60,
+        "question": "Chất béo là nguồn cung cấp và dự trữ năng lượng ở người và động vật. Chất béo là nguyên liệu cho ngành công nghiệp thực phẩm, sản xuất xà phòng và glycerol.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nên chiên rán thức ăn bằng dầu ăn ở nhiệt độ vừa phải; không nên để dầu ăn bị cháy; sử dụng dầu ăn đã qua chế biến nhiều lần sẽ gây ảnh hưởng không tốt cho sức khỏe.",
+          "b": "Một loại mỡ động vật có chứa 40% tristearin, 40% tripalmitin và 20% triolein về khối lượng. Xà phòng hoá 1 tấn mỡ trên bằng dung dịch NaOH với hiệu suất cả quá trình là 85%, thu được lượng muối dùng để sản xuất tối đa m tấn xà phòng (chứa 72% khối lượng là muối của acid béo). Giá trị của m là 1,32 (Làm tròn kết quả đến hàng phần trăm).",
+          "c": "Chất béo khi được chuyển hóa sẽ cung cấp năng lượng ít hơn carbohydrate (ở dạng tinh bột hoặc đường).",
+          "d": "Khi ăn các món ăn như thịt mỡ, gà rán…người ta thường ăn kèm với những đồ ăn có tính chua như dưa muối, salad vừa giúp tăng cảm giác ngon miệng, vừa giúp cho cơ thể dễ tiêu hóa chất béo trong thức ăn."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 57,
+        "question": "Chất béo (hay triglyceride) là một trong những nguồn cung cấp năng lượng và chuyên chở các chất tan trong chất béo của quá trình trao đổi chất. Một triglyceride X là thành phần chính của một loại dầu thực vật và có công thức cấu tạo như sau: a) Công thức phân tử của X là C55H98O6 và ở điều kiện thường X là chất lỏng. b) Khi sử dụng làm thực phẩm thì X sẽ cung cấp acid béo omega-3 cho cơ thể. e) Trong X, các gốc acid béo đều có số nguyên tử carbon là số lẻ và gốc không no đều có cấu hình cis- d) Hydrogen hóa hoàn toàn 427 kg X bằng hydrogen (dư) ở nhiệt độ cao, có Ni xúc tác thu được tối đa 434 kg chất béo no.",
+        "image": "quizzes/images/c1_34_p12_q57.png",
+        "table_html": null,
+        "answer": "ĐĐSS",
+        "key_note": "PDF part2 T/F misclassified as part3; e)=c)"
+      },
+      {
+        "id": 61,
+        "question": "Acid béo omega-n là cách gọi phổ biến của các acid béo không no trong các thực phẩm dinh dưỡng. Trong đó n là vị trí xuất hiện liên kết đôi C=C đầu tiên trong mạch carbon (từ nhóm -CH3). Công thức khung phân tử của một acid béo không no được cho như sau: Giá trị n tương ứng với acid béo trên là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3",
+        "key_note": "missing structure image in PDF extract"
+      },
+      {
+        "id": 62,
+        "question": "Có bao nhiêu chất có thể sử dụng làm thành phần chủ yếu của xà phòng: CH3[CH2]14COONa (1), CH3[CH2]10CH2OSO3Na (2), CH3[CH2]11C6H4SO3Na (3), CH3[CH2]16COOK (4), (C17H33COO)3C3H5 (5), CH3CH(CH3)CH2COONa (6)?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 63,
+        "question": "Docosahexaenoic acid (DHA) là một acid béo không no, mạch hở, có công thức phân tử là C22H32O2. DHA thuộc loại acid béo omega-3, có vai trò quan trọng trong cơ thể, chiếm hàm lượng cao trong tổng lượng acid béo không no trong não và trong võng mạc. Số liên kết đôi C=C có trong DHA bằng bao nhiêu ?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 64,
+        "question": "Cho các phát biểu sau về chất béo: (1) Dầu mỡ bôi trơn máy có chứa thành phần là chất béo. (2) Chất béo đều không tan trong nước nhưng tan trong dung môi hữu cơ không phân cực. (3) Thủy phân hoàn toàn 1 chất béo bất kì đều thu được sản phẩm là glycerol. (4) Dầu, mỡ động thực vật chứa thành phần chính là chất béo. (5) Việc sử dụng chất béo no làm thực phẩm cho con người tốt hơn chất béo không no. Liệt kê các phát biểu đúng theo số thứ tự tăng dần (ví dụ 234, 12,…)",
+        "image": null,
+        "table_html": null,
+        "answer": "234"
+      },
+      {
+        "id": 65,
+        "question": "Xà phòng hóa hoàn toàn trigliceride X trong dung dịch NaOH dư, thu được glycerol, sodium oleate, sodium stearate và sodium palmitate. Phân tử khối của X là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "860"
+      },
+      {
+        "id": 66,
+        "question": "Thủy phân một triglyceride X bằng dung dịch NaOH, thu được hỗn hợp muối gồm sodium oleate, sodium stearate (có tỉ lệ mol tương ứng là 1: 2) và glycerol. Có bao nhiêu triglyceride X thỏa mãn tính chất trên?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 67,
+        "question": "Phân tích nguyên tố hợp chất hữu cơ E cho kết quả phần trăm khối lượng carbon, hydrogen và oxygen lần lượt là 54,55%; 9,09% và 36,36%. Dựa vào phương pháp phân tích khối phổ (MS) xác định được phân tử khối của E là 88. Mặt khác, phổ hồng ngoại (IR) cho thấy phân tử E không chứa nhóm -OH nhưng lại chứa nhóm C=O. Thuỷ phân hoàn toàn E trong dung dịch NaOH thu được muối Z (muối sodium của carboxylic acid X) và chất hữu cơ Y. Chất Y có nhiệt độ sôi (64,7°C) nhỏ hơn nhiệt độ sôi của ethanol (78,3°C) (nhiệt độ sôi đều đo ở áp suất 1 atm). Cho các phát biểu sau: (1) Chất E có công thức phân tử là C4H8O2. (2) Trong công nghiệp, chất Y được phối trộn với xăng RON 92 để tạo ra xăng sinh học. (3) Dựa vào phổ hồng ngoại, có thể phân biệt được 3 chất E, X, Y. (4) Dung dịch muối Z có môi trường base. (5) Chất E có thể được điều chế trực tiếp từ phản ứng ester hoá giữa chất Y với propanoic acid. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 234;.)",
+        "image": null,
+        "table_html": null,
+        "answer": "1345"
+      },
+      {
+        "id": 68,
+        "question": "Cho các phát biểu sau: (1) Chất giặt rửa tổng hợp được sản xuất bằng cách đun nóng dầu, mỡ động vật, thực vật với dung dịch kiềm. (2) Xà phòng là hỗn hợp muối sodium hoặc potassium của acid béo, không nên dùng xà phòng trong nước cứng vì tạo ra muối kết tủa. (3) Trái với xà phòng, có thể sử dụng chất giặt rửa tổng hợp với cả nước cứng, do chất giặt rửa tổng hợp không tạo muối khó tan với Ca2+, Mg2+. (4) Các chất giặt rửa đều có khả năng hoạt động bề mặt cao, có tác dụng làm giảm sức căng bề mặt chất bẩn, giúp vải sợi dễ thấm ướt. (5) Nhược điểm của xà phòng so với chất giặt rửa tổng hợp là xà phòng khó bị phân huỷ sinh học hơn, do đó gây ô nhiễm môi trường. (6) Chất giặt rửa thường được cấu tạo gồm hai phần, một phần ưa nước và một phần kị nước. (7) Chất giặt rửa tổng hợp tương tự với xà phòng ở phần kị nước, còn phần ưa nước là các nhóm khác nhau. (8) Từ nguồn nguyên liệu dầu mỏ, có thể sản xuất được cả xà phòng và chất giặt rửa tổng hợp. (9) Nước bồ kết là chất giặt rửa tự nhiên, không phải chất giặt rửa tổng hợp, cũng không phải là xà phòng. Tính tổng các số thứ tự của những phát biểu đúng.",
+        "image": null,
+        "table_html": null,
+        "answer": "39"
+      }
+    ]
+  }
+}

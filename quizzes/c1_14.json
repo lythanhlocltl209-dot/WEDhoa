@@ -1,0 +1,135 @@
+{
+  "lesson_id": "c1_14",
+  "section": "c1",
+  "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 1",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "verified",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Methyl salicylate dùng làm thuốc xoa bóp giảm đau, được điều chế theo phản ứng sau: o 2 4 ®ÆcH SO , t 6 4 3 6 4 3 2HOC H COOH CH OH HOC H COOCH H O++ salicylic acid methanol methyl salicylate Từ 18,63 tấn salicylic acid có thể sản xuất được tối đa x triệu tuýp thuốc xoa bóp giảm đau. Biết mỗi tuýp thuốc chứa 2,7 gam methyl salicylate và hiệu suất phản ứng tính theo salicylic acid là 75%. Giá trị của x là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "7,6.",
+          "B": "4,6.",
+          "C": "6,9.",
+          "D": "5,7."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Cho salicylic acid (hay 2 – hydroxylbenzoic acid) phản ứng với methyl alcohol có mặt sulfuric acid làm xúc tác, thu được methyl salicylate (C8H8O3) dùng làm chất giảm đau. Để sản xuất 15,4 triệu miếng cao dán giảm đau khi vận động thể thao cần tối thiểu m tấn salicylic acid từ phản ứng trên. Biết mỗi miếng cao dán có chứa 105 mg methyl salicylate và hiệu suất phản ứng đạt 70%. Giá trị của m gần nhất với giá trị nào sau đây?",
+        "image": "quizzes/images/c1_14_p1_q2.png",
+        "table_html": null,
+        "options": {
+          "A": "1,9.",
+          "B": "2,1.",
+          "C": "2,0.",
+          "D": "2,2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Aspirine là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế theo phản ứng sau: (CH3CO)2O + HOC6H4COOH o 2 4 ®ÆcH SO , t CH3COOC6H4COOH + CH3COOH acetic anhydride salicylic acid aspirine Để sản xuất 2 triệu viên thuốc aspirine cần tối thiểu m kg salicylic acid. Biết rằng mỗi viên thuốc có chứa 81 mg aspirine và hiệu suất phản ứng đạt 75%. Giá trị của m là",
+        "image": "quizzes/images/c1_14_p1_q3.png",
+        "table_html": null,
+        "options": {
+          "A": "184,5.",
+          "B": "165,6.",
+          "C": "124,2.",
+          "D": "114,6."
+        },
+        "answer": "B",
+        "extra_images": [
+          "quizzes/images/c1_14_p3_q3.png"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Aspirine là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế theo phản ứng sau: (CH3CO)2O + HOC6H4COOH o 2 4 ®ÆcH SO , t CH3COOC6H4COOH + CH3COOH acetic anhydride salicylic acid aspirine Từ 4,6 tấn salicylic acid có thể sản xuất tối đa được x triệu viên thuốc aspirine. Biết rằng mỗi viên thuốc có chứa 500 mg aspirine và hiệu suất phản ứng đạt 70%. Giá trị của x là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "8,4.",
+          "B": "12,0.",
+          "C": "7,8.",
+          "D": "12,4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Aspirine có tác dụng giảm đau, hạ sốt, chống viêm. Aspirine (o-C6H4(OCOCH3)(COOH) được điều chế từ phenol theo sơ đồ sau: 6 5 6 4 6 4 6 4 3C H OH o C H (ONa)(COONa) o C H (OH)(COOH) o C H (OCOCH )(COOH) -> − -> − -> − Một viên thuốc aspirin có khối lượng 80 mg, khối lượng phenol cần thiết để sản xuất 100 lọ aspirine (mỗi lọ có 100 viên) với hiệu suất cả quá trình 72% là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "580,2 gam.",
+          "B": "423,0 gam.",
+          "C": "587,5 gam.",
+          "D": "597,5 gam."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Efferalgan 80 mg là thuốc giảm đau, hạ sốt cho trẻ em dạng viên đạn với thành phần chính là 80 mg paracetamol (p-HO-C6H4-NHCOCH3). Thuốc efferalgan được tổng hợp từ nguyên liệu ban đầu là phenol qua nhiều giai đoạn, trong đó giai đoạn tạo paracetamol từ p-aminophenol và acetic anhydride theo phương trình hóa học sau (hiệu suất phản ứng tính theo p-aminophenol là 80%): p-HO-C6H4-NH2 + (CH3CO)2O → p-HO-C6H4-NHCOCH3+ CH3COOH (1) Để sản xuất một lô thuốc efferalgan 80 mg gồm 8 triệu viên đạn thì khối lượng p-aminophenol tối thiểu cần dùng cho giai đoạn (1) ở trên là m kg. Giá trị của m gần nhất với giá trị nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "462.",
+          "B": "1108.",
+          "C": "577.",
+          "D": "369. BÀI TẬP TỰ LUYỆN"
+        },
+        "answer": "C"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế theo phản ứng sau: (CH3CO)2O + HOC6H4COOH o 2 4 ®ÆcH SO , t CH3COOC6H4COOH + CH3COOH acetic anhydride salicylic acid aspirin Để sản xuất 4 triệu viên thuốc aspirin cần tối thiểu m kg salicylic acid. Biết rằng mỗi viên thuốc có chứa 81 mg aspirin và hiệu suất phản ứng đạt 75%. Giá trị của m bằng bao nhiêu? Hướng dẫn giải",
+        "image": null,
+        "table_html": null,
+        "answer": "331,2"
+      },
+      {
+        "id": 2,
+        "question": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế theo phản ứng sau: (CH3CO)2O + HOC6H4COOH o 2 4 ®ÆcH SO , t CH3COOC6H4COOH + CH3COOH acetic anhydride salicylic acid aspirin Từ 9,2 tấn salicylic acid có thể sản xuất tối đa được x triệu viên thuốc aspirin. Biết rằng mỗi viên thuốc có chứa 500 mg aspirin và hiệu suất phản ứng đạt 70%. Xác định giá trị của x. Hướng dẫn giải",
+        "image": null,
+        "table_html": null,
+        "answer": "16,8"
+      },
+      {
+        "id": 3,
+        "question": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế như sau: (CH3CO)2O + HOC6H4COOH o 2 4 ®ÆcH SO , t CH3COOC6H4COOH + CH3COOH acetic anhydride salicylic acid aspirin Để sản xuất 3,3 triệu viên thuốc aspirin cần tối thiểu m tấn salicylic acid. Biết rằng mỗi viên thuốc có chứa 500 mg aspirin và hiệu suất phản ứng đạt 63,25%. Tính m. Hướng dẫn giải",
+        "image": null,
+        "table_html": null,
+        "answer": "2",
+        "extra_images": [
+          "quizzes/images/c1_14_p3_q3.png"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế theo phản ứng sau: (CH3CO)2O + HOC6H4COOH o 2 4 ®ÆcH SO , t CH3COOC6H4COOH + CH3COOH acetic anhydride salicylic acid aspirin Để sản xuất 3 triệu viên thuốc aspirin cần tối thiểu m kg salicylic acid. Biết rằng mỗi viên thuốc có chứa 325 mg aspirin và hiệu suất phản ứng đạt 65%. Giá trị của m bằng bao nhiêu? Hướng dẫn giải",
+        "image": null,
+        "table_html": null,
+        "answer": "1150"
+      },
+      {
+        "id": 5,
+        "question": "Methyl salicylate dùng làm thuốc xoa bóp giảm đau, được điều chế theo phản ứng sau: o 2 4 ®ÆcH SO , t 6 4 3 6 4 3 2HOC H COOH CH OH HOC H COOCH H O++ salicylic acid methanol methyl salicylate Để sản xuất 1,9 triệu tuýp thuốc xoa bóp giảm đau cần tối thiểu m tấn salicylic acid. Biết mỗi tuýp thuốc chứa 2,7 gam methyl salicylate và hiệu suất phản ứng tính theo salicylic acid là 75%. Giá trị của m bằng bao nhiêu? Hướng dẫn giải mmethyl salicylate (3,8 triệu tuýp) = 2,7.1,9.106 = 5,13.106 gam = 5,13 tấn. o 2 4 ®ÆcH SO , t 6 4 3 6 4 3 2HOC H COOH CH OH HOC H COOCH H O++ Khối lượng: 138 g → 152 g msalicylic acid = 5,13.138 6,21152.75% = tấn H 75%=⎯⎯⎯ 5,13 tấn",
+        "image": "quizzes/images/c1_14_p4_q5.png",
+        "table_html": null,
+        "answer": "6,21"
+      }
+    ]
+  }
+}

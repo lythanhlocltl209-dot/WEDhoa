@@ -1,0 +1,366 @@
+{
+  "lesson_id": "c1_28",
+  "section": "c1",
+  "title": "ĐỀ LUYỆN TẬP ESTER SỐ 01",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "verified",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Ester no đơn chức, mạch hở có công thức tổng quát dạng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CnH2nO2 (n≥2).",
+          "B": "CnH2n-2O2 (n≥2).",
+          "C": "CnH2n+2O2 (n≥2).",
+          "D": "CnH2nO (n≥2)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Dầu chuối là ester có tên isoamyl acetate, được điều chế từ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3OH, CH3COOH.",
+          "B": "(CH3)2CH-CH2OH, CH3COOH.",
+          "C": "C2H5COOH, C2H5OH.",
+          "D": "CH3COOH, (CH3)2CH-CH2-CH2OH."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Một số ester được dùng trong tách, chiết các hợp chất hữu cơ là nhờ các ester",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "là chất lỏng dễ bay hơi.",
+          "B": "có mùi thơm, ane toàn với người.",
+          "C": "hòa tan tốt trong các hợp chất hữu cơ.",
+          "D": "đều có nguồn gốc từ thiên nhiên."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Methyl acrylate là một chất kích thích mạnh, có thể gây chóng mặt, đau đầu, hoa mắt và khó thở khi tiếp xúc với da hoặc hít phải, ester này có công thức cấu tạo thu gọn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "CH3COOCH3.",
+          "C": "C2H5COOCH3.",
+          "D": "CH2=CHCOOCH3"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Hai chất X và Y có cùng công thức phân tử C2H4O2. Chất X phản ứng được với kim loại Na và tham gia phản ứng tráng bạc. Chất Y phản ứng được với kim loại Na và hoà tan được CaCO3. Công thức của X, Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HOCH2CHO, CH3COOH.",
+          "B": "HCOOCH3, HOCH2CHO.",
+          "C": "CH3COOH, HOCH2CHO.",
+          "D": "HCOOCH3, CH3COOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Thủy phân ester X trong dung dịch NaOH, thu được CH3COONa và C2H5OH. Công thức cấu tạo của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOCH3.",
+          "B": "C2H5COOC2H5.",
+          "C": "CH3COOCH3.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Polymer dùng để chế tạo thủy tinh hữu cơ (poly(methyl methacrylate)) được điều chế bằng phản ứng trùng hợp",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH=CH2",
+          "B": "C6H5CH=CH2",
+          "C": "CH2=CHCOOCH3",
+          "D": "CH2=C(CH3)COOCH3"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Số đồng phân ester ứng với công thức phân tử C3H6O2 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "4.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Đun nóng 8,8 gam ethyl acetate với 200 mL dung dịch NaOH 0,2M. Sau khi phản ứng xảy ra hoàn toàn, cô cạn dung dịch thu được chất rắn khan có khối lượng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3,28.",
+          "B": "8,56.",
+          "C": "8,2.",
+          "D": "10,4"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Cho các chất sau: (1) CH3COOH, (2) CH3COOCH3, (3) C2H5OH, (4) C2H5COOH. Chiều tăng dần nhiệt độ sôi (từ trái sang phải) là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2), (3), (4).",
+          "B": "(2), (3), (1), (4).",
+          "C": "(4), (3), (2), (1).",
+          "D": "(3), (1), (2), (4)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Cho 6 gam một ester của carboxylic acid no đơn chức và alcohol no đơn chức phản ứng vừa hết với 100 ml dung dịch NaOH 1M. Tên gọi của ester đó là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "propyl formate.",
+          "C": "methyl acetate.",
+          "D": "methyl formate."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Một ester có công thức phân tử là C4H6O2, khi thủy phân trong môi trường acid thu được acetaldehyde. Công thức cấu tạo thu gọn của của ester đó là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH-COOCH3",
+          "B": "HCOO-C(CH3)=CH2",
+          "C": "HCOO-CH=CH-CH3",
+          "D": "CH3COO-CH=CH2"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Đun nóng ester CH3COOC6H5 (phenyl acetate) với lượng dư dung dịch NaOH, thu được các sản phẩm hữu cơ là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH và C6H5OH.",
+          "B": "CH3COOH và C6H5ONa.",
+          "C": "CH3OH và C6H5ONa.",
+          "D": "CH3COONa và C6H5ONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Trong các chất: benzene, styrene, methyl acrylate, vinyl acetate, dimethyl ether, số chất có khả năng làm mất màu nước bromine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5",
+          "B": "4",
+          "C": "6",
+          "D": "3"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Cho 12 gam acid acetic tác dụng với 4,6 gam ethyl alcohol (xúc tác H2SO4 đặc, đun nóng). Sau phản ứng thu được 4,4 g ester. Hiệu suất của phản ứng ester hóa là?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "75%",
+          "B": "25%",
+          "C": "50%",
+          "D": "55%"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Cho 0,02 mol CH3COOC6H5 vào 500 ml dung dịch NaOH 0,1 M đun nóng. Sau phản ứng hoàn toàn đem cô cạn dung dịch sau phản ứng thu được m gam chất rắn khan. Giá trị m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2,84.",
+          "B": "3,96.",
+          "C": "1,64.",
+          "D": "4,36"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Cho các ester: vinyl acetate, vinyl benzoate, ethyl acetate, isoamyl acetate, phenyl acetate, allyl acetate . Số ester có thể điều chế trực tiếp bằng phản ứng của acid và alcohol tương ứng (có H2SO4 đặc làm xúc tác) là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5",
+          "B": "3",
+          "C": "2",
+          "D": "4"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Thủy phân ester X có công thức phân tử C4H8O2 trong dung dịch NaOH thu được hỗn hợp hai chất hữu cơ Y và Z trong đó Y có tỉ khối hơi so với H2 là 16. X có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOC3H7.",
+          "B": "CH3COOC2H5.",
+          "C": "HCOOC3H5.",
+          "D": "C2H5COOCH3."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cho hợp chất hữu cơ đơn chức X có công thức C4H8O2.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng của carbon trong X là 54,55%",
+          "b": "Có 6 công thức cấu tạo phù hợp với X.",
+          "c": "Có 3 công thức cấu tạo của X tác dụng được với NaOH mà không tác dụng được với Na.",
+          "d": "Các đồng phân của X đều có nhiệt độ sôi cao hơn so với butan – 1 – ol."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống, aspirin bi thuỷ nhân trong cơ thể tạo thành salicylic acid. Salicylic acid ức chế quá trình sinh tổng hợp prostaglandin (chất gây đau, sốt và viêm khi nóng độ trong máu cao hơn mức bình thường). COOH OOCCH3 + H2O COOH OH + CH3COOH aspirin salicylic acid",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Aspirin có công thức phân tử C9H8O4.",
+          "b": "Salicylic acid có công thức phân tử C7H6O3.",
+          "c": "Aspirin có độ bất bão hòa k = 5",
+          "d": "Salicylic acid là hợp chất hữu cơ đa chức."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành các thí nghiệm theo các bước sau: Bước 1: Cho vào hai ống nghiệm mỗi ống 2 ml ethyl acetate. Bước 2: Thêm 2 ml dung dịch H2SO4 20% vào ống thứ nhất; 4 ml dung dịch NaOH 30% vào ống thứ hai. Bước 3: Lắc đều cả hai ống nghiệm, lắp ống sinh hàn, đun sôi nhẹ trong khoảng 5 phút, để nguội.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 2, chất lỏng trong cả hai ống nghiệm đều phân thành hai lớp.",
+          "b": "Sau bước 2, chất lỏng trong cả hai ống nghiệm đều đồng nhất.",
+          "c": "Sau bước 3, ở hai ống nghiệm đều thu được sản phẩm giống nhau.",
+          "d": "Ở bước 3, có thể thay việc đun sôi nhẹ bằng đun cách thủy (ngâm trong nước nóng)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Phân tích nguyên tố hợp chất hữu cơ mạch hở E cho kết quả phần trăm khối lượng carbon, hydrogen, oxygen lần lượng là 40,68%; 5,08%; 54,24%. Phương pháp phân tích phổ khối lượng (phổ MS) cho biết E có phân tử khối bằng 118. Từ E thực hiện sơ đồ các phản ứng sau theo đúng tỉ lệ mol: (1) E + 2NaOH ot -> X + Y + Z (2) X + HCl -> F + NaCl (3) Y + HCl -> T + NaCl Biết: Z là alcohol đơn chức, F và T là các hợp chất hữu cơ; MF < MT.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất T thuộc loại hợp chất hữu cơ tạp chức.",
+          "b": "Chất F có khả năng tham gia phản ứng tráng gương.",
+          "c": "Trong Y, số nguyên tử carbon bằng số nguyên tử oxygen.",
+          "d": "Nhiệt độ sôi của Z cao hơn nhiệt độ sôi của ethanol."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Ester X đơn chức có công thức phân tử C8H8O2. Biết 13,6 gam X phản ứng tối đa với 8 gam NaOH trong dung dịch. Số công thức cấu tạo thỏa mãn tính chất của X là",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 2,
+        "question": "Số hợp chất đơn chức, đồng phân cấu tạo của nhau có cùng công thức phân tử C4H8O2, đều tác dụng với dung dịch NaOH là",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 3,
+        "question": "Aspirin có tác dụng giảm đau, hạ sốt, chống viêm. Aspirin (o-C6H4(OCOCH3)(COOH) được điều chế từ phenol theo sơ đồ sau: 6 5 6 4 6 4 6 4 3C H OH o C H (ONa)(COONa) o C H (OH)(COOH) o C H (OCOCH )(COOH) -> − -> − -> − Một viên thuốc aspirin có khối lượng 80 mg, khối lượng phenol cần thiết (a gam) để sản xuất 100 lọ aspirin (mỗi lọ có 100 viên) với hiệu suất cả quá trình 72% là? (Làm tròn a đến giá trị số nguyên gần nhất)",
+        "image": null,
+        "table_html": null,
+        "answer": "580"
+      },
+      {
+        "id": 4,
+        "question": "Methyl cinnamate là một ester có công thức phân tử C10H10O2 và có mùi thơm của dâu tây (strawberry) được sử dụng trong ngành công nghiệp hương liệu và nước hoa. Để điều chế 16,2 gam este methyl cinnamate người ta cho 29,6 gam cinnamic acid (C6H5-CH=CH-COOH) phản ứng với lượng dư methyl alcohol (CH3OH). Hiệu suất phản ứng ester hóa bằng :",
+        "image": null,
+        "table_html": null,
+        "answer": "50"
+      },
+      {
+        "id": 5,
+        "question": "Trong phòng thí nghiệm, ethyl acetate được điều chế theo các bước: - Bước 1: Cho 1 ml ethyl alcohol, 1 ml acetic acid nguyên chất và 1 giọt sulfuric acid đặc vào ống nghiệm. - Bước 2: Lắc đều, đồng thời đun cách thủy 5 - 6 phút trong nồi nước nóng 65 - 70°C. - Bước 3: Làm lạnh rồi rót thêm vào ống nghiệm 2 ml dung dịch NaCl bão hòa. Cho các phát biểu sau: (a) Có thể thay dung dịch sulfuric acid đặc bằng dung dịch sulfuric acid loãng. (b) Có thể tiến hành thí nghiệm bằng cách đun sôi hỗn hợp. (c) Để kiểm soát nhiệt độ trong quá trình đun nóng có thể dùng nhiệt kế. (d) Dung dịch NaCl bão hòa được thêm vào ống nghiệm để phản ứng đạt hiệu suất cao hơn. (e) Có thể thay dung dịch NaCl bão hòa bằng dung dịch HCl bão hòa. (f) Để hiệu suất phản ứng cao hơn nên dùng dung dịch acetic acid 15%. Số phát biểu sai là",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 6,
+        "question": "Cho ethyl cinnamate là một ester có mặt trong tinh dầu quế. Công thức khung phân tử của ethyl cinnamate được cho như hình sau: Cho các phát biểu liên quan đến chất này: (1) Ethyl cinnamate có 11 nguyên tử C trong phân tử (2) Phân tử khối của ethyl cinnamate là 176 (3) Khi chụp phổ hồng ngoại của ethyl cinnamate sẽ thấy xuất hiện peak tín hiệu hấp thụ tại vùng có số sóng gần với 1700 cm-1 (4) Ethyl cinnamate có cấu trúc dạng trans (5) Cho 35,2 gam Ethyl cinnamate phản ứng với dung dịch chứa 300 ml NaOH 1M, cô cạn dung dịch thu được chất rắn nặng 38 gam. Số phát biểu đúng là",
+        "image": "quizzes/images/c1_28_p4_q6.png",
+        "table_html": null,
+        "answer": "5"
+      }
+    ]
+  }
+}

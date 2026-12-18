@@ -1,0 +1,161 @@
+{
+  "lesson_id": "c1_21",
+  "section": "c1",
+  "title": "BÀI TẬP VDC CHỈ SỐ CHẤT BÉO",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "verified",
+  "key_note": "Q1–Q4, Q6 có nhiều ý nhỏ.",
+  "parts": {
+    "part3": [
+      {
+        "id": 1,
+        "question": "Chỉ số xà phòng hóa (SAP) của một chất béo là số mg KOH cần dùng để xà phòng hóa hoàn toàn 1 gam chất béo (bao gồm chất béo và acid béo tự do). Cho chỉ số xà phòng hóa của một số chất béo như sau: Chất béo Chỉ số xà phòng hóa Chất béo Chỉ số xà phòng hóa Dầu dừa 257 Dầu olive 188 Dầu cọ 199 Mỡ vịt 194 Dầu phộng (lạc) 192 Mỡ gà 195 Dầu mè 188 Mỡ lợn 198 (a) Cho biết chỉ số xà phòng hóa của dầu dừa, mỡ lợn và nêu ý nghĩa của các chỉ số đó. (b) Hãy cho biết khi xà phòng hóa cùng một lượng các chất béo trên thì chất béo nào cần dùng lượng kiềm lớn nhất? Vì sao? (c) Một nhóm học sinh tiến hành thí nghiệm điều chế xà phòng từ nguyên liệu ban đầu là KOH và mỡ lợn. Nếu nhóm đã dùng 500 gam mỡ lợn thì lượng KOH cần lấy để xà phòng hóa hoàn toàn lượng mỡ lợn trên là bao nhiêu? (d) Nếu thay KOH ở ý (c) bằng NaOH thì khối lượng NaOH cần lấy là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "c) 99; d) 70,71"
+      },
+      {
+        "id": 2,
+        "question": "chất béo (bao gồm chất béo và acid béo tự do). Cho chỉ số xà phòng hóa của một số chất béo như sau: Chất béo Chỉ số xà phòng hóa Chất béo Chỉ số xà phòng hóa Dầu dừa 257 Dầu olive 188 Dầu cọ 199 Mỡ vịt 194 Dầu phộng (lạc) 192 Mỡ gà ? Dầu mè 188 Mỡ lợn 198 (a) Một nhóm học sinh tiến hành thí nghiệm điều chế xà phòng từ nguyên liệu ban đầu là KOH và dầu cọ. Nếu nhóm đã dùng 800 gam dầu cọ thì lượng KOH cần lấy để xà phòng hóa hoàn toàn lượng dầu cọ trên là bao nhiêu? (b) Nếu thay KOH ở ý (a) bằng NaOH thì khối lượng NaOH cần lấy là bao nhiêu? (c) Để xà phòng hóa hoàn toàn 200 gam mỡ gà cần dùng vừa đủ 39 gam KOH. Hãy tính chỉ số xà phòng hóa của mỡ gà.",
+        "image": null,
+        "table_html": null,
+        "answer": "a) 159,2; b) 113,71; c) 195"
+      },
+      {
+        "id": 3,
+        "question": "a. Một loại dầu mè có chỉ số xà phòng hóa là 188. Khối lượng KOH cần dùng để xà phòng hóa hoàn toàn 500 g dầu mè trên là bao nhiêu gam? (làm tròn tới phần mười) b. Mỡ vịt có chỉ số xà phòng hóa là 194. Khối lượng NaOH cần dùng để xà phòng hóa hoàn toàn 560 g mỡ vịt bao nhiêu gam? (làm tròn tới phần mười)",
+        "image": null,
+        "table_html": null,
+        "answer": "a) 94,0; b) 77,6"
+      },
+      {
+        "id": 4,
+        "question": "Chỉ số iodine là số gam I2 phản ứng cộng vừa đủ vào liên kết bội có trong mạch carbon của 100 gam chất béo. Tính chỉ số iodine của a. Triolein b. Trilinolein c. Chất béo chứa (triolein và oleic acid) có chỉ số acid bằng 7.",
+        "image": null,
+        "table_html": null,
+        "answer": "a) 86,2; b) 173,6; c) 86,3"
+      },
+      {
+        "id": 5,
+        "question": "Chỉ số acid là số mg KOH cần dùng để trung hòa acid béo tự do có trong 1 gam chất béo. Để trung hòa lượng acid béo tự do có trong 14 gam chất béo cần 15 mL dung dịch NaOH 0,1M. Chỉ số acid của mẫu chất béo trên bằng bao nhiêu? (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 6,
+        "question": "Mỡ động vật, dầu thực vật (chất béo tự nhiên) thường là hỗn hợp của triglyceride và acid béo tự do. Để đánh giá lượng acid béo tự do người ta dùng chỉ số acid. Đó là số miligam KOH cần để trung hòa acid béo tự do có trong 1 gam chất béo tự nhiên (nói gọn là trung hòa 1 gam chất béo). (làm tròn tới hàng đơn vị) a) Tính chỉ số acid của một chất béo biết rằng để trung hòa 14 g chất béo đó cần 15 mL dung dịch KOH 0,1M. b) Tính khối lượng NaOH (mg) cần thiết để trung hòa 10 gam một chất béo có chỉ số acid là 5,6. (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "a) 6; b) 40"
+      },
+      {
+        "id": 7,
+        "question": "Chỉ số xà phòng hóa của chất béo là số mg KOH cần để xà phòng hóa triglyceride và trung hòa acid béo tự do trong 1 g chât béo (tức xà phòng hóa hoàn toàn 1 g chất béo). Hãy tính chỉ số xà phòng hóa của một chất béo, biết rằng khi xà phòng hóa hoàn toàn 1,5 g chất béo đó cần 50 mL dung dịch KOH 0,1 M. (làm tròn tới phần mười)",
+        "image": null,
+        "table_html": null,
+        "answer": "186,7"
+      },
+      {
+        "id": 8,
+        "question": "Số miligam KOH dùng để xà phòng hoá hết lượng triglycerid có trong 1 g chất béo được gọi là chỉ số ester hoá của loại chất béo đó. Tính chỉ số ester của một loại chất béo chứa 65% tristearin và 23% triolein. (làm tròn tới phần mười)",
+        "image": null,
+        "table_html": null,
+        "answer": "166,4"
+      },
+      {
+        "id": 9,
+        "question": "Chỉ số xà phòng hoá là số miligam KOH dùng để xà phòng hoá hết triglycerid và trung hoà hết lượng acid tự do trong 1 g chất béo. Một chất béo chứa 3,55% stearic acid và 89% tristearin về khối lượng, còn lại là các chất không tham gia phản ứng với KOH. Tính chỉ số xà phòng hoá của chất béo trên. (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "175"
+      },
+      {
+        "id": 10,
+        "question": "Số miligam KOH cần để trung hòa lượng acid béo tự do có trong 1 gam chất béo được gọi là chỉ số của acid béo. Để xà phòng hóa 100 kg triolein có chỉ số acid bằng 7 cần 14,1 kg NaOH. Số gam xà phòng thu được bằng bao nhiêu? (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "103448"
+      },
+      {
+        "id": 11,
+        "question": "Chỉ số acid của chất béo là số miligam KOH dùng để trung hoà acid béo tự do có trong 1 gam chất béo. Để xà phòng hóa 10 kg chất béo có chỉ số acid bằng 7 người ta đun chất béo với dung dịch chứa 1,42 kg NaOH. Sau phản ứng hoàn toàn muốn trung hòa hỗn hợp cần 50 mL dung dịch HCL 1M. Tổng khối lượng glycerol và khối lượng xà phòng nguyên chất đã tạo ra bằng bao nhiêu kg? (làm tròn đến hàng phần trăm)",
+        "image": null,
+        "table_html": null,
+        "answer": "11,40"
+      },
+      {
+        "id": 12,
+        "question": "Chỉ số acid của chất béo là số miligam KOH dùng để trung hoà acid béo tự do có trong 1 gam chất béo. Để phản ứng với 100 gam chất béo có chỉ số acid bằng 7 phải dùng hết 17,92 gam KOH. Khối lượng muối (xà phòng) thu được gam? (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "108"
+      },
+      {
+        "id": 13,
+        "question": "Chỉ số acid của chất béo là số miligam KOH dùng để trung hoà acid béo tự do có trong 1 gam chất béo. Cho 200 gam một loại chất béo có chỉ số acid bằng 7 tác dụng vừa đủ với một lượng NaOH thu được 207,55 gam hỗn hợp muối khan. Khối lượng NaOH đã tham gia phản ứng bằng bao nhiêu gam? (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "31"
+      },
+      {
+        "id": 14,
+        "question": "Chỉ số acid của chất béo là số miligam KOH dùng để trung hoà acid béo tự do có trong 1 gam chất béo. Để tác dụng hết với 120 gam chất béo có chỉ số acid bằng 7 phải dùng 15,36 gam NaOH, thu được m gam muối. Giá trị của m bằng bao nhiêu? (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 15,
+        "question": "Cho một loại chất béo còn chứa một lượng acid béo tự do (RCOOH). Người ta nấu 2,145 kg chất béo đó với một lượng vừa đủ dung dịch chứa 0,26 kg NaOH. Sau khi phản ứng xảy ra hoàn toàn thu được 0,184 kg glycerol. Khối lượng xà phòng thu được bằng bao nhiêu gam? biết rằng trong loại xà phòng đố có chứa 72% khối lượng là muối sodium của các acid béo. (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "3072"
+      },
+      {
+        "id": 16,
+        "question": "Chỉ số acid của chất béo là số miligam KOH cần dùng để trung hòa acid béo tự do có trong 1 gam chất béo. Chỉ số xà phòng hóa là tổng số miligam KOH cần để xà phòng hóa triglixerit và trung hòa acid béo tự do trong 1 gam chất béo. Chất béo E gồm triglixerit X và acid béo Y có chỉ số xà phòng hóa là 191,61 và chỉ số acid là 6,18. Khi xà phòng hóa hoàn toàn E bằng dung dịch KOH, thu được dung dịch chỉ chứa một muối. Khối lượng của Y trong 9,06 gam E là m miligam. Giá trị của m bằng bao nhiêu? (làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "280"
+      },
+      {
+        "id": 17,
+        "question": "Trong thực tế, thành phần chất béo gồm các triglyceride có lẫn một ít acid béo tự do. Để sản xuất được m gam xà phòng, người ta thuỷ phân hoàn toàn 300 g chất béo A trong 500 mLdung dịch KOH 2 M (vừa đủ). Sau phản ứng thu được 29,44 g glycerol. Xác định giá trị của m. Cho biết các muối carboxylate trong xà phòng chiếm 70% khối lượng xà phòng. Khối lượng KOH đã dùng để xà phòng hoá là tổng khối lượng KOH tác dụng với acid béo tự do và KOH tác dụng với các triglyceride. (Kết quả làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "465"
+      },
+      {
+        "id": 18,
+        "question": "Nhà máy sản xuất xà phòng life buoy, trong một ngày sản xuất được 8677 bánh xà phòng 72% muối của acid béo, tổng lượng NaOH đã tham gia phản ứng 140 kg NaOH. Mỗi bánh xà phòng nặng 120 gam, hiệu suất các phản ứng là 70% tính theo chất béo. Hỏi phải cần bao nhiêu tấn chất béo (có chỉ số acid bằng 7) chứa 5% tạp chất, cần dùng để sản xuất số bánh xà phòng trên trong 1 ngày? Biết chỉ số acid là số mg KOH cần dùng để trung hòa hết lượng acid béo tự do có trong một gam chất béo (làm tròn kết quả đến chữ số thập phân thứ nhất)",
+        "image": null,
+        "table_html": null,
+        "answer": "1,1"
+      },
+      {
+        "id": 19,
+        "question": "Một loại chất béo trung tính có chứa 89% tristearin về khối lượng (phần còn lại là tạp chất không phải ester). Để sản xuất 5000 bánh xà phòng cần dùng tối thiểu x kg loại chất béo trên cho phản ứng với dung dịch NaOH, đun nóng. Biết rằng trong mỗi bánh xà phòng nặng 100 gam và có chứa 73,44% muối sodium stearate. Tính giá trị của x. (Kết quả làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "400"
+      },
+      {
+        "id": 20,
+        "question": "Một loại chất béo có chứa tristearin, tripalmitin, stearic acid, palmitic acid. Thành phần phần trăm về khối lượng và hiệu suất phản ứng của các chất khi xà phòng hóa chất béo này bằng dung dịch NaOH như sau: Thành phần Tristearin Tripalmitin Stearic acid Palmitic acid Tạp chất Phần trăm khối lượng 53,4% 32,24% 1,136% 1,536% 11,688% Hiệu suất phản ứng với NaOH 90% 88% 100% 100% 0% Một nhà máy cần sản xuất 15 000 bánh xà phòng, khối lượng tịnh của mỗi bánh xà phòng là 90 gam (chứa 72% khối lượng muối sodium của các acid béo) bằng cách xà phòng hóa x kg chất béo nói trên với dung dịch NaOH. Biết trong quá trình đóng gói, lượng xà phòng bị hao hụt 4%. Giá trị của x là? (Kết quả làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "1237"
+      },
+      {
+        "id": 21,
+        "question": "Chỉ số xà phòng hóa là số miligam KOH cần để xà phòng hóa 1 gam chất béo (gồm các triglyceride có lẫn một ít acid béo tự do). Theo TCVN 6126:2015 (tương đương với ISO 3657:2020), chỉ số xà phòng hóa trung bình của chất béo trong mỡ bò là 196. Một cơ sở sản xuất xà phòng bằng cách xà phòng hóa hoàn toàn 625 kg mỡ bò (chứa 96% khối lượng là chất béo) với dung dịch NaOH, sau phản ứng thu được 63,25 kg glycerol, toàn bộ lượng muối của acid béo thu được đem đóng gói được x bánh xà phòng (chứa 72% khối lượng muối sodium của các acid béo). Biết rằng, mỗi bánh xà phòng có khối lượng 90 gam, trong quá trình đóng gói, lượng xà phòng bị hao hụt 4%. Tính giá trị của x (làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "9186"
+      }
+    ]
+  }
+}

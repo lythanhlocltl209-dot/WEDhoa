@@ -1,0 +1,1272 @@
+{
+  "lesson_id": "c1_38",
+  "section": "c1",
+  "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 1",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "gọi của ester C2H5COOCH3 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "methyl propionate.",
+          "C": "ethyl propionate.",
+          "D": "methyl acetate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Phản ứng thủy phân ester trong môi trường kiềm còn được gọi là phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ester hóa.",
+          "B": "xà phòng hóa.",
+          "C": "trung hòa.",
+          "D": "trùng ngưng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Từ phổ khối lượng, phân tử khối của ester X được xác định là 88. Công thức phù hợp với X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH₃CH₂OH.",
+          "B": "CH₃COOC₂H₅.",
+          "C": "C₃H₇COOH.",
+          "D": "HCOOC₂H₅. Câu hỏi trong ĐỀ TNTHPT-ĐỀ MINH HỌA BGD Trắc nghiệm nhiều phương án lựa chọn ➢ Mức độ BIẾT"
+        },
+        "answer": "B",
+        "key_note": "renumbered from duplicate id=5"
+      },
+      {
+        "id": 5,
+        "question": "[QG.20 - 202] Tên gọi của ester HCOOCH3 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methyl acetate.",
+          "B": "methyl formate.",
+          "C": "ethyl formate.",
+          "D": "ethyl acetate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "[QG.20 - 201] Tên gọi của ester CH3COOC2H5 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethyl formate.",
+          "B": "Ethyl acetate.",
+          "C": "Methyl acetate.",
+          "D": "Methyl formate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "[QG.20 - 203] Tên gọi của ester CH3COOCH3 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "methyl propionate.",
+          "C": "methyl acetate.",
+          "D": "ethyl formate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "[QG.20 - 204] Tên gọi của ester HCOOC2H5 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "methyl formate.",
+          "C": "methyl acetate.",
+          "D": "ethyl formate."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "[MH - 2023] Công thức của ethyl acetate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "CH3COOC2H5.",
+          "C": "HCOOCH3.",
+          "D": "HCOOC2H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "[QG.23 - 201] Công thức của methyl acetate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "HCOOC2H5.",
+          "C": "CH3COOCH3.",
+          "D": "HCOOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "[QG.23 - 203] Công thức của ethyl methanoate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOCH3",
+          "B": "HCOOC2H5",
+          "C": "CH3COOCH3",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "(T.10): Vinyl acetate có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "C2H5COOCH3.",
+          "C": "HCOOC2H5.",
+          "D": "CH3COOCH=CH2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "(T.08): Methyl acrylate có công thức cấu tạo thu gọn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "CH2=CHCOOCH3.",
+          "C": "C2H5COOCH3.",
+          "D": "CH3COOCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Benzyl acetate là ester có mùi thơm của hoa nhài. Công thức của benzyl acetate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOC6H5.",
+          "B": "CH3COOCH2C6H5.",
+          "C": "C2H5COOCH3.",
+          "D": "CH3COOCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "(MH.19): Ethyl propionate là ester có mùi thơm của dứa. Công thức của ethyl propionate là",
+        "image": "quizzes/images/c1_38_p4_q15.png",
+        "table_html": null,
+        "options": {
+          "A": "HCOOC2H5.",
+          "B": "C2H5COOC2H5.",
+          "C": "C2H5COOCH3.",
+          "D": "CH3COOCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Ester nào sau đây có mùi thơm của chuối chín?",
+        "image": "quizzes/images/c1_38_p5_q16.png",
+        "table_html": null,
+        "options": {
+          "A": "Isoamyl acetate.",
+          "B": "Propyl acetate.",
+          "C": "Isopropyl acetate.",
+          "D": "Benzyl acetate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "[CD - SBT] Chất nào sau đây thuộc loại ester?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3OOCC2H5.",
+          "B": "HOOCCH3.",
+          "C": "H2NCH2COOH.",
+          "D": "CH3CHO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "(T.13): Ester no, đơn chức, mạch hở có công thức phân tử là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CnH2nO (n≥2).",
+          "B": "CnH2nO2 (n≥2).",
+          "C": "CnHnO3 (n≥2).",
+          "D": "CnH2nO4 (n≥2)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "[KNTT - SBT] Thuỷ phân ester nào sau đây trong dung dịch NaOH dư thu được sodium formate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "CH3COOC2H5.",
+          "C": "HCOOC2H5.",
+          "D": "CH3COOC3H7."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "[KNTT - SBT] Xà phòng hoá hoàn toàn ester có công thức hoá học CH3COOC2H5 trong dung dịch KOH dư đun nóng, thu được sản phẩm gồm",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH và C2H5OH.",
+          "B": "CH3COOK và C2H5OH.",
+          "C": "C2H5COOK và CH3OH.",
+          "D": "HCOOK và C3H7OH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "(T.13): Chất nào sau đây phản ứng với dung dịch NaOH tạo thành HCOONa và C2H5OH?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "HCOOC2H5.",
+          "C": "CH3COOC2H5.",
+          "D": "C2H5COOCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "(T.07): Thuỷ phân ester X trong môi trường kiềm, thu được sodium acetate và ethyl alcohol. Công thức của X là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H3COOC2H5",
+          "B": "C2H5COOCH3",
+          "C": "CH3COOC2H5",
+          "D": "CH3COOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "question": "(QG.19 - 201). Ester nào sau đây tác dụng với dung dịch NaOH thu được sodium acetate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOCH3.",
+          "B": "CH3COOC2H5",
+          "C": "C2H5COOCH3",
+          "D": "HCOOC2H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 24,
+        "question": "(QG.19 - 202). Ester nào sau đây tác dụng với dung dịch NaOH thu được sodium formate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOC2H5.",
+          "B": "CH3COOC2H5.",
+          "C": "CH3COOCH3.",
+          "D": "HCOOCH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 25,
+        "question": "(T.12): Đun sôi hỗn hợp gồm ethyl alcohol và acetic acid (có acid H2SO4 đặc làm xúc tác) sẽ xảy ra phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "trùng ngưng.",
+          "B": "trùng hợp.",
+          "C": "ester hóa.",
+          "D": "xà phòng hóa."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 26,
+        "question": "[QG.21 - 201] Ester X được tạo bởi ethyl alcohol và acetic acid. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "HCOOC2H5.",
+          "C": "HCOOCH3.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 27,
+        "question": "[QG.21 - 202] Ester X được tạo bởi methyl alcohol và ethanoic acid. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOC2H5.",
+          "B": "CH3COOC2H5.",
+          "C": "CH3COOCH3.",
+          "D": "HCOOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 28,
+        "question": "[QG.21 - 203] Ester X được tạo bởi ethyl alcohol và formic acid. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOCH3.",
+          "B": "CH3COOC2H5.",
+          "C": "HCOOC2H5.",
+          "D": "CH3COOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 29,
+        "question": "[QG.21 - 204] Ester X được tạo bởi methyl alcohol và formic acid. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOC2H5.",
+          "B": "HCOOCH3.",
+          "C": "CH3COOC2H5.",
+          "D": "CH3COOCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "(Q.15): Chất béo là triester của acid béo với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methyl alcohol.",
+          "B": "ethylen glicol.",
+          "C": "ethyl alcohol.",
+          "D": "glycerol."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "[MH - 2022] Palmitic acid là một acid béo có trong mỡ động vật và dầu cọ. Công thức của palmitic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C3H5(OH)3.",
+          "B": "CH3COOH.",
+          "C": "C15H31COOH.",
+          "D": "C17H35 COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 32,
+        "question": "(QG.19 - 201). Công thức của oleic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOH.",
+          "B": "C17H33COOH.",
+          "C": "HCOOH.",
+          "D": "CH3COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "question": "(QG.19 - 204). Công thức stearic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOH.",
+          "B": "CH3COOH.",
+          "C": "C17H35COOH.",
+          "D": "HCOOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "[KNTT - SBT] Công thức cấu tạo của tristearin tạo bởi glycerol và stearic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C17H33COO)3C3H5.",
+          "B": "(C17H35COO)3C3H5.",
+          "C": "(C17H31COO)3C3H5.",
+          "D": "(C15H31COO)3C3H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "(C.11): Công thức của triolein là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3[CH2]14COO)3C3H5.",
+          "B": "(CH3[CH2]7CH=CH[CH2]5COO)3C3H5.",
+          "C": "(CH3[CH2]16COO)3C3H5.",
+          "D": "(CH3[CH2]7CH=CH[CH2]7COO)3C3H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 36,
+        "question": "[KNTT - SBT] Trong các dầu dưới đây, dầu nào không chứa ester của acid béo và glycerol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dầu lạc (đậu phộng).",
+          "B": "Dầu đậu nành.",
+          "C": "Dầu dừa.",
+          "D": "Dầu mỏ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 37,
+        "question": "[KNTT - SBT] Tính chất vật lí chung của chất béo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ít tan trong nước và nhẹ hơn nước.",
+          "B": "dễ tan trong nước và nhẹ hơn nước.",
+          "C": "ít tan trong nước và nặng hơn nước.",
+          "D": "dễ tan trong nước và nặng hơn nước."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 38,
+        "question": "[QG.20 - 203] Thủy phân tristearin ((C17H35COO)3C3H5) trong dung dịch NaOH, thu được muối có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "C2H3COONa.",
+          "C": "C17H33COONa",
+          "D": "CH3COONa."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 39,
+        "question": "Để biến một số dầu thành mỡ rắn hoặc bơ nhân tạo người ta thực hiện quá trình này sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cô cạn ở nhiệt độ cao.",
+          "B": "Hydrogen hóa (xt, to, p).",
+          "C": "Làm lạnh.",
+          "D": "Phản ứng xà phòng hóa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 40,
+        "question": "Dầu mỡ để lâu bị ôi là do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chất béo bị rữa ra.",
+          "B": "chất béo bị oxygen hoá chậm bởi oxygen không khí.",
+          "C": "liên kết đôi C=C trongchất béo bị oxi hóa chậm bởi oxygen không khí tạo chất có mùi khó chịu.",
+          "D": "chất béo bị thủy phân với nước trong không khí."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "[KNTT - SBT] Chất nào sau đây thuộc loại acid béo omega-3?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "A",
+        "key_note": "missing option structures in PDF extract"
+      },
+      {
+        "id": 42,
+        "question": "Thành phần chính của xà phòng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "muối của acid béo.",
+          "B": "muối của acid vô cơ.",
+          "C": "muối sodium hoặc potassium của acid béo.",
+          "D": "muối sodium hoặc potassium của acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 43,
+        "question": "Thành phần chính của chất giặt rửa tổng hợp thường là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "muối sodium, potassium của acid béo.",
+          "B": "muối sodium của acid vô cơ.",
+          "C": "muối sodium alkylsulfate (R-OSO3Na), sodium alkylbenzenesulfonate (R-SO3Na), …",
+          "D": "glycerol và ethylene glycol."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "Phần kị nước trong xà phòng và chất giặt rửa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfate.",
+          "C": "gốc hydrocarbon dài.",
+          "D": "nhóm sulfonate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "Phần ưa nước trong xà phòng và chất giặt rửa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfate.",
+          "C": "gốc hydrocarbon dài.",
+          "D": "nhóm sulfonate."
+        },
+        "answer": "A",
+        "key_note": "multiple options (A,B,D) are hydrophilic groups; A is soap carboxylate"
+      },
+      {
+        "id": 46,
+        "question": "[KNTT – SBT] Dung dịch nào sau đây là chất giặt rửa tự nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nước quả cam.",
+          "B": "Nước quả chanh.",
+          "C": "Nước quả bồ kết.",
+          "D": "Nước quả dâu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "Chất nào sau đây là xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C3H5(OH)3.",
+          "B": "CH3[CH2]16COONa.",
+          "C": "CH3[CH2]4COONa.",
+          "D": "CH3[CH2]14OSO3Na."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "[KNTT – SBT] Hợp chất nào sau đây được sử dụng làm chất giặt rửa tổng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COONa.",
+          "B": "CH3[CH2]12COONa.",
+          "C": "CH3[CH2]12COOCH3.",
+          "D": "CH3[CH2]11OSO3Na."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 49,
+        "question": "[CD – SBT] Chất nào sau đây là thành phần chính của chất giặt rửa tồng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C15H31COONa.",
+          "B": "(C17H35COO)2Ca.",
+          "C": "CH3[CH2]11 SO3Na",
+          "D": "C17H35COOK."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 50,
+        "question": "[CD – SBT] Từ tristearin, người ta dùng phản ứng nào để điều chế xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng ester hoá.",
+          "B": "Phản ứng thuỷ phân ester trong môi trường acid.",
+          "C": "Phản ứng cộng hydrogen.",
+          "D": "Phản ứng thuỷ phân ester trong môi trường kiềm."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 51,
+        "question": "[CTST - SBT] Cho phản ứng được biểu diễn thông qua phương trình hóa học sau: (C15H31COO)3C3H5 + 3NaOH 0t -> 3 C15H31COONa + C3H5(OH)3. Phản ứng trên thuộc loại phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng ester hóa.",
+          "B": "Phản ứng xà phòng hóa.",
+          "C": "Phản ứng oxi hóa.",
+          "D": "Phản ứng trung hòa. ➢ Mức độ HIỂU"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 52,
+        "question": "[CD - SBT] Thủy phân ester E có công thức phân tử C4H8O2 với xúc tác acid vô cơ loãng, thu được hai sản phẩm hữu cơ X, Y (chỉ chứa các nguyên tử C, H, O). Từ X có thể điều chế trực tiếp ra Y bằng một phản ứng duy nhất. Chất X là chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Acetic acid.",
+          "B": "Ethyl alcohol.",
+          "C": "Ethyl acetate.",
+          "D": "Formic acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 53,
+        "question": "(C.13): Trường hợp nào dưới đây tạo ra sản phẩm là alcohol và muối sodium của carboxylic acid?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOCH=CHCH3 + NaOH ot ->",
+          "B": "CH3COOCH2CH=CH2 + NaOH ot ->",
+          "C": "CH3COOCH=CH2 + NaOH ot ->",
+          "D": "CH3COOC6H5 (phenyl acetate) + NaOH ot ->"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 54,
+        "question": "(A.13): Chất nào sau đây khi đun nóng với dung dịch NaOH thu được sản phẩm có aldehyde?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3–COO–CH2–CH=CH2.",
+          "B": "CH3–COO–C(CH3)=CH2.",
+          "C": "CH2=CH–COO–CH2–CH3.",
+          "D": "CH3–COO–CH=CH–CH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 55,
+        "question": "Xà phòng hóa ester nào sau đây thu được sản phẩm có khả năng tham gia phản ứng tráng bạc?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Vinyl acetate",
+          "B": "Allyl propionate",
+          "C": "Ethyl acrylate",
+          "D": "Methyl methacrylate"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 56,
+        "question": "(T.13): Đun nóng ester CH3COOC6H5 (phenyl acetate) với lượng dư dung dịch NaOH, thu được các sản phẩm hữu cơ là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3OH và C6H5ONa.",
+          "B": "CH3COOH và C6H5ONa.",
+          "C": "CH3COOH và C6H5OH.",
+          "D": "CH3COONa và C6H5ONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 57,
+        "question": "[CTST - SBT] Có 4 ester no, đơn chức, mạch hở được kí hiệu ngẫu nhiên lần lượt là X, Y, Z, T. Phân tử ester của mỗi chất nêu trên đều tạo bởi các carboxylic acid mạch không phân nhánh và ethyl alcohol. Độ tan của ester được cho ở bảng sau: Ester X Y Z T Độ tan (g/100g nước) 8,7 10,5 2,2 4,9 Trong 4 ester trên, ester có nhiều nguyên tử carbon nhất trong phân tử là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Y.",
+          "B": "T.",
+          "C": "X.",
+          "D": "Z."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 58,
+        "question": "[CTST - SBT] Cho 4 chất sau: butan – 1 – ol (1), butanoic acid (2), ethyl acetate (3) và pentan-2- ol (4). Chất có nhiệt độ sôi thấp nhất trong 4 chất trên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1).",
+          "B": "(2).",
+          "C": "(3).",
+          "D": "(4)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 59,
+        "question": "[CTST - SBT] Aspirin là một trong những loại thuốc giảm đau, hạ sốt được sử dụng rộng rãi trên toàn thế giới. Aspirin có công thức cấu tạo như sau: Trong điều kiện ẩm ướt, aspirin có thể bị thủy phân để tạo thành salicylic acid và acetic acid. Công thức cấu tạo nào sau đây là của salicylic acid?",
+        "image": "quizzes/images/c1_38_p8_q59.png",
+        "table_html": null,
+        "options": {
+          "A": ".",
+          "B": ".",
+          "C": ".",
+          "D": "."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 60,
+        "question": "(A.10): Cho sơ đồ chuyển hoá: Triolein o 2+H d­ (Ni, t ) -> X o+ NaOH d­, t -> Y + HCl -> Z. Tên gọi của Z là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oleic acid.",
+          "B": "acid linoleic.",
+          "C": "stearic acid.",
+          "D": "palmitic acid. Trắc nghiệm đúng sai"
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 4,
+        "question": "Một học sinh tiến hành tổng hợp isoamyl acetate (thành phần chính của dầu chuối) từ acetic acid và isoamyl alcohol theo phương trình hóa học sau: Sau thí nghiệm, tiến hành phân tách sản phẩm. Ghi phổ hồng ngoại của acetic acid, isoamyl alcohol và isoamyl acetate. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng như sau: Liên kết O-H (alcohol) O-H (carboxylic acid) CO= (ester, carboxylic acid) Số sóng ( ) 1cm− 3650-3200 3300-2500 1780-1650",
+        "image": "quizzes/images/c1_38_p3_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng tổng hợp trong thí nghiệm này là phản ứng thủy phân ester.",
+          "b": "Phổ hồng ngoại có số sóng hấp thụ ở 13350 cm− là phổ của isoamyl alcohol.",
+          "c": "Phổ hồng ngoại có số sóng hấp thụ ở 1750 cm-1 mà không có số sóng hấp thụ đặc trưng của liên kết OH− là phổ của isoamyl acetate.",
+          "d": "Dựa vào phổ hồng ngoại, phân biệt được acetic acid, isoamyl alcohol và isoamyl acetate."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 61,
+        "question": "Ethyl propionate là một ester có mùi dứa chín.",
+        "image": "quizzes/images/c1_38_p9_q61.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức của ethyl propionate là CH3COOC2H5.",
+          "b": "Ở điều kiện thường, ethyl propionate là chất khí.",
+          "c": "Phản ứng thủy phân ethyl propionate trong môi trường acid là phản ứng thuận nghịch.",
+          "d": "Ethyl propionate được điều chế từ propanoic acid và ethyl alcohol."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 62,
+        "question": "Benzyl acetate là một ester có mùi thơm của hoa nhài.",
+        "image": "quizzes/images/c1_38_p9_q62.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức của benzyl acetate là CH3COOCH2C6H5 (C6H5-: phenyl).",
+          "b": "Benzyl acetate thuộc loại ester no, đơn chức, mạch hở.",
+          "c": "Đun nóng benzyl acetate với dung dịch NaOH thu được CH3COONa và C6H5OH (C6H5-: phenyl).",
+          "d": "Benzyl acetate có khả năng tham gia phản ứng trùng hợp."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 63,
+        "question": "Methyl methacrylate là ester được dùng để điều chế thủy tinh hữu cơ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của methyl methacrylate là CH2=C(CH3)COOCH3.",
+          "b": "Methyl methacrylate làm mất màu dung dịch bromine ở điều kiện thường.",
+          "c": "Thủy phân hoàn toàn methyl methacrylate thu được alcohol có khối lượng phân tử là 32 amu.",
+          "d": "Methyl methacrylate tan trong nước kém hơn methyl formate."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 64,
+        "question": "Cho ester X có công thức CH3COOCH=CH2.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tên gọi của X là methyl acrylate.",
+          "b": "Phần trăm khối lượng nguyên tố oxygen trong X là 37,21%.",
+          "c": "Đun nóng X với NaOH thu được sản phẩm có khả năng tham gia phản ứng tráng bạc.",
+          "d": "Ester X được điều chế bằng phản ứng ester hóa từ acid và alcohol tương ứng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 65,
+        "question": "Cho các hợp chất hữu cơ: CH3COOH, HCOOCH3, C2H5OH.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhiệt độ sôi tăng dần theo thứ tự: C2H5OH, HCOOCH3, CH3COOH.",
+          "b": "Nhiệt độ sôi của HCOOCH3 thấp hơn CH3COOH do giữa các phân tử HCOOCH3 không tạo được liên kết hydrogen.",
+          "c": "Các chất trên đều tan tốt trong nước ở điều kiện thường.",
+          "d": "Ở điều kiện thường, các chất trên đều là chất lỏng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 66,
+        "question": "[KNTT - SBT] Methyl butanoate là ester có mùi táo, thu được khi cho butanoic acid tác dụng với methyl alcohol có mặt H2SO4 đặc làm xúc tác.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng điều chế ester ở trên là phản ứng thuận nghịch.",
+          "b": "Phản ứng trên có tên gọi là phản ứng xà phòng hoá.",
+          "c": "Hiệu suất phản ứng có thể đạt tối đa là 100%.",
+          "d": "Khi hệ đạt tới trạng thái cân bằng, nếu thêm nước thì lượng ester thu được sẽ tăng lên."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 67,
+        "question": "Ethyl acetate là một ester được sử dụng làm dung môi để tách, chiết chất hữu cơ. Hợp chất này được điều chế từ acetic acid và ethanol theo phản ứng sau: CH3COOH + C2H5OH o 24H SO ®Æc,t CH3COOC2H5 + H2O",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng trên được gọi là phản ứng xà phòng hóa.",
+          "b": "Nhiệt độ sôi của ethyl acetate cao hơn so với acetic acid và ethanol nên có thể tách ethyl acetate ra khỏi hỗn hợp với acetic acid và ethanol bằng phương pháp chưng cất.",
+          "c": "Nếu đun nóng ethyl acetate với dung dịch sodium hydroxide để phản ứng xảy ra hoàn toàn thì sau phản ứng thu được dung dịch đồng nhất.",
+          "d": "Nếu ban đầu cho 12 gam acetic acid phản ứng với 4,6 gam ethanol trong H2SO4 đặc, sau phản ứng thu được 5,72 gam ethyl acetate thì hiệu suất phản ứng là 65%."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 68,
+        "question": "Chất béo có nhiều tính chất vật lí quan trọng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở điều kiện thường, chất béo ở trạng thái lỏng hoặc rắn.",
+          "b": "Chất béo nhẹ hơn nước và không tan trong nước, dễ tan trong các dung môi hữu cơ ít phân cực hoặc không phân cực.",
+          "c": "Chất béo có chứa nhiều gốc acid béo không no ở trạng thái rắn điều kiện thường như mỡ lợn, mỡ bò, mỡ cừu, …",
+          "d": "Chất béo có chứa nhiều gốc acid béo no ở trạng thái lỏng điều kiện thường như dầu lạc, dầu vừng, dầu cá, …"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 69,
+        "question": "Chất béo có nhiều tính chất hóa học quan trọng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thủy phân chất béo trong môi trường acid thu được muối acid béo và glycerol.",
+          "b": "Phản ứng thủy phân chất béo trong môi trường kiềm là phản ứng một chiều.",
+          "c": "Để chuyển chất béo lỏng thành chất béo rắn người ra dùng phản ứng hydrogen hóa.",
+          "d": "Hiện tượng dầu mỡ bị ôi là do nhóm -COO- trong phân tử chất béo bị oxi hóa chậm bởi oxygen trong không khí."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 70,
+        "question": "Chất hữu cơ G được dùng phổ biến trong lĩnh vực mĩ phẩm và phụ gia thực phẩm. Khi thủy phân hoàn toàn bất kì chất béo nào cũng đều thu được G.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tên gọi của G là glycerol.",
+          "b": "Công thức của G là C2H4(OH)2.",
+          "c": "G thuộc loại hợp chất hữu cơ đa chức.",
+          "d": "G có khả năng tác dụng với Na và NaOH."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 71,
+        "question": "Chất béo và acid béo có nhiều ứng dụng quan trọng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất béo là nguồn cung cấp và dự trữ năng lượng ở người và động vật.",
+          "b": "Trong công nghiệp, chất béo dùng để chế biến thực phẩm, sản xuất xà phòng và glycerol, …",
+          "c": "Acid béo omega – 3 và omega – 6 là các acid béo không no với liên kết đôi đầu tiên ở vị trí số 3 và só 6 khi đánh số từ nhóm COOH.",
+          "d": "Acid béo omega – 3 và omega – 6 đều có vai trò quan trọng đối với cơ thể, giúp phòng ngừa nhiều bệnh như bệnh về tim, động mạch vành, …"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 72,
+        "question": "Xà phòng có tác dụng giặt rửa, loại bỏ vết bẩn.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Xà phòng là hỗn hợp muối sodium hoặc potassium của các acid béo và các chất phụ gia.",
+          "b": "Các muối trong xà phòng thường là của acid béo không no như oleic acid và linoleic acid.",
+          "c": "Các phụ gia trong xà phòng thường là chất độn làm tăng độ cứng, dễ đúc thành bánh, chất tạo màu và chất tạo hương, …",
+          "d": "Phản ứng thủy phân chất béo trong môi trường acid tạo ra xà phòng nên được gọi là phản ứng xà phòng hóa."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 73,
+        "question": "Chất giặt rửa tự nhiên và tổng hợp cũng có tác dụng giặt rửa như xà phòng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thành phần của chất giặt rửa tự nhiên là muối sodium, potassium của các acid béo.",
+          "b": "Thành phần của chất giặt rửa tổng hợp thường là các muối sodium như sodium alkylsulfate (R-OSO3Na), sodium alkylbenzenesulfonate (R-SO3Na), …",
+          "c": "Nước bồ hòn, bồ kết là các chất giặt rửa tự nhiên.",
+          "d": "Xà phòng cũng là một loại chất giặt rửa tổng hợp."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 74,
+        "question": "Xà phòng và chất giặt rửa có nhiều ưu nhược điểm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Xà phòng và chất giặt rửa tự nhiên khó bị phân hủy sinh học nên gây ô nhiễm môi trường.",
+          "b": "Không nên dùng xà phòng với nước cứng do tạo kết tủa bám trên bề mặt vải, làm hỏng vải.",
+          "c": "Chất giặt rửa tổng hợp dùng được với nước cứng.",
+          "d": "Chất giặt rửa tổng hợp khó bị phân hủy sinh học, gây ô nhiễm môi trường Trắc nghiệm trả lời ngắn"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 96,
+        "question": "Trong thành phần của dầu oliu có chứa một số chất béo, trong đó chủ yếu là chất X có cấu trúc như hình bên.",
+        "image": "quizzes/images/c1_38_p13_q96.png",
+        "table_html": null,
+        "items": {
+          "a": "Chất X là triester của glycerol với hai gốc oleic acid và một gốc linoleic acid.",
+          "b": "Hydrogen hóa hoàn toàn 1 mol chất béo X trong điều kiện thích hợp thấy có 7 mol H2 tham gia phản ứng.",
+          "c": "Hydrogen hóa hoàn toàn chất X thu được sản phẩm có chứa 12,56% hydrogen về khối lượng.",
+          "d": "Chất X có nhiệt độ sôi cao hơn so với tristearin trong cùng điều kiện. Có bao nhiêu phát biểu đúng? ĐÁP SỐ:…………"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 100,
+        "question": "Hình vẽ sau minh họa phương pháp điều chế isoamyl acetate trong phòng thí nghiệm Cho các phát biểu:",
+        "image": "quizzes/images/c1_38_p14_q100.png",
+        "table_html": null,
+        "items": {
+          "a": "Lúc đầu lấy vào bình cầu hỗn hợp gồm alcohol isoamylic, acetic acid và sulfuric acid đặc.",
+          "b": "Trong phễu chiết lớp chất lỏng nặng hơn có thành phần chính là isoamyl acetate.",
+          "c": "Nhiệt kế dùng để kiểm soát nhiệt độ trong bình cầu.",
+          "d": "Phễu chiết dùng tách các chất lỏng không tan vào nhau ra khỏi nhau. e. Isoamyl acetate tinh khiết có thể được sử dụng làm hương liệu phụ gia cho thực phẩm. f. Để hiệu suất phản ứng cao hơn nên dùng dung dịch acetic acid 15%. g. Nước trong ống sinh hàn được lắp cho chảy vào (1) và ra (2). Số phát biểu đúng là bao nhiêu? ĐÁP SỐ:…………"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "key_note": "PDF has extra statements e,f,g: e=T, f=F, g=T (5 true total)"
+      }
+    ],
+    "part3": [
+      {
+        "id": 3,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch KOH, sản phẩm thu được có chứa muối potassium stearate ( )17 35C H COOK . Phân tử khối của potassium stearate là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "322"
+      },
+      {
+        "id": 75,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch NaOH, sản phẩm thu được có chứa muối sodium stearate (C17H35COONa). Phân tử khối của sodium stearate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "306"
+      },
+      {
+        "id": 76,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch NaOH, sản phẩm thu được có chứa muối sodium palmitate (C15H31COONa). Phân tử khối của sodium palmitate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "278"
+      },
+      {
+        "id": 77,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch NaOH, sản phẩm thu được có chứa muối sodium oleate (C17H33COONa). Phân tử khối của sodium oleate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "304"
+      },
+      {
+        "id": 78,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch NaOH, sản phẩm thu được có chứa muối sodium linoleate (C17H31COONa). Phân tử khối của sodium oleate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "302",
+        "key_note": "PDF typo asks M(sodium oleate) after giving sodium linoleate C17H31COONa; answered 302"
+      },
+      {
+        "id": 79,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch KOH, sản phẩm thu được có chứa muối potassium palmitate. Phân tử khối của potassium palmitate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "294"
+      },
+      {
+        "id": 80,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch KOH, sản phẩm thu được có chứa muối potassium oleate. Phân tử khối của potassium oleate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "320"
+      },
+      {
+        "id": 81,
+        "question": "Đun nóng ethyl alcohol và propionic acid trong H2SO4 đặc, thu được ester ethyl propionate (C2H5COOC2H5) có mùi dứa chín. Phân tử khối của ethyl propionate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "102"
+      },
+      {
+        "id": 82,
+        "question": "Đun nóng benzyl alcohol và acetic acid trong H2SO4 đặc, thu được ester benzyl acetate (CH3COOCH2C6H5) có mùi hoa nhài. Phân tử khối của benzyl acetate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "150"
+      },
+      {
+        "id": 83,
+        "question": "Đun nóng propyl alcohol và ethanoic acid trong H2SO4 đặc, thu được ester propyl ethanoate có mùi lê. Phân tử khối của propyl ethanoate là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "102"
+      },
+      {
+        "id": 84,
+        "question": "Ứng với công thức phân tử C3H6O2 có bao nhiêu đồng phân là ester? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 85,
+        "question": "Ứng với công thức phân tử C4H8O2 có bao nhiêu đồng phân là ester? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 86,
+        "question": "Ứng với công thức phân tử C5H10O2 có bao nhiêu ester được tạo thành từ formic acid? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 87,
+        "question": "(QG.17 - 203). Ester X có công thức phân tử C8H8O2. Cho X tác dụng với dung dịch NaOH, thu được sản phẩm có hai muối. Có bao nhiêu công thức cấu tạo của X thỏa mãn tính chất trên? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 88,
+        "question": "(QG.17 - 201). Cho a mol ester X (C9H10O2) tác dụng vừa đủ với 2a mol NaOH, thu được dung dịch không có phản ứng tráng bạc. Có bao nhiêu công thức cấu tạo phù hợp của X? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 89,
+        "question": "Cho các chất: (1) CH3[CH2]14COONa, (2) CH3[CH2]10CH2OSO3Na, (3) CH3[CH2]16COOK, (4) CH3[CH2]11C6H4SO3Na, (5) CH3COONa, (6) CH3[CH2]14COONa, (7) (C15H31COO)3C3H5. Hãy sắp xếp các chất là xà phòng thành một bộ số theo số thứ tự tăng dần (ví dụ 25, 135, 2345, …) ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "136",
+        "key_note": "(1) and (6) are identical CH3[CH2]14COONa"
+      },
+      {
+        "id": 90,
+        "question": "Cho các chất: (1) palmitic acid, (2) tristearin, (3) sodium hydroxide, (4) chlohidric acid, (5) sodium chloride, (6) glycerol. Hãy sắp xếp các chất được sử dụng trong quá trình điều chế xà phòng bằng phản ứng xà phòng hóa thành một bộ số theo số thứ tự tăng dần (ví dụ 23, 134, …) ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 91,
+        "question": "Cho các phương trình hóa học của các phản ứng được gán số thứ tự dưới đây: (1) (C15H31COO)C3H5 + 3NaOH ot -> 3C15H31COONa + C3H5(OH)3 (2) CH3COOH + C2H5OH 24H SO ®Æc CH3COOC2H5 + H2O (3) (C17H33COO)3C3H5 + 3H2 oxt,t ,p -> (C17H35COO)3C3H5 (4) C2H5COOC2H5 + H2O oH ,t+ C2H5COOH + C2H5OH Gán số thứ tự phương trình hóa học của các phản ứng theo thứ tự tên gọi: ester hóa, hydrogen hóa, xà phòng hóa, thủy phân trong môi trường acid và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 2341, 3421, …) ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "2314"
+      },
+      {
+        "id": 92,
+        "question": "Cho các phản ứng xảy ra trong các điều kiện thích hợp: (a) CH3COOC2H5 + NaOH → (b) HCOOCH=CH2 + NaOH → (c) C6H5COOCH3 + NaOH → (d) C6H5COOH + NaOH → (e) CH3OOCCH=CH2 + NaOH → (g) C6H5COOCH=CH2 + NaOH → Có bao nhiêu phản ứng thu được sản phẩm có chứa alcohol? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 93,
+        "question": "Xà phòng hóa hoàn toàn triglyceride X trong dung dịch NaOH dư, thu được glycerol, sodium linoleate, sodium stearate và sodium palmitate. Phân tử khối của X bằng bao nhiêu amu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "858"
+      },
+      {
+        "id": 94,
+        "question": "Sodium dodecylbenzene sulfonate (SDBS) có công thức 12 25 6 4 3C H C H SO Na . SDBS là một loại chất hoạt động bề mặt đa năng có nhiều ứng dụng trong chất giặt rửa tổng hợp, sản phẩm làm sạch và nhiều quy trình công nghiệp khác nhau. (1) SDBS có đầu ưa nước là Na+ . (2) SDBS được sản xuất từ dầu mỏ qua nhiều giai đoạn. (3) SDBS có thể dùng giặt rửa trong nước cứng. (4) SDBS có giá thành thấp, không gây ô nhiễm môi trường. Các nhận định đúng gồm những nhận định nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 234;...). ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "23"
+      },
+      {
+        "id": 95,
+        "question": "Cho chất béo X có công thức cấu tạo như sau: CH2 CH CH2 O O O CO CO [CH2]7 [CH2]16 CH3 CH CH [CH2]7 CH3 CO [CH2]7 CH CH CH2 CH CH [CH2]4 CH3 Khi cho X tác dụng lần lượt với: Cu(OH)2/ OH-; dung dịch KOH (đun nóng); dung dịch Br2; H2 (xúc tác Ni, đun nóng); O2. Số trường hợp có phản ứng xảy ra là ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 97,
+        "question": "Cho các chất sau:    3 2 277CH CH CH CH CH COONa= ;  3214CH CH COOK ;  3210CH CH COOK ; CH3[CH2]11OSO3Na; CH3[CH2]11 SO3Na ; 3CH COONa . Trong các chất nêu trên, có bao nhiêu chất có thể là thành phần chính của xà phòng? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 98,
+        "question": "Cho các phát biểu sau: (1) Chất béo là ester của glycerol và các acid béo. (2) Chất béo nhẹ hơn nước, không tan trong nước nhưng tan nhiều trong dung môi hữu cơ. (3) Phản ứng thủy phân chất béo trong môi trường acid là phản ứng thuận nghịch. (4) Chất béo được gọi chung là triglyceride. (5) Hydrogen hoá hoàn toàn triolein thu được tristearin. (6) Tristearin, triolein có công thức lần lượt là (C17H33COO)3C3H5, (C17H35COO)3C3H5. (7) Chất béo bị thủy phân khi đun nóng trong dung dịch kiềm. (8) Triolein có khả năng tham gia phản ứng cộng hydrogen khi đun nóng có xúc tác, nhiệt độ và áp suất. (9) Sản phẩm của phản ứng xà phòng hoá chất béo là acid béo và glycerol. (10) Trong công nghiệp có thể chuyển hoá chất béo lỏng thành chất béo rắn. Có bao nhiêu phát biểu đúng? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "8"
+      },
+      {
+        "id": 99,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 5 gam mỡ lợn và 10 mL dung dịch NaOH 40%. Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 30 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi. Để nguội hỗn hợp. Bước 3: Rót thêm vào hỗn hợp 15 – 20 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ. Để yên hỗn hợp. Cho các phát biểu sau: (1) Sau bước 3 thấy có lớp chất rắn màu trắng nổi lên là glycerol. (2) Vai trò của dung dịch NaCl bão hòa ở bước 3 là để tách muối sodium của acid béo ra khỏi hỗn hợp. (3) Ở bước 2, nếu không thêm nước cất, hỗn hợp bị cạn khô thì phản ứng thủy phân không xảy ra. (4) Ở bước 1, nếu thay mỡ lợn bằng dầu dừa thì hiện tượng thí nghiệm sau bước 3 vẫn xảy ra tương tự. (5) Trong công nghiệp, phản ứng ở thí nghiệm trên được ứng dụng để sản xuất xà phòng và glycerol. Số phát biểu đúng là bao nhiêu? ĐÁP SỐ:…………",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      }
+    ]
+  }
+}

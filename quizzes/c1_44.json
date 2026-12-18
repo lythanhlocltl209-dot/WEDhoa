@@ -1,0 +1,369 @@
+{
+  "lesson_id": "c1_44",
+  "section": "c1",
+  "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 01",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Ester nào dưới đây có tên gọi là methyl acetate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCOOCH3.",
+          "B": "HCOOC2H5.",
+          "C": "CH3COOC2H5.",
+          "D": "CH3COOCH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Phần kị nước trong xà phòng và chất giặt rửa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfate.",
+          "C": "các gốc hydrocarbon mạch dài.",
+          "D": "nhóm sulfonate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Ester X là một trong các pheromone \"báo động\" được ong tiết ra để cảnh báo các con ong khác trong đàn về mối nguy hiểm và kêu gọi tập trung tấn công kẻ xâm nhập. Hợp chất này có công thức cấu tạo như sau: Cho các phát biểu sau: (a) X thuộc loại ester no, đơn chức, có công thức phân tử là C7H14O2. (b) X bị thuỷ phân trong môi trường acid và môi trường base. (c) Tạo được liên kết hydrogen mạnh với nước. (d) Tổng hợp được trong phòng thí nghiệm từ acetic acid và 2-methylbutanol. Số nhận định đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "1"
+        },
+        "answer": "C",
+        "key_note": "Stripped wrong-part duplicate image (cholesterol from part3 #3); question describes isoamyl acetate."
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Một số ester có mùi thơm nên được dùng làm chất tạo hương trong công nghiệp thực phẩm và mĩ phẩm.",
+          "B": "Chất béo tan tốt trong nước.",
+          "C": "Chất béo là triester của glycerol với acid béo.",
+          "D": "Mỡ động vật, dầu thực vật có thể được dùng làm nguyên liệu để sản xuất xà phòng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Một người thợ sơn cần lựa chọn một dung môi dễ bay hơi và có độ phân cực kém. Người thợ sơn nên chọn chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Isoamyl acetate.",
+          "B": "Nước.",
+          "C": "Acetic acid.",
+          "D": "tristearin."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Giải thích nào sau đây về các hiện tượng trong thực tế là không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khi chế biến món ăn dùng bỗng rượu, mẻ thấy có mùi thơm đặc trưng là mùi của acetaldehyde.",
+          "B": "Xà phòng có tính chất giặt, rửa là do phần kị nước trong xà phòng thâm nhập vào vết bẩn, phân chia vết bẩn thành các hạt nhỏ và phân tán vào nước.",
+          "C": "Nước đun quả bồ kết do có chứa saponin là chất giặt rửa tự nhiên nên dùng để gội sạch đầu.",
+          "D": "Giấm ăn có chứa acetic acid nên có thể dùng để loại bỏ chất cặn vôi trong bình đun nước, vách kính, gương nhà tắm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Ethyl acetate (EA) là dung môi hữu cơ phổ biến, ứng dụng rộng rãi nhất trong sơn, mực in, keo dán nhờ đặc tính bay hơi nhanh và mùi dễ chịu. Nó còn dùng trong dược phẩm (chiết xuất), thực phẩm (khử caffeine, hương liệu), mỹ phẩm (sơn móng tay) và ngành bảo quản côn trùng nghiên cứu. Ethyl acetate có công thức cấu tạo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "HCOOC2H5.",
+          "C": "HCOOCH3.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Xà phòng hóa hoàn toàn 3,7 gam HCOOC2H5 bằng một lượng vừa đủ dung dịch NaOH đun nóng. Cô cạn dung dịch sau phản ứng, thu được m gam muối khan. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4,8.",
+          "B": "3,2.",
+          "C": "3,4.",
+          "D": "5,2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Sáp ong do ong thợ tiết ra, xây dựng thành tổ ong để lưu trữ mật ong và bảo vệ ấu trùng. Sáp ong có thành phần chính là triacontanyl palmitate (C15H31COOC30H61). Ester này thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "không no, đa chức.",
+          "B": "không no, đơn chức.",
+          "C": "no, đơn chức.",
+          "D": "no, đa chức."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Xà phòng là các muối sodium hoặc potassium của…(1)... Khi dùng cùng với nước, xà phòng có tác dụng làm…(2)... sức căng bề mặt của nước làm cho nước dễ thấm ướt vào vật rắn để loại bỏ các vết bẩn bám trên vật rắn. Nội dung phù hợp điền vào chỗ trống (1), (2) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1)-amino acid; (2)-tăng.",
+          "B": "(1)-amino acid; (2)-giảm.",
+          "C": "(1)-acid béo; (2)-giảm.",
+          "D": "(1)-acid béo; (2)-tăng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Bơ thực vật (chất béo no ở dạng rắn) được tạo ra từ dầu thực vật (chất béo không no ở dạng lỏng) nhờ thực hiện quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chưng cất thường.",
+          "B": "xà phòng hóa.",
+          "C": "cô cạn.",
+          "D": "hydrogen hóa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Arachidonic acid (ARA) là một acid béo thiết yếu có vai trò quan trọng trong việc kích hoạt các dây thần kinh trong não và hỗ trợ cho nhiều chức năng khác như hệ miễn dịch, tạo mạch máu, phát triển xương và hoạt động của tim. ARA có công thức cấu tạo như hình sau: Phân tử khối của ARA là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "303.",
+          "B": "304.",
+          "C": "302.",
+          "D": "305."
+        },
+        "answer": "B",
+        "key_note": "Missing ARA structure image; standard arachidonic acid is C20H32O2 (M=304)."
+      },
+      {
+        "id": 13,
+        "question": "Phản ứng ester hoá điều chế ethyl pentanoate được biểu diễn bằng sơ đồ: X + Y ⇌ ethyl pentanoate + H2O. Biết rằng ethyl pentanoate có công thức cấu tạo là CH3CH2CH2CH2COOCH2CH3. X và Y là các chất",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethanol và pentanoic acid.",
+          "B": "Ethane và pentanoic acid.",
+          "C": "Ethanoic acid và pentan-1-ol.",
+          "D": "Ethene và pentan-1-ol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Xung quanh chúng ta có rất nhiều kiến thức hóa học thú vị. Câu giải thích nào sau đây không đúng ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Để làm rượu gạo, gạo cần được làm nguội tránh tình trạng C2H5OH bay hơi.",
+          "B": "Các mẫu sinh vật được bảo quản trong formol (thường 37 – 40% HCHO), vì nó có khả năng ức chế vi sinh vật, ngăn chặn sự phân hủy của xác động thực vật do vi khuẩn và nấm gây ra.",
+          "C": "Khi bị ong đốt nên bôi vôi vào vết đốt để tránh sưng viêm do vôi có tính base trung hòa formic acid có trong nọc ong.",
+          "D": "Dùng acetic acid để loại bỏ chất cặn CaCO3 trong bình đun nước, vì tính acid của CH3COOH mạnh hơn H2CO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Hiệu suất sử dụng nguyên tử (Atom Economy - AE) là một khái niệm quan trọng trong Hoá học Xanh, được sử dụng để đánh giá mức độ hiệu quả của một phản ứng hoá học trong việc chuyển đổi các nguyên tử từ chất phản ứng thành sản phẩm mong muốn. Công thức tính hiệu suất sử dụng nguyên tử được xác định dựa trên khối lượng mol như sau: Dựa trên công thức đã cho thì hiệu suất sử dụng nguyên tử của phản ứng tạo thành Ethyl acetate từ acid và alcohol tương ứng là a%. Ghi lại giá trị của a? (Kết quả làm tròn tới hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "85,0%",
+          "B": "83,0%.",
+          "C": "80,4%.",
+          "D": "76,9%."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Đun nóng ester CH3COOC6H5 (phenyl acetate) với lượng dư dung dịch NaOH, thu được các sản phẩm hữu cơ là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3OH và C6H5ONa.",
+          "B": "CH3COOH và C6H5ONa.",
+          "C": "CH3COOH và C6H5OH.",
+          "D": "CH3COONa và C6H5ONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Cho các ester: ethyl formate, vinyl acetate, triolein, phenyl acetate. Có bao nhiêu chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "1"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Thuỷ phân ester đơn chức mạch hở X có công thức phân tử C5H8O2 trong môi trường acid thu được hai chất hữu cơ Y và Z. - Cả X, Y, Z đều không phản ứng với thuốc thử Tollens. - Cả Y và Z đều không làm nhạt màu nước bromine. Cho các cấu tạo sau: Công thức cấu tạo của ester X là",
+        "image": "quizzes/images/c1_44_p3_q18.png",
+        "table_html": null,
+        "options": {
+          "A": "(1).",
+          "B": "(2).",
+          "C": "(3).",
+          "D": "(4)."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cho quy trình sản xuất xà phòng như sau:",
+        "image": "quizzes/images/c1_44_p3_q1.png",
+        "table_html": null,
+        "items": {
+          "a": "Tinh dầu giúp tạo hương cho xà phòng, làm cho xà phòng có mùi thơm dễ chịu.",
+          "b": "Vai trò của NaCl bão hòa là để tách muối của acid béo ra khỏi hỗn hợp sản phẩm tốt hơn.",
+          "c": "Có thể thay dầu ăn trong sản xuất xà phòng bằng dầu nhớt bôi trơn máy.",
+          "d": "Ở giai đoạn thứ năm, có thể thay dung dịch NaCl bão hóa bằng dung dịch CaCl2 bão hòa"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Công thức cấu tạo thu gọn của một loại triglyceride (X) được biểu diễn như sau:",
+        "image": "quizzes/images/c1_44_p4_q2.png",
+        "table_html": null,
+        "items": {
+          "a": "Để chuyển 6,405 tấn X thành chất béo no (bơ nhân tạo) thì thể tích H2 (đkc) cần dùng là 929,625 m3. Biết lượng H2 cần dùng dư 20% so với lượng cần phản ứng.",
+          "b": "Khi thủy phân hoàn toàn X trong môi trường acid, đun nóng thu được sản phẩm có chứa các acid béo omega- 3 và omega-9.",
+          "c": "X có nhiệt độ nóng chảy cao hơn tristearin vì trong phân tử có chứa hai gốc acid béo không no.",
+          "d": "Khi để lâu trong không khí, X bị oxi hoá chậm bởi oxygen tạo thành hợp chất có mùi khó chịu."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Một nhóm học sinh dự đoán “nhiệt độ càng cao, hiệu suất phản ứng ester hoá càng cao”. Để kiểm tra dự đoán trên, nhóm học sinh tiến hành thí nghiệm tổng hợp propyl acetate với nồng độ propyl alcohol và acetic acid không đổi nhưng thay đổi nhiệt độ phản ứng như sau: Bước 1: Cho 50,0 mL propyl alcohol; 50,0 mL acetic acid và khoảng 10 mL H2SO4 đặc vào bình cầu, lắc đều. Bước 2: Lắp ống sinh hàn hồi lưu vào bình phản ứng và đun trên bếp cách thuỷ ở nhiệt độ 60oC trong 60 phút. Bước 3: Chưng cất tách hỗn hợp sản phẩm, tách propyl acetate bằng phễu chiết, rửa sạch, làm khô bằng CaCl2 khan. Bước 4: Tiến hành chưng cất lại propyl acetate bằng hệ sinh hàn, thu và đong thể tích propyl acetate thu được bằng ống đong. Lặp lại thí nghiệm trên, chỉ thay đổi nhiệt độ ở bước 2 lần lượt là 65oC; 70oC; 75oC; 80oC; 85oC. Nhóm học sinh ghi lại thể tích propyl acetate thu được ở bảng sau: Nhiệt độ (oC) 60 65 70 75 80 85 Thể tích ester (mL) 26,0 30,5 35,0 40,0 36,5 31,0",
+        "image": "quizzes/images/c1_44_p5_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng tạo thành propyl acetate xảy ra chủ yếu ở trong bình cầu.",
+          "b": "Hiệu suất phản ứng ester hoá ở 80oC cao hơn ở 65oC.",
+          "c": "Số liệu cho thấy phản ứng có nhiệt độ tối ưu ở 75oC, ở nhiệt độ này phản ứng đạt hiệu suất 100%.",
+          "d": "Từ kết quả thí nghiệm trên học sinh kết luận dự đoán ở trên là sai."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Một nhóm học sinh được giao nhiệm vụ điều chế ethyl acetate từ ethyl alcohol và acetic acid, thu sản phẩm và xác định hiệu suất của toàn bộ quá trình điều chế. Biết khối lượng riêng của ethyl alcohol, acetic acid, ethyl acetate lần lượt là 0,789 g/mL, 1,050 g/mL, 0,902 g/mL. Nhóm học sinh đã tiến hành theo các bước như sau : • Buớc 1: Cho 23 mL ethyl alcohol 96°, 20 mL acetic acid nguyên chất và 8 mL dung dịch H2SO4 đặc vào bình cầu có nhánh, lắc nhẹ để trộn đều hỗn hợp. • Bước 2: Lắp nhiệt kế ở miệng bình cầu, lắp sinh hàn thẳng vào nhánh bình cầu, lắp bình hứng sản phẩm như hình vẽ. • Bước 3: Đun hỗn hợp phản ứng trong khoảng 2 giờ, suốt thời gian phản ứng luôn giữ nhiệt độ ở 140°C. • Bước 4: Cho ester thu được ở bình hứng vào phễu chiết, trung hòa từ từ acetic acid có lẫn trong hỗn hợp sản phẩm bằng dung dịch Na2CO3 (thử bằng giấy quỳ). Tách lấy lớp ester ở bên trên. • Bước 5: Lắc phần ester thu được với dung dịch CaCl2 (8 gam CaCl2 hòa tan trong 8 mL nước) để loại ethyl alcohol còn sót lại. Tách lấy lớp ester ở bên trên và làm khô bằng Na2SO4 khan. Chưng cất trên nồi cách thủy và thu lấy ethyl acetate ở 75 – 78°C. • Bước 6: Đo thể tích ethyl acetate thấy thu được 22,5 mL.",
+        "image": "quizzes/images/c1_44_p4_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "Hiệu suất quá trình điều chế và thu ethyl acetate của nhóm học sinh đạt được trên 70%.",
+          "b": "Dựa vào phổ hồng ngoại, phân biệt được acetic acid, ethanol và ethyl acetate.",
+          "c": "Ở bước 4, khi thử bằng giấy quỳ tím thấy giấy quỳ đổi sang màu xanh chứng tỏ acetic acid đã hết.",
+          "d": "Ethyl acetate có công thức cấu tạo là CH3COOCH2CH3."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho sơ đồ phản ứng sau (M, X, Y, T, W là các hợp chất hữu cơ khác nhau, T chỉ chứa một loại nhóm chức): Tổng phân tử khối của T và W là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "Thiếu sơ đồ",
+        "key_note": "Missing reaction scheme image (M, X, Y, T, W); stripped wrong-part duplicate soap flowchart."
+      },
+      {
+        "id": 2,
+        "question": "Số ester mạch hở ứng với công thức phân tử C3H6O2 là?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 3,
+        "question": "Steroid (X) có trong thức ăn. X là ester của stearic acid và cholesterol (phân tử có chứa 27 nguyên tử carbon và được biểu diễn ở hình sau). Xác định phân tử khối (M) của steroid X.",
+        "image": "quizzes/images/c1_44_p5_q3.png",
+        "table_html": null,
+        "answer": "652"
+      },
+      {
+        "id": 4,
+        "question": "Ethyl acetate (EA) có mùi thơm đặc trưng được dùng làm dung môi pha sơn, hương liệu,… EA được sản xuất từ acetic acid và ethanol, sử dụng dung dịch H2SO4 đặc làm xúc tác theo phản ứng: CH3COOH + C2H5OH 24H SO , t   CH3COOC2H5 + H2O (*) Hiệu suất phản ứng (*) tính theo acetic acid là 75% thì khối lượng acetic acid cần sử dụng để sản xuất 100 thùng EA thương phẩm là bao nhiêu tấn? Biết mỗi thùng chứa 150 kg EA thương phẩm có độ tinh khiết 98%. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "13,4"
+      },
+      {
+        "id": 5,
+        "question": "Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu khả năng hấp phụ acetic acid của than hoạt tính. Giả thuyết của nhóm học sinh là: “Theo thời gian ngâm với than hoạt tính, nồng độ acetic acid trong dung dịch sẽ giảm dần.” Nhóm học sinh chuẩn bị 250,0 mL dung dịch acetic acid (nồng độ khoảng 0,5 M) đựng trong bình kín (bình Y), cho thêm một lượng than hoạt tính vào và tiến hành các thí nghiệm ở hai thời điểm khác nhau như sau: - Thời điểm thứ nhất (sau 1 giờ): Bước 1: Lấy 10,00 mL dung dịch trong bình Y (đã lọc bỏ than) cho vào bình tam giác rồi thêm vài giọt chất chỉ thị phenolphthalein. Bước 2: Chuẩn độ dung dịch trong bình tam giác bằng dung dịch chuẩn NaOH 0,20 M từ ống buret (như hình bên) đến khi dung dịch chuyển sang màu hồng nhạt (bền trong khoảng 20 giây) thì dừng. Ghi lại thể tích dung dịch NaOH đã dùng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần. Thể tích trung bình của dung dịch NaOH sau 3 lần chuẩn độ là 22,50 mL. Nồng độ của acetic acid xác định được là C1 (M). - Thời điểm thứ hai (sau 24 giờ): Xác định lại nồng độ acetic acid còn lại trong bình Y theo các bước tương tự như thời điểm thứ nhất. Thể tích trung bình của dung dịch NaOH sau 3 lần chuẩn độ là 18,20 mL. Nồng độ của acetic acid xác định được là C2 (M). Nồng độ dung dịch NaOH như nhau trong các thí nghiệm chuẩn độ. Sự thay đổi nồng độ của acetic acid (q%) được tính theo công thức: CCq% 100%C −= Cho các phát biểu sau: (1) Giá trị của C2 là 0,362. (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần nghìn.) (2) Kết quả thu được từ các thí nghiệm cho thấy giả thuyết ban đầu của nhóm học sinh là đúng. (3) Tại điểm tương đương của phép chuẩn độ, dung dịch có pH > 7. (4) Giá trị của q là 19,1. (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười.) (5) Khi tráng bình tam giác ta nên tráng kĩ bằng nước cất và tráng lại bằng dung dịch acetic acid cần chuẩn độ. (6) Khi tráng burette ta nên tráng bằng nước cất rồi đổ đầy dung dịch NaOH 0,2M vào luôn. Liệt kê các phát biểu đúng theo thứ tự tăng dần:",
+        "image": "quizzes/images/c1_44_p6_q5.png",
+        "table_html": null,
+        "answer": "234"
+      },
+      {
+        "id": 6,
+        "question": "Trong công nghiệp thực phẩm, để chuyển hóa dầu thực vật (trạng thái lỏng, dễ bị oxy hóa) thành dạng bán rắn (như bơ thực vật) giúp dễ bảo quản và sử dụng trong làm bánh, nướng thịt…, người ta thực hiện phản ứng hydrogen hóa một phần các gốc acid béo không bão hòa. Toàn bộ hỗn hợp chất béo sau phản ứng được đóng gọi lại tạo thành các hộp bơ thực vật. Chỉ số iodine (số gam iodine phản ứng cộng vừa đủ với 100 gam chất béo) được dùng để định lượng độ không bão hòa này. Xét một mẫu dầu lạc có chỉ số iodine là 95. Trong một quy trình sản xuất, người ta hydrogen hóa 635 kg dầu lạc trên với hiệu suất 80%. Sau khi khấu trừ 5% khối lượng sản phẩm bị hao hụt trong khâu đóng gói, số lượng hộp bơ thành phẩm (loại 400 gam bơ/hộp) tối đa thu được là bao nhiêu hộp. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn tới hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "1517"
+      }
+    ]
+  }
+}
