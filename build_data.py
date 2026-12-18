@@ -688,7 +688,7 @@ def main():
     parser = argparse.ArgumentParser(description="Chuyển 2 file Excel Hóa 12 thành data/hoa12.json")
     parser.add_argument("--pdf", default="raw_excel/hoa12_pdf.xlsx", help="Đường dẫn file Excel PDF")
     parser.add_argument("--video", default="raw_excel/hoa12_video.xlsx", help="Đường dẫn file Excel Video")
-    parser.add_argument("--out-dir", default="data", help="Thư mục xuất hoa12.json và unmatched.txt")
+    parser.add_argument("--out-dir", default=".", help="Thư mục xuất hoa12.json và unmatched.txt (mặc định: thư mục hiện tại)")
     args = parser.parse_args()
     build_output(args.pdf, args.video, args.out_dir)
 

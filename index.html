@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ôn Thi Hóa Học 12 — Thư Viện Bài Giảng &amp; Đề Thi</title>
+  <meta name="description" content="Thư viện ôn thi Hóa học 12 trực quan: Hóa Hữu cơ, Hóa Vô cơ, Lấy gốc Hóa 11 và Ngân hàng Đề thi &amp; HSG kèm video bài giảng, đề PDF và đáp án chi tiết.">
+  <meta name="theme-color" content="#1557AD">
+
+  <!-- Favicon vòng Benzen xanh dương gọn sạch -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231557AD'/%3E%3Cpolygon points='32,11 50,21.5 50,42.5 32,53 14,42.5 14,21.5' fill='none' stroke='%23FFFFFF' stroke-width='4.2' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='10.5' fill='none' stroke='%23BFD9FF' stroke-width='3.2'/%3E%3C/svg%3E">
+
+  <!-- Tải nhanh phông Noto Serif (tiêu đề) & Be Vietnam Pro (giao diện tiếng Việt) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap">
+
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển tới danh sách bài học</a>
+
+  <!-- Header & Bộ nhận diện thương hiệu -->
+  <header class="site-header">
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand-identity">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="18,4 30,11 30,25 18,32 6,25 6,11"></polygon>
+              <circle cx="18" cy="18" r="6.2" stroke-opacity="0.82"></circle>
+            </svg>
+          </div>
+          <div class="brand-copy">
+            <h1 class="brand-title">Ôn Thi Hóa Học 12</h1>
+            <p class="brand-subtitle" id="brand-subtitle">Hệ thống bài giảng video, đề PDF &amp; đáp án theo chuyên đề</p>
+          </div>
+        </div>
+
+        <div class="stats-strip" id="header-stats" aria-label="Thống kê kho học liệu">
+          <span class="stat-chip"><strong id="stat-lessons">--</strong> bài &amp; đề</span>
+          <span class="stat-chip"><strong id="stat-sections">--</strong> chuyên đề</span>
+          <span class="stat-chip"><strong id="stat-videos">--</strong> video</span>
+          <span class="stat-chip stat-chip--priority"><strong id="stat-priority">--</strong> ưu tiên ôn</span>
+        </div>
+      </div>
+
+      <!-- Thanh 4 Tab phân mục -->
+      <div class="tabs-wrapper">
+        <div class="tablist" id="tablist" role="tablist" aria-label="Phân mục chương trình Hóa học 12">
+          <!-- Render động từ hoa12.json -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Thanh tìm kiếm & lọc nhanh (Sticky) -->
+  <div class="toolbar-bar">
+    <div class="container">
+      <search class="toolbar-inner" aria-label="Tìm kiếm và lọc học liệu">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="5.5"></circle>
+            <path d="M13 13l4.2 4.2" stroke-linecap="round"></path>
+          </svg>
+          <label class="sr-only" for="search-input">Tìm tên bài giảng hoặc đề thi</label>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Tìm bài học, chuyên đề, đề thi..."
+            autocomplete="off"
+            spellcheck="false"
+          >
+          <kbd class="search-kbd" id="search-kbd" aria-hidden="true">/</kbd>
+          <button type="button" class="search-clear-btn" id="search-clear-btn" aria-label="Xóa từ khóa tìm kiếm" hidden>✕</button>
+        </div>
+
+        <div class="filter-group" role="group" aria-label="Bộ lọc loại tài liệu">
+          <button type="button" class="filter-pill" data-filter="all" id="filter-all" aria-pressed="true">Tất cả</button>
+          <button type="button" class="filter-pill filter-pill--priority" data-filter="priority" id="filter-priority" aria-pressed="false">★ Ưu tiên học lại</button>
+          <button type="button" class="filter-pill" data-filter="youtube" id="filter-youtube" aria-pressed="false">▶ Có Video</button>
+          <button type="button" class="filter-pill" data-filter="exam" id="filter-exam" aria-pressed="false">Đề PDF</button>
+          <button type="button" class="filter-pill" data-filter="answer" id="filter-answer" aria-pressed="false">Đáp án</button>
+          <button type="button" class="filter-pill filter-pill--scope" id="toggle-all-tabs-btn" aria-pressed="false" hidden>Tìm trên cả 4 tab</button>
+        </div>
+      </search>
+    </div>
+  </div>
+
+  <!-- Vùng nội dung chính -->
+  <main id="main-content" class="main-workspace">
+    <div class="container">
+      <div class="workspace-grid" id="tab-panel" role="tabpanel">
+        <!-- Cột trái (Desktop) / Thanh cuộn nhanh (Mobile): Mục lục chuyên đề -->
+        <aside class="toc-panel" aria-labelledby="toc-heading">
+          <div class="toc-header">
+            <h2 class="toc-heading" id="toc-heading">Chuyên đề</h2>
+            <div class="toc-controls">
+              <button type="button" class="toc-mini-btn" id="expand-all-btn" aria-label="Mở rộng tất cả chuyên đề">Mở hết</button>
+              <button type="button" class="toc-mini-btn" id="collapse-all-btn" aria-label="Thu gọn tất cả chuyên đề">Thu gọn</button>
+            </div>
+          </div>
+          <p class="toc-tab-desc" id="toc-tab-desc">Đang tải danh mục chuyên đề...</p>
+          <ul class="toc-list" id="toc-list">
+            <!-- Render động danh sách mục lục -->
+          </ul>
+        </aside>
+
+        <!-- Cột phải: Danh sách chuyên đề & các bài/đề -->
+        <div class="content-column">
+          <div class="result-banner" id="result-banner" role="status" aria-live="polite" hidden>
+            <span id="result-banner-text"></span>
+            <button type="button" class="reset-link-btn" id="reset-filters-btn">Xóa bộ lọc</button>
+          </div>
+
+          <div class="sections-stack" id="sections-container">
+            <!-- Skeleton hiển thị tức thì trong lúc tải hoa12.json -->
+            <div class="skeleton-card" aria-hidden="true">
+              <div class="skeleton-line skeleton-line--title"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line--short"></div>
+            </div>
+            <div class="skeleton-card" aria-hidden="true">
+              <div class="skeleton-line skeleton-line--title"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line--short"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Hộp thoại xem trực tiếp Video YouTube & Tài liệu PDF -->
+  <dialog id="viewer-dialog" class="viewer-dialog" closedby="any" aria-labelledby="viewer-title">
+    <div class="viewer-topbar">
+      <div class="viewer-title-group">
+        <span class="viewer-section-name" id="viewer-section-name"></span>
+        <h1 class="viewer-heading" id="viewer-title">Trình xem học liệu</h1>
+      </div>
+
+      <div class="viewer-controls">
+        <div class="viewer-switcher" id="viewer-switcher" role="group" aria-label="Chuyển đổi tài liệu trong bài học">
+          <!-- Nút chuyển nhanh Video / Đề PDF / Đáp án của bài đang mở -->
+        </div>
+        <a id="viewer-external-link" class="viewer-ext-link" href="#" target="_blank" rel="noopener noreferrer">
+          Mở tab mới ↗
+        </a>
+        <form method="dialog" class="viewer-close-form">
+          <button type="submit" class="viewer-close-btn" id="viewer-close-btn" aria-label="Đóng trình xem">Đóng ✕</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="viewer-stage" id="viewer-stage">
+      <iframe
+        id="viewer-iframe"
+        class="viewer-iframe"
+        title="Nội dung bài giảng hoặc đề thi"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin"
+      ></iframe>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Kho học liệu <strong>Ôn Thi Hóa Học 12</strong> • Đọc trực tiếp từ <code>hoa12.json</code></span>
+      <span id="footer-updated-at">Cập nhật dữ liệu bằng <code>python3 build_data.py</code></span>
+    </div>
+  </footer>
+</body>
+</html>

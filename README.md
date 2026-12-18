@@ -1,0 +1,68 @@
+# Ôn Thi Hóa Học 12 (`WEDhoa`)
+
+Thư viện web tĩnh tra cứu bài giảng video, đề PDF và đáp án chi tiết môn **Hóa học 12** (gồm 4 phân mục: *Hóa Hữu cơ 12*, *Hóa Vô cơ 12*, *Lấy gốc Hữu cơ & Vô cơ*, *Ngân hàng Đề thi & HSG*).
+
+- **Không cần backend hay đăng nhập**, không dùng npm/bundler (Zero-Build Static Site).
+- **Tốc độ tải tức thì:** Đọc trực tiếp từ `hoa12.json`, không tải sẵn bất kỳ `<iframe>` bên thứ ba nào cho tới khi bấm xem.
+- **Tương thích linh hoạt:** Hoạt động đồng nhất trên root domain Vercel (`https://<project>.vercel.app`), GitHub Pages subpath (`/WEDhoa/`) và máy chủ tĩnh cục bộ.
+
+---
+
+## 1. Hướng dẫn Deploy lên Vercel (Zero-Build)
+
+Dự án đã có sẵn [`vercel.json`](./vercel.json) tối ưu header bảo mật, `Referrer-Policy` cho trình nhúng YouTube/Google Drive và cơ chế kiểm tra mới (`must-revalidate` qua ETag) cho `hoa12.json`.
+
+### Các bước triển khai
+1. Đẩy toàn bộ mã nguồn lên GitHub repo `lythanhlocltl209-dot/WEDhoa`.
+2. Đăng nhập [Vercel](https://vercel.com/new) → chọn **Add New... → Project** → bấm **Import** tại repo `lythanhlocltl209-dot/WEDhoa`.
+3. Tại màn hình **Configure Project**:
+   - **Project Name:** Đặt tên gọn dễ nhớ để tạo link `<project-name>.vercel.app` (xem gợi ý bên dưới).
+   - **Framework Preset:** `Other` *(Vercel tự nhận qua `vercel.json`)*.
+   - **Root Directory:** `./` *(mặc định)*.
+   - **Build and Output Settings:** Để trống tất cả (*không cần Build Command, không cần Install Command*).
+4. Bấm **Deploy** — quá trình xuất bản hoàn tất trong khoảng **5–10 giây**.
+
+> **Đổi tên link Vercel sau khi deploy:** Vào **Project Settings → General → Project Name** để đổi tên mới (hoặc vào **Settings → Domains** để gán tên miền phụ `*.vercel.app` bất kỳ còn trống).
+
+### Gợi ý tên Project / Link Vercel gọn đẹp
+| Tên Project gợi ý | Đường dẫn sau khi deploy | Phong cách |
+| :--- | :--- | :--- |
+| `onthihoa12` | `https://onthihoa12.vercel.app` | Rõ mục đích, dễ gõ và dễ nhớ nhất cho học sinh |
+| `hoahoc12` | `https://hoahoc12.vercel.app` | Ngắn gọn, chính xác tên môn học |
+| `luyenthihoa12` | `https://luyenthihoa12.vercel.app` | Nhấn mạnh kho đề thực chiến & luyện thi |
+| `thuvienhoa12` | `https://thuvienhoa12.vercel.app` | Mang sắc thái học thuật, lưu trữ tài liệu |
+| `hocliethoa12` / `tai-lieu-hoa12` | `https://tai-lieu-hoa12.vercel.app` | Dự phòng đẹp nếu các tên không gạch nối đã có người đặt |
+
+---
+
+## 2. Cập nhật Nội dung Mới (`build_data.py`)
+
+Mỗi khi cập nhật thêm bài giảng hoặc đề mới trong 2 file Excel gốc:
+
+```bash
+# Cài đặt thư viện đọc Excel (chỉ cần chạy 1 lần trên máy)
+pip install openpyxl
+
+# Sinh lại ./hoa12.json và báo cáo đối soát ./unmatched.txt
+python3 build_data.py --pdf "raw_excel/hoa12_pdf.xlsx" --video "raw_excel/hoa12_video.xlsx"
+
+# Kiểm tra tính toàn vẹn dữ liệu & giao diện trước khi đẩy lên GitHub
+python3 tests/verify_spec.py
+
+# Đẩy lên GitHub để Vercel tự động cập nhật trong ~5 giây
+git add hoa12.json unmatched.txt
+git commit -m "chore(data): cap nhat du lieu hoa12.json"
+git push
+```
+
+Nhờ cấu hình `Cache-Control: public, max-age=0, must-revalidate` trong [`vercel.json`](./vercel.json) kết hợp `fetch(..., { cache: "no-cache" })` trong [`app.js`](./app.js), người học chỉ cần tải lại trang (F5) là nhận ngay bộ bài giảng/đề thi mới nhất mà không bị dính cache cũ.
+
+---
+
+## 3. Chạy Thử Cục bộ (Local Preview)
+
+```bash
+python3 -m http.server 8000
+```
+
+Sau đó mở trình duyệt tại cổng `8000` trên máy của bạn để kiểm tra trực tiếp.
