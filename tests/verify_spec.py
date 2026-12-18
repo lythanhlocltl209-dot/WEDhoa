@@ -245,10 +245,39 @@ def test_tl09_to_tl13_quiz_engine() -> None:
     assert_true("mhchem.min.js" in html and "auto-render.min.js" in html, "Thiếu extension mhchem / auto-render của KaTeX.")
     assert_true('id="quiz-dialog"' in html and 'id="quiz-confirm-dialog"' in html, "Thiếu khung dialog Phòng thi trong index.html.")
 
-    # Kiểm tra danh mục quizzes/index.json & 2 đề Demo
+    # Kiểm tra danh mục quizzes/index.json & quy tắc khớp 1-1 với <lesson_id>.json và hoa12.json
+    hoa12_data = json.loads((ROOT / "hoa12.json").read_text(encoding="utf-8"))
+    valid_hoa12_ids = {
+        lesson["id"]
+        for sec in hoa12_data.get("sections", [])
+        for lesson in sec.get("lessons", [])
+    }
+    for sample_id in ("c1_8", "c2_67", "c5_174"):
+        assert_true(sample_id in valid_hoa12_ids, f"ID mẫu {sample_id} không tồn tại trong hoa12.json.")
+
     idx_json = json.loads(idx_path.read_text(encoding="utf-8"))
     quizzes_map = idx_json.get("quizzes", {})
     assert_true("_demo" in quizzes_map and "_demo_practice" in quizzes_map, "quizzes/index.json phải khai báo đủ _demo và _demo_practice.")
+
+    for q_id, q_meta in quizzes_map.items():
+        expected_filename = f"{q_id}.json"
+        actual_filename = q_meta.get("file", expected_filename) if isinstance(q_meta, dict) else expected_filename
+        assert_true(
+            actual_filename == expected_filename,
+            f"Tên file của '{q_id}' phải khớp 1-1 là '{expected_filename}', thực tế: '{actual_filename}'.",
+        )
+        quiz_file = ROOT / "quizzes" / expected_filename
+        assert_true(quiz_file.is_file(), f"Thiếu tệp đề số hóa đã khai báo: quizzes/{expected_filename}")
+        quiz_payload = json.loads(quiz_file.read_text(encoding="utf-8"))
+        assert_true(
+            quiz_payload.get("lesson_id") == q_id,
+            f"Trường lesson_id trong quizzes/{expected_filename} phải khớp 1-1 với '{q_id}'.",
+        )
+        if not q_id.startswith("_demo"):
+            assert_true(
+                q_id in valid_hoa12_ids,
+                f"lesson_id '{q_id}' trong quizzes/index.json không khớp với bất kỳ bài học nào trong hoa12.json.",
+            )
 
     demo_exam = json.loads(demo_exam_path.read_text(encoding="utf-8"))
     assert_true(demo_exam.get("mode") == "exam" and demo_exam.get("scoring_mode") == "bgd", "_demo.json phải ở mode='exam', scoring_mode='bgd'.")

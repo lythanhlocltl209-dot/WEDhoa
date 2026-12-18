@@ -487,21 +487,31 @@ export function loadQuizRegistry() {
         return quizState.registry;
       }
       const data = await res.json();
-      const source = data?.quizzes ?? data;
+      const source = data?.quizzes ?? data?.items ?? data?.lessons ?? data;
 
       if (Array.isArray(source)) {
-        for (const id of source) {
-          if (typeof id === "string" && id.trim()) {
-            quizState.registry.set(id.trim(), { file: `${id.trim()}.json` });
+        for (const item of source) {
+          if (typeof item === "string" && item.trim()) {
+            const id = item.trim();
+            quizState.registry.set(id, { file: `${id}.json` });
+          } else if (item && typeof item === "object") {
+            const id = String(item.lesson_id || item.id || "").trim();
+            if (id) {
+              quizState.registry.set(id, {
+                ...item,
+                file: item.file || `${id}.json`,
+              });
+            }
           }
         }
       } else if (source && typeof source === "object") {
+        const reservedKeys = new Set(["updated_at", "generated_at", "version", "total", "stats"]);
         for (const [id, meta] of Object.entries(source)) {
-          if (!meta) continue;
+          if (!meta || reservedKeys.has(id)) continue;
           const entry = typeof meta === "object" ? meta : {};
           quizState.registry.set(id, {
-            file: entry.file || `${id}.json`,
             ...entry,
+            file: entry.file || `${id}.json`,
           });
         }
       }
@@ -520,6 +530,7 @@ export function hasDigitizedQuiz(lessonId) {
 
 async function fetchQuizFile(lessonId) {
   const meta = quizState.registry.get(lessonId);
+  // Khớp 1-1 giữa lesson_id (VD: c1_8, c2_67, c5_174, _demo) và ./quizzes/<lesson_id>.json
   const fileName = meta?.file || `${encodeURIComponent(lessonId)}.json`;
   const url = new URL(`./quizzes/${fileName}`, import.meta.url).href;
   const res = await fetch(url, { cache: "no-cache" });
