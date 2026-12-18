@@ -1,0 +1,402 @@
+{
+  "lesson_id": "c5_183",
+  "title": "BÀI TẬP MÔ HÌNH PIN ĐIỆN NÂNG CAO SỐ 03",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Giải 1 lượt + kiểm chứng toàn bộ tính toán bằng Python (P2-Q1/2/3/6/10/11/15/16/18; P3-Q19→Q27). P3-Q19: tổng lượng nước cần dùng cho bình (bao gồm 20% còn lại) = 708 mL (lượng điện phân thực tế = 654 mL).",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Gốc tự do hydroxyl (•OH) có khả năng oxy hóa cực mạnh, nó có thể oxy hóa và phân hủy hiệu quả các chất gây ô nhiễm hữu cơ trong nước thải. Dưới tác dụng của nguồn điện một chiều, việc sử dụng bể điện phân màng lưỡng cực để tạo ra gốc tự do hydroxyl (•OH) xử lý nước thải chứa phenol (C6H5OH) và nước thải chứa formaldehyde (HCHO) có nguyên lý như hình vẽ sau: Biết rằng: H2O trong lớp giữa của màng lưỡng cực phân ly thành H+ và OH−. Quá trình oxy hóa diễn ra tại các bể nước thải (chưa cân bằng)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Về mặt lý thuyết, tỉ lệ số mol CO2 sinh ra từ quá trình chuyển hóa phenol và formaldehyde là 7 : 6.",
+          "b": "Cực M là âm cực (cathode), phản ứng cực là: O2+ 2e- +2H+ → 2OH-",
+          "c": "Các ion OH− phân ly từ H2O trong màng lưỡng cực di chuyển qua màng a về phía cực N.",
+          "d": "Cứ xử lý mỗi 6 gam formaldehyde, về mặt lý thuyết sẽ có 0,8 mol H+ di chuyển qua màng b."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Pin nhiên liệu sử dụng ethanol được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng xảy ra khi một pin ethanol - oxygen phóng điện ở 25°C trong dung dịch chất điện li potassium hydroxide (KOH) như sau: C2H5OH (l) + 3O2 (g)→ 2CO2 (g) + 3H2O (l)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ethanol có thể được sản xuất với số lượng lớn thông qua quá trình lên men các sản phẩm nông nghiệp (ngô, mía, sắn).",
+          "b": "Tại anode xảy ra quá trình oxi hoá C2H5OH, tại cathode xảy ra quá trình khử O2",
+          "c": "Ưu điểm của pin ethanol - oxygen hoạt động liên tục khi hệ thống cung cấp dầy đủ nguyên liệu và lượng chất phát thải ít.",
+          "d": "Giả sử một ô tô sử dụng pin nhiên liệu ethanol - oxygen chạy quãng đường 160 km. Pin nhiên liệu ethanol - oxygen có công suất cực đại là 37 kW và hoạt động với 15% công suất tối đa của nó. Động cơ xe ô tô có hiệu suất sử dụng năng lượng là 80% và cần thiêu thụ 316 kJ năng lượng cho mỗi 1 km xe chạy. Biết 1kW = 1kJ/s, thời gian xe chạy là 3,61 giờ (chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng phần trăm)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Pin nhiên liệu sử dụng ethanol được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng xảy ra khi một pin ethanol - oxygen phóng điện ở 25°C trong dung dịch chất điện li potassium hydroxide (KOH) như sau: C2H5OH (l) + 3O2 (g) -> 2CO2 (g) + 3H2O (l) Pin hoạt động liên tục nên nguyên liệu liên tục được nạp vào và sản phẩm được chuyển ra khỏi hai điện cực.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong pin nhiên liệu ethanol - oxygen xảy ra quá trình oxi hoá trực tiếp ethanol.",
+          "b": "Tại anode xảy ra quá trình oxi hoá: C2H5OH + 12OH- -> 2CO2 + 9H2O + 12e.",
+          "c": "Tại cathode xảy ra quá trình khử: O2 + 4e + 4H+ -> 2H2O.",
+          "d": "Giả sử một ô tô sử dụng pin nhiên liệu ethanol - oxygen chạy từ phường Hải Châu vào phường Tam Kỳ với quãng đường 80 km. Pin nhiên liệu ethanol - oxygen có công suất cực đại là 37 kW và hoạt động với 15% công suất tối đa của nó. Động cơ xe ô tô có hiệu suất sử dụng năng lượng là 80% và cần thiêu thụ 316 kJ năng lượng cho mỗi 1 km xe chạy. Biết 1kW = 1kJ/s, thời gian xe chạy là 1,58 giờ (chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng phần trăm)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Hiện nay, pin lithium ion được sử dụng phổ biến trong nhiều thiết bị như điện thoại, laptop, xe điện,... do có ưu điểm gọn nhẹ và có mật độ năng lượng cao. Xét một pin lithium ion có cathode làm từ LiMn2O4 và anode làm từ graphite. Giữa các lớp của graphite có các nguyên tử xâm nhập tạo thành hợp chất ion có công thức dạng LixC6. Phản ứng tổng cộng xảy ra trong pin khi phóng điện và khi nạp điện như sau: Li1 - xMn2O4 + LixC6 -> ⎯⎯⎯⎯ phãng ®iÖn n¹p ®iÖn LiMn2O4 + C6.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin phóng điện, ở anode xảy ra quá trình oxi hoá LixC6 thành xLi+ và C6.",
+          "b": "Số oxi hoá của Mn trong Li1 - xMn2O4 cao hơn trong LiMn2O4.",
+          "c": "Nếu x = 0,3 thì khi phóng điện, 1 mol LixC6 cung cấp 0,3 mol electron.",
+          "d": "Khi pin nạp điện, ở anode xảy ra quá trình oxy hóa LiMn2O4 thành Li1 - xMn2O4 và x Li+. Khi phóng điện: Tại anode: Tại cathode: 66Li C C xLi xe+→ + +x 1 x 2 4 2 4Li Mn O xLi xe LiMn O+ − + + → Khi nạp điện: Tại anode: Tại cathode: 2 4 1 2 4LiMn O Li Mn O xLi xe+ −→ + +x 6 x 6C xLi xe Li C++ + →"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Pin Volta được nhà vật lý, hóa học Volta phát minh năm 1800 dựa trên khám phá của Galvani. Volta đã xếp những tấm kẽm (zinc) và đồng (copper) thành từng cặp xen kẽ với nhau, mỗi cặp ngăn cách nhau bởi những tấm bìa da xốp thấm đẫm dung dịch H2SO4 loãng (hình minh họa). Cuối cùng, Volta nối điểm đầu với điểm cuối bằng một sợi dây dẫn, trên dây dẫn nối với một bóng điện và nhận thấy bóng điện sáng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sức điện động của pin trong sơ đồ trên là tổng sức điện động của các pin tạo bởi các tấm zinc (Zn) và copper (Cu).",
+          "b": "Khi pin hoạt động, tại tấm Zn xảy ra quá trình oxi hoá Zn thành Zn2+ và tại tấm Cu xảy ra quá trình khử Cu2+ thành Cu.",
+          "c": "Khi thay tấm xốp được thấm đẫm dung dịch H2SO4 loãng bằng các tấm xốp được thấm đẫm dung dịch HCl, bóng điện vẫn sáng.",
+          "d": "Nếu thay các tấm kẽm bằng các tấm sắt, giữ nguyên điều kiện khác thì sức điện động của pin sẽ tăng lên."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Trong một loại pin cúc áo được sừ dụng rộng rãi trong đồng hồ và các thiết bị xảy ra phản úng: 2 2 2Zn( s) Ag O( s) 2OH (aq) ZnO (aq) 2Ag( s) H O(l)−−+ + -> + + Cho biết: - Các giá trị thế điện cực chuẩn: ZnO 2H O 2e Zn 4OH E 1,216 V Ag O H O 2e 2Ag 2OH E 0,342 V − −  − + + + =− + + + =+   - Pin chứa 0,49 gam kẽm và có khả năng chạy được cho đến khi 80% lượng kẽm được tiêu thụ ở cường độ dòng điện là 0,03 mA. -Điện lượng q . . ; 96500 / .eI t n F F C mol= = =",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thế điện cực chuẩn của pin là 1,558 V.",
+          "b": "Zn là điện cực âm, Ag2O là điện cực dương.",
+          "c": "Khi pin hoạt động, tại cathode xảy ra quá trình: 22Zn 4OH ZnO 2H O 2e−−++⎯ + ->",
+          "d": "Thời gian pin có thể chạy được tối đa là 446,76 ngày (Kết quả làm tròn đến hàng phần trăm)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Pin “cúc áo” lithium, được sử dụng để cung cấp năng lượng cho đồng hồ bình thường và máy tính bỏ túi, là một pin sơ cấp chứa kim loại lithium. Pin lithium ion là một pin thứ cấp được sử dụng để cung cấp năng lượng cho máy tính xách tay. Trong pin lithium ion, các ion lithium di chuyển giữa các điện cực khi pin được sạc và xả. Điện cực âm bao gồm graphite đã lithi hóa (LiC6), và điện cực dương bao gồm lithium cobalt oxide (LiCoO2). Các phản ứng hóa học diễn ra trong pin lithium ion rất phức tạp. Các phương trình sau đây trình bày một mô tả đơn giản hóa về các phản ứng xảy ra ở các điện cực khi pin được sạc. Điện cực dương: LiCoO2 → CoO2 + Li+ + e⁻ Điện cực âm: 6C + Li+ + e⁻ → LiC6",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Pin sơ cấp và pin thứ cấp đều là loại pin có thể được sạc lại và sử dụng nhiều lần sau khi hết điện.",
+          "b": "Lithium có thế điện cực chuẩn rất âm, và là một chất khử mạnh và dễ dàng bị oxy hóa, nên lithium được sử dụng làm chất phản ứng trong pin “cúc áo” lithium.",
+          "c": "Khi pin lithium ion được xả, cả electron và cation Li+ đều di chuyển về phía điện cực dương.",
+          "d": "Lithium kim loại được sản xuất bằng phương pháp điện phân lithium chloride nóng chảy. Khối lượng lithium kim loại được sản xuất trong 48,0 giờ bằng dòng điện 6,50 ampe là 81,5 gam (kết quả làm tròn đến hàng phần mười)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Acquy chì là một nguồn điện thứ cấp có nguyên tắc hoạt động tương tự pin điện hóa (quá trình oxi hóa và quá trình khử xảy ra tương tự ở các điện cực). Acquy chì được sử dụng phổ biến trong nhiều phương tiện giao thông như xe máy, ô tô. Acquy chì gồm một điện cực là kim loại Pb và điện cực còn lại là Pb có phủ PbO2 nhúng trong dung dịch H2SO4 nồng độ khoảng 40%. Phản ứng oxi hóa – khử xảy ra trong acquy chì như sau: Pb(s) + PbO2(s) + 2H2SO4(aq)   2PbSO4(s) + 2H2O(l) Trong đó quá trình thuận là quá trình phóng điện, quá trình nghịch là quá trình nạp điện.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Việc thu gom và tái chế acquy chì thủ công sẽ gây ô nhiễm môi trường mà đặc biệt là ô nhiễm kim loại nặng.",
+          "b": "Biết toàn bộ PbSO4 sinh ra đều bám lên các điện cực thì khi sử dụng (đấu nối acquy chì với thiết bị tiêu thụ điện) khối lượng cực âm và cực dương đều tăng với lượng bằng nhau.",
+          "c": "Khi nạp điện, ở cực âm xảy ra quá trình khử PbSO4 thành PbO2 còn ở cực dương xảy ra quá trình oxi hóa PbSO4 thành Pb.",
+          "d": "Trong acquy chì thì cực âm (anode) là điện cực Pb, còn cực dương (cathode) là điện cực Pb có phủ lớp PbO2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Acquy chì là một nguồn điện thứ cấp có nguyên tắc hoạt động tương tự pin điện hóa (quá trình oxi hóa và quá trình khử xảy ra tương tự ở các điện cực). Acquy chì được sử dụng phổ biến trong nhiều phương tiện giao thông như xe máy, ô tô. Acquy chì gồm một điện cực là kim loại Pb và điện cực còn lại là Pb có phủ PbO2 nhúng trong dung dịch H2SO4 nồng độ khoảng 40%. Phản ứng oxi hóa – khử xảy ra trong acquy chì như sau: Pb(s) + PbO2(s) + 2H2SO4(aq)   2PbSO4(s) + 2H2O(l) Trong đó quá trình thuận là quá trình phóng điện, quá trình nghịch là quá trình nạp điện.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Việc thu gom và tái chế acquy chì thủ công sẽ gây ô nhiễm môi trường mà đặc biệt là ô nhiễm kim loại nặng.",
+          "b": "Biết toàn bộ PbSO4 sinh ra đều bám lên các điện cực thì khi sử dụng (đấu nối acquy chì với thiết bị tiêu thụ điện) khối lượng cực âm và cực dương đều tăng với lượng bằng nhau.",
+          "c": "Khi nạp điện, ở cực âm xảy ra quá trình khử PbSO4 thành PbO2 còn ở cực dương xảy ra quá trình oxi hóa PbSO4 thành Pb.",
+          "d": "Trong acquy chì thì cực âm (anode) là điện cực Pb, còn cực dương (cathode) là điện cực Pb có phủ lớp PbO2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Acquy chì được sử dụng phổ biến trong nhiều phương tiện giao thông như xe máy, ô tô. Acquy chì có cấu tạo như hình vẽ dưới đây: Phản ứng xảy ra khi acquy xả điện: Pb(s) + PbO2(s) + 2H2SO4 (aq) -> 2PbSO4(s) + 2H2O(l) Biết rằng PbSO4 sinh ra từ điện cực nào đều bám hết vào điện cực đó.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode, Pb bị oxi hoá và tạo thành PbSO4. Tại cathode, PbO2 bị khử và tạo thành PbSO4.",
+          "b": "Khi acquy xả điện: khối lượng các điện cực tăng lên, nồng độ H2SO4 trong acquy chì giảm xuống.",
+          "c": "Để một acquy có dung lượng phóng điện tối đa là 60 Ah (ampe-giờ) thì khối lượng 2PbO tối thiều cần có ở điện cực dương là 534,96gam .",
+          "d": "Để kiểm tra sơ bộ tình trạng sạc điện của acquy, người ta đo tỉ trọng của dung dịch bên trong acquy, khi tỉ trọng tăng so với lúc đầu chứng tỏ acquy đang được sạc điện."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Acquy là một loại pin có thể tái sử dụng nhiều lần bằng cách sạc điện. Acquy chì thường dùng sử dụng trong ô tô, xe máy chủ yếu cho động cơ khởi động ban đầu. Phương trình hóa học diễn ra trong acquy chì ở quá trình phóng điện là: Pb(s) + PbO₂(s) + 2H₂SO₄(aq) → 2PbSO₄(s) + 2H₂O(l).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Acquy có thể tái sử dụng nhiều lần vì có thể sạc lại điện khi hết.",
+          "b": "Acquy bị hư hỏng có thể bán phế liệu để thu lại chì có thể sẽ gây ô nhiễm kim loại nặng ảnh hưởng đến sức khỏe.",
+          "c": "Ở quá trình nạp điện có thể sẽ thu lại PbO₂(s).",
+          "d": "Điện lượng Q = I.t = nₑ.F (F = 96 500 C/mol), acquy chì với dung lượng 120 Ah. Số mol của PbSO₄(s) được tạo ra trong quá trình phóng điện hoàn toàn của ắc quy (giả sử hiệu suất quá trình là 85%) chính xác là 2 mol. Biết quá trình oxi hoá kim loại chì xảy ra ở điện cực là Pb → Pb²⁺ + 2e."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 12,
+        "question": "Acquy chì được sử dụng phổ biến trong nhiều phương tiện giao thông như xe máy, ô tô. Acquy chì có cấu tạo như hình vẽ dưới đây: Phản ứng xảy ra khi acquy xả điện: Pb(s) + PbO2(s) + 2H2SO4 (aq) -> 2PbSO4(s) + 2H2O(l) Biết rằng PbSO4 sinh ra từ điện cực nào đều bám hết vào điện cực đó.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode, Pb bị oxi hoá và tạo thành PbSO4. Tại cathode, PbO2 bị khử và tạo thành PbSO4.",
+          "b": "Acquy chì gây ô nhiễm môi trường và ngộ độc chì ở các làng nghề tái chế acquy cũ.",
+          "c": "Khi acquy xả điện: khối lượng các điện cực tăng lên, nồng độ H2SO4 trong acquy chì tăng theo.",
+          "d": "Trong cặp oxi hoá – khử của acquy chì trên, các nguyên tử trong dạng oxi hoá có số oxi hoá khác với các nguyên tử trong dạng khử."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Pin nickel cadmium (Ni-Cd) được phát minh từ năm 1899 bởi Waldemar Jungner, người Thụy Điển. Pin sạc Ni-Cd hoạt động dựa trên phản ứng: Cd (s) + Ni2O3 (s) + 3H2O (l) phongdien tich dien -> ⎯⎯⎯⎯ Cd(OH)2 (s) + 2Ni(OH)2 (s) Pin gồm hai điện cực, một điện cực (kí hiệu điện cực (a)) làm bằng Cd phủ Cd(OH)2, điện cực còn lại ( kí hiệu là điện cực (b)) làm từ hỗn hợp Ni2O3 và Ni(OH)2 phủ trên Ni. Pin sử dụng chất điện li là dung dịch KOH 30%. Ở trạng thái ban đầu, pin không tích điện, người ta tích điện cho pin trong 1,0 h với hiệu điện thế phù hợp và cường độ dòng điện I = 0,5A. Biết điện lượng q = I.t. (I là cường độ dòng điện (A); t là thời gian điện phân (s)).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin tích điện điện cực (a) là cathode, xảy ra quá trình khử.",
+          "b": "Khi pin phóng điện, khối lượng của cả anode và cathode đều giảm đi.",
+          "c": "Điện lượng đã tích cho pin là 3600 C, biết hiệu suất quá trình là 100%.",
+          "d": "Pin Ni-Cd không gây ô nhiễm môi trường"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Để đo suất điện động chuẩn của pin Cu – Ag, một học sinh đã thiết lập một pin điện hóa từ hai điện cực: Cu |CuSO4 và Ag |AgNO3. Một số thao tác thực hành chính như sau: - Bước 1: Dùng giấy nhám làm sạch bề mặt của hai lá đồng và bạc, lần lượt cho lá đồng vào cốc I chứa dung dịch CuSO4 1 M và lá bạc vào cốc II chứa dung dịch AgNO3 1 M. Dùng đũa thủy tinh khuấy nhẹ dung dịch. - Bước 2: Thiết lập pin và dùng dây dẫn nối các điện cực của pin với vôn kế có điện trở rất lớn. Để lắp hệ đo sức điện động của pin cần dùng một dây dẫn bọc nhựa màu xanh, một dây dẫn bọc nhựa màu đỏ nối với vôn kế (như hình 2.2) và một dụng cụ Y. - Bước 3: Bật vôn kế và đọc giá trị hiển thị trên vôn kế. Biết: o Cu /CuE 0,34 V+ =+ ; o Ag /AgE 0,80 V+ =+ .",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cần làm sạch bề mặt kim loại (bước 1) trước khi cho tiếp xúc với dung dịch ở cốc 1, cốc 2 để loại bỏ lớp tạp chất như oxide ở bề mặt kim loại.",
+          "b": "Điểm P2 nối với dây đỏ và điểm P1 nối với dây xanh.",
+          "c": "Dụng cụ Y là cầu muối có vài trò làm kín mạch điện và trung hòa điện tích của dung dịch ở hai điện cực.",
+          "d": "Khi pin bắt đầu hoạt động, giá trị trên vôn kế chỉ 0,46V"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Pin nhôm – không khí được nghiên cứu ứng dụng trong các thiết bị cần nguồn điện nhẹ, mật độ năng lượng cao như thiết bị quân sự, phao cứu sinh, xe điện dùng một lần. Pin hoạt động trong môi trường kiềm, trong đó nhôm bị oxi hóa và oxygen trong không khí bị khử. Cho các dữ kiện: E°(O₂ + 2H₂O + 4e → 4OH⁻) = +0,40V; E°(Al → Al³⁺ + 3e) = -1,66V; F = 96500 C/mol, hiệu suất dòng điện đạt 80%, điện lượng q = I.t với q là điện tích (C), I là cường độ dòng điện (A), t là thời gian (s).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin hoạt động, phản ứng tại cathode là: O₂ + 2H₂O + 4e → 4OH⁻, do đó môi trường dung dịch có tính acid.",
+          "b": "Nếu một pin dùng 5,4 gam nhôm để cấp dòng điện ổn định 5.10⁻⁵A cho thiết bị cứu hộ hoạt động liên tục ngoài biển, thì thời gian tối đa pin hoạt động là khoảng 1430 ngày, biết rằng toàn bộ nhôm đều tham gia phản ứng theo phương trình Al + 3OH⁻ → Al(OH)₃ + 3e. (Kết quả làm tròn đến hàng đơn vị).",
+          "c": "Sức điện động chuẩn của pin là 2,06V.",
+          "d": "Trong pin, điện cực nhôm bị ăn mòn nên pin không thể sạc bằng phương pháp điện hóa thông thường."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Trong các phòng thí nghiệm hoặc điều kiện y tế đặc thù, thiết bị điện phân nước có thể được sử dụng để cung cấp nguồn khí oxygen tinh khiết tức thời. Thiết bị vận hành dựa trên nguyên tắc điện phân dung dịch chất điện ly (thường là dung dịch H2SO4 loãng) với các điện cực trơ. Quá trình điện phân diễn ra theo các bán phản ứng sau: Tại cathode (–): 2H2O + 2e → 2OH- + H2 Tại anode (+): 2H2O → 4H+ + O2 + 4e Máy được thiết kế với bình chứa dung tích 2,5 lít. Để bảo vệ các điện cực và đảm bảo nồng độ chất điện ly không quá đậm đặc, máy được lập trình: Nếu lượng nước bị tiêu thụ vượt quá 80% dung tích ban đầu của bình, hệ thống sẽ tự động ngắt và phát tín hiệu cảnh báo cần bổ sung nước.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Giả sử hiệu suất điện phân là 100%, để máy sản xuất đủ 1239,5 lít khí O2 (đkc), tổng khối lượng nước nguyên chất bị tiêu hao do phản ứng điện phân là khoảng 1,89 kg.",
+          "b": "Khi máy hoạt động, ở vùng dung dịch bao quanh điện cực anode, dung dịch có tính acid mạnh hơn do sự tích tụ tạm thời của ion H+ trước khi khuếch tán ra toàn bình.",
+          "c": "Acid H2SO4 đóng vai trò là chất dẫn điện để tăng tốc độ quá trình điện phân nước. Vì thế nồng độ mol của acid này không đổi sau quá trình điện phân.",
+          "d": "Nếu một bệnh nhân cần cung cấp oxygen với lưu lượng 2,0 lít/phút (đkc), máy điện phân sẽ hoạt động liên tục được ít nhất 12 giờ trước khi phát tín hiệu cảnh báo bổ sung nước."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Pin Leclanché (được cho như hình dưới đây) thuộc loại pin muối hay còn gọi là pin acid. Pin gồm một thỏi graphite hình trụ, dùng làm cathode (cực dương), đặt giữa một khối bột nhão gồm NH4Cl, MnO2, muội acetylen, ZnCl2, tinh bột, đựng trong một vỏ bọc bằng kẽm, vỏ này được dùng làm anode (cực âm). Chất điện ly là ZnCl2, NH4Cl ở dạng bột nhão. Phản ứng ở anode: Zn → Zn2+ + 2e Phản ứng ở cathode: 2MnO2 + 2H+ + 2e → Mn2O3 + H2O Phản ứng phụ: Zn2+ + 2NH4Cl → Zn(NH3)4Cl2 + 2H+ Pin này có sức điện động 1,5 V. Đây là loại Pin đã có từ rất lâu, có giá rất rẻ, là lựa chọn tốt cho các thiết bị tiêu thụ ít điện năng (đèn pin và đồ chơi). Xét các phát biểu sau về pin Leclanché.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin phóng điện, xảy ra sự oxi hóa Mn+4 và sự khử NH4 +.",
+          "b": "Có thể thay thanh graphite bằng một thanh Al do Al bền hơn và cũng dẫn điện tốt như graphite.",
+          "c": "Để lâu loại pin này trong không khí ẩm, vỏ kẽm của pin sẽ bị ăn mòn, gây hỏng pin.",
+          "d": "Phản ứng tổng cộng xảy ra trong pin là: Zn + 2MnO2 + 2NH4Cl → Mn + Zn(NH3)4Cl2 + H2O."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Nhằm phát triển các thiết bị y tế có thể ăn được, các nhà nghiên cứu đã chế tạo một pin điện với cấu tạo sau: - Điện cực R được phủ than hoạt tính và 0,75 mg riboflavin (vitamin B2). - Điện cực Q được phủ than hoạt tính và 0,60 mg quercetin. - Hai điện cực được ngăn cách bởi màng tảo Nori đã ngâm trong dung dịch NaHSO4. Toàn bộ hệ thống được bọc trong sáp ong. Khi hoạt động, pin cung cấp dòng điện không đổi I = 48 µA. Cho biết: điện lượng Q=It = ne∙F; F = 96500 C∙mol- 1. Biết quá trình xảy ra tại các điện cực như sau: Điện cực CTPT Quá trình xảy ra tại điện cực Riboflavin (R) C17H20N4O6 C17H20N4O6(s) → C17H18N4O6(s) + 2H+(aq) + 2e Quercetin (Q) C15H10O7 C15H10O7(s) + 2H+(aq) + 2e → C15H12O7(s)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin hoạt động, tại điện cực R xảy ra quá trình oxi hóa.",
+          "b": "Khi pin hoạt động, dung dịch NaHSO4 đóng vai trò là chất điện li, cung cấp các ion di chuyển qua màng (tảo Nori) để trung hòa điện tích và tạo dòng khép kín.",
+          "c": "Ở mạch ngoài, có sự di chuyển electron từ điện cực Q sang điện cực R.",
+          "d": "Giả thiết các chất hoạt động ở các điện cực được chuyển hóa hoàn toàn, thời gian hoạt động tối đa của pin trên là t giờ. Giá trị của t là 1,1. (Kết quả được làm tròn đến hàng phần mười)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 19,
+        "question": "Máy tạo oxygen y tế sử dụng phương pháp điện phân nước (trong môi trường acid) để cung cấp oxygen. Quá trình điện phân nước được biểu diễn bằng các bán phản ứng như sau: (-) Cathode: 2H+ + 2e → H2 (+) Anode: 2H2O → O2 + 4H+ + 4e Biết chỉ thêm đúng dịch nước (trong môi trường acid) vào máy ban đầu, trong quá trình hoạt động không bổ sung thêm nước. Một máy tạo được 1 lít oxygen (đkc) mỗi phút; máy hoạt động 30 lần mỗi ngày với mỗi lần 15 phút. Nước sử dụng có khối lượng riêng là 1 g/mL. Cứ trung bình 10 lần hoạt động, lượng nước trong máy chỉ còn 20% so với ban đầu, nên cần đổ thêm nước đầy về mức ban đầu. Giả thiết hiệu suất điện phân nước là 100% thì tổng lượng nước cần sử dụng để vận hành máy tạo oxygen trong một ngày là bao nhiêu mL (làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "708"
+      },
+      {
+        "id": 20,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1. Cho vào cốc thuỷ tinh 30 mL dung dịch H2SO4 0,5 М. Bước 2. Cho lá nhôm và lá đồng vào cốc sao cho chúng không tiếp xúc với nhau. Để yên khoảng 1 phút. Bước 3. Dùng dây dẫn điện nối lá nhôm và lá đồng với một vôn kế (như hình bên). Biết: 0 0 0 Al /Al 2H /H Cu /CuE 1,676V, E 0V, E 0,340V+ + +=− = =+ Cho các nhận định sau: (a) Nếu dừng lại ở bước 2, lá nhôm (Al) bị ăn mòn hoá học còn lá đồng (Cu) không bị ăn mòn. (b) Ở bước 3, có sự tạo thành cặp pin điện hoá, trong đó lá nhôm là cathode và lá đồng là anode. (c) Ở bước 3, khí chỉ thoát ra ở bề bặt lá đồng, còn ở lá nhôm không có khí thoát ra. (d) Ở bước 3, kim vôn kế có số chỉ 1,336 V. Số nhận định đúng là",
+        "image": null,
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 21,
+        "question": "Một loại pin nhiên liệu ethanol - oxygen hoạt động dựa trên phản ứng sau: C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l) Eo = 1,145V Một bóng đèn LED có công suất 1,5 W được thắp sáng bằng pin nhiên liệu ethanol-oxygen. Tính thời gian (theo giờ) bóng đèn được thắp sáng liên tục khi sử dụng 20,0 gam ethanol làm nhiên liệu. Biết hiệu suất quá trình oxi hóa ethanol ở anode là 40,0%. (Làm tròn kết quả đến hàng phần mười). Cho biết: công suất P = U.I = Eo.I và Điện lượng q = It = ne.F",
+        "image": null,
+        "table_html": null,
+        "answer": "42,7"
+      },
+      {
+        "id": 22,
+        "question": "Điện lượng (q) của pin điện liên hệ với số mol electron trao đổi giữa hai điện cực (ne) hoặc thời gian (t, giây) pin hoạt động theo biểu thức sau: ( ) ( ) ( ) ( )eq C n mol F I A t s=  =  Với F là hằng số Faraday, F = 96485 C mol-1; I là cường độ dòng điện của pin. Người ta lập một pin Galvani gồm: Nửa pin 1: Thanh Zn có khối lượng 200 gam nhúng vào 1,00 L dung dịch Zn(NO3)2 1M Nửa pin 2: Thanh Cu có khối lượng 100 gam nhúng và 1,00 L dung dịch Cu(NO3)2 1M. Hai thanh kim loại được nối với vật tiêu thụ điện và hai dung dịch nối với nhau bằng cầu muối (chứa KCl nhão). Pin trên sản sinh dòng điện có cường độ ổn định là I = 0,05A. Xác định thời gian (theo giờ) pin đó hoạt động. Biết rằng pin chỉ dừng hoạt động khi một trong các chất tham gia phản ứng hết. (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "1072"
+      },
+      {
+        "id": 23,
+        "question": "Một pin Galvani được thiết lập ở điều kiện chuẩn theo sơ đồ như hình sau: Cho biết: – Thế điện cực chuẩn: E°Zn2+/Zn = -0,762V; E°Ag+/Ag = +0,799V. – Điện lượng mà pin đã cung cấp: q = ne.F. Cho F = 96500 C/mol. – Điện năng cực đại (công cực đại) mà pin đã cung cấp cho bóng đèn ở điều kiện chuẩn: A max pin cung cấp = q.E°pin = P.t Trong đó: Amax là điện năng cực đại (J hay Ws), q là điện lượng (C hay As), ne là số mol electron đi qua dây dẫn, E°pin là sức điện động chuẩn của pin (V), P là công suất của bóng đèn (W), t là thời gian bóng đèn được thắp sáng liên tục (s). Coi toàn bộ điện năng cực đại (công cực đại) do pin sinh ra khi tiêu thụ hết 26 gam Zn ở điều kiện chuẩn dùng để thắp sáng một bóng đèn với công suất 12 W thì thời gian (phút) bóng đèn được thắp sáng liên tục là? (Kết quả làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "167"
+      },
+      {
+        "id": 24,
+        "question": "Khi công nghệ pin Lithium-ion phát triển thì các xe chạy điện cũng ngày càng được ưa chuộng. Mối lo ngại về an toàn là một yếu tố đã làm chậm việc triển khai pin Lithium-ion trong các ô tô thương mại. Trong một số trường hợp hiếm hoi, quá nhiệt và/hoặc sạc quá mức có thể khiến pin Lithium-ion bốc cháy. Hầu hết các xe điện hiện nay sử dụng pin Lithium-ion trong đó anode được làm từ graphite đã lithium hóa (công thức LiC6); cathode làm từ spinel manganese lithium (LiMnO2). Một chiếc ô tô điện sử dụng pin Lithium-ion với dung lượng 60 kWh. Đề sạc đầy pin cho chiếc ô tô này, người dùng có thể lựa chọn sạc từ lưới điện quốc gia hoặc sử dụng hệ thống pin mặt trời tại nhà. Hệ thống pin mặt trời tại nhà có công suất 5 kW, nhận trung bình 6 giờ nắng hiệu quả mỗi ngày trong điều kiện lý tưởng và hiệu suất chuyển đổi là 18%. Cho các phát biểu sau: (1) Thời gian tối thiểu cần thiết để sạc đầy pin chiếc ô tô trên bằng hệ thống pin mặt trời trong điều kiện lý tưởng là dưới 6 ngày. (2) Cho quãng đường di chuyển 300 km sau mỗi lần sạc đầy của ô tô điện. Biết trung bình khi sạc được 1 kWh của pin ô tô điện từ lưới điện thì thải ra 0,3 kg CO2. Xét một chiếc ô tô chạy bằng xăng với quãng đường 300 km, có mức tiêu thụ 8 lít/100 km. Giả sử mật độ xăng là 0,75 kg/lít và khi đốt cháy hoàn toàn 1 kg xăng thải ra khoảng 2,3 kg CO2. Tỉ lệ giảm phát thải CO2 khi sạc pin ô tô điện từ lưới điện so với chiếc ô tô chạy xăng là khoảng 57%. (3) Phản ứng tại cực dương khi pin Lithium-ion được sạc điện: LiMnO2 → MnO2 + Li+ + e- (4) Phản ứng xảy ra tại anode khi pin phóng điện là: Li+ + C6 + e-→ LiC6 (5) Mối lo ngại về an toàn và thời gian sạc điện lâu khiến cho nhiều người vẫn chưa ưa chuộng xe điện. Liệt kê các phát biểu đúng theo số thự tự tăng dần.",
+        "image": null,
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 25,
+        "question": "Pin nhiên liệu sử dụng ethanol được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng xảy ra khi một pin ethanol - oxygen phóng điện ở 25oC trong dung dịch chất điện li là potassium hydroxide như sau: ( ) ( ) ( ) ( )2 5 2 2 2C H OH 3O g 2CO g 3H O+ → +ll r 298ΔH  Một pin ethanol - oxygen được dùng để thắp sáng 5 bóng đèn LED, mỗi bóng có công suất 3 W (3 J/s) liên tục trong t giờ, tiêu thụ hết 230 gam ethanol với hiệu suất quá trình oxi hoá ethanol ở anode là 60%. Cho biết nhiệt tạo thành chuẩn của các chất: Chất ( )25C H OH l ( )2Og ( )2CO g ( )2HOl ( )f 298Λ H kJ / mol  277,6− 0 393,5− 285,8− Giá trị của t bằng bao nhiêu? (kết quả làm tròn đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "76"
+      },
+      {
+        "id": 26,
+        "question": "Cho biết: ++= − = +22//0,440 ; 0,340 .oo Fe Fe Cu CuE V E V Thế của các điện cực (tại 25oC) của cặp Mn+/M phụ thuộc vào nồng độ ion theo biểu thức sau: // 0,0592( ) ( ) lg[ ( / )]nn on M M M ME V E V M mol Ln ++ +=+ Thiết lập một pin điện gồm: thanh Fe nhúng vào dung dịch FeSO4 0,5M và H2SO4 0,1M; điện cực Cu nhúng vào dung dịch chứa CuSO4 0,2M và H2SO4 0,5M. Nối hai thanh kim loại với nhau bằng dây dẫn và hai dung dịch với nhau bằng cầu muối (hình vẽ). Sức điện động của pin khi pin bắt đầu hoạt động là? (kết quả làm tròn đến hàng phần trăm).",
+        "image": null,
+        "table_html": null,
+        "answer": "0,77"
+      },
+      {
+        "id": 27,
+        "question": "Pin cúc áo Zinc - Silver oxide được sử dụng trong đồng hồ đeo tay, hoạt động dựa trên các bán phản ứng sau: Zn(s) + 4OH-(aq) -> 2ZnO − (aq)+ 2H2O(l) + 2e Ag2O(s) + H2O(l) + 2e -> 2Ag(s) + 2OH-(aq) Một chiếc đồng hồ sử dụng pin cúc áo Zinc - Silver oxide ban đầu chứa 208,65 mg Zn (trộn với chất chống ăn mòn, chất tạo gel, phân tán trong KOH) và 649,60 mg Ag2O (trộn với than chì). Ở chế độ thông thường, pin hoạt động ổn định ở 25oC với dòng điện tiêu thụ 0,001 mA đến khi điện năng mà pin đã cung cấp bằng 90% điện năng cực đại. Cho biết: - Điện lượng pin cung cấp: Q (C) = I (A).t (giây) = ne đi qua dây dẫn.F; với F = 96500 C/mol. - Điện năng cực đại mà pin cung cấp ở điều kiện chuẩn: Amax (J) = Q.E pin - Mỗi ngày người dùng bật đèn LED trung bình 10 lần, mỗi lần 10 giây. Khi bật đèn LED, dòng điện tiêu thụ tăng thêm 5 mA. Thời gian pin cúc áo có thể hoạt động bao gồm cả quá trình tiêu thụ điện năng của đèn LED là a ngày. Giá trị của a bằng bao nhiêu? (kết quả làm tròn đến hàng đơn vị, bỏ qua quá trình tự xả của pin).",
+        "image": null,
+        "table_html": null,
+        "answer": "829"
+      }
+    ]
+  }
+}

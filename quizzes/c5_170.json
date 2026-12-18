@@ -1,0 +1,365 @@
+{
+  "lesson_id": "c5_170",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 05",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Key ngắn đã giải 1 lượt + kiểm chứng tính toán bằng Python. Đối chiếu lại bằng PDF đáp án viết tay khi cần.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Trong nước,thế điện cực chuẩn của kim loại Mn+/M càng nhỏ thì dạng khử có tính khử …(I)… và dạng oxi hoá có tính oxi hoá …(II)…. Các cụm từ cần điền vào (I) và (II) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "càng mạnh và càng yếu.",
+          "B": "càng mạnhvà càng mạnh.",
+          "C": "càng yếu và càng yếu.",
+          "D": "càng yếu và càng mạnh."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Trong công nghiệp, Mg có thể được điều chế bằng cách nào dưới đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cho kim loại Zn vào dung dịch 2MgCl .",
+          "B": "Điện phân nóng chảy 2MgCl .",
+          "C": "Cho kim loại Na vào dung dịch ( )3 2Mg NO .",
+          "D": "Điện phân dung dịch 4MgSO ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Nếu thế khử chuẩn của điện cực dương là 0,80 V và thế khử chuẩn của điện cực âm là -0,76 V thì sức điện động chuẩn của pin Galvani tạo từ hai điện cực trên là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1,56 V .",
+          "B": "0,04 V .",
+          "C": "1,56 V− .",
+          "D": "0,04 V− ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Kí hiệu cặp oxi hoá - khử ứng với quá trình khử: 32Fe 1e Fe+++→ là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3Fe / Fe+ .",
+          "B": "32Fe / Fe++ .",
+          "C": "23Fe / Fe++ .",
+          "D": "2Fe / Fe+ ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Xét quá trình điện phân dung dịch NaCl bão hoà không có màng ngăn. Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Quá trình xảy ra tại cathode là Na+ + 1e → Na.",
+          "B": "Dung dịch thu được sau điện phân có chứa NaCl.",
+          "C": "Dung dịch thu được sau phản ứng là dung dịch NaOH.",
+          "D": "Quá trình xảy ra tại anode là 2H2O + 2e → H2 + 2 -OH ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Cho các cặp oxi hoá–khử và thế điện cực chuẩn tương ứng: Cặp oxi hoá–khử Mg2+/Mg Zn2+/Zn Cu2+/Cu 2H+/H2 Thế điện cực chuẩn (V) –2,356 –0,762 +0,340 0,000 Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu có tính khử mạnh hơn Mg và Zn.",
+          "B": "Zn, Cu khử được ion H+ thành H2.",
+          "C": "Mg khử được Zn2+ trong dung dịch.",
+          "D": "Mg2+ có tính oxi hóa mạnh hơn Cu2+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Một học sinh thiết lập một pin điện hóa gồm hai mảnh kẽm (Zn) và đồng (Cu) cắm vào một quả chanh và sau đó nối với đầu bên ngoài một ampe kế, thấy kim chỉ thị lệch khỏi vạch 0 (hình vẽ) Quá trình nào có thể xảy ra tại điện cực đồng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khử H+ thành khí H2.",
+          "B": "Khử Cu2+ thành Cu.",
+          "C": "Khử Zn2+ thành Zn.",
+          "D": "Oxi hóa H2O thành O2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Cho các cặp oxi hoá - khử và thế điện cực chuẩn tương ứng: Cặp oxi hoá-khử Cu2+/Cu Zn2+/Zn Fe2+/Fe Ag+/Ag Thế điện cực chuẩn (V) +0,34 -0,762 -0,44 +0,799 Pin có sức điện động nhỏ nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Pin Zn -Cu.",
+          "B": "Pin Fe-Cu.",
+          "C": "Pin Cu-Ag.",
+          "D": "Pin Fe-Ag."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Cho cấu tạo của một pin điện như hình dưới đây: Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thế điện cực của điện cực Zn lớn hơn của điện cực Cu là 1,10 V.",
+          "B": "Điện cực Zn là cathode, điện cực Cu là anode.",
+          "C": "Tổng thế điện cực của hai điện cực là 1,10 V.",
+          "D": "Điện cực Zn là anode, điện cực Cu là cathode."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Một học sinh thực hiện ba thí nghiệm ở điều kiện chuẩn và quan sát được các hiện tượng sau: (1) Cu kim loại không phản ứng được với dung dịch Pb(NO3)2 1M. (2) Pb kim loại tan trong dung dịch AgNO3 1M và xuất hiện tinh thể Ag. (3) Ag kim loại không phản ứng với dung dịch Cu(NO3)2 1M. Trật tự nào sau đây thể hiện đúng mức độ tính oxi hoá của 3 ion?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Pb2+ < Ag+ < Cu2+.",
+          "B": "Pb2+ < Cu2+ < Ag+.",
+          "C": "Cu2+ < Pb2+ < Ag+.",
+          "D": "Cu2+ < Ag+ < Pb2+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Trong quá trình điện phân, 1 mol Cr3+ được điện phân cần bao nhiêu mol electron?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "1.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Điện phân dung dịch hỗn hợp gồm HCl và CuSO4 có cùng nồng độ. Các chất được tạo ra đầu tiên ở anode và ở cathode lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cl2 và H2.",
+          "B": "Cl2 và Cu.",
+          "C": "O2 và Cu.",
+          "D": "O2 và H2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Ở điều kiện chuẩn, Cu khử được ion kim loại nào sau đây trong dung dịch?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg2+.",
+          "B": "Na+.",
+          "C": "Ag+.",
+          "D": "Al3+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Cho một pin điện hoá được tạo bởi các cặp oxi hoá khử Fe2+/Fe; Ag+/Ag ở điều kiện chuẩn. Quá trình xảy ra ở cực âm khi pin hoạt động là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe → Fe2+ + 2e.",
+          "B": "Ag → Ag+ + le.",
+          "C": "Ag+ + le → Ag.",
+          "D": "Fe2+ + 2e → Fe."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Điện phân với điện cực trơ dung dịch chứa các ion Na+, K+, Cu2+, Ca2+, - 3NO . Ở cathode, ion kim loại bị khử là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca2+.",
+          "B": "K+.",
+          "C": "Cu2+.",
+          "D": "Na+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Hiện nay trữ lượng các mỏ quặng kim loại đang ngày càng cạn kiệt, trong khi nhu cầu sử dụng kim loại đang tăng, lượng phế thải kim loại càng nhiều. Vì vậy cần có các giải pháp tái chế kim loại. Quy trình tái chế kim loại thường gồm các giai đoạn: thu gom, phân loại, xử lí sơ bộ; phối trộn phế liệu, nấu chảy; tinh chế; đúc, chế tạo, gia công. Trong giai đoạn tinh chế bằng phương pháp điện phân dung dịch, nhận xét nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Anode là cực dương được làm bằng kim loại có độ tinh khiết thấp.",
+          "B": "Phương pháp này có thể dùng để tinh chế tất cả các kim loại.",
+          "C": "Kim loại tinh chế được sinh ra ở cả hai điện cực.",
+          "D": "Kim loại ở cực âm bị tan ra, cùng với các tạp chất lắng xuống đáy bình điện phân."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "“Nếu cặp oxi hoá – khử Mn+/M có giá trị thế điện cực chuẩn ..(1).. thì kim loại M có thể khử được ion H+ trong dung dịch HCl hoặc dung dịch H2SO4 loãng, giải phóng khí hydrogen.”. Nội dung phù hợp trong chỗ trống (1) là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "bằng 0 V",
+          "B": "nhỏ hơn 0 V",
+          "C": "lớn hơn 0 V",
+          "D": "lớn hơn hoặc bằng 0 V"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Trong pin Galvani Zn–Cu, nhận định nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thanh kẽm là cực âm, thanh đồng là cực dương.",
+          "B": "Dòng electron di chuyển từ điện cực đồng sang điện cực kẽm qua dây dẫn.",
+          "C": "Khối lượng thanh kẽm giảm dần sau một thời gian pin hoạt động.",
+          "D": "Ở thanh đồng xảy ra quá trình khử: Cu2+ + 2e → Cu."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cho pin điện hóa Galvani được thiết lập bởi điện cực Zn và điện cực Cu (cấu tạo như hình vẽ) ở 25 oC. Biết thế điện cực chuẩn o Cu /CuE + = 0,34 V và o Zn /ZnE + = -0,76 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nếu điện trở của dây dẫn không đáng kể thì khi pin bắt đầu hoạt động, kim vôn kế chỉ 1,1 V.",
+          "b": "Trong quá trình pin hoạt động, dòng electron đi chuyển từ cực (+) là thanh Cu sang cực âm là thanh Zn.",
+          "c": "Trong cầu muối ion NO3- sẽ di chuyển vào dung dịch ZnSO4.",
+          "d": "Nồng độ ion Zn2+ trong dung dịch sẽ tăng lên trong quá trình pin hoạt động."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Để mạ đồng cho một vật dụng kim loại có tổng diện tích bề mặt là 10 cm2, yêu cầu lớp mạ có độ dày đồng nhất 0,1 mm, người ta tiến hành điện phân dung dịch CuSO4. Vật dụng cần mạ được nối với cực âm và một tấm đồng tinh khiết được nối với cực dương của nguồn điện. Cường độ dòng điện duy trì ổn định ở mức 2 A. Biết khối lượng riêng của tinh thể Cu là 8,94 g/cm³; hằng số Faraday F = 96485 C/mol; hiệu suất của quá trình điện phân (tính theo sự tạo thành Cu ở cực âm) đạt 90%, số mol electrontrao đổi = I.t F .",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nồng độ mol của ion Cu²⁺ trong dung dịch giảm dần trong quá trình điện phân.",
+          "b": "Thời gian tiến hành điện phân là 25 phút. (kết quả làm tròn đến hàng đơn vị).",
+          "c": "Khi kết thúc quá trình điện phân, thể tích khí oxygen thoát ra tại cực dương là 0,173 lít (đkc).",
+          "d": "Trong thiết bị mạ điện này, vật dụng cần mạ đóng vai trò là cathode."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Một nhóm học sinh tiến hành lắp ráp bộ dụng cụ điện phân dung dịch NaCl bão hòa được bố trí theo sơ đồ như hình vẽ bên. Thí nghiệm sử dụng các dụng cụ và hóa chất gồm: cốc thủy tinh loại 100 mL, hai điện cực than chì (kí hiệu là (1) và (2)), nguồn điện một chiều (pin 9V), dây dẫn điện, kẹp kim loại và màng ngăn xốp. Các bước tiến hành: - Bước 1: Rót khoảng 60 mL dung dịch NaCl bão hòa vào cốc thuỷ tinh. - Bước 2: Đặt màng ngăn xốp vào giữa cốc ngăn cách dung dịch thành hai phần bằng nhau. - Bước 3: Nhúng hai điện cực vào hai phần khác nhau của dung dịch. - Bước 4: Nối hai điện cực với hai cực của nguồn điện (như hình vẽ mình họa) và tiến hành điện phân trong khoảng 5 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở anode xảy ra quá trình khử ion Cl–.",
+          "b": "Màng ngăn xốp ngăn không cho Na+, OH– và Cl2 đi qua.",
+          "c": "Thực hiện thí nghiệm tương tự như trên nhưng không có màng ngăn xốp, sau đó cho một mẫu cánh hoa hồng vào cốc chứa khoảng 5 mL dung dịch sau điện phân thì cánh hoa hồng mất màu.",
+          "d": "Áp dụng nguyên lý điện phân nêu trên vào quy mô công nghiệp, một lượng chlorine và hydrogen sinh ra được trích xuất để sản xuất hydrochloric acid đặc (32%, khối lượng riêng là 1,153 g/mL ở 30 °C). Giả sử một nhà máy có quy mô sản xuất 200 tấn xút (sodium hydroxide) mỗi ngày, trong đó 60% khối lượng chlorine sinh ra được dùng để tổng hợp hydrochloric acid. Biết hiệu suất của toàn bộ quá trình sản xuất acid từ chlorine và hydrogen đạt 80%. Thể tích acid thương phẩm trên thu được đồng thời trong ngày là 237,4 m³ (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần mười)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Để tinh chế đồng từ một mẫu đồng không tinh khiết (chứa đồng và phần tạp chất còn lại không tham gia vào quá trình điện phân), một nhóm học sinh đã thực hiện thí nghiệm sau: - Nối mẫu đồng không tinh khiết với một điện cực và miếng đồng tinh khiết với điện cực còn lại của nguồn điện một chiều, rồi nhúng vào bình điện phân chứa dung dịch copper (II) sulfate. - Tiến hành điện phân với cường độ dòng điện 3A. Sau x giờ, các điện cực được lấy ra, làm khô và đem cân. Khối lượng các điện cực trước và sau điện phân được ghi lại trong bảng dưới đây: Giả sử hiệu suất quá trình điện phân là 100%. Biết q = ne.F = I.t, trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, I là cường độ dòng điện (A), t là thời gian (giây), F là hằng số Faraday (96500 C/mol)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Mẫu đồng thô có độ tinh khiết lớn hơn 81%.",
+          "b": "Theo số liệu thu được, giá trị của x là 2,6. (kết quả làm tròn đến hàng phần mười)",
+          "c": "Trong thí nghiệm, mẫu đồng không tinh khiết được nối với cực dương, miếng đồng tinh khiết được nối với cực âm của nguồn điện.",
+          "d": "Ở cực âm xảy ra quá trình khử của Cu."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Trong các ion sau: Na+, Mg2+, Fe3+, Zn2+, số ion có thể điện phân trong dung dịch nước là",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 2,
+        "question": "Một học sinh đã thiết lập được một pin điện hóa gồm hai thanh kẽm ( Zn ) và đồng ( Cu ) cắm vào một quả chanh và sau đó nối với đầu bên ngoài một ampe kế, thấy kim chỉ thị lệch khỏi vạch 0 và có các kết luận sau: (a) Trong pin đã xuất hiện dòng điện. (b) Zn đóng vai trò cathode, tại đây xảy ra quá trình oxi hóa. (c) Cu đóng vai trò anode, tại đây xảy ra quá trình khử. (d) Tại cathode xảy ra quá trình oxi hóa Zn thành 2Zn + . (e) Tại cathode xảy ra quá trình khử H+ thành khí 2H . Có bao nhiêu kết luận đúng?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 3,
+        "question": "Cho pin Galvani Zn-Cu hoạt động với phương trình hóa học sau: 2+ 2+Zn(s) + Cu (aq) Cu(s) + Zn (aq) -> Sức điện động chuẩn của pin là 1,34V. Sử dụng pin này để thắp sáng một bóng đèn nhỏ với cường độ dòng điện chạy qua là I = 0,02A. Cho biết Q = n.F = I.t, trong đó: Q là điện lượng, n là số mol electron đi qua dây dẫn, I là cường độ dòng điện (A), t là thời gian (giây), F là hằng số Faraday (F = 96500 C.mol-1). Nếu điện cực kẽm hao mòn 0,1 mol do pin phóng điện thì thời gian tối đa mà pin thắp sáng được bóng đèn là bao nhiêu giờ. (Kết quả làm tròn đến hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "268"
+      },
+      {
+        "id": 4,
+        "question": "Trong công nghiệp, kim loại Mg được sản xuất từ quặng carnalite (có thành phần chính là KCl.MgCl2.6H2O) bằng phương pháp điện phân nóng chảy. Trước khi điện phân, carnalite được nung nóng để loại bỏ nước. Khi điện phân, KCl có vai trò hạ nhiệt độ nóng chảy của hỗn hợp, giúp giảm chi phí sản xuất. Sơ đồ thiết bị quá trình điện phân được mô tả như hình bên. Cho các phát biểu sau: (a) Tại cathode xảy ra quá trình: Mg2+ + 2e → Mg. (b) Tương tự như sản xuất nhôm, trong quá trình điện phân trên, điện cực than chì (anode) bị tiêu hao liên tục và cần phải thay thế định kỳ. (c) Khí trơ được bơm vào thiết bị để bảo vệ Mg nóng chảy khỏi bị oxi hóa là khí N2. (d) Khối lượng riêng của kim loại Mg nóng chảy nhỏ hơn khối lượng riêng của hỗn hợp MgCl2 và KCl nóng chảy. (e) Bằng phương pháp trên, nếu dùng 1 tấn quặng carnalite (chứa 43% KCl.MgCl2.6H2O về khối lượng, còn lại là tạp chất không chứa Mg) với hiệu suất cả quá trình sản xuất là 75% thì thu được xấp xỉ 27,9 kg Mg. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 5,
+        "question": "Pin nhiên liệu methane – oxygen hoạt động ở 80oC có cấu tạo và sơ đồ vận chuyển của nguyên liệu, sản phẩm như hình dưới đây. Chất điện li là acid và các quá trình xảy ra như sau: (1) CH4(g) + 2H2O(g) → CO2(g) + 8H+(aq) + 8e (2) O2(g) + 4H+(aq) + 4e → 2H2O(g) Cho các phát biểu sau: (a) Quá trình (1) xảy ra tại anode và quá trình (2) xảy ra tại cathode. (b) Để tạo ra cùng một lượng điện lượng (cùng số mol electron di chuyển ở mạch ngoài), số mol khí O2 bị tiêu thụ tại cathode gấp hai lần số mol khí CH4 bị tiêu thụ tại anode. (c) Trong pin, các ion H⁺ di chuyển từ cathode sang anode để khép kín mạch điện. (d) Trong quá trình pin hoạt động, ion H+ di chuyển từ anode đến cathode để trung hòa điện tích sinh ra do chuyển động electron và duy trì dòng điện ổn định ở mạch ngoài. (e) Trong pin nhiên liệu methane – oxygen xảy ra quá trình oxi hoá trực tiếp methane. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 6,
+        "question": "Acquy chì là một nguồn điện thứ cấp có nguyên tắc hoạt động tương tự pin điện hóa (quá trình oxi hóa và quá trình khử xảy ra tương tự ở các điện cực). Acquy chì được sử dụng phổ biến trong nhiều phương tiện giao thông như xe máy, ô tô. Acquy chì gồm một điện cực là kim loại Pb và điện cực còn lại là Pb có phủ PbO2 nhúng trong dung dịch H2SO4 nồng độ khoảng 40%. Phản ứng oxi hóa – khử xảy ra trong acquy chì như sau: Pb(s) + PbO2(s) + 2H2SO4(aq)   2PbSO4(s) + 2H2O(l) Trong đó quá trình thuận là quá trình phóng điện, quá trình nghịch là quá trình nạp điện. Cho các phát biểu sau: (1) Việc thu gom và tái chế acquy chì thủ công sẽ gây ô nhiễm môi trường mà đặc biệt là ô nhiễm kim loại nặng. (2) Biết toàn bộ PbSO4 sinh ra đều bám lên các điện cực thì khi sử dụng (đấu nối acquy chì với thiết bị tiêu thụ điện) khối lượng cực âm và cực dương đều tăng với lượng bằng nhau. (3) Khi nạp điện, ở cực âm xảy ra quá trình khử PbSO4 thành PbO2 còn ở cực dương xảy ra quá trình oxi hóa PbSO4 thành Pb. (4) Trong acquy chì thì cực âm là điện cực Pb, còn cực dương là điện cực Pb có phủ lớp PbO2. Liệt kê phát biểu đúng theo thứ tự tăng dần",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      }
+    ]
+  }
+}

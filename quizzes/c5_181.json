@@ -1,0 +1,219 @@
+{
+  "lesson_id": "c5_181",
+  "title": "BÀI TẬP MÔ HÌNH PIN ĐIỆN NÂNG CAO SỐ 01",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Giải 1 lượt + kiểm chứng toàn bộ tính toán bằng Python (P2-Q2c/Q5d/Q6d/Q14d/Q15c; P3-Q1/Q7/Q8/Q10/Q11/Q12). P3-Q12 tính theo đkc 24,79 L/mol = 87,0 L.",
+  "parts": {
+    "part2": [
+      {
+        "id": 2,
+        "question": "Hongjie Dai và nhóm của ông đã phát minh ra Pin nhôm-ion. Loại pin này gần như không giảm dung lượng sau hơn 7000 chu kỳ xả-sạc, được coi như sự thay thế cho pin lithium-ion hiện tại. Pin nhôm-ion được làm bằng một túi phủ polymer dẻo chứa chất điện phân lỏng ion—một loại muối ở dạng lỏng ở nhiệt độ phòng. Điện cực âm của loại pin này là kim loại nhôm, còn điện cực dương là Cn[AlCl4], trong đó Cn là graphite, dung dịch điện li là chất lỏng ion tạo thành từ imidazolium cation thế alkyl (R+) và AlCl4- anion. Khi pin xả điện, có sự tạo thành một phức hai nhân ở gần cực âm. Trong quá trình nạp điện và xả điện, cation trong chất lỏng ion luôn không thay đổi. Cho biết: Điện lượng: q = ne  F. Trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, F = 96485 C mol–1.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng xảy ra tại cathode khi pin xả điện: Al + 7AlCl4- → 4Al2Cl7- + 3e-",
+          "b": "Phương trình hoạt động của pin khi xả điện: Al + 4AlCl4- + 3Cn[AlCl4] → 4Al2Cl7- + 3Cn",
+          "c": "Nếu cực âm có 10 g Al, sẽ có hơn 105 coulomb điện lượng có thể được cung cấp khi xả hoàn toàn một pin đã được sạc đầy.",
+          "d": "Pin nhôm-ion được coi là tương lai của ngành xe điện vì lý do nó có dung lượng cao hơn và an toàn hơn so với pin lithium-ion hiện tại."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Một nhóm học sinh nghiên cứu ảnh hưởng của pH dung dịch đến sức điện động của pin Galvani Zn - Cu. Giả thuyết được đưa ra là: \"Khi thay đổi pH của dung dịch muối sẽ thay đổi sức điện động của pin điện \". Nhóm học sinh đó tiến hành thí nghiệm như sau ở 25 oC: Thí nghiệm 1: Lấy thanh Zn nhúng vào cốc 1 đựng 400 mL dung dịch ZnSO4 1,25M và thanh Cu nhúng cốc 2 vào 400 mL dung dịch CuSO4 1,25M, thêm nước cất vào cả hai cốc để thành 500 mL dung dịch. Nối hai dung dịch với nhau bằng cầu muối KCl nhão và hai thanh kim loại với một vôn kế như hình vẽ sau: Để hệ thống ổn định khoảng 2 phút và ghi lại số chỉ vôn kế và được giá trị là 1,10 V. Lặp lại các bước như thí nghiệm 1 nhưng thay nước cất ở một trong hai cốc bằng dung dịch H2SO4 2M. Cụ thể: Thí nghiệm 2: thay nước cất ở cốc 1 bằng 100 mL dung dịch H2SO4 2M, thì số chỉ vôn kế là 1,07 V. Thí nghiệm 3: thay nước cất ở cốc 2 bằng 100 mL dung dịch H2SO4 2M, thì số chỉ vôn kế là 1,12 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin điện hoá trên hoạt động, thanh Zn là cực dương và thanh Cu là cực âm.",
+          "b": "Kết quả các thí nghiệm cho thấy giả thuyết học sinh đưa ra là đúng.",
+          "c": "So sánh kết quả ba thí nghiệm cho thấy, pH ở các dung dịch càng thấp thì sức điện động của pin càng lớn.",
+          "d": "Kết quả thí nghiệm chứng minh rằng: trong các dung dịch muối tồn tại nhiều cân bằng hoá học giữa các dạng tồn tại chứa kim loại."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Pin nhôm-không khí (pin Al-air) tạo ra điện từ phản ứng giữa oxygen trong không khí với nhôm . Chúng sở hữu một trong những mật độ năng lượng cao nhất trong tất cả các loại pin, nhưng không được sử dụng rộng rãi do chi phí anode cao và việc loại bỏ sản phẩm phụ khi sử dụng chất điện phân truyền thống. Điều này đã hạn chế việc sử dụng chúng chủ yếu trong các ứng dụng quân sự. Tuy nhiên, một chiếc xe điện sử dụng pin nhôm có tiềm năng tăng phạm vi hoạt động lên gấp tám lần so với pin lithium-ion với tổng trọng lượng thấp hơn đáng kể. Hạn chế của pin nhôm-không khí là loại pin sơ cấp , tức là không thể sạc lại.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin phóng điện, phản ứng tại cực âm: Al (s) + 3OH−(aq) → Al(OH)3 (s) + 3e−",
+          "b": "Khi pin phóng điện, phản ứng tại cực dương: O2 (g) + 2H2O (l) + 4e− → 4OH−(aq)",
+          "c": "Phản ứng tổng của pin khi nó hoạt động: 4Al(s) + 3O2(g) + 6H2O(l)→ 4Al(OH)3(s)",
+          "d": "Khi pin phóng hết điện, không có cách nào để pin được tái sử dụng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Để phát triển năng lượng tái tạo, việc lưu trữ năng lượng quy mô lớn là yếu tố then chốt để khắc phục tính chất gián đoạn của các phương thức sản xuất này. Trong các giai đoạn sản xuất cao điểm, năng lượng cần phải được lưu trữ để có thể giải phóng khi sản xuất thấp và nhu cầu cao. Hiện nay, pin dòng oxi hóa – khử hữu cơ đang ngày càng trở thành trung tâm của nhiều dự án như một giải pháp lưu trữ dung lượng lớn, an toàn, không gây ô nhiễm và tiết kiệm. Hình 1. Sơ đồ thiết bị hoạt động như một pin điện hóa Như minh họa trong Hình 1 ở trên, pin dòng oxi hóa – khử được tạo thành từ: – Hai bể chứa được trang bị máy bơm để luân chuyển dung dịch các chất hữu cơ hoặc chất điện giải qua tế bào điện hóa. – Một tế bào điện hóa hoạt động như một pin điện hóa (trong quá trình phóng điện) hoặc như một máy điện phân (trong quá trình sạc). Nó cho phép chuyển đổi năng lượng thông qua các phản ứng oxi hóa – khử. – Một màng ngăn được thiết kế đặc biệt để ngăn hai dung dịch trộn lẫn với nhau, đồng thời cho phép trao đổi các ion H+ qua nó. Một nhóm sinh viên đang nghiên cứu một loại pin dòng oxi hóa – khử hữu cơ sử dụng các chất điện giải là 1,2–benzoquinone–3,5–disulfonic acid (BQDS) và 2–anthraquinonesulfonic acid (AQS) được biểu diễn dưới đây. Các phản ứng bên trong tế bào điện hóa liên quan đến các cặp oxi hóa – khử BQDS/ H2BQDS và AQS/ H2AQS, các chất có trong dung dịch nước ở các bể chứa. Phương trình của phản ứng mô tả quá trình diễn ra trong quá trình phóng điện của pin (hoạt động ở chế độ pin) như sau: BQDS + H2AQS -> H2BQDS + AQS",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Bán phản ứng của cặp oxi hóa – khử BQDS/ H2BQDS là BQDS + 2H+ + 2e   H2BQDS",
+          "b": "Dung dịch BQDS là chất điện giải 1.",
+          "c": "Các ion H+ di chuyển từ chất điện giải 1 sang chất điện giải 2 thông qua màng ngăn.",
+          "d": "Một tế bào điện hóa tạo ra dòng điện 250 A trong 6,0 giờ, sử dụng dung dịch điện giải BQDS và H2AQS 1,0 molL-1. Với hiệu suất 70%, tổng thể tích hai chất điện giải cần dùng là 140L."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Người ta lập một pin Galvani gồm: Nửa pin 1: Thanh Zn có khối lượng 200 gam nhúng vào 2,00 L dung dịch Zn(NO3)2 1M Nửa pin 2: Thanh Cu có khối lượng 200 gam nhúng và 2,00 L dung dịch Cu(NO3)2 1M. Hai thanh kim loại được nối với vật tiêu thụ điện và hai dung dịch nối với nhau bằng cầu muối (chứa KCl nhão). Pin trên sản sinh dòng điện có cường độ ổn định là I = 0,05A. Điện lượng (q) của pin điện liên hệ với số mol electron trao đổi giữa hai điện cực (ne) hoặc thời gian (t, giây) pin hoạt động theo biểu thức sau: ( ) ( ) ( ) ( )eq C n mol F I A t s=  =  Với F là hằng số Faraday, F = 96485 C mol-1; I là cường độ dòng điện của pin.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode xảy ra quá trình oxi hóa Cu.",
+          "b": "Trong quá trình hoạt động của pin, điện cực kẽm giảm khối lượng.",
+          "c": "Trong quá trình hoạt động của pin, ion K+ từ cầu muối đi vào cathode còn ion Cl- từ cầu muối đi vào anode.",
+          "d": "Biết rằng pin chỉ dừng hoạt động khi một trong các chất tham gia phản ứng hết. Thời gian pin đó hoạt động là 2144 giờ. (Làm tròn kết quả đến hàng đơn vị)"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Pin Leclanché (được cho như hình dưới đây) thuộc loại pin muối hay còn gọi là pin acid. Pin gồm một thỏi graphite hình trụ, dùng làm cathode (cực dương), đặt giữa một khối bột nhão gồm NH4Cl, MnO2, muội acetylen, ZnCl2, tinh bột, đựng trong một vỏ bọc bằng kẽm, vỏ này được dùng làm anode (cực âm). Chất điện ly là ZnCl2, NH4Cl ở dạng bột nhão. Phản ứng ở anode: Zn → Zn2+ + 2e Phản ứng ở cathode: 2MnO2 + 2H+ + 2e → Mn2O3 + H2O Phản ứng phụ: Zn2+ + 2NH4Cl → Zn(NH3)4Cl2 + 2H+ Pin này có sức điện động 1,5 V. Đây là loại Pin đã có từ rất lâu, có giá rất rẻ, là lựa chọn tốt cho các thiết bị tiêu thụ ít điện năng (đèn pin và đồ chơi).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin phóng điện, xảy ra sự oxi hóa Mn+4 và sự khử NH4 +.",
+          "b": "Có thể thay thanh graphite bằng một thanh Al do Al bền hơn và cũng dẫn điện tốt như graphite.",
+          "c": "Để lâu loại pin này trong không khí ẩm, vỏ kẽm của pin sẽ bị ăn mòn, gây hỏng pin.",
+          "d": "Phản ứng tổng cộng xảy ra trong pin là: Zn + 2MnO2 + 2NH4Cl → Mn + Zn(NH3)4Cl2 + H2O."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Hiện nay, pin lithium ion được sử dụng phổ biến trong nhiều thiết bị như điện thoại, laptop, xe điện,. do có ưu điểm gọn nhẹ và có mật độ năng lượng cao. Xét một pin lithium ion có cathode làm từ LiMn2O4 và anode làm từ graphite. Giữa các lớp của graphite có các nguyên tử xâm nhập tạo thành hợp chất ion có công thức dạng LixC6. Phản ứng tổng cộng xảy ra trong pin khi phóng điện và khi nạp điện như sau: Li1-xMn2O4 + LixC6  Li1Mn2O4 + C6 (chiều thuận phóng điện, chiều nghịch nạp điện)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi pin phóng điện, ở anode xảy ra quá trình oxi hoá LixC6 thành xLi+ và C6.",
+          "b": "Số oxi hoá của Mn trong Li1-xMn2O4 thấp hơn trong Li1Mn2O4.",
+          "c": "Nếu x = 0,24 thì khi phóng điện, 1 mol LixC6 cung cấp 0,04 mol electron.",
+          "d": "Khi pin nạp điện, ở anode xảy ra quá trình khử LiMn2O4 thành Li1-xMn2O4 và xLi+."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Bộ phận quan trọng nhất của máy tạo nhịp tim là một hệ pin điện hóa lithium – iodine (gồm hai cặp oxi hóa khử Li+/Li và I2/2I-). Hai điện cực được đặt vào tim, phát sinh dòng điện nhỏ kích thích tim đập ổn định. Cho biết: E°Li+/Li = -3,04V; E°I2/2I- = +0,54V; nguyên tử khối của Li = 6,9; điện lượng (q) của pin điện hoá được xác định bởi biểu thức: q = It = ne.F. Trong đó: I là cường độ dòng điện (A), t là thời gian pin hoạt động (giây), F là hằng số Faraday, F = 96485 C/mol, ne là số mol electron trao đổi giữa hai điện cực, 1 năm = 365 ngày.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Máy tạo nhịp tim có thể được đặt tạm thời hay đặt một thời gian dài trong cơ thể tùy theo tình trạng sức khỏe và các bệnh lý kèm theo của bệnh nhân.",
+          "b": "Khi pin hoạt động lithium đóng vai trò là anode, tại anode xảy ra quá trình oxi hóa lithium.",
+          "c": "Sức điện động chuẩn của pin = 3,58V.",
+          "d": "Nếu pin tạo ra một dòng điện ổn định bằng 2,5.10-5 (A) thì một pin được chế tạo bởi 0,5 gam lithium có thể hoạt động tối đa trong thời gian 7 năm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Pin nhiên liệu là một loại pin điện hóa, sử dụng năng lượng của phản ứng hóa học chuyển hóa thành điện năng. Cấu tạo của một pin nhiên liệu hydrogen được mô tả như sau: - Anode (cực âm) là nơi cung cấp dòng electron để sinh ra dòng điện. Khi nhiên liệu (khí H2) được đưa từ bên ngoài vào, khi gặp điện cực sẽ bị oxi hóa thành ion H+. - Dòng electron di chuyển theo dây dẫn qua cathode (cực dương). Tại đây, O2 trong không khí sẽ phản ứng với H+ ở điện cực tạo thành H2O. Dòng electron di chuyển từ anode qua cathode tạo ra dòng điện trong pin. - Sau phản ứng, pin nhiên liệu không sinh ra khí thải mà sinh ra nước, nước có thể được tái sử dụng hoặc sử dụng cho những mục đích khác. Cho giá trị thế điện cực tiêu chuẩn của một số điện cực ở 25 oC trong bảng sau: Phản ứng của điện cực Eo (Volt) Phản ứng của điện cực Eo (Volt) 2H2O + 2e  H2 + 2OH- –0,414 O2 + H2O + 4e  4OH- +0,40 2H+ + 2e  H2 0,00 O2 + 4H+ + 4e  2H2O +1,23 (Cho biết: điện tích của 1 mol electron là 96500 C/mol; công thức: q = I.t, trong đó q là điện tích (C), I là cường độ dòng điện (A), t là thời gian (s)), công suất đầu ra P = U.I (W))",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng xảy ra tại cathode là 4H+ + O2 + 4e → 2H2O",
+          "b": "Sức điện động chuẩn của pin là 0,43 V.",
+          "c": "Một hệ thống pin nhiên liệu hydrogen được sử dụng để cung cấp năng lượng dự phòng cho một trạm viễn thông. Hệ thống này cần đảm bảo cung cấp một công suất điện ổn định là 5 kW. Điện áp đầu ra của khối pin nhiên liệu là 48 V. Hiệu suất tổng thể của pin nhiên liệu là 55%. Để duy trì hoạt động trong 24 giờ liên tục, hệ thống cần tiêu thụ 170 gam khí H2 (làm tròn kết quả đến hàng đơn vị).",
+          "d": "Phản ứng xảy ra tại anode là 2H+ + 2e → H2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Công nghệ pin Lithium-ion dựa trên khả năng của ion Li⁺ có thể được chèn vào và loại bỏ khỏi một số chất rắn có cấu trúc lớp. Trong hầu hết các pin thương mại, anode được làm từ graphite đã lithium hóa (công thức LiC6). Cathode được làm từ một oxide kim loại chuyển tiếp cũng có cấu trúc lớp, thường là lithium cobalt oxide (LiCoO₂). Hai điện cực được ngăn cách bởi một chất điện phân, hoạt động như một cầu muối cho phép ion Li⁺ đi qua. Khi pin được sạc, ion cobalt bị oxi hóa và ion Li⁺ di chuyển ra khỏi LiCoO₂ và vào graphite. Trong quá trı̀nh phóng điện, khi pin cung cấp điện năng để sử dụng, các ion Li⁺ tự phát di chuyển từ anode graphite qua chất điện phân đến cathode, cho phép electron di chuyển qua mạch ngoài. Cho biết: Điện lượng: q = ne  F. Trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, F = 96485 C mol–1. Cho các phát biểu sau (1) Phản ứng tại cực dương khi pin được sạc điện: LiCoO2 → CoO2 + Li+ + e- (2) Khi pin xả điện, phản ứng tại anode: C6 + Li+ + e- → LiC6 (3) Phản ứng xảy ra trong khi pin xả điện là phản ứng hấp thụ năng lượng. (4) Phương trình phản ứng của cả pin (chiều thuận là sạc, chiều nghịch là xả): C6 + LiCoO2  LiC6 + CoO2 (5) Nếu cực dương LiCoO₂ có khối lượng 10 g, sẽ có hơn 9,8.104 coulomb điện có thể được cung cấp khi xả hoàn toàn một pin đã được sạc đầy. (6) Pin Lithium-ion đạt được mật độ năng lượng riêng cao hơn so với các loại pin dựa trên nickel (Ni). (Mật độ năng lượng riêng được tính bằng lượng năng lượng lưu trữ trên mỗi đơn vị khối lượng) Liệt kê các phát biểu đúng theo số thứ tự tăng dần ? (ví dụ: 1234, 24,…).",
+        "image": null,
+        "table_html": null,
+        "answer": "146"
+      },
+      {
+        "id": 7,
+        "question": "Pin lithium−ion đã trở thành nguồn năng lượng chủ yếu cho các thiết bị điện tử di động ngày nay. Hơn thế nữa, nhờ những ưu điểm nổi bật so với các loại pin khác – đơn cử như mật độ lưu trữ năng lượng vượt trội – chúng đã mở đường cho sự phát triển của hàng loạt ứng dụng, vượt xa khỏi phạm vi công nghệ cốt lõi ban đầu, nổi bật là ứng dụng cho xe hybrid và xe điện. Cấu tạo của pin: Điện cực iron phosphate (FePO4), ở ngăn 1. Khi pin được sạc đầy, điện cực ở ngăn 2 được bao phủ bởi một lớp vật liệu carbon đã lithium hóa (công thức LiC6). Các điện cực này được nhúng trong chất điện li hữu cơ dạng ion có chứa ion lithium và hai ngăn được phân cách bởi một màng ngăn. − Trong quá trình phóng điện của pin, các phản ứng hóa học tại các điện cực được mô tả như sau: + Tại ngăn 2: LiC6(s) → 6C(s) + Li+ + e- + Tại ngăn 1: Li+ + e- + FePO4(s) → LiFePO4(s) Cho biết: Điện lượng: q = ne  F. Trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, F = 96485 C mol–1, 1 C = 1 As. Cho các phát biểu sau: (1) Phương trình phản ứng tổng quát khi pin phóng điện: LiC6(s) + FePO4(s) → 6C(s) + LiFePO4(s) (2) Phản ứng xảy ra khi pin phóng điện là phản ứng oxi hóa khử, giải phóng năng lượng. (3) Khi pin phóng điện, chiều dòng điện đi từ ngăn 2 sang ngăn 1. (4) Khi sạc pin, ở cực âm của pin xảy ra quá trình: LiFePO4 → Li+ + e- + LiFePO4 (5) Biết rằng để khởi động một chiếc xe ô tô cần điện lượng là q0 = 45 Ah. Nếu khối lượng FePO4 ở ngăn 1 là 4,7kg; khối lượng LiC6 ở ngăn 2 là 1,1 kg. Từ lúc bắt đầu cho đến lúc ngừng hoạt động pin đã cung cấp một điện lượng q gấp khoảng 8,3 lần điện lượng để khởi động xe. Liệt kê các phát biểu đúng theo số thứ tự tăng dần ? (ví dụ: 1234, 24,…).",
+        "image": null,
+        "table_html": null,
+        "answer": "125"
+      },
+      {
+        "id": 8,
+        "question": "Một loại máy đo đường huyết điện hóa hoạt động như sau: – Khi một giọt máu cho lên dải thử, được phủ một lớp enzyme glucose oxidase (GOx) và chất trung gian [Fe(CN)6]3–) xảy ra phản ứng theo sơ đồ 1: – Ion [Fe(CN)6]4– di chuyển đến điện cực thứ nhất, xảy ra phản ứng theo sơ đồ 2: [Fe(CN)6]4– → [Fe(CN)6]3– + 1e – Ở điện cực còn lại là một điện cực tham chiếu (AgCl/Ag), xảy ra phản ứng theo sơ đồ 3: AgCl + 1e → Ag + Cl– Như vậy đã tạo ra dòng điện, các cảm biến đo dòng điện, chuyển đổi tín hiệu này thành nồng độ của glucose trong máu. Giả sử các quá trình xảy ra hoàn toàn, điện lượng của hệ trên theo phương trình Faraday: q = I.t = ne.F Trong đó: q: tổng điện lượng (C); I: cường độ dòng điện (A); t: thời gian (s); ne: số mol electron trao đổi (mol); F: hằng số Faraday = 96485 C/mol. – Biết thể tích giọt máu là 0,6 μL, thời gian đo của máy là 5s (chỉ có 1 phần glucose được chuyển hóa trong thời gian này), cường độ dòng điện đo được là 0,28 μA thì có kết quả Nồng độ glucose trong mẫu máu trên là 121 mg/dL Tính % lượng glucose trong giọt máu đã phản ứng. (đơn vị %, làm tròn kết quả đến hàng phần trăm) (biết 1μ = 10–6)",
+        "image": null,
+        "table_html": null,
+        "answer": "0,18"
+      },
+      {
+        "id": 10,
+        "question": "Điện phân khí carbon dioxide, trong nước là một cách để tạo ra ethanol. Sơ đồ dưới đây cho thấy một bình điện phân CO2 – H2O. Chất điện li được sử dụng trong bình điện phân là dung dịch sodium bicarbonate, NaHCO3 (aq). Phương trình phản ứng điện phân xảy ra như sau: 2CO2(g) + 3H2O(l) → C2H5OH(l) + 3O2(g) Một dòng điện 2,70 A được cho đi qua bình điện phân CO2 – H2O. Bình điện phân có hiệu suất 58%. Tính thời gian cần thiết (theo phút) để bình này tiêu thụ 6,05.10-3 mol CO2(g). (Làm tròn kết quả đến hàng phần mười)",
+        "image": null,
+        "table_html": null,
+        "answer": "37,3"
+      },
+      {
+        "id": 11,
+        "question": "Acquy chì được sử dụng phổ biến trong nhiều phương tiện giao thông như xe máy, ô tô. Acquy chì gồm một điện cực Pb và một điện cực Pb có phủ PbO2 nhúng trong dung dịch H2SO4 nồng độ khoảng 40%. Phản ứng xảy ra trong acquy chì khi phóng điện và khi nạp điện như sau: Pb(s) + PbO2(s) + 2H+(aq) + 2HSO4-(aq)  2PbSO4(s) + 2H2O(l) Trong đó quá trình thuận là quá trình phóng điện, quá trình nghịch là quá trình nạp điện. Trong quá trình nạp điện cho acquy chì bằng dòng điện một chiều có cường độ 2,0A trong 1 giờ thì có m gam PbSO4 tham gia phản ứng. Giả thiết: H2SO4 40% chỉ là acid mạnh ở nấc thứ nhất; hiệu suất quá trình nạp điện cho acquy chì đạt 100%. Biết điện lượng được tính theo công thức: q = I.t = n.F. Trong đó t là thời gian (s), I là cường độ dòng điện (A), n là số mol electron trao đổi ở mỗi điện cực, F = 96500 C/mol. Tính m? (Kết quả chỉ được làm tròn ở bước tính cuối cùng và làm tròn đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "22,6"
+      },
+      {
+        "id": 12,
+        "question": "Các pin nhiên liệu chuyển hóa năng lượng hóa học thành năng lượng điện, được quan tâm phát triển vì là nguồn năng lượng không phát thải. Một nhóm các nhà nghiên cứu đã thiết kế ra pin nhiên liệu sử dụng đường mía (sucrose C12H22O11) theo mô hình bên dưới: Ban đầu, ion vanadyl VO2+ ở hai khoang A và B tồn tại trong môi trường acid mạnh. Trong khoang A1,VO2+ bị khử thành V3+; sucrose bị oxi hóa thành CO2 và H2O. Trong khoang B1, không khí được bơm vào để ion vanadyl bị oxi hóa bởi oxygen thành ion pervanadyl VO2+. Tiếp theo, dung dịch với cation V3+ được bơm vào khoang A2 và dung dịch với ion pervanadyl được bơm vào khoang B2. Hệ thống pin ở trung tâm chịu trách nhiệm sản sinh dòng điện gồm các điện cực trơ và màng ngăn xốp kết nối hai khoang A2 và B2. - Cho các phản ứng xảy ra ở khoang: + A1: C12H22O11 + VO2+ + H+ → CO2 + H2O + V3+. (1) + B1: VO2+ + O2 + H2O → VO2+ + H+ (2) + A2: V3+ + H2O →VO2+ + 2H+ + e (3) + B2: VO2+ + 2H+ + e → VO2+ + H2O (4) Nếu 20,0 gam sucrose được tiêu thụ ở khoang A1. Thể tích không khí (chứa 20% O2 về thể tích) cần sử dụng ở khoang B1 bằng bao nhiêu lit (làm tròn tới hàng phần mười) ?",
+        "image": null,
+        "table_html": null,
+        "answer": "87"
+      }
+    ]
+  }
+}

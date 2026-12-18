@@ -1,0 +1,1286 @@
+{
+  "lesson_id": "c5_177",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 02",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Giải 1 lượt + kiểm chứng toàn bộ tính toán bằng Python (P2-Q21, Q22a, Q25d, Q26, Q27b, Q28c/d; P3-Q13→Q22). P3-Q2 tính NaCl (NaOH hòa tan Al2O3), AgNO3 (HNO3), CuSO4 (H2SO4) = 3.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Trong quá trình điện phân, những ion âm (anion) di chuyển về",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "anode, ở đây chúng bị khử.",
+          "B": "anode, ở đây chúng bị oxi hoá.",
+          "C": "cathode, ở đây chúng bị khử.",
+          "D": "cathode, ở đây chúng bị oxi hoá."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Phát biểu nào sau đây về thứ tự điện phân trong dung dịch của các ion kim loại ở điện cực là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ion kim loại ứng với thế điện cực chuẩn dương hơn sẽ được điện phân trước ở cực âm.",
+          "B": "Ion kim loại ứng với thế điện cực chuẩn âm hơn sẽ được điện phân trước ở cực âm.",
+          "C": "Ion kim loại ứng với thế điện cực chuẩn dương hơn sẽ được điện phân trước ở cực dương.",
+          "D": "Ion kim loại ứng với thế điện cực chuẩn âm hơn sẽ được điện phân trước ở cực dương."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Nhận xét nào sau đây đúng về quá trình điện phân ở hai điện cực?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cation nhường electron ở cathode.",
+          "B": "Anion nhận electron ở anode.",
+          "C": "Sự oxi hoá xảy ra ở anode.",
+          "D": "Sự oxi hoá xảy ra ở cathode."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Ion kim loại nào sau đây bị điện phân trong dung dịch (với điện cực graphite)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na+.",
+          "B": "Cu2+.",
+          "C": "Ca2+.",
+          "D": "K+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Ion halide hầu như không bị điện phân trong dung dịch là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Br–.",
+          "B": "F–.",
+          "C": "Cl–.",
+          "D": "Ι–."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Điện phân dung dịch nào sau đây sẽ có khí thoát ra ở cả 2 điện cực (ngay lúc mới đầu bắt đầu điện phân)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu(NO3)2",
+          "B": "FeCl2.",
+          "C": "K2SO4.",
+          "D": "FeSO4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Khi điện phân dung dịch nào sau đây, tại anode xảy ra quá trình oxi hoá nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch ZnCl2.",
+          "B": "Dung dịch CuCl2.",
+          "C": "Dung dịch AgNO3.",
+          "D": "Dung dịch MgCl2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Trong quá trình điện phân KBr nóng chảy, phản ứng nào xảy ra ở điện cực dương (anode)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ion Br– bị khử.",
+          "B": "Ion Br– bị oxi hoá.",
+          "C": "Ion K+ bị oxi hoá.",
+          "D": "lon K+ bị khử."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Điện phân CaCl2 nóng chảy, ở cathode xảy ra quá trình nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Oxi hoá ion Ca2+.",
+          "B": "Khử ion Ca2+.",
+          "C": "Oxi hoá ion Cl–.",
+          "D": "Khử ion Cl–."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Khi điện phân NaCl nóng chảy (điện cực trơ), ở cathode xảy ra",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sự khử ion Cl–.",
+          "B": "sự oxi hoá ion Cl–.",
+          "C": "sự oxi hoá ion Na+.",
+          "D": "sự khử ion Na+."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Điện phân nóng chảy NaCl (điện cực trơ), ở cathode thu được chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCl.",
+          "B": "Cl2.",
+          "C": "Na.",
+          "D": "NaOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Phương trình hoá học nào sau đây biểu diễn quá trình điều chế kim loại bằng phương pháp điện phân nóng chảy?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CaCl2 -> Ca + Cl2.",
+          "B": "Fe2O3 + 3CO2 -> Fe + 3CO2.",
+          "C": "Mg + CuSO4 -> MgSO4 + Cu.",
+          "D": "2NaCl + 2H2O -> 2NaOH + H2 + Cl2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Trong quá trình điện phân KCl nóng chảy với các điện cực trơ, ở cathode xảy ra quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oxi hoá ion K+.",
+          "B": "khử ion K+.",
+          "C": "oxi hoá ion Cl–.",
+          "D": "khử ion Cl–."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Phản ứng hoá học chính xảy ra trong quá trình điện phân nóng chảy Al2O3 trong 3NaF.AlF3 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2AlF3 -> 2Al + 3F2",
+          "B": "2NaF -> Na + F2.",
+          "C": "2H2O -> 2H2 + O2",
+          "D": "2Al2O3 -> 4Al + 3O2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Việc duy trì điện áp thấp (~ 5 V) trong quá trình điện phân nóng chảy Al2O3 trong 3NaF.AlF3 nhằm ngăn cản quá trình nào sau đây xảy ra ở cathode?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Al3+ + 3e -> Al.",
+          "B": "Na+ + le -> Na.",
+          "C": "F2 + 2e -> 2F–.",
+          "D": "O2 + 4e -> 2O2–."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Trong quá trình điện phân dung dịch AgNO3 (các điện cực trơ), ở cực âm xảy ra phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag -> Ag + le.",
+          "B": "Ag+ + le -> Ag.",
+          "C": "2H2O -> 4H+ + O2 + 4e.",
+          "D": "2H2O + 2e -> H2 + 2OH–."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Khi điện phân dung dịch CuSO4, ion nào sẽ điện phân đầu tiên ở cathode?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+.",
+          "B": "H+ (của nước).",
+          "C": "SO42–.",
+          "D": "OH– (của nước)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Trong quá trình điện phân dung dịch CuSO4 (các điện cực trơ), ở anode xảy ra phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oxi hoá ion SO42–.",
+          "B": "khử ion SO42–.",
+          "C": "khử phân tử H2O.",
+          "D": "oxi hoá phân tử H2O."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 19,
+        "question": "Điện phân dung dịch CuCl2 với điện cực trơ. Nồng độ của CuCl2 trong dung dịch",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "giảm dần.",
+          "B": "tăng dần.",
+          "C": "không thay đổi.",
+          "D": "tăng dần rồi giảm dần."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "question": "Khi điện phân dung dịch CuSO4 bằng dòng điện một chiều (với điện cực anode bằng Cu) thì ở anode xảy ra quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oxi hoá H2O thành H⁺ và O2.",
+          "B": "khử Cu2+ thành Cu.",
+          "C": "oxi hoá Cu thành Cu2+.",
+          "D": "khử H2O thành H2 và OH–."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 21,
+        "question": "Điện phân dung dịch CuSO4 với hai điện cực trơ. Sau một thời gian, màu xanh của dung dịch nhạt dần do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "khí H2 sinh ra đã khử màu của dung dịch.",
+          "B": "dung dịch bị pha loãng dần nên màu xanh nhạt dần.",
+          "C": "ion Cu2+ bị khử dần thành Cu kim loại.",
+          "D": "ion Cu2+ được tạo thêm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 22,
+        "question": "Điện phân dung dịch CuSO4 với anode bằng đồng (anode tan) và điện phân dung dịch CuSO4 với anode bằng graphite (điện cực trơ) đều có đặc điểm chung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ở cathode xảy ra sự oxi hoá: 2H2O + 2e -> 2OH– + H2.",
+          "B": "ở anode xảy ra sự khử: 2H2O -> O2 + 4H+ + 4e",
+          "C": "ở anode xảy ra sự oxi hoá: Cu -> Cu2+ + 2e.",
+          "D": "ở cathode xảy ra sự khử: Cu2+ + 2e -> Cu"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 23,
+        "question": "Khi điện phân dung địch NaCl có màng ngăn, các chất được tạo ra ở anode (cực dương) và cathode (cực âm) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cl2 và NaOH, H2.",
+          "B": "Na và Cl2.",
+          "C": "Cl2 và Na.",
+          "D": "NaOH và H2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 26,
+        "question": "Trong công nghiệp, quá trình điện phân dung dịch NaCl bão hoà (điện cực trơ, có màng ngăn xốp) tạo ra khí nào sau đây ở cathode?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Hydrogen.",
+          "B": "Chlorine.",
+          "C": "Oxygen.",
+          "D": "Hydrogen chloride."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "Tiến hành điện phân dung dịch NaCl bằng điện cực trơ, thu được một khí Y duy nhất. Điều khẳng định nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Y là khí oxygen.",
+          "B": "Y là khí chlorine.",
+          "C": "Y là khí hydrogen.",
+          "D": "Có dùng màng ngăn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 28,
+        "question": "Quá trình điện phân dung dịch NaCl (điện cực trơ, có màng ngăn) và điện phân NaCl nóng chảy (điện cực trơ) có điểm giống nhau là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tại cathode xảy ra sự khử ion Na+.",
+          "B": "tại cathode xảy ra sự khử phân tử H2O",
+          "C": "tại anode xảy ra sự oxi hoá ion Cl–.",
+          "D": "tại anode xảy ra sự oxi hoá phân tử H2O."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 29,
+        "question": "Xét quá trình điện phân dung dịch NaCl 20% bằng dòng điện một chiều (với điện cực trơ, có màng ngăn xốp). Quá trình khử xảy ra ở cathode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2H2O + 2e -> H2 + 2OH–.",
+          "B": "Cl2 + 2e -> 2Сl–.",
+          "C": "2Cl– -> Cl2 + 2e.",
+          "D": "H2O -> 2H+ + ½O2 + 2e."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 30,
+        "question": "Phương trình hoá học nào sau đây biểu diễn quá trình điều chế kim loại bằng phương pháp điện phân dung dịch?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2Al2O3 -> 4Al + 3O2.",
+          "B": "2Al + Cr2O3 -> Al2O3 + 2Cr.",
+          "C": "Zn + CuSO4 -> ZnSO4 + Cu.",
+          "D": "CuCl2 -> Cu + Cl2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "Trong công nghiệp, phương pháp điện phân dung dịch được sử dụng để sản xuất một lượng đáng kể kim loại nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Zn.",
+          "B": "Al.",
+          "C": "Na.",
+          "D": "Mg."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "Trong công nghiệp, việc tinh chế đồng từ đồng thô được thực hiện bằng phương pháp điện phân dung dịch với anode làm bằng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "graphite.",
+          "B": "platinum.",
+          "C": "thép.",
+          "D": "đồng thô."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 33,
+        "question": "Điện phân dung dịch chất nào sau đây (dùng điện cực trơ), thu được dung dịch có khả năng làm quỳ tím chuyển sang màu đỏ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaBr.",
+          "B": "NaCl.",
+          "C": "CuSO4.",
+          "D": "CuCl2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "Điện phân dung dịch chất nào sau đây (với điện cực trơ, không có màng ngăn điện cực), thu được dung dịch có khả năng tẩy màu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CuSO4.",
+          "B": "NaCl.",
+          "C": "K2SO4.",
+          "D": "AgNO3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "Trong quá trình mạ bạc cho một chiếc vòng bằng thép thì ở anode xảy ra quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag -> Ag+ + le.",
+          "B": "Fe -> Fe2+ + 2e.",
+          "C": "2H2O -> 4H+ + O2 + 4e.",
+          "D": "C -> C4+ + 4e."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 36,
+        "question": "Cho các cặp oxi hoá – khử và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử F2/2F– Cl2/2Cl– Br2/2Br– I2/2I– Thế điện cực chuẩn (V) +2,87 +1,358 +1,087 +0,621 Khi điện phân dung dịch chứa đồng thời bốn loại ion halide ở trên với nồng độ mol bằng nhau, ion halide bị điện phân đầu tiên ở anode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cl–.",
+          "B": "Br–.",
+          "C": "F–.",
+          "D": "I–."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 37,
+        "question": "Cho các cặp oxi hoá – khử và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử 2H+/H2 Cu2+/Cu Fe2+/Fe Ag+/Ag Thế điện cực chuẩn (V) 0,00 +0,34 –0,44 +0,799 Khi điện phân dung dịch chứa đồng thời bốn loại cation trên với nồng độ mol bằng nhau, cation bị điện phân đầu tiên ở cathode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+.",
+          "B": "Ag+.",
+          "C": "H+.",
+          "D": "Fe2+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 38,
+        "question": "Cho các cặp oxi hoá – khử và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử Na+/Na Mg2+/Mg Al3+/Al Cu2+/Cu Thế điện cực chuẩn (V) –2,713 –2,356 –1,676 +0,34 Ion kim loại nào sau đây bị khử tại cathode khi điện phân (với điện graphite) dung dịch muối sulfate tương ứng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg2+.",
+          "B": "Na+.",
+          "C": "Cu2+.",
+          "D": "Al3+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Điện phân dung dịch hỗn hợp gồm HCl và CuSO4 có cùng nồng độ. Các chất được tạo ra đầu tiên ở anode (cực dương) và ở cathode (cực âm) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cl2 và H2.",
+          "B": "Cl2 và Cu.",
+          "C": "O2 và Cu.",
+          "D": "O2 và H2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 40,
+        "question": "Khi điện phân dung dịch (có màng ngăn) gồm NaCl, HCl, CuCl2 và phenolphthalein. Màu của dung dịch biến đổi như thế nào khi điện phân đến hết NaCl?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đỏ - không màu -> xanh.",
+          "B": "Xanh - không màu -> đỏ.",
+          "C": "Xanh - không màu -> hồng.",
+          "D": "Hồng - không màu -> xanh."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "Dung dịch X chứa hỗn hợp các muối: NaCl, CuCl2, FeCl3 và ZnCl2. Kim loại tách ra đầu tiên ở cathode khi điện phân dung dịch là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "Cu.",
+          "C": "Zn.",
+          "D": "Na."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 43,
+        "question": "Cho 4 dung dịch chứa các ion sau: Dung dịch Ion (1) Cu2+, Ag+, NO3– (2) Na+, K+, Cl–, Br– (3) Na+, K+, Cl–, OH– (4) Cu2+, Zn2+, SO42– Lần lượt điện phân các dung dịch trên với điện cực trơ. Dung dịch nào sau khi điện phân có môi trường acid?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2).",
+          "B": "(1), (4).",
+          "C": "(1), (3).",
+          "D": "(2), (3)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 44,
+        "question": "Khi điện phân dung dịch gồm NaCl 1 M và NaBr 1 M, quá trình oxi hoá đầu tiên xảy ra ở anode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2H2O -> 4H+ + O2 + 4e.",
+          "B": "2Cl– -> Cl2 + 2e.",
+          "C": "2Br– -> Br2 + 2e.",
+          "D": "Na -> Na+ + le."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "Khi điện phân dung dịch gồm Cu(NO3)2 0,1 M và AgNO3 0,1 M, quá trình khử đầu tiên xảy ra ở cathode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag+ + 1e -> Ag.",
+          "B": "Cu2+ + 2e -> Cu.",
+          "C": "2H2O + 2e -> H2 + 2OH–.",
+          "D": "2H+ + 2e -> H2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 46,
+        "question": "Khi điện phân dung dịch gồm CuCl2 1,0 M và H2SO4 0,5 M, thứ tự bị điện phân ở anode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2O, Cl–.",
+          "B": "Cl–, H2O.",
+          "C": "SO42–, Cl–, H2O.",
+          "D": "Cl–, SO42–, H2O."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 47,
+        "question": "Khi điện phân dung dịch gồm CuSO4 và HCl (sử dụng điện cực trơ, có màng ngăn xốp), chất khí đầu tiên thoát ra ở anode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "O2.",
+          "B": "Cl2.",
+          "C": "H2.",
+          "D": "SO2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Điện phân (với điện cực trơ) một dung dịch gồm NaCl và CuSO4 có cùng số mol, đến khi ở cathode xuất hiện bọt khí thì dừng điện phân. Trong cả quá trình điện phân trên, sản phẩm thu được ở anode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "khí Cl2 và H2.",
+          "B": "khí Cl2 và O2.",
+          "C": "chỉ có khí Cl2.",
+          "D": "khí H2 và O2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 49,
+        "question": "Điều khẳng định nào sau đây là đúng khi điện phân hỗn hợp dung dịch Cu(NO3)2, AgNO3?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tại cathode xảy ra quá trình khử Cu2+ trước.",
+          "B": "Khối lượng dung dịch giảm là khối lượng của kim loại thoát ra bám vào cathode.",
+          "C": "Ngay từ đầu đã có khí thoát ra tại cathode.",
+          "D": "Tại anode xảy ra quá trình oxi hoá H2O."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 50,
+        "question": "Điện phân dung dịch gồm NaCl và HCl (điện cực trơ, có màng ngăn). Trong quá trình điện phân, giá trị pH của dung dịch thu được so với dung dịch ban đầu là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "không thay đổi.",
+          "B": "giảm xuống.",
+          "C": "tăng lên sau đó giảm xuống.",
+          "D": "tăng lên."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Mỗi phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode, chất (hoặc ion) có tính khử mạnh hơn thường bị điện phân trước.",
+          "b": "Tại các điện cực, các ion trái dấu bị điện phân trước các phần tử trung hoà.",
+          "c": "Tại cathode, chất (hoặc ion) có tính oxi hoá mạnh hơn thường bị điện phân trước.",
+          "d": "Các ion cùng dấu với điện cực sẽ không bị điện phân tại điện cực đó."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Mỗi phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong bình điện phân, anode là điện cực dương, cathode là điện cực âm. Ngược lại, trong pin Galvani, anode là điện cực âm và cathode là điện cực dương.",
+          "b": "Trong cả bình điện phân và pin Galvani, phản ứng oxi hoá – khử được sử dụng để chuyển đổi hoá năng thành điện năng.",
+          "c": "Trong bình điện phân, ion được trao đổi electron tại cả hai điện cực. Còn trong pin Galvani, ion chỉ trao đổi electron ở cathode.",
+          "d": "Pin Galvani sinh ra dòng điện còn bình điện phân cần dẫn dòng điện từ bên ngoài vào để quá trình điện phân xảy ra."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Xét quá trình điện phân nóng chảy hợp chất ion MX của kim loại kiềm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cực dương là anode, cực âm là cathode.",
+          "b": "Kim loại M được tạo thành ở cực âm.",
+          "c": "Anode xảy ra quá trình khử X– thành X2.",
+          "d": "Cực dương và cực âm nối với các cực tương ứng của nguồn điện."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Tiến hành điện phân NaCl nóng chảy với anode bằng than chì và cathode bằng Fe.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode xảy ra quá trình oxi hóa ion Cl– thành khí Cl2.",
+          "b": "Tại cathode xảy ra quá trình khử ion Na+ thành kim loại Na.",
+          "c": "Sodium có khối lượng riêng nhỏ hơn khối hượng riêng của sodium chloride.",
+          "d": "Phản ứng điện phân sodium chloride để điều chế kim loại Na xảy ra ở nhiệt độ thường."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Thực hiện thí nghiệm điện phân dung dịch CuSO4 với các điện cực trơ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở cathode xảy ra quá trình oxi hoá Cu2+.",
+          "b": "Nước bị điện phân ở anode, sinh ra khí O2.",
+          "c": "Sau quá trình điện phân, pH của dung dịch giảm.",
+          "d": "Trong quá trình điện phân, màu xanh của dung dịch nhạt dần."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Điện phân dung dịch CuSO4 0,5 M với điện cực trơ đến khi đến khi nồng độ CuSO4 giảm một nửa thì dừng điện phân.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch sau điện phân có pH nhỏ hơn 7.",
+          "b": "Ở cathode chỉ xảy ra quá trình khử ion Cu2+.",
+          "c": "Số mol khí O2 thoát ra ở anode bằng số mol Cu tạo thành ở cathode.",
+          "d": "Thứ tự điện phân ở anode là SO42–, H2O."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "(SBT – KNTT) Trong quá trình điện phân dung dịch CuSO4 với anode bằng copper (Cu).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở anode xảy ra quá trình oxi hoá nước.",
+          "b": "Khối lượng anode không thay đổi.",
+          "c": "Nồng độ CuSO4 trong dung dịch giảm dần.",
+          "d": "Khối lượng cathode tăng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Điện phân dung dịch CuSO4 với hai cực đều làm bằng than chì.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode xảy ra phản ứng oxi hoá ion SO42–(aq) và tạo thành khí O2.",
+          "b": "Tại cathode xảy ra bán phản ứng khử ion Cu2+(aq) thành Cu.",
+          "c": "Phản ứng chung trong bình điện phân: 2Cu2+(aq) + 2H2O(l) → 2Cu(s) + O2(g) + 4H+(aq).",
+          "d": "Màu xanh của dung dịch nhạt dần trong quá trình điện phân."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Điện phân dung dịch CuSO4 với các điện cực đều làm bằng Cu.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode xảy ra quá trình oxi hoá Cu thành ion Cu2+ khuếch tán vào dung dịch.",
+          "b": "Tại cathode xảy ra quá trình khử ion Cu2+ thành Cu và bám vào điện cực.",
+          "c": "Phản ứng chung trong bình điện phân: 2Cu2+(aq) + 2H2O(l) → 2Cu(s) + O2(g) + 4H+(aq).",
+          "d": "Nồng độ ion Cu2+ trong dung dịch giảm dần trong quá trình điện phân."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Dung dịch NaOH được điều chế bằng cách điện phân dung dịch NaCl bão hòa, với điện cực trơ, có màng ngăn xốp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở cathode, ion Na+ bị khử thành kim loại Na, sau đó tác dụng với nước tạo thành NaOH.",
+          "b": "Anode là cực âm và ở anode xảy ra quá trình oxi hóa Cl– thành Cl2.",
+          "c": "Màng ngăn có tác dụng không cho khí Cl2 mới sinh ra tiếp xúc và phản ứng với NaOH.",
+          "d": "Nếu không có màng ngăn thì trong quá trình điện phân sẽ không có khí thoát ra."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Điện phân dung dịch NaCl có màng bán thấm ngăn giữa anode với cathode (các điện cực đều là các điện cực trơ). Màng bán thấm chỉ cho ion Na+ đi qua.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại cực dương xảy ra bán phản ứng khử ion Cl–(aq) thành khí Cl2.",
+          "b": "Tại cực âm xảy ra bán phản ứng oxi hóa H2O thành khí H2 và OH–.",
+          "c": "Phản ứng chung trong bình điện phân là 2NaCl + 2H2O -> 2NaOH + H2 + Cl2.",
+          "d": "Lượng (số mol) Na+ trong dung dịch không đổi trong quá trình điện phân."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Điện phân dung dịch NaCl bão hoà (với điện cực trơ, màng ngăn xốp) đến khi nồng độ NaCl giảm đi một nửa thì dừng điện phân.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch sau điện phân làm phenolphthalein chuyển màu hồng.",
+          "b": "Ở cathode chỉ xảy ra quá trình khử ion Na+.",
+          "c": "Số mol khí Cl2 thoát ra ở anode bằng số mol H2 thoát ra ở cathode.",
+          "d": "Thứ tự điện phân ở anode là H2O, Cl–."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Hiện tượng điện phân có nhiều ứng dụng trong thực tiễn sản xuất và đời sống như luyện kim, tinh chế kim loại, mạ điện.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong quá trình điện phân dung dịch, khối lượng dung dịch luôn giảm.",
+          "b": "Trong quá trình điện phân dung dịch, ở cathode luôn xảy ra quá trình khử.",
+          "c": "Trong quá trình điện phân dd NaCl (điện cực trơ, có màng ngăn), pH của dung dịch tăng.",
+          "d": "Trong quá trình điện phân dung dịch, cathode luôn thu được kim loại."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Điện phân nóng chảy hỗn hợp gồm aluminium oxide (Al2O3) và cryolite (Na3AlF6) để sản xuất nhôm (Al) trong công nghiệp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode, than cốc bị tiêu hao trong quá trình điện phân.",
+          "b": "Al lỏng có khối lượng riêng lớn hơn khối lượng riêng của cryolite.",
+          "c": "Tỉ lệ mol Al2O3 và Na3AlF6 không thay đổi trong quá trình điện phân.",
+          "d": "Khí thoát ra tại cửa thoát khí có thành phần là CO và CO2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Xét quá trình điện phân nóng chảy hỗn hợp aluminium oxide và cryolite với các điện cực than chì để sản xuất aluminium (Al) trong công nghiệp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode xảy ra quá trình oxi hoá: 2O2– -> O2 + 4e.",
+          "b": "Cryolite làm tăng độ dẫn điện của chất điện li nóng chảy.",
+          "c": "Điện cực anode bị tiêu hao trong quá trình điện phân.",
+          "d": "Al lỏng tạo thành nổi lên trên chất điện li nóng chảy."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Có hai thanh kim loại Fe, Ag và các dung dịch chứa ion Fe2+ và Ag+. Thiết lập một bình điện phân để mạ bạc lên sắt.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Fe gắn với cực dương của bình điện phân còn Ag gắn với cực âm của bình điện phân.",
+          "b": "Ag gắn với cực dương của bình điện phân, Fe gắn với cực âm của bình điện phân. Cả hai điện cực cùng được nhúng vào dung dịch chứa ion Ag+.",
+          "c": "Khi có dòng điện chạy qua, ở cực âm của bình điện phân, thanh Fe bị mòn dần do Fe thực hiện quá trình oxi hoá, chuyển thành ion Fe2+ đi vào trong dung dịch.",
+          "d": "Khi có dòng điện chạy qua, ở cực dương của bình điện phân, Ag bị oxi hoá chuyển thành ion Ag+ đi vào trong dung dịch và di chuyển về cực âm của bình điện phân."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Tinh luyện đồng (Cu) bằng phương pháp điện phân được tiến hành như sau: - Các khối đồng có độ tinh khiết thấp được gắn với cực dương của nguồn điện; - Các tấm đồng mỏng có độ tinh khiết cao được gắn với cực âm của nguồn điện. Dung dịch điện phân là dung dịch CuSO4.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode chủ yếu xảy ra quá trình oxi hoá H2O thành khí O2 và H+.",
+          "b": "Các tạp chất không bị điện phân sẽ được giữ lại và bám vào anode.",
+          "c": "Nồng độ ion Cu2+ trong dung dịch không đổi trong quá trình điện phân.",
+          "d": "Khối lượng Cu tan ra từ anode bằng khối lượng Cu bám vào cathode."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Điện phân một dung dịch hỗn hợp gồm: HCl, CuCl2, NaCl với điện cực trơ, có màng ngăn.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau khi kết thúc quá trình điện phân, pH của dung dịch tăng so với dung dịch ban đầu.",
+          "b": "Các chất bị điện phân lần lượt theo thứ tự: CuCl2, HCl, NaCl và H2O.",
+          "c": "Quá trình điện phân NaCl làm tăng pH của dung dịch.",
+          "d": "Quá trình điện phân HCl làm giảm pH của dung dịch."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 19,
+        "question": "Điện phân dung dịch chứa 0,1 mol CuSO4 và 0,2 mol NaCl (với điện cực trơ, màng ngăn xốp) đến khi nước bắt đầu bị điện phân ở cả hai điện cực.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch sau điện phân làm quỳ tím chuyển màu xanh.",
+          "b": "Thứ tư điện phân ở cathode là Cu2+, H2O.",
+          "c": "Ở anode, số mol Cl2 tạo ra gấp bốn lần số mol O2.",
+          "d": "Thứ tự điện phân ở anode là H2O, Cl–."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 20,
+        "question": "Điện phân dung dịch MSO4 (M là kim loại) với điện cực trơ, cường độ dòng điện không đổi. Sau thời gian t giây, thu được a mol khí ở anode. Nếu thời gian điện phân là 2t giây thì tổng số mol khí thu được ở cả hai điện cực là 2,5a mol. Giả sử hiệu suất điện phân là 100%, khí sinh ra không tan trong nước.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại thời điểm 2t giây, có bọt khí ở cathode.",
+          "b": "Tại thời điểm t giây, ion M2+ chưa bị điện phân hết.",
+          "c": "Dung dịch sau điện phân có pH < 7.",
+          "d": "Khi thu được 1,8a mol khí ở anode thì vẫn chưa xuất hiện bọt khí ở cathode."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Vàng hồng là một hợp kim quý được sử dụng chủ yếu trong chế tác trang sức. Trên thị trường có các loại vàng hồng 10K, 14K, 18K với thành phần như sau: Vàng hồng 10K 14K 18K %Au 41,7 58,5 75 %Ag 20 21,5 10 %Cu 38,3 20 15 Vàng hồng 10K thường bị xỉn màu nhanh do hàm lượng kim loại đồng cao. Một nhóm học sinh khi được giao dự án làm tăng hàm lượng vàng, bạc trong một mảnh hợp kim (thu hồi từ chiếc nhẫn vàng hồng 10K) đã đề xuất sử dụng phương pháp điện phân để loại đồng ra khỏi mảnh nhẫn, với giả thuyết “Nếu kim loại đồng trong mảnh nhẫn tan hết thì khối lượng mảnh nhẫn không giảm nữa”. Để kiểm tra giả thuyết này, nhóm học sinh đã làm thí nghiệm như sau: - Cân để xác định khối lượng ban đầu của mảnh nhẫn (1,125 gam) và thanh đồng tinh khiết (2,255 gam). - Nối mảnh nhẫn với một điện cực và thanh đồng tinh khiết với điện cực còn lại của nguồn điện một chiều, rồi nhúng vào bình điện phân chứa dung dịch copper(II) sulfate. - Điện phân ở hiệu điện thế phù hợp. - Sau thời gian điện phân, làm khô, rồi cân để xác định lại khối lượng của mảnh nhẫn và thanh đồng tinh khiết, thấy khối lượng của mảnh nhẫn là 0,515 gam và của thanh đồng là 2,740 gam. Trong quá trình điện phân nước bay hơi không đáng kể.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Với kết quả thí nghiệm như trên thì giả thuyết của nhóm học sinh là sai.",
+          "b": "Có một lượng kim loại bị rơi xuống đáy bình điện phân.",
+          "c": "Nồng độ ion Cu2⁺ trong dung dịch không đổi trong quá trình điện phân.",
+          "d": "Do mảnh nhẫn có chứa Au và Ag với thế điện cực lớn hơn thế điện cực của Cu nên mảnh nhẫn phải được nối với cực dương, thanh đồng tinh khiết được nối với cực âm của nguồn điện."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Để mạ kẽm lên chiếc chìa khóa làm bằng sắt để chìa khóa không bị gỉ, học sinh A thực hiện thí nghiệm điện phân như hình vẽ:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Để mạ 1,3 gam Zn lên chiếc chìa khóa bằng cách điện phân dung dịch muối Zn2+ với cường độ dòng điện không đổi 1,5A cần thời gian là 45 phút. Giả sử hiệu suất điện phân là 100% và điện lượng: q = I.t = ne.F; F = 96 500 C/mol.",
+          "b": "Cực cathode gắn với vật cần mạ (chìa khóa).",
+          "c": "Cực anode là thanh Zn.",
+          "d": "Nguồn điện qua máy biến áp một chiều (DC/DC converter) là một thiết bị chuyển đổi nguồn điện xoay chiều thành nguồn điện một chiều để điện phân."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Nghiên cứu ảnh hưởng của hiệu điện thế đến phản ứng điện phân, một nhóm học sinh cho rằng, dòng điện có hiệu điện thế càng lớn thì tổng khối lượng chất rắn và chất khí sau điện phân càng lớn. Để thực hiện điều đó, nhóm học sinh tiến hành như sau: - Bước 1: Lấy cốc thể tích 100 mL, thêm vào đó 2,5 gam CuSO4.5H2O và thêm nước vào cho đến khi thể tích dung dịch là 25 mL. - Bưuocs 2: Thêm tiếp dung dịch H2SO4 1 M vào dung dịch cho đến khi thể tích dung dịch đạt 40 mL. Đem cân toàn bộ cốc thì thấy khối lượng là m1 gam. - Bước 3: Lấy hai điện cực than chì, nhúng vào dung dịch trong cốc (hai điện cực không tiếp xúc với nhau) và nối một điện cực với cực dương và nối một điện cực với cực âm của pin điện 2 V. - Bước 4: Thực hiện điện phân trong khoảng thời gian 10 phút, sau đó lấy hai điện cực ra và đem cân lại cốc đựng dung dịch sau điện phân thì khối lượng cốc là m2 gam. Lặp lại thí nghiệm khi thay dò̀ng điện 2 V bằng các dòng điện 4 V, 6 V, 8 V, 10 V. Kết quả thí nghiệm: Hiệu điện thế (V) 2 4 6 8 ∆m = m1 – m2 1,5 1,2 1,0 0,8",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các quá trình khử ion Cu2+ thành Cu và khử ion H+ thành H2 xảy ra tại điện cực than chì nối với cực âm.",
+          "b": "Quá trình oxi hóa H2O tạo thành khí O2 và ion H+ xảy ra tại điện cực than chì nối với cực dương.",
+          "c": "Sự chênh lệch khối lượng trước và sau điện phân đúng bằng khối lượng chất trong dung dịch đã điện phân.",
+          "d": "Kết quả thí nghiệm chứng tỏ nhận định ban đầu của nhóm học sinh là sai."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Một nhóm học sinh tiến hành thí nghiệm mạ đồng (copper) lên chiếc chìa khoá. Giả thuyết được nhóm học sinh này đưa ra là: “Nồng độ của dung dịch CuSO4 trước và sau quá trình mạ là không đổi”. Để kiểm chứng giả thuyết, nhóm học sinh tiến hành các bước như sau: - Bước 1: Cân để xác định khối lượng ban đầu của chiếc chìa khoá là 10 gam và của thanh đồng nguyên chất là 15 gam. - Bước 2: Nối chiếc chìa khoá với 1 điện cực và thanh đồng với điện cực còn lại của nguồn điện một chiều rồi nhúng vào cốc chứa dung dịch CuSO4 để tiến hành mạ với hiệu điện thế thích hợp: - Bước 3: Sau thời gian 15 phút điện phân, lấy chiếc chìa khoá và thanh đồng ra khỏi cốc, làm khô cẩn thận, đem cân thì thấy khối lượng của chiếc chìa khoá là 10,32 gam, của thanh đồng là 14,68 gam. Biết hiệu suất của quá trình đạt 100%.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thanh đồng được nối với cực âm, chiếc chìa khoá được nối với cực dương của nguồn điện.",
+          "b": "Tại cathode xảy ra quá trình khử ion Cu2+, tại anode xảy ra quá trình oxi hoá Cu.",
+          "c": "Do khối lượng của thanh đồng giảm nên giả thuyết ban đầu của nhóm học sinh là sai.",
+          "d": "Sau khi mạ xong, độ giảm khối lượng của thanh đồng bằng độ tăng khối lượng của chiếc chìa khoá."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Xét hai sơ đồ điện phân: - Sơ đồ (1): Biểu diễn quá trình điện phân dung dịch CuSO4(aq) sử dụng điện cực trơ. - Sơ đồ (2): Biểu diễn quá trình tinh luyện đồng (Cu) bằng phương pháp điện phân. Các khối đồng có độ tinh khiết thấp (lẫn tạp chất trơ) được gắn với một điện cực của nguồn điện, các thanh đồng mỏng có độ tinh khiết cao được gắn với một điện cực của nguồn điện. Dung dịch điện phân trong cả hai sơ đồ là dung dịch CuSO4. Cho biết Q = n.F = I.t, trong đó: Q là điện lượng, n là số mol electron đi qua dây dẫn, I là cường độ dòng điện (A), t là thời gian (giây), F là hằng số Faraday (F = 96 500 C.mol–1).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi điện phân xảy ra ở sơ đồ (1), thì ban đầu ở cực dương xảy ra quá trình khử ion Cu2+ và ở cực âm xảy ra quá trình oxi hóa H2O.",
+          "b": "Trong sơ đồ (1), điện cực âm được gọi là cathode và điện cực dương gọi là anode.",
+          "c": "Khi điện phân xảy ra ở sơ đồ (2), nồng độ ion Cu2+ trong dung dịch sẽ không thay đổi theo thời gian khi khối khối đồng không tinh khiết chưa tan hết.",
+          "d": "Tinh luyện đồng như sơ đồ (2) với cường độ dòng điện 5A, khối lượng đồng không tinh khiết ban đầu bằng 7,64 gam, sau thời gian điện phân 3 860 giây thì tách được toàn bộ đồng ra khỏi tạp chất. Hàm lượng đồng trong đồng không tinh khiết bằng 78,53%."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Điện phân dung dịch copper(II) sulfate, nhóm học sinh đã tiến hành như sau: Nhúng hai điện cực vào cốc đựng khoảng 60 mL dung dịch CuSO4 0,5 M rồi nối hai điện cực với nguồn điện để tiến hành điện phân (Chú ý không để hai điện cực đã nối nguồn điện chạm vào nhau). Thời gian điện phân là 5 phút với cường độ dòng điện 10A. Quan sát hiện tượng thí nghiệm xảy ra, một học sinh phát biểu như sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Màu xanh lam của dung dịch CuSO4 nhạt dần.",
+          "b": "Thấy có khí thoát ra ở 2 điện cực.",
+          "c": "Có khí không màu (O2) thoát ra ở anode.",
+          "d": "Kim loại màu đỏ được sinh ra bám vào cathode."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 27,
+        "question": "Một học sinh muốn xác định hàm lượng Cu có trong hợp kim Cu – Zn đã tiến hành thí nghiệm như sau: - Cân thanh hợp kim Cu – Zn có khối lượng 2,25 gam (hàm lượng của Zn trên 20%) và thanh Cu nguyên chất có khối lượng 2,58 gam. - Nối thanh hợp kim với cực dương, thanh đồng nguyên chất với cực âm của nguồn điện một chiều có hiệu điện thế phù hợp, rồi nhúng vào bình điện phân chứa 100 mL dung dịch CuSO4 1 M. Sau một thời gian điện phân, làm khô, rồi cân lại thấy khối lượng thanh Cu nguyên chất là 2,99 gam. Giả thiết trong quá trình điện phân không chịu ảnh hưởng của các yếu tố khác như: hoạt độ của ion, quá thế,… Học sinh đã phát biểu như sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quá trình điện phân xảy ra hiện tượng dương cực tan.",
+          "b": "Khối lượng của thanh hợp kim sau thí nghiệm là 1,834 gam.",
+          "c": "Dung dịch sau điện phân chỉ chứa 1 muối tan.",
+          "d": "Do anion sulfate không tham gia vào quá trình điện phân trong dung dịch nên tại anode xảy ra quá trình oxi hoá nước."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Al2O3 có nhiệt độ nóng chảy rất cao (2 050 °C) nên việc điện phân nóng chảy Al2O3 nguyên chất sẽ khó thực hiện. Hiện nay, theo công nghệ Hall-Héroult, người ta hoà tan Al2O3 trong cryolite (Na3AlF6) nóng chảy được hỗn hợp chất điện phân có nhiệt độ nóng chảy thấp hơn (khoảng gần 1 000 °C). Giải pháp này giúp tiết kiệm năng lượng, đồng thời tạo ra chất lỏng có tính dẫn điện tốt, nhẹ hơn Al và nổi lên phía trên lớp Al lỏng, bảo vệ Al không bị oxi hoá bởi không khí. Quá trình điện phân được tiến hành với dòng điện có hiệu điện thế thấp (khoảng 5 V) và cường độ dòng điện 100 – 300 kA. Để sản xuất được 1 tấn Al cần tiêu tốn khoảng 2 tấn Al2O3, 50 kg cryolite, 400 kg than cốc. Cho biết: Năng lượng điện tiêu thụ theo lí thuyết, Al lt 6 U.m .FA (kWh)9 3,6.10=  . Với: mAl là khối lượng Al được điều chế (gam); F là hằng số Faraday, F = 96 485 C.mol–1; U (V) là hiệu điện thế áp đặt vào hai cực của bình điện phân.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại cathode xảy ra quá trình khử cation Al3+.",
+          "b": "Khí thoát ra ở anode là CO, CO2 và O2 dư.",
+          "c": "Năng lượng điện tiêu thụ để sản xuất được 1 kg Al theo lí thuyết là 16 kWh.",
+          "d": "Để thu được 2 tấn Al tinh khiết thì cần 5,95 tấn quặng bauxite chứa 40% Al2O3 về khối lượng (biết hiệu suất cả quá trình là 80%)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Điện phân với điện cực trơ, có màng ngăn các dung dịch sau: KCl, CuSO4, AgNO3, CuCl2, MgCl2, NiSO4, ZnCl2. Số dung dịch sau điện phân có pH < 7 là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Điện phân với điện cực trơ, có màng ngăn giữa 2 điện cực các dung dịch sau: NaCl, AgNO3, KNO3, CuCl2, CuSO4, ZnCl2. Số dung dịch sau khi điện phân hoàn toàn có khả năng hoà tan Al2O3 là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Điện phân với điện cực trơ, có màng ngăn những dung dịch sau: NaCl, CuSO4, K2SO4, AgNO3, CuCl2. Số dung dịch sau điện phân có pH < 7 là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 4,
+        "question": "Cho các kim loại sau: K, Ba, Cu và Ag. Số kim loại điều chế được bằng phương pháp điện phân dung dịch (điện cực trơ) là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Cho dãy các cation: Na+, Mg2+, Ag+ và Cu2+. Số cation bị điện phân trong dung dịch khi sử dụng điện cực graphite là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 6,
+        "question": "Cho dãy các anion: F–, Cl–, Br–, NO3– và SO42–. Số anion bị điện phân trong dung dịch là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 7,
+        "question": "Điện phân dung dịch nước của hỗn hợp các chất Cu(NO3)2, AgNO3, Hg2(NO3)2 và Mg(NO3)2 với điện cực trơ. Các chất đều có nồng độ 1 M. Sau khi quá trình điện phân kết thúc, số kim loại được giải phóng ở cathode là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 8,
+        "question": "Cho các phát biểu sau: (a) Các chất tham gia phản ứng điện phân là các hợp chất ion. (b) Trong đa số trường hợp, tại cực âm, chất có tính oxi hoá lớn hơn sẽ bị điện phân trước. (c) Trong đa số trường hợp, tại cực dương, chất có tính khử lớn hơn sẽ bị điện phân trước. (d) Tại các điện cực, các ion luôn bị điện phân trước các phân tử. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 9,
+        "question": "Cho các phản ứng sau: (1) CuCl2(aq) -> Cu(s) + Cl2(g); (2) 2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + H2(g) + Cl2(g); (3) H2(g) + Cl2(g) -> 2HCl(g); (4) 2CuSO4(aq) + 2H2O(l) -> 2Cu(s) + 2H2SO4(aq) + O2(g); (5) 4Al(s) + 3O2(g) -> 2Al2O3(s). Số phản ứng xảy ra trong bình điện phân là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 10,
+        "question": "Điện phân các dung dịch chất điện li trong nước với các điện cực trơ. Cho các phát biểu sau: (a) Khi có dòng điện chạy qua, các ion sẽ di chuyển về các điện cực trái dấu. (b) Tại anode chỉ xảy ra quá trình oxi hoá các anion hoặc H2O. (c) Tại cathode chỉ xảy ra quá trình khử các cation hoặc H2O. (d) Khối lượng dung dịch điện phân giảm trong quá trình điện phân. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 11,
+        "question": "Cho các quá trình sau: (1) Cu2+(aq) + 2e -> Cu(s); (2) 2Al(s) + 3H2O(l) -> Al2O3(s) + 6H+(aq) + 6e; (3) 2H2O(l) + 2e -> H2(g) + 2OH–(aq); (4) 2H2O(l) -> O2(g) + 4H+(aq) + 4e; (5) 2Cl–(aq) -> Cl2(g) + 2e; (6) 2H+(aq) + 2e -> H2(g). Số quá trình xảy ra tại cathode trong quá trình điện phân là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 12,
+        "question": "Để mạ đồng (Cu) cho một vật, người ta điện phân dung dịch chứa CuSO4 và H2SO4 với một điện cực là vật cần mạ. Khi đó ngoài kim loại đồng sinh ra và được phủ ở bề mặt vật cần mạ còn thu được các khí H2 và O2. Số sản phẩm nào thu được tại anode là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 13,
+        "question": "Dùng phương pháp mạ zinc để bảo vệ các tấm thép có tổng diện tích bề mặt là 2 m2. Khi đó, các tấm thép cần mạ là cathode; dung dịch mạ chứa phức chất [Zn(OH)4]2– và các tấm zinc nguyên chất là anode. Tiến hành mạ với mật độ dòng điện là 200 A/m2 và lớp mạ có độ dày 6,5 µm (biết 1 µm = 10–4 cm). Tính thời gian (theo giờ) hoàn thành lớp mạ đó? (Làm tròn kết quả đến hàng phần trăm). Cho biết khối lượng riêng của Zn là 7,14 g/cm3 và 1 mol điện lượng = 1F (F: hằng số faraday) = 96 485 C.",
+        "image": null,
+        "table_html": null,
+        "answer": "0,19"
+      },
+      {
+        "id": 14,
+        "question": "Trong công nghiệp, kim loại nhôm (aluminium, Al) được sản xuất bằng phương pháp điện phân nóng chảy aluminium oxide. Biết hiệu suất của quá trình chuyển hóa Al2O3 thành Al là 95,4%. Để sản xuất 5,4 tấn Al cần sử dụng bao nhiêu tấn nguyên liệu Al2O3? (Làm tròn đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "10,7"
+      },
+      {
+        "id": 15,
+        "question": "Trong công nghiệp kim loại nhôm (aluminium, Al) được sản xuất bằng phương pháp điện phân nóng chảy Al2O3. Biết hiệu suất quá trình chuyển hoá Al2O3 thành Al là 95,4%. Để sản xuất 2,7 tấn Al cần sử dụng bao nhiêu tấn nguyên liệu Al2O3? (Làm tròn kết quả đến hàng phần trăm).",
+        "image": null,
+        "table_html": null,
+        "answer": "5,35"
+      },
+      {
+        "id": 16,
+        "question": "Trong công nghiệp, aluminium được sản xuất bằng phương pháp điện phân aluminium oxide nóng chảy với hai điện cực bằng than chì, hiệu suất điện phân 100%. Quá trình điện phân được tiến hành với dòng điện có hiệu điện thế 5 V không đổi. Cho biết: 1 kWh = 3,6.106 J. - Điện lượng: q = ne.F. - Điện năng tiêu thụ: A = q.U, trong đó: q là điện lượng (C), A là điện năng tiêu thụ (J), U là hiệu điện thế (V), ne là số mol electron đi qua dây dẫn. Tính điện năng tiêu thụ để sản xuất được 27 kg Al (theo kWh, làm tròn kết quả đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "402"
+      },
+      {
+        "id": 17,
+        "question": "Điện phân nóng chảy hỗn hợp gồm Al2O3 (10%) và cryolite (90%) với anode và cathode đều là than chì. Sau thời gian điện phân thu được 5,4 tấn Al tại cathode và hỗn hợp khí tại anode gồm CO2 (80% theo thể tích) và CO (20% theo thể tích). Giả thiết không có thêm sản phẩm nào được sinh ra trong quá trình điện phân. Tính khối lượng carbon (theo tấn) đã bị oxi hóa tại anode. (Làm tròn kết quả đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 18,
+        "question": "Trong công nghiệp, kim loại nhôm được sản xuất từ quặng bauxite Al2O3.2H2O bằng phương pháp điện phân nóng chảy với điện cực than chì và có mặt cryolite. Giả sử ở cathode thu được kim loại nhôm, ở anode chỉ thu được hỗn hợp khí CO và CO2 theo tỉ lệ thể tích 1: 1. Nếu thu được 99,16 m3 (ở đkc) hỗn hợp khí ở anode thì khối lượng (kg) quặng bauxite đã sử dụng là bao nhiêu? Biết hiệu suất cả quá trình điện phân là 80%?",
+        "image": null,
+        "table_html": null,
+        "answer": "345"
+      },
+      {
+        "id": 19,
+        "question": "Người ta mạ nickel lên mặt vật kim loại bằng phương pháp mạ điện, dung dịch điện phân chứa NiSO4, cực dương là Ni kim loại, cực âm là vật kim loại cần mạ. Nếu dòng điện có cường độ 1,5 A chạy qua dung dịch trong 2 giờ thì khối lượng nickel được mạ lên vật là bao nhiêu? (Cho biết khối lượng mol của Ni = 58,7 g/mol, hằng số Faraday F = 96 500 C/mol, hiệu suất quá trình điện phân là 100%). (Kết quả làm tròn đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "3,3"
+      },
+      {
+        "id": 20,
+        "question": "Điện phân 200 mL dung dịch CuSO4 nồng độ x mol/L với điện cực trơ. Sau một thời gian thu được dung dịch Y vẫn còn màu xanh, có khối lượng giảm 8 gam so với dung dịch ban đầu. Cho 16,8 gam bột Fe vào Y, sau khi các phản ứng xảy ra hoàn toàn, thu được 12,4 gam kim loại. Giá trị của x là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "1,25"
+      },
+      {
+        "id": 21,
+        "question": "Điện phân 500 mL dung dịch AgNO3 với điện cực trơ cho đến khi cathode bắt đầu có khí thoát ra thì dừng. Để trung hoà dung dịch sau điện phân cần 80 mL dung dịch NaOH 0,1 M. Biết cường độ dòng điện là 0,2 A; thời gian điện phân là bao nhiêu giây?",
+        "image": null,
+        "table_html": null,
+        "answer": "3860"
+      },
+      {
+        "id": 22,
+        "question": "Để mạ 5,0 gam bạc lên một đĩa sắt khi điện phân dung dịch chứa ion [Ag(NH3)2]+ với dòng điện có cường độ 1,5 A không đổi cần thời gian t phút. Cho biết quá trình khử tại cathode: [Ag(NH3)2]+ + le -> Ag + 2NH3. Giá trị của t là bao nhiêu? (Làm tròn kết quả đến phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "49,6"
+      }
+    ]
+  }
+}

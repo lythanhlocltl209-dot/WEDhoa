@@ -1,0 +1,365 @@
+{
+  "lesson_id": "c5_166",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 01",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Key ngắn đã giải 1 lượt + kiểm chứng tính toán bằng Python. Đối chiếu lại bằng PDF đáp án viết tay khi cần.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Trong pin điện hoá Zn – Cu, ở anode (cực âm) xảy ra quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oxi hoá Zn thành ion Zn2+.",
+          "B": "khử ion Cu2+ thành Cu.",
+          "C": "khử Cu thành ion Cu2+.",
+          "D": "oxi hoá ion Zn2+ thành Zn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Hai dung dịch nào sau đây đều tác dụng được với kim loại Fe?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CuSO4, HCl.",
+          "B": "HCl, CaCl2.",
+          "C": "CuSO4, ZnCl2.",
+          "D": "MgCl2, FeCl3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Khi điện phân CaCl2 nóng chảy (điện cực trơ), ở anode xảy ra",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sự khử ion Cl–.",
+          "B": "sự khử ion Ca2+.",
+          "C": "sự oxi hoá ion Ca2+.",
+          "D": "sự oxi hoá ion Cl–."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Ở điều kiện chuẩn, thiết lập được điện cực zinc (Zn) bằng cách nhúng thanh Zn vào dung dịch",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCl 1 M.",
+          "B": "ZnSO4 1 M.",
+          "C": "H2SO4 1 M.",
+          "D": "NaCl 1 M."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Ion kim loại nào sau đây bị điện phân trong dung dịch (với điện cực graphite)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na+.",
+          "B": "Cu2+.",
+          "C": "Ca2+.",
+          "D": "K+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Khi điện phân dung dịch nào sau đây, tại anode xảy ra quá trình oxi hoá nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch ZnCl2.",
+          "B": "Dung dịch CuCl2.",
+          "C": "Dung dịch AgNO3.",
+          "D": "Dung dịch MgCl2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Giá trị thế điện cực chuẩn của cặp oxi hoá − khử nào được quy ước bằng 0 V?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na+/Na.",
+          "B": "2H+/H2.",
+          "C": "Al3+/Al.",
+          "D": "Cl2/2Cl−."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Ion kim loại nào sau đây có tính oxi hóa yếu nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+.",
+          "B": "Na+.",
+          "C": "Mg2+.",
+          "D": "Ag+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Điện phân điện cực trơ, có màng ngăn một dung dịch chứa các ion: Fe2+, Fe3+, Cu2+, Cl–. Thứ tự điện phân xảy ra ở cathode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe2+, Fe3+, Cu2+.",
+          "B": "Fe2+, Cu2+, Fe3+.",
+          "C": "Fe3+, Cu2+, Fe2+.",
+          "D": "Fe3+, Fe2+, Cu2+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Khi điện phân dung dịch gồm Cu(NO3)2 1 M và AgNO3 1 M, thứ tự điện phân ở cathode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+, A g+, H2O",
+          "B": "Ag+, Cu2+, H2O",
+          "C": "H2O, Cu2+, Ag+.",
+          "D": "Cu2+, H2O, Ag+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Điện phân dung dịch Cu(NO3)2 với điện cực trơ, ở anode xảy ra quá trình nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2O -> ½O2 + 2H+ + 2e.",
+          "B": "2H2O + 2e -> H2 + 2OH–.",
+          "C": "Cu -> Cu2+ + 2e.",
+          "D": "Cu2+ + 2e -> Cu."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Khi điện phân dung dịch NaCl (điện cực trơ) thì",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ở cực âm xảy ra quá trình oxi hoá H2O và ở cực dương xảy ra quá trình khử ion Cl–.",
+          "B": "ở cực dương xảy ra quá trình oxi hoá ion Na+ và ở cực âm xảy ra quá trình khử ion Cl–.",
+          "C": "ở cực âm xảy ra quá trình khử H2O và ở cực dương xảy ra quá trình oxi hoá ion Cl–.",
+          "D": "ở cực âm xảy ra quá trình khử ion Na và ở cực dương xảy ra quá trình oxi hoá ion Cl–."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Điện phân dung dịch CuSO4 với anode bằng đồng (anode tan) và điện phân dung dịch CuSO4 với anode bằng graphite (điện cực trơ) đều có đặc điểm chung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ở cathode xảy ra sự khử: Cu2+ + 2e -> Cu.",
+          "B": "ở cathode xảy ra sự oxi hoá: 2H2O + 2e -> 2OH– + H2.",
+          "C": "ở anode xảy ra sự khử: 2H2O -> O2 + 4H+ + 4e.",
+          "D": "ở anode xảy ra sự oxi hoá: Cu -> Cu2+ + 2e."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Cho biết: Cặp oxi hoá – khử Cu2+/Cu Ag+/Ag Fe2+/Fe Ni2+/Ni Thế điện cực chuẩn, V +0,340 +0,799 –0,44 –0,257 Dãy sắp xếp các ion kim loại theo chiều tăng dần tính oxi hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe2+; Ni2+; Cu2+; Ag+.",
+          "B": "Cu2+; Ag+; Ni2+; Fe2+.",
+          "C": "Ag+; Fe2+; Cu2+; Ni2+.",
+          "D": "Ag+; Cu2+; Ni2+; Fe2+."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Cho các thông tin sau: X(s) + YSO4(aq) -> không có phản ứng Z(s) + YSO4(aq) -> Y(s) + ZSO4(aq) Trong đó, X, Y, Z là các kim loại. Dãy nào sau đây sắp xếp đúng các kim loại theo mức độ hoạt động của chúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Z > Y > X.",
+          "B": "X > Y > Z.",
+          "C": "Y > X > Z.",
+          "D": "Y > Z > X."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Cho sức điện động chuẩn của các pin điện hoá sau: o Pin(Cu X)E 0,46 V− = ; o Pin(Y Cu)E 2,71 V− = ; o Pin(Z Cu)E 0,78 V− = (với X, Y, Z là ba kim loại). Dãy sắp xếp các kim loại theo chiều tăng dần tính khử là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "X < Y < Z.",
+          "B": "X < Z < Y.",
+          "C": "Y < Z < X.",
+          "D": "Z < X < Y."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Điện phân dung dịch chất nào sau đây (với điện cực trơ, không có màng ngăn điện cực), thu được dung dịch có khả năng tẩy màu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CuSO4.",
+          "B": "NaCl.",
+          "C": "K2SO4.",
+          "D": "AgNO3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho các cặp oxi hoá – khử và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử 2H+/H2 Cu2+/Cu Fe2+/Fe Ag+/Ag Thế điện cực chuẩn (V) 0,00 +0,34 –0,44 +0,799 Khi điện phân dung dịch chứa đồng thời bốn loại cation trên với nồng độ mol bằng nhau, cation bị điện phân đầu tiên ở cathode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+.",
+          "B": "Ag+.",
+          "C": "H+.",
+          "D": "Fe2+."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Xét các phát biểu sau",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại càng mạnh thì thế điện cực chuẩn càng âm.",
+          "b": "Khi tạo thành pin điện hoá, kim loại mạnh hơn sẽ đóng vai trò là cathode.",
+          "c": "Điện phân dd CuSO4, cứ thu được 1 mol Cu thì khối lượng dung dịch giảm 80 gam.",
+          "d": "Để bảo vệ đồ vật bằng kim loại, nên gắn chúng với những mảnh kim loại yếu hơn."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Ở điều kiện chuẩn, cho bột Cu dư vào dung dịch Fe2(SO4)3 tới khi phản ứng hoàn toàn, thu được chất rắn X và dung dịch Y.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X gồm hai kim loại.",
+          "b": "Cu có tính khử mạnh hơn Fe2+ ở điều kiện chuẩn.",
+          "c": "Y gồm hai chất tan là CuSO4 và FeSO4.",
+          "d": "Trong điều kiện Fe2(SO4)3 dư thì Y gồm ba muối."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Cho một pin Galvani Zn – Ag, sức điện động chuẩn của pin này là 1,56 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dòng điện trong dây dẫn gây ra bởi sự chuyển động có hướng của các electron.",
+          "b": "Dòng điện trong dung dịch gây bởi sự chuyển động có hướng của các ion dương và ion âm.",
+          "c": "Thế điện chực chuẩn của Zn2+/Zn là +0,76 V và của Ag+/Ag là +0,90 V.",
+          "d": "Dòng electron trong pin sinh ra từ điện cực Ag."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Điện phân dung dịch NaCl bão hoà (với điện cực trơ, màng ngăn xốp) đến khi nồng độ NaCl giảm đi một nửa thì dừng điện phân.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch sau điện phân làm phenolphthalein chuyển màu hồng.",
+          "b": "Ở cathode chỉ xảy ra quá trình khử ion Na+.",
+          "c": "Số mol khí Cl2 thoát ra ở anode bằng số mol H2 thoát ra ở cathode.",
+          "d": "Thứ tự điện phân ở anode là H2O, Cl–."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các cặp oxi hoá – khử của kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá − khử Na+/Na Ca2+/Ca Ni2+/Ni Au3+/Au Thế điện cực chuẩn (V) –2,713 –2,84 –0,257 +1,52 Trong các kim loại trên, số kim loại tác dụng được với dung dịch HCl ở điều kiện chuẩn, giải phóng khí H2 là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Cho phản ứng oxi hóa – khử: Fe2+(aq) + Ag+(aq) -> Fe3+(aq) + Ag(s). Có bao nhiêu cặp oxi hóa – khử trong phản ứng đó?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 3,
+        "question": "Điện phân với điện cực trơ, có màng ngăn các dung dịch sau: KCl, CuSO4, AgNO3, CuCl2, MgCl2, NiSO4, ZnCl2. Số dung dịch sau điện phân có pH < 7 là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Lắp ráp pin điện hoá Sn − Cu ở điều kiện chuẩn. Cho biết các giá trị thế điện cực chuẩn: o Sn /SnE 0,137 V+ =− và o Cu /CuE 0,340 V+ =+ . Sức điện động chuẩn của pin điện hoá trên là bao nhiêu volt (V)? (Làm tròn kết quả đến phần trăm).",
+        "image": null,
+        "table_html": null,
+        "answer": "0,48"
+      },
+      {
+        "id": 5,
+        "question": "Cho o Pin(Zn Cu)E 1,10 V− = , o Zn /ZnE 0,76 V+ =− và o Ag /AgE 0,8 V+ =+ . Suất điện động chuẩn của pin điện hóa Cu – Ag là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "0,46"
+      },
+      {
+        "id": 6,
+        "question": "Điện phân 200 mL dung dịch CuSO4 nồng độ x mol/L với điện cực trơ. Sau một thời gian thu được dung dịch Y vẫn còn màu xanh, có khối lượng giảm 8 gam so với dung dịch ban đầu. Cho 16,8 gam bột Fe vào Y, sau khi các phản ứng xảy ra hoàn toàn, thu được 12,4 gam kim loại. Giá trị của x là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "1,25"
+      }
+    ]
+  }
+}

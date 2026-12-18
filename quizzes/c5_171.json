@@ -1,0 +1,733 @@
+{
+  "lesson_id": "c5_171",
+  "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 5 SỐ 01",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Giải 1 lượt lý thuyết chuẩn SGK GDPT 2018. Lưu ý Q8, Q24, Q25, Q35, Q36, Q37, Q38 có tham chiếu hình vẽ PDF gốc.",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Mỗi phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quá trình chuyển từ dạng oxi hoá sang dạng khử của cặp oxi hoá – khử được gọi là quá trình khử.",
+          "b": "Dạng oxi hoá và dạng khử của cùng một nguyên tố kim loại M: Mn+ + ne -> M tạo nên cặp oxi hoá – khử và kí hiệu là Mn+/M.",
+          "c": "Trong một cặp oxi hoá – khử, dạng oxi hoá và dạng khử không phản ứng với nhau.",
+          "d": "Cùng một nguyên tố kim loại chỉ tạo được 1 cặp oxi hóa – khử."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Mỗi phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong phản ứng hóa học, cation kim loại (Mn+) có thể nhận electron để trở thành nguyên tử kim loại (M) và ngược lại.",
+          "b": "Các kim loại có tính khử mạnh hơn sẽ khử được các cation của kim loại yếu hơn trong dung dịch muối.",
+          "c": "Trong dãy điện hoá, các cặp oxi hoá – khử được sắp xếp theo chiều tăng dần giá trị thế điện cực chuẩn.",
+          "d": "Mỗi phản ứng oxi hoá – khử đều có lớn hơn một cặp oxi hoá – khử."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Xét phản ứng: Ce4+ + 2I– -> I2 + Ce3+.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phương trình trên đã cân bằng.",
+          "b": "Chất oxi hoá là Ce4+, chất khử là I–.",
+          "c": "Cặp oxi hoá – khử của kim loại cerium là Ce4+/Ce, của iodine là I2/2I–.",
+          "d": "Phương trình hoá học của phản ứng là: 2Ce4+ + 2I– -> I2 + 2Ce3+."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Ở điều kiện chuẩn, cho bột Cu dư vào dung dịch Fe2(SO4)3 tới khi phản ứng hoàn toàn, thu được chất rắn X và dung dịch Y.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X gồm hai kim loại.",
+          "b": "Cu có tính khử mạnh hơn Fe2+ ở điều kiện chuẩn.",
+          "c": "Y gồm hai chất tan là CuSO4 và FeSO4.",
+          "d": "Trong điều kiện Fe2(SO4)3 dư thì Y gồm ba muối."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Có phản ứng: Ag+(aq) + Fe2+(aq) -> Ag(s) + Fe3+(aq).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thế điện cực chuẩn tương ứng của cặp Fe3+/Fe2+ nhỏ hơn cặp Ag+/Ag.",
+          "b": "Tính oxi hóa tương ứng của Ag+ mạnh hơn Fe3+.",
+          "c": "Tính khử tương ứng của Fe2+ mạnh hơn Ag.",
+          "d": "Trong thực tế, Ag được điều chế chủ yếu theo phản ứng trên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Giữa hai cặp oxi hoá – khử ở điều kiện chuẩn:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cặp có thế điện cực chuẩn nhỏ hơn thì dạng khử có tính khử mạnh hơn.",
+          "b": "Cặp có thế điện cực chuẩn nhỏ hơn thì dạng oxi hoá có tính oxi hoá mạnh hơn.",
+          "c": "Cặp có thế điện cực chuẩn lớn hơn thì dạng khử có tính khử yếu hơn.",
+          "d": "Cặp có thế điện cực chuẩn lớn hơn thì dạng oxi hoá có tính oxi hoá yếu hơn."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Dựa vào giá trị thế điện cực chuẩn của hai cặp oxi hoá – khử có thể dự đoán được vai trò của mỗi chất và chiều phản ứng xảy ra giữa chúng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dạng khử của cặp có giá trị thế điện cực chuẩn nhỏ hơn là chất khử.",
+          "b": "Dạng oxi hoá của cặp có giá trị thế điện cực chuẩn lớn hơn là chất oxi hoá.",
+          "c": "Dạng khử của cặp có giá trị thế điện cực chuẩn nhỏ hơn khử dạng oxi hoá của cặp có giá trị thế điện cực chuẩn lớn hơn.",
+          "d": "Dạng khử của cặp có giá trị thế điện cực chuẩn lớn hơn khử dạng oxi hoá của cặp có giá trị thế điện cực chuẩn nhỏ hơn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Nhúng thanh kim loại X và thanh kim loại Y (cùng hoá trị II) vào các dung dịch muối sulfate nồng độ 1 M của chúng ở 25 °C. Quá trình thí nghiệm được mô tả như hình dưới:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Bề mặt thanh kim loại X mang điện tích âm và bề mặt thanh kim loại Y mang điện tích dương.",
+          "b": "Giữa bề mặt thanh kim loại và dung dịch muối tồn tại cân bằng giữa dạng oxi hoá và dạng khử",
+          "c": "Tính khử của kim loại Y mạnh hơn tính khử của kim loại X.",
+          "d": "Khi nối hai thanh kim loại với nhau bằng dây dẫn và nối hai dung dịch muối với nhau bằng cầu muối, sẽ xuất hiện một dòng điện trên dây dẫn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Thế điện cực chuẩn của các cặp oxi hoá – khử của kim loại M+/M và R2+/R lần lượt là +0,799 V và +0,34 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "M có tính khử mạnh hơn R.",
+          "b": "M+ có tính oxi hoá yếu hơn R2+.",
+          "c": "M khử được ion H+ thành H2.",
+          "d": "R khử được ion M+ thành M."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Trong công nghiệp, copper(II) sulfate được sản xuất bằng cách ngâm đồng thô trong dung dịch H2SO4 loãng và sục oxygen không khí ở nhiệt độ thường. Xét phản ứng xảy ra trong phương pháp sản xuất trên ở điều kiện chuẩn: 2Cu + O2 + 2H2SO4 -> 2CuSO4 + 2H2O Cho các giá trị thế điện cực chuẩn của các cặp oxi hoá – khử: 2H+/H2; Cu2+/Cu và O2, H+/H2O lần lượt là 0 V; +0,340 V và +1,229 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cu là chất khử, O2 là chất oxi hoá.",
+          "b": "H2SO4 là môi trường.",
+          "c": "O2 có tính oxi hoá mạnh hơn ion H+.",
+          "d": "H2SO4 là chất oxi hoá."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Cho ba thanh kim loại X, Y và Z. (1) Nhúng X vào dung dịch muối của Y thấy bề mặt X đổi màu. (2) Nhúng Y vào dung dịch HCl thấy có bọt khí tạo thành trên bề mặt Y. (3) Nhúng X vào dung dịch muối của Z không thấy hiện tượng xảy ra. (4) Nhúng Z vào nước thu được sản phẩm gồm chất khí và dung dịch chứa chất tan.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X, Y, Z đều đứng trước hydrogen trong dãy điện hoá.",
+          "b": "Z khử được ion của kim loại Y.",
+          "c": "Dãy sắp xếp theo chiều giảm dần tính khử: Z > Y > X.",
+          "d": "Z khử được ion H+ tạo thành H2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Cho biết: o Na /NaE 2,713 V+ =− ; o Cu /CuE 0,340 V+ =+",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính khử của kim loại Na mạnh hơn tính khử của kim loại Cu.",
+          "b": "Tính oxi hoá của ion Cu2+ mạnh hơn tính oxi hoá của ion Na+.",
+          "c": "Trong dung dịch, kim loại Na khử được ion Cu2+ thành kim loại Cu.",
+          "d": "Trong dung dịch, kim loại Cu khử được ion Na+ thành kim loại Na."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Cho phản ứng oxi hoá – khử sau: X(s) + Y2+(aq) -> X2+(aq) + Y(s).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X có tính khử mạnh hơn chất Y.",
+          "b": "Ion Y2+ có tính khử mạnh hơn ion X2+.",
+          "c": "Chất X có tính oxi hoá mạnh hơn chất Y.",
+          "d": "Ion X2+ có tính oxi hoá mạnh hơn ion Y2+."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Cho biết: o X /XE 2,925 V+ =− ; o Y /YE 1,630 V+ =+",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X có tính khử mạnh; Y có tính khử yếu.",
+          "b": "X và Y đều có tính khử mạnh.",
+          "c": "X và Y đều có tính khử yếu.",
+          "d": "X có tính khử yếu; Y có tính khử mạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Cho biết: o Al /AlE 1,676 V+ =− ; o Cu /CuE 0,340 V+ =+",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính khử của aluminium (Al) lớn hơn tính khử của copper (Cu).",
+          "b": "Tính oxi hoá của aluminium (Al) lớn hơn tính oxi hoá của copper (Cu).",
+          "c": "Tính oxi hoá của cation Al3+ lớn hơn tính oxi hoá của cation Cu2+.",
+          "d": "Tính khử của cation Al3+ lớn hơn tính khử của cation Cu2+."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Khi nói về pin Galvani, mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng hoá học xảy ra trong pin Galvani là phản ứng tự diễn biến.",
+          "b": "Trong pin Galvani, điện cực âm là nơi xảy ra quá trình khử.",
+          "c": "Sức điện động của pin Galvani là hiệu điện thế giữa hai điện cực.",
+          "d": "Pin Galvani tạo ra dòng điện từ quá trình vật lí."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Khi nói về cầu muối trong pin Galvani, mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cầu muối có tác dụng trung hoà điện tích của dung dịch trong pin.",
+          "b": "Cầu muối cho phép dòng điện chạy qua.",
+          "c": "Dòng điện chạy qua cầu muối là dòng electron.",
+          "d": "Muối trong cầu muối luôn cố định là KCl."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Khi nói về pin Galvani, mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sức điện động chuẩn của pin Galvani có thể mang giá trị âm.",
+          "b": "Khi pin Galvani hoạt động, không có phản ứng hoá học diễn ra.",
+          "c": "Pin Galvani cung cấp nguồn điện hoá học.",
+          "d": "Sức điện động chuẩn của pin Galvani chỉ có thể mang giá trị dương."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Trong quá trình một pin Galvani đang hoạt động.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Năng lượng được chuyển đổi từ hoá năng thành điện năng.",
+          "b": "Xảy ra phản ứng oxi hoá − khử tự diễn biến.",
+          "c": "Quá trình oxi hoá và quá trình khử xảy ra riêng biệt ở hai điện cực.",
+          "d": "Sức điện động của pin không thay đổi theo thời gian."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 20,
+        "question": "Mỗi phát biểu sau đây là đúng hay sai khi nói về pin mặt trời?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Pin mặt trời biến đổi trực tiếp quang năng thành điện năng.",
+          "b": "Pin mặt trời là nguồn năng lượng xanh.",
+          "c": "Khi hoạt động, pin mặt trời không gây hiệu ứng nhà kính.",
+          "d": "Khi hoạt động, pin mặt trời gây mưa acid và làm Trái Đất nóng lên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Những phát biểu nào sau đây về pin nhiên liệu là đúng?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cho hiệu suất chuyển hoá điện năng cao.",
+          "b": "Biến đổi trực tiếp hoá năng thành điện năng nhờ quá trình oxi hoá nhiên liệu.",
+          "c": "Gây ô nhiễm môi trường khi hoạt động và giá thành cao.",
+          "d": "Hoạt động liên tục không nghỉ nếu nhiên liệu được cung cấp liên tục."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Em hãy cho biết những thí nghiệm sau đây có thể tạo thành một pin điện hoá là đúng hay sai.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Một điện cực Al và một điện cực Cu cùng nhúng vào dung dịch nước muối.",
+          "b": "Một điện cực Al và một điện cực Cu cùng nhúng vào nước cất.",
+          "c": "Hai điện cực làm bằng Cu cùng nhúng vào dung dịch nước vôi trong.",
+          "d": "Hai điện cực làm bằng nhựa nhúng vào dầu hoả."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 23,
+        "question": "Mỗi phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong các pin điện hoá, tại cực âm xảy ra quá trình oxi hoá.",
+          "b": "Các pin nhiên liệu hoạt động dựa trên các phản ứng oxi hoá hoàn toàn các nhiên liệu.",
+          "c": "Phản ứng trong các pin nhiêu liệu methanol-oxygen là phản ứng oxi hoá methanol bởi khí O2 thành fomaldehyde.",
+          "d": "Các acquy được sạc lại bằng cách nối cùng cực (âm với âm, dương với dương) của dòng điện một chiều."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Xét pin Galvani tạo bởi hai điện cực kim loại:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "A là anode, E là cathode, C là cầu muối.",
+          "b": "Nếu A là Zn thì B phải là ZnSO4.",
+          "c": "Nếu C chứa KNO3 thì ion K+ được chuyển từ C vào D.",
+          "d": "Chiều dòng điện ở mạch ngoài từ A sang E."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Một pin điện hoá Zn − H2 được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có điện trở rất lớn).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá − khử Zn2+/Zn là 0,762 V.",
+          "b": "Quá trình khử xảy ra ở cathode là: 2H+ + 2e -> H2.",
+          "c": "Chất điện li trong cầu muối là KCl.",
+          "d": "Phản ứng hoá học xảy ra trong pin là: Zn + 2H+ -> Zn2+ + H2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 26,
+        "question": "Trong một pin điện hóa xảy ra phản ứng sau: Cu + 2Fe3+ -> Cu2+ + 2Fe2+",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại Cu bị oxi hoá bởi Fe3+.",
+          "b": "Tính khử của Cu lớn hơn tính khử của Fe2+.",
+          "c": "Catode của pin là điện cực Fe/Fe3+.",
+          "d": "Cặp oxi hoá – khử Cu2+/Cu có thế điện cực chuẩn lớn hơn Fe3+/Fe2+."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 27,
+        "question": "Xét quá trình hoạt động của một pin điện hoá Cu – Ag. Cho thế điện cực chuẩn của các cặp Cu2+/Cu và Ag+/Ag lần lượt là +0,340 V và +0,799 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Giá trị sức điện động chuẩn của pin điện hoá trên là 0,459 V.",
+          "b": "Ở anode xảy ra quá trình oxi hoá Cu, ở cathode xảy ra quá trình khử Ag+.",
+          "c": "Điện cực Cu tăng khối lượng, điện cực Ag giảm khối lượng.",
+          "d": "Phản ứng hoá học xảy ra trong pin: Cu + 2Ag+ -> Cu2+ + 2Ag."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 28,
+        "question": "Một pin điện hoá có điện cực zinc (Zn) nhúng trong dung dịch ZnSO4 và điện cực copper (Cu) nhúng trong dung dịch CuSO4.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cả hai điện cực Zn và Cu đều giảm.",
+          "b": "Điện cực Zn tăng còn khối lượng điện cực Cu giảm.",
+          "c": "Điện cực Zn giảm còn khối lượng điện cực Cu tăng.",
+          "d": "Cả hai điện cực Zn và Cu đều tăng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 29,
+        "question": "Trong quá trình hoạt động pin Galvani Cu – Ag gồm hai điện cực kim loại những trong hai dung dịch muối của kim loại tương ứng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Điện cực silver (Ag) là cathode.",
+          "b": "Điện cực copper (Cu) giảm dần khối lượng.",
+          "c": "Dòng electron ở mạch ngoài di chuyển từ anode sang cathode.",
+          "d": "Điện cực Ag là nơi xảy ra quá trình oxi hoá."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Xét quá trình hoạt động của pin điện hóa thiết lập từ hai điện cực tạo bởi các cặp oxi hoá – khử Pb2+/Pb và Zn2+/Zn. Cho biết: o Pb /PbE 0,126 V+ =− , o Zn /ZnE 0,762 V+ =−",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cực âm là thanh Pb, cực dương là thanh Zn.",
+          "b": "Quá trình oxi hoá xảy ra ở anode là: Zn -> Zn2+ + 2e.",
+          "c": "Sức điện động chuẩn của pin là 0,636 V.",
+          "d": "Phản ứng hoá học xảy ra trong pin: Zn + Pb2+ -> Zn2+ + Pb."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 31,
+        "question": "Pin Galvani được tạo nên từ hai cặp oxi hoá – khử Fe2+/Fe và Ag+/Ag Biết o Fe /FeE 0, 440 V+ =− và o Ag /AgE 0,799 V+ =+ .",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại iron (Fe) đóng vai trò là cực dương (cathode) của pin vì Fe là kim loại mạnh hơn. Silver (Ag) đóng vai trò là cực âm (anode) của pin vì Ag là kim loại yếu hơn.",
+          "b": "Kim loại Fe đóng vai trò là cực âm (anode) vì Fe là kim loại mạnh hơn. Ag đóng vai trò là cực dương (cathode) vì Ag là kim loại yếu hơn.",
+          "c": "Sức điện động chuẩn của pin bằng 1,239 V.",
+          "d": "Khi pin hoạt động, ở cực âm, Fe là chất khử mạnh hơn Ag nên sẽ nhường electron, chuyển thành Fe tan vào trong dung dịch. Ở cực dương, ion Fe2+ là chất oxi hoá mạnh hơn Ag+ nên Fe2+ sẽ nhận electron, chuyển thành Fe."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 32,
+        "question": "Cho một pin Galvani Zn – Ag, sức điện động chuẩn của pin này là 1,56 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dòng điện trong dây dẫn gây ra bởi sự chuyển động có hướng của các electron.",
+          "b": "Dòng điện trong dung dịch gây bởi sự chuyển động có hướng của các ion dương và ion âm.",
+          "c": "Thế điện chực chuẩn của Zn2+/Zn là +0,76 V và của Ag+/Ag là +0,90 V.",
+          "d": "Dòng electron trong pin sinh ra từ điện cực Ag."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 33,
+        "question": "Cho một pin Galvani Zn – Cu với cầu muối là NH4Cl.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thanh Zn là cực âm (anode) và thanh Cu là cực dương (cathode).",
+          "b": "Phản ứng xảy ra trong pin là: Zn(s) + Cu2+(aq) -> Zn2+(aq) + Cu(s).",
+          "c": "Khi Zn(s) hoặc Cu2+(aq) hết thì phản ứng trong pin sẽ ngừng lại.",
+          "d": "Sức điện động của pin không thay đổi cho đến khi phản ứng trong pin xảy ra hoàn toàn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 34,
+        "question": "Cho biết: o Ni /NiE 0, 257 V+ =− ; o Cu /CuE 0,340 V+ =+ . Cho pin Galvani Ni – Cu với cầu muối chứa KCl.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thanh Cu là cực dương và thanh Ni là cực âm của pin điện.",
+          "b": "Sức điện động của pin ở 298 K là 0,597 V và không đổi cho đến khi pin ngừng hoạt động.",
+          "c": "Cầu muối KCl có tác dụng trung hoà điện tích của hai dung dịch muối.",
+          "d": "Khối lượng điện cực Ni và Cu không thay đổi trong quá trình pin hoạt động."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 35,
+        "question": "Cho pin điện hoá có cấu tạo như sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sức điện động chuẩn của pin là 0,76 V.",
+          "b": "Tại điện cực âm xảy ra quá trình oxi hoá Zn(s) thành ion Zn2+(aq).",
+          "c": "Tại điện cực dương xảy ra quá trình khử ion H+(aq) thành khí H2(g).",
+          "d": "Phản ứng xảy ra trong pin là: H2(g) + Zn2+(aq) -> Zn(s) + 2H+(aq)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 36,
+        "question": "Một pin Galvani có cấu tạo như sau: Trong đó, màng bán thấm chỉ cho nước và các anion đi qua. Biết rằng thể tích của các dung dịch đều là 0,50 L và nồng độ chất tan trong dung dịch là 1,00 M. Cho biết: o Zn /ZnE 0,763 V+ =− , o Cu /CuE 0,340 V+ =+ .",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khối lượng điện cực zinc (Zn) giảm đúng bằng khối lượng điện cực copper (Cu) tăng.",
+          "b": "Nồng độ ion SO42–(aq) trong dung dịch ZnSO4 tăng và trong dung dịch CuSO4 giảm dần.",
+          "c": "Sức điện động chuẩn của pin là 1,103 V.",
+          "d": "Phản ứng chung xảy ra trong pin điện là: Zn(s) + Cu2+(aq) -> Zn2+(aq) + Cu(s)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 37,
+        "question": "Tiến hành thí nghiệm như hình vẽ dưới đây: Mỗi phát biểu sau là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại thanh aluminium (Al) xảy ra quá trình oxi hoá Al thành cation Al3+ và tan vào nước.",
+          "b": "Các electron chuyển từ thanh Al sang thanh copper (Cu) qua dây dẫn.",
+          "c": "Tại thanh Al và thanh Cu đều có quá trình khử ion H+ thành khí H2.",
+          "d": "Nồng độ H2SO4 trong dung dịch không thay đổi trong quá trình thí nghiệm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 38,
+        "question": "Acquy chì có cấu tạo như hình vẽ dưới đây: Cực dương là thanh than chì (C) được phủ PbO2 và cực âm là tấm chì (Pb), cùng nhúng vào dung dịch H2SO4 nồng độ 28%. Phản ứng xảy ra khi acquy xả điện là: Pb(s) + PbO2(s) + 2H2SO4(aq) -> 2PbSO4(s) + 2H2O(l) Biết rằng PbSO4 sinh ra từ điện cực nào đều bám hết vào điện cực đó.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode, Pb bị khử và tạo thành PbSO4.",
+          "b": "Tại cathode, PbO2 bị oxi hoá và tạo thành PbSO4.",
+          "c": "Khi acquy xả điện, khối lượng các điện cực tăng lên.",
+          "d": "Nồng độ H2SO4 trong acquy quy chì giảm xuống khi acquy xả điện."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 39,
+        "question": "Nhúng thanh aluminium (Al) và thanh copper (Cu) vào dung dịch H2SO4 1 M. Nối hai thanh với nhau bằng dây dẫn",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại thanh Al xảy ra quá trình oxi hoá Al thành Al3+.",
+          "b": "Tại thanh Cu xảy ra quá trình khử ion Cu2+ thành Cu.",
+          "c": "Tại thanh Cu và thanh Al đều sinh ra khí hydrogen.",
+          "d": "Trên dây dẫn xuất hiện dòng electron chuyển từ thanh Al sang thanh Cu."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 40,
+        "question": "Nhúng thanh zinc (Zn) và thanh than chì (C) vào dung dịch HCl 1 M. Nối hai thanh với nhau bằng dây dẫn.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại thanh Zn xảy ra quá trình oxi hóa Zn thành Zn2+.",
+          "b": "Tại thanh than chì xảy ra quá trình khử C thành CH4.",
+          "c": "Tại thanh than chì xảy ra quá trình khử ion H+ thành H2.",
+          "d": "Trên dây dẫn xuất hiện dòng electron chuyển từ thanh Zn sang thanh than chì."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ]
+  }
+}

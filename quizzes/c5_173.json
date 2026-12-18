@@ -1,0 +1,980 @@
+{
+  "lesson_id": "c5_173",
+  "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 5",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Giải 1 lượt + kiểm chứng tính toán Python. Lưu ý P1-Q2 dùng bảng thế điện cực đề gốc MH2-2025 (Zn-Ag = 1,56V); P3-Q75 tính theo đúng số liệu bảng (1,101 - 0,597 - 0,12 = 0,38V); P2-Q53/55/56 có tham chiếu hình vẽ PDF gốc.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "[MH2 - 2025] Trong số các ion kim loại gồm 22Fe ,Cu++ và 2Zn + , ở điều kiện chuẩn ion nào có tính oxi hóa yếu hơn Ag+ , nhưng mạnh hơn 2Pb + ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2 2 2Fe ,Cu , Zn+ + + .",
+          "B": "22Fe ,Cu++ .",
+          "C": "2Zn + .",
+          "D": "2Cu + ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "[MH2 - 2025] Sức điện động chuẩn lớn nhất của pin Galvani thiết lập từ hai cặp oxi hóa - khử trong số các cặp trên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1, 24 V .",
+          "B": "1,56 V .",
+          "C": "1,60 V .",
+          "D": "0,93 V . ♦ Phát triển đề minh họa Trắc nghiệm nhiều phương án lựa chọn ➢ Mức độ BIẾT"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Kí hiệu cặp oxi hoá - khử ứng với quá trình khử: Al3+ + 3e → Al là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Al/Al3+.",
+          "B": "Fe2+/Fe.",
+          "C": "Al3+/Al.",
+          "D": "Fe3+/Fe."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Kí hiệu cặp oxi hoá - khử ứng với quá trình khử: Mg2+ + 2e → Mg là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Al3+/Al.",
+          "B": "Mg2+/Mg.",
+          "C": "Mg/Mg2+.",
+          "D": "Ca2+/Ca."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "[KNTT - SBT] Kí hiệu cặp oxi hoá - khử ứng với quá trình khử: Fe3+ + 1e → Fe2+ là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe3+/Fe2+.",
+          "B": "Fe2+/Fe.",
+          "C": "Fe3+/Fe.",
+          "D": "Fe2+/Fe3+."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "[KNTT - SBT] Giá trị thế điện cực chuẩn của cặp oxi hoá - khử nào được quy ước bằng 0?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na+/Na.",
+          "B": "2H+/H2.",
+          "C": "Al3+/Al.",
+          "D": "Cl2/2Cl-"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "[KNTT - SBT] Cho dãy sắp xếp các kim loại theo chiều giảm dần tính khử: Na, Mg, Al, Fe. Trong số các cặp oxi hoá - khử sau, cặp nào có giá trị thế điện cực chuẩn nhỏ nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg2+/Mg.",
+          "B": "Fe2+/Fe.",
+          "C": "Na+/Na.",
+          "D": "Al3+/Al."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Trong số các ion: K+, Au3+, Fe2+, Cu2+, ion nào có tính oxi hoá mạnh nhất ở điều kiện chuẩn?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+.",
+          "B": "Fe2+.",
+          "C": "K+.",
+          "D": "Au3+."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Trong số các ion: Na+, Fe3+, Mg2+, Cu2+, ion nào có tính oxi hoá yếu nhất ở điều kiện chuẩn?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+.",
+          "B": "Mg2+.",
+          "C": "Na+.",
+          "D": "Fe3+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Trong số các kim loại: Mg, K, Cu, Fe, kim loại nào có tính khử mạnh nhất ở điều kiện chuẩn?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "K.",
+          "C": "Cu.",
+          "D": "Fe."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "[KNTT - SBT] Cho các cặp oxi hoá - khử của các kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá - khử Li+/Li Mg2+/Mg Zn2+/Zn Ag+/Ag Thế điện cực chuẩn,V -3,040 -2,356 -0,762 +0,799 Trong số các kim loại trên, kim loại có tính khử mạnh nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Zn.",
+          "C": "Ag.",
+          "D": "Li."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Cho các cặp oxi hoá - khử của các kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá - khử Li+/Li Mg2+/Mg Zn2+/Zn Ag+/Ag Thế điện cực chuẩn,V -3,040 -2,356 -0,762 +0,799 Trong số các ion kim loại trên, ion kim loại có tính oxi hóa yếu nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg2+.",
+          "B": "Zn2+.",
+          "C": "Ag+.",
+          "D": "Li+."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Cho các cặp oxi hoá - khử của các kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá - khử Mg2+/Mg Zn2+/Zn Ag+/Ag 2Cu / Cu+ Al3+/Al Thế điện cực chuẩn,V -2,356 -0,762 +0,799 +0,34 -1,676 Trong số các kim loại gồm Mg, Zn và Ag, kim loại có tính khử mạnh hơn Cu nhưng yếu hơn Al ở điều kiện chuẩn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg, Zn.",
+          "B": "Mg, Zn, Ag.",
+          "C": "Zn.",
+          "D": "Ag, Zn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Cho các cặp oxi hoá - khử của các kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá - khử Mg2+/Mg Zn2+/Zn Ag+/Ag 2Cu / Cu+ Al3+/Al Thế điện cực chuẩn,V -2,356 -0,762 +0,799 +0,34 -1,676 Trong số các ion kim loại gồm Mg2+, Zn2+ và Cu2+, ion kim loại có tính oxi hóa mạnh hơn Al3+ nhưng yếu hơn Ag+ ở điều kiện chuẩn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg2+, Zn2+.",
+          "B": "Mg2+, Zn2+, Cu2+.",
+          "C": "Zn2+.",
+          "D": "Zn2+, Cu2+."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "[KNTT - SBT] Trong pin điện hoá Zn - Cu, phản ứng hoá học xảy ra giữa hai dạng nào của các cặp oxi hoá - khử tương ứng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Zn và Cu2+.",
+          "B": "Zn và Cu.",
+          "C": "Zn2+ và Cu2+.",
+          "D": "Zn và Cu2+."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "[KNTT - SBT] Trong quá trình hoạt động của pin điện Zn - Cu,dòng electron di chuyển từ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cực kẽm sang cực đồng.",
+          "B": "cực bên phải sang cực bên trái.",
+          "C": "cathode sang anode.",
+          "D": "cực dương sang cực âm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "[KNTT - SBT] Trong quá trình hoạt động của pin điện Ni - Cu, quá trình xảy ra ở anode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ni → Ni2+ + 2e.",
+          "B": "Cu → Cu2+ + 2e.",
+          "C": "Cu2+ + 2e → Cu.",
+          "D": "Ni2+ + 2e → Ni."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "[CTST - SGK] Trong pin điện hoá, quá trình khử",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "xảy ra ở cực âm.",
+          "B": "xảy ra ở cực dương.",
+          "C": "xảy ra ở cực âm và cực dương.",
+          "D": "không xảy ra ở cả cực âm và cực dương."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "[SGK – CTST] Khi pin Galvani Zn – Cu hoạt động thì nồng độ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+ giảm, Zn2+ tăng.",
+          "B": "Cu2+ giảm, Zn2+ giảm.",
+          "C": "Cu2+ tăng, Zn2+ tăng.",
+          "D": "Cu2+ tăng, Zn2+ giảm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "question": "[CTST - SGK] Điện phân CaCl2 nóng chảy, ở cathode xảy ra quà trình nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Oxi hóa ion Ca2+.",
+          "B": "Khử ion Ca2+.",
+          "C": "Oxi hóa ion Cl-.",
+          "D": "Khử ion Cl-."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "[CTST - SBT] Khi điện phân NaCl nóng chảy (điện cực trơ), ở cathode thu được chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCl.",
+          "B": "Cl2.",
+          "C": "Na.",
+          "D": "NaOH"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 22,
+        "question": "[KNTT - SBT] Ion kim loại nào sau đây bị điện phân trong dung dịch (với điện cực graphite)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na+.",
+          "B": "2+Cu .",
+          "C": "2+Ca .",
+          "D": "+K ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "question": "[CD - SBT] Khi điện phân dung dịch CuSO4, ion nào sẽ điện phân đầu tiên ở cathode?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+.",
+          "B": "H+ (của nước).",
+          "C": "SO42-.",
+          "D": "OH- (của nước)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "[KNTT - SBT] Phản ứng hóa học chính xảy ra trong quá trình điện phân nóng chảy Al2O3 trong 3NaF.AlF3 là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2AlF3 → 2Al + 3F2.",
+          "B": "2NaF → Na + F2.",
+          "C": "2H2O → 2H2 + O.",
+          "D": "2Al2O3 → 4Al + 3O2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 25,
+        "question": "[KNTT - SBT] Cho các cặp oxi hóa – khử và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử + 22H /H 2+Cu /Cu 2+Fe /Fe +Ag /Ag Thế điện cực chuẩn (V) 0,00 +0,34 -0,44 +0,799 Khi điện phân dung dịch chứa đồng thời bốn loại cation ở trên với nồng độ mol bằng nhau, cation đầu tiên bị điện phân đầu tiên ở cathode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2+Cu .",
+          "B": "+Ag .",
+          "C": "+H .",
+          "D": "2+Fe ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "[CTST - SBT] Trong quá trình điện phân dung dịch NaCl (điện cực trơ), ở cathode xảy ra",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sự oxi hóa cation Na+.",
+          "B": "Sự oxi hóa phân tử H2O.",
+          "C": "Sự khử phân tử H2O.",
+          "D": "Sự khử cation Na+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 27,
+        "question": "[CTST - SBT] Sản phẩm thu được khi điện phân dung dịch KCl (điện cực trơ, có mang ngăn) gồm",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "K và Cl2.",
+          "B": "K, H2 và Cl2.",
+          "C": "KOH, H2 và Cl2.",
+          "D": "KOH, O2 và HCl"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 28,
+        "question": "[KNTT - SBT] Trong công nghiệp, việc tinh chế đồng từ đồng thô được thực hiện bằng phương pháp điện phân dung dịch với anode làm bằng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "graphite.",
+          "B": "platinum.",
+          "C": "thép.",
+          "D": "đồng thô."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "[KNTT - SBT] Trong quá trình mạ bạc cho một chiếc vòng bằng thép thì ở anode xảy ra quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag → +Ag + 1e.",
+          "B": "Fe → 2+Fe + 2e.",
+          "C": "2H2O → 4 +H + O2 + 4e.",
+          "D": "C → 4+C + 4e. ➢ Mức độ HIỂU"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 30,
+        "question": "[KNTT - SBT] Trong nước,thế điện cực chuẩn của kim loại Mn+/M càng nhỏ thì dạng khử có tính khử …(I)… và dạng oxi hoá có tính oxi hoá …(II)…. Các cụm từ cần điền vào (I) và (II) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "càng mạnh và càng yếu.",
+          "B": "càng mạnhvà càng mạnh.",
+          "C": "càng yếu và càng yếu.",
+          "D": "càng yếu và càng mạnh."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "[KNTT - SBT] Cho phản ứng hoá học: Cu + 2Ag+ → Cu2+ + 2Ag. Phát biểu nào sau đây về phản ứng trên là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag+ khử Cu thành Cu2+.",
+          "B": "Cu2+ có tính oxi hoá mạnh hơn Ag+.",
+          "C": "Cu có tính khử yếu hơn Ag.",
+          "D": "Cu là chất khử, Ag+ là chất oxi hoá."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 32,
+        "question": "[KNTT - SBT] Cho các cặp oxi hoá - khử và thế điện cực chuẩn tương ứng: Cặp oxi hoá-khử Cr2+ /Cr Cr3+/ Cr2+ Zn2+/Zn Ni2+/Ni Thế điện cực chuẩn (V) -0,91 -0,41 -0,76 -0,26 Phản ứng nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Zn + Cr3+ ⟶ Zn2+ + Cr2+.",
+          "B": "Zn + Cr2+ ⟶ Zn2+ + Cr.",
+          "C": "Zn + Cr3+ ⟶ Zn2+ + Cr.",
+          "D": "Ni + Cr3+⟶ Ni2+ + Cr2+"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 33,
+        "question": "Phản ứng nào sau đây chứng tỏ Fe2+ có tính khử yếu hơn so với Cu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe +Cu2+ → Fe2+ + Cu.",
+          "B": "2Fe3+ + Cu → 2Fe2+ + Cu2+.",
+          "C": "Fe2+ + Cu → Cu2+ + Fe.",
+          "D": "Cu2+ + 2Fe2+ → 2Fe3+ + Cu."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 34,
+        "question": "(QG.15) Kim loại Fe không phản ứng với chất nào sau đây trong dung dịch?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CuSO4.",
+          "B": "MgCl2.",
+          "C": "FeCl3.",
+          "D": "AgNO3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "(C.07) Để khử ion Fe3+ trong dung dịch thành ion Fe2+ có thể dùng một lượng dư",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "kim loại Mg.",
+          "B": "kim loại Cu.",
+          "C": "kim loại Ba.",
+          "D": "kim loại Ag."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "X là kim loại phản ứng được với dung dịch H2SO4 loãng, Y là kim loại tác dụng được với dung dịch Fe(NO3)3. Hai kim loại X, Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag, Mg.",
+          "B": "Cu, Fe.",
+          "C": "Fe, Cu.",
+          "D": "Mg, Ag."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "[MH - 2021] Cho từ từ đến dư kim loại X vào dung dịch FeCl3, sau khi phản ứng xảy ra hoàn toàn thu được dung dịch Y chứa hai muối. X là kim loại nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Zn.",
+          "C": "Cu.",
+          "D": "Na."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 38,
+        "question": "[CD – SBT]. Một pin Galvani được cấu tạo bởi hai cặp oxi hoá – khử sau: (1) Ag+ + 1e → Ag o Ag /AgE + = 0,799 V (2) Ni2+ + 2e → Ni o Ni / NiE + = -0,257 V Khi pin làm việc ở điều kiện chuẩn, nhận định nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag được tạo ra ở cực dương, Ni được tạo ra ở cực âm.",
+          "B": "Ag được tạo ra ở cực dương, Ni2+ được tạo ra ở cực âm.",
+          "C": "Ag+ được tạo ra ở cực âm và Ni được tạo ra ở cực dương.",
+          "D": "Ag được tạo ra ở cực âm và Ni2+ được tạo ra ở cực dương."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 39,
+        "question": "[KNTT - SBT] Phản ứng hoá học xảy ra trong pin điện hoá Sn - Cu: Sn + Cu2+ → Sn2+ + Cu Trong quá trình hoạt động của pin điện hoá, nhận định nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khối lượng của điện cực Sn tăng.",
+          "B": "Nồng độ Sn2+ trong dung dịch tăng.",
+          "C": "Khối lượng của điện cực Cu giảm.",
+          "D": "Nồng độ Cu2+ trong dung dịch tăng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 40,
+        "question": "[KNTT – SBT] Một pin điện hoá có điện cực Zn nhúng trong dung dịch ZnSO4 vả điện cực Cu nhúng trong dung dịch CuSO4. Sau một thời gian pin đó phóng điện thì",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "khối lượng điện cực Zn giảm còn khối lượng điện cực Cu tăng.",
+          "B": "khối lượng điện cực Zn tăng còn khối lượng điện cực Cu giảm.",
+          "C": "khối lượng cả hai điện cực Zn và Cu đều tăng.",
+          "D": "khối lượng cả hai điện cực Zn và Cu đều giảm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 41,
+        "question": "[CD – SBT]. Sức điện động chuẩn của pin Galvani được tính như thế nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Bằng hiệu của thế điện cực chuẩn tương ứng của điện cực dương và điện cực âm.",
+          "B": "Bằng tổng của thế điện cực chuẩn tương ứng của điện cực dương và điện cực âm.",
+          "C": "Bằng tích của thế điện cực chuẩn tương ứng của điện cực dương và điện cực âm.",
+          "D": "Bằng thương của thế điện cực chuẩn tương ứng của điện cực dương và điện cực âm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 42,
+        "question": "[KNTT – SBT] Thiết lập pin điện hóa ở điều kiện chuẩn gồm hai điện cực tạo bởi các cặp oxi hóa – khử Ni2+/Ni ( Ni / NiE 0, 257V+ =− ) và Cd2+/Cd ( Cd /CdE 0, 403V+ =− ). Sức điện động chuẩn của pin điện hoá trên là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "+0,146 V.",
+          "B": "0,000 V.",
+          "C": "-0,146 V.",
+          "D": "+0,660 V."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "[CD – SBT] Nếu thế khử chuẩn của điện cực dương là 0,80 V và thế khử chuẩn của điện cực âm là –0,76 V thì sức điện động chuẩn của pin Galvani tạo từ hai điện cực trên là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1,56 V.",
+          "B": "-1,56 V.",
+          "C": "0,04 V.",
+          "D": "-0,04 V."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 44,
+        "question": "[KNTT - SBT] Cho các cặp oxi hoá - khử và thế điện cực chuẩn tương ứng: Cặp oxi hoá-khử Cu2+/Cu Zn2+/Zn Fe2+/Fe Ag+/Ag Thế điện cực chuẩn (V) +0,34 -0,762 -0,44 +0,799 Pin có sức điện động lớn nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Pin Zn -Cu.",
+          "B": "Pin Fe-Cu.",
+          "C": "Pin Cu-Ag.",
+          "D": "Pin Fe-Ag."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 45,
+        "question": "[KNTT - SBT] Sức điện động chuẩn của pin điện hoá H2–Cu (gồm hai điện cực ứng với hai cặp oxihoá – khử là 2H+/H2 và Cu2+/Cu) đo được bằng vôn kế có điện trở vô cùng lớn là 0,340V. Từ đó, xác định được thế điện cực chuẩn của cặp Cu2+/ Cu là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "-0,340V.",
+          "B": "0,000V.",
+          "C": "0,680 V.",
+          "D": "+0,340 V."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 46,
+        "question": "[CTST - SBT] Nhận xét nào sau đây đúng về quá trình điện phân ở hai điện cực?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cation nhường electron ở cathode",
+          "B": "Anion nhận electron ở anode",
+          "C": "Sự oxi hóa xảy ra ở anion",
+          "D": "Sự oxi hóa xảy ra ở cathode."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "[CTST - SBT] Khi điện phân dung dịch NaCl (điện cực trơ) thì",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ở cực âm xảy ra quá trình oxi hóa H2O à ở cực dương xảy ra quá trình khử ion Cl-.",
+          "B": "Ở cực dương xảy ra quá trình oxi hóa ion Na+ à ở cực âm xảy ra quá trình khử ion Cl-.",
+          "C": "Ở cực âm xảy ra quá trình khử H2O à ở cực dương xảy ra quá trình oxi hóa ion Cl-.",
+          "D": "Ở cực âm xảy ra quá trình khử ion Na+ à ở cực dương xảy ra quá trình oxi hóa ion Cl-."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 48,
+        "question": "[CTST - SBT] Tiến hành điện phân dung dịch NaCl bằng điện cực trơ, thu được một khí Y duy nhất. Điều khẳng định nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Y là khí oxygen.",
+          "B": "Y là khí chlorine.",
+          "C": "Y là khí hydrogen.",
+          "D": "Có dùng màng ngăn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 49,
+        "question": "[CTST - SBT] Điện phân dung dịch CuSO4 với hai điện cực trơ. Sau một thời gian, màu xanh của dung dịch nhạt dần do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khí H2 sinh ra đã khử màu của dung dịch.",
+          "B": "Dung dịch bị pha loãng dần nên màu xanh nhạt dần.",
+          "C": "Ion Cu2+ bị khử dần thành đồng kim loại.",
+          "D": "Ion Cu2+ được tạo thêm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 50,
+        "question": "[CTST - SBT] Điện phân dung dịch CuSO4 với anode bằng đồng (anode tan) và điện phân dung dịch CuSO4 với anode bằng graphite (điện cực trơ) đều có đặc điểm chung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ở cathode xảy ra sự oxi hóa: 222H O 2e 2OH H−+ → +",
+          "B": "Ở anode xảy ra sự khử: 222H O O 4H 4e+→ + +",
+          "C": "Ở anode xảy ra sự oxi hóa: 2Cu Cu 2e+→+",
+          "D": "Ở cathode xảy ra sự khử: 2Cu 2e Cu+ +→"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 51,
+        "question": "[KNTT - SBT] Việc duy trì điện áp thấp (⁓ 5 V) trong quá trình điện phân nóng chảy Al2O3 trong 3NaF. AlF3 nhằm ngăn cản quá trình nào sau đây xảy ra ở cathode?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3+Al + 3e → Al.",
+          "B": "+Na + 1e → Na.",
+          "C": "F2 + 2e → 2 -F .",
+          "D": "O2 + 4e → 2-O . Trắc nghiệm đúng sai"
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 52,
+        "question": "[CD - SGK] Thế điện cực chuẩn của cặp M+/M (M là kim loại) bằng -3,040 V. Cho các phát biểu liên quan đến cặp oxi hóa – khử M+/M.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "M là kim loại có tính khử mạnh.",
+          "b": "Ion M+ có tính oxi hóa yếu.",
+          "c": "M là kim loại có tính khử yếu.",
+          "d": "Ion M+ có tính oxi hóa mạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 53,
+        "question": "[KNTT - SBT] Xét pin Galvani tạo bởi hai điện cực kim loại:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "A là anode, E là cathode, C là cầu muối.",
+          "b": "Nếu Alà Zn thì B phải là ZnSO4.",
+          "c": "Nếu C chứa KNO3 thì ion K+ được chuyển từ C vào D.",
+          "d": "Chiều dòng điện ở mạch ngoài từ A sang E."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 54,
+        "question": "[KNTT - SBT] Trong một pin điện hoá xảy ra phản ứng sau: Cu + 2Fe3+⟶Cu2+ + 2Fe2+",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại Cu bị oxi hoá bởi Fe3+.",
+          "b": "Tính khử của Cu lớn hơn tính khử của Fe2+.",
+          "c": "Cathode của pin là điện cực ứng với cặp Fe3+/Fe.",
+          "d": "Cặp Cu2+/Cu có thế điện cực chuẩn lớn hơn cặp Fe3+/Fe2+."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 55,
+        "question": "[KNTT - SBT] Một pin điện hoá Zn - H2 được thiết lập ở điều kiện chuẩn như hình vẽ sau (vôn kế có điện trở rất lớn).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá - khử Zn2+/Zn là 0,762V.",
+          "b": "Quá trình khử xảy ra ở cathode là: 2H+ + 2e → H2.",
+          "c": "Chất điện li trong cầu muối là KCl.",
+          "d": "Phản ứng hoá học xảy ra trong pin là: Zn + 2H+ ⟶ Zn2+ + H2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 56,
+        "question": "[KNTT - SBT] Xét quá trình hoạt động của một pin điện hoá Cu – Ag được thiết lập ở các điều kiện như hình vẽ bên. Cho thế điện cực chuẩn của các cặp Cu2+/Cu và Ag+/Ag lần lượt là +0,340 V vả +0,799 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Giá trị sức điện động chuẩn của pin điện hoá trên là 0,459 V.",
+          "b": "Ở anode xảy ra quá trình oxi hoá Cu, ở cathode xảy ra quá trình khử Ag+.",
+          "c": "Điện cực Cu tăng khối lượng, điện cực Ag giảm khối lượng.",
+          "d": "Phản ứng hoá học xảy ra trong pin: Cu + 2Ag+→ Cu2+ + 2Ag."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 57,
+        "question": "[CD - SGK] Cho các phát biểu về pin mặt trời.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Pin mặt trời biến đổi trực tiếp quang năng thành điện năng",
+          "b": "Pin mặt trời là nguồn năng lượng xanh.",
+          "c": "Khi hoạt động, pin mặt trời không gây hiệu ứng nhà kính.",
+          "d": "Khi hoạt động pin mặt trời gây mưa acid và làm trái đất nóng lên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 58,
+        "question": "[CD – SBT] Cho các phát biểu về pin nhiên liệu:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cho hiệu suất chuyển hoá điện năng cao.",
+          "b": "Biến đổi trực tiếp hoá năng thành điện năng nhờ quá trình oxi hoá trực tiếp nhiên liệu.",
+          "c": "Pin nhiên liệu hydrogen gây ô nhiễm môi trường khi hoạt động.",
+          "d": "Hoạt động liên tục không nghỉ nếu nhiên liệu được cung cấp liên tục."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 59,
+        "question": "[CD – SBT] Cho các phát biểu về acquy:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Một ưu điểm của acquy là tái sử dụng được nhiều lần.",
+          "b": "Phản ứng xảy ra trong acquy cũng giống như phản ứng xảy ra trong pin Galvani nhưng có thể đảo ngược.",
+          "c": "Acquy không gây ô nhiễm môi trường.",
+          "d": "Acquy là nguồn điện hoá học có thể hoạt động liên tục."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 60,
+        "question": "[CD - SGK] Cho các phát biểu:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng xảy ra trong pin điện hoá là tự diễn biến, trong bình điện phân là không tự diễn biến.",
+          "b": "Phản ứng xảy ra trong pin điện hoá là không tự diễn biến, trong bình điện phân là tự diễn biến.",
+          "c": "Cực dương của bình điện phân được gọi là anode, của pin điện hoá được gọi là cathode.",
+          "d": "Cực dương của bình điện phân được gọi là cathode, của pin điện hoá được gọi là anode."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 61,
+        "question": "[CD - SGK] Xét quá trình điện phân dung dịch NaCl bão hoà không có màng ngăn:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quá trình xảy ra tại cathode là Na+ + 1e → Na",
+          "b": "Quá trình xảy ra tại anode là 2Cl- → Cl2 + 2e",
+          "c": "Dung dịch thu được sau phản ứng là dung dịch NaOH.",
+          "d": "Cho mẩu giấy màu vào dung dịch sau phản ứng thấy mẩu giấy mất màu."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 62,
+        "question": "[KNTT - SBT] Trong quá trình điện phân dung dịch CuSO4 với anode bằng đồng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở anode xảy ra quá trình oxi hóa nước.",
+          "b": "Khối lượng anode không thay đổi.",
+          "c": "Nồng độ CuSO4 trong dung dịch giảm dần.",
+          "d": "Khối lượng cathode tăng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 63,
+        "question": "[CTST - SBT] Hiện tượng điện phân có nhiều ứng dụng trong thực tiễn sản xuất và đời sống như luyện kim, tinh chế kim loại, mạ điện, …",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong quá trình điện phân dung dịch, khối lượng dung dịch luôn giảm.",
+          "b": "Trong quá trình điện phân dung dịch, ở cathode luôn xảy ra quá trình khử.",
+          "c": "Trong quá trình điện phân dung dịch NaCl (điện cực trơ, có màng ngăn), pH của dung dịch tăng.",
+          "d": "Trong quá trình điện phân dung dịch, cathode luôn thu được kim loại. Trắc nghiệm trả lời ngắn"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 64,
+        "question": "Cho các cặp oxi hoá - khử của kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá - khử Na+/Na Ca2+/Ca Cu2+/Cu Ni2+/Ni Au3+/Au Thế điện cực chuẩn (V) -2,713 -2,84 +0,34 -0,257 +1,52 Trong các kim loại (1) Na, (2) Ca, (3) Cu, (4) Ni, (5) Au, hãy liệt kê theo số thứ tự tăng dần các kim loại tác dụng được với dung dịch HCl ở điều kiện chuẩn, giải phóng khí H2 (ví dụ 12, 135, 1345, ..) ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 65,
+        "question": "Cho các cặp oxi hoá – khử của kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá - khử Cu2+/Cu Ni2+/Ni Zn2+/Zn Mg2+/Mg Na+/Na Ag+/Ag Fe3+/Fe2+ Thế điện cực chuẩn (V) +0,34 -0,257 -0,762 -2,356 - 2,713 +0,799 +0,771 Trong các kim loại: (1) Cu, (2) Ni, (3) Zn, (4) Mg, (5) Na, (6) Ag. Hãy sắp xếp theo số thứ tự tăng dần các kim loại trong dãy phản ứng được với dung dịch FeCl3 ở điều kiện chuẩn (ví dụ 14, 235, 1456, …) ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "12345"
+      },
+      {
+        "id": 66,
+        "question": "Biết + =−2 Mn / MnE 1,180 V. Cho các phản ứng sau: (1) Mg2+ (aq) + Pb (s) -> Pb2+ (aq) + Mg (s) (2) O2 (g) + 4H+ (aq) + 2Zn (s) -> 2H2O (l) + 2Zn2+ (aq) (3) Ni (s) + Sn2+ (aq) -> Ni2+ (aq) + Sn (s) (4) Fe (s) + Mn2+ (aq) -> Fe2+ (aq) + Mn (s) Hãy sắp xếp theo số thứ tự tăng dần các phản ứng không tự xảy ra ở điều kiện chuẩn (ví dụ 12, 34, 134, ..) ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 67,
+        "question": "Điện phân dung dịch hỗn hợp gồm: NaCl, Mg(NO3)2, ZnCl2; CuSO4 và Fe2(SO4)3 điện cực graphite. Trong các kim loại: (1) Na, (2) Mg, (3) Zn, (4) Cu, (5) Fe. Hãy sắp xếp số thứ tự kim loại sinh ra tại cathode theo thứ tự xuất hiện trước đến sau khi điện phân hoàn toàn hỗn hợp trên (ví dụ 32, 254, ..) ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "453"
+      },
+      {
+        "id": 68,
+        "question": "[CTST - SBT] Điện phân với điện cực trơ, có màng ngăn các dung dịch sau: (1) KCl, (2) CuSO4, (3) AgNO3, (4) CuCl2, (5) MgCl2, (6) NiSO4, (7) ZnCl2. Hãy sắp xếp theo số thứ tự tăng dần các dung dịch sau điện phân có pH < 7 (ví dụ 13, 235, …) ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "236"
+      },
+      {
+        "id": 69,
+        "question": "[KNTT - SBT] Lắp ráp pin điện hoá Sn -Cu ở điều kiện chuẩn. Cho biết các giá trị thế điện cực chuẩn: Sn /SnE 0,137V+ =− và Cu /CuE 0,340V+ =+ . Sức điện động của pin điện hóa trên là bao nhiêu vôn? Kết quả làm tròn đến hàng phần trăm. ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "0,48"
+      },
+      {
+        "id": 70,
+        "question": "[CTST - SBT] Cho pin điện hóa Al-Cu. Biết 3Al /AlE +  = -1,66 V và 2Cu /CuE +  = 0,34 V. Sức điện động chuẩn của pin điện hóa Al – Cu bằng bao nhiêu V? ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 71,
+        "question": "[CTST - SBT] Cho pin(Mg Ag)E − = 3,17 V và 2Mg /MgE +  = -2,37 V. Tính thế điện cực chuẩn của cặp oxi hóa-khử Ag+/Ag ( Ag /AgE +  ). Kết quả làm tròn đến hàng phần mười. ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "0,8"
+      },
+      {
+        "id": 72,
+        "question": "[KNTT - SBT] Một pin Galvani được lắp ghép từ hai điện cực tạo bởi hai cặp oxi hoá - khử là Pb2+/Pb (Epb2+/pb = - 0,126 v) và Fe3+/Fe2+ (EFe3+/Fe2+ = +0,771 V). Sức điện động chuẩn của pin Galvani trên là bao nhiêu vôn? (Làm tròn kết quả đến phần trăm). ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "0,9"
+      },
+      {
+        "id": 73,
+        "question": "[KNTT - SBT] Sức điện động chuẩn của một pin Galvani (được lắp ghép từ hai điện cực tạo bởi hai cặp oxi hoá - khử là 2H+/H2 và Ag+/Ag) đo được bằng vôn kế có điện trở vô cùng lớn là 0,771 V. Từ kết quả trên, xác định được thế điện cực chuẩn của cặp Ag+/Ag là bao nhiêu vôn? (Làm tròn kết quả đến phần trăm). ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "0,77"
+      },
+      {
+        "id": 74,
+        "question": "[KNTT - SBT] Một pin điện hoá được thiết lập từ hai điện cực tạo bởi hai cặp oxi hoá - khử là M2+/M và Ag+/Ag. Cho biết: Cặp oxi hoá - khử Fe2+/Fe Ni2+/Ni Sn2+/Sn Cu2+/Cu Ag+/Ag Thế điện cực chuẩn (V) -0,44 -0,257 -0,137 +0,340 +0,799 Nếu M là một trong số các kim loại: Fe, Ni, Sn, Cu thì sức điện động chuẩn lớn nhất của pin bằng bao nhiêu vôn? Kết quả làm tròn đến hàng phần trăm. ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "1,24"
+      },
+      {
+        "id": 75,
+        "question": "[KNTT - SBT] Cho các pin điện hoá và sức điện động chuẩn tương ứng: Pin điện hóa Ni- Sn Zn-Cu Sn -Cu Sức điện động chuẩn (V) 0,12 1,101 0,597 Sức điện động chuẩn của pin Ni - Zn bằng bao nhiêu V? (Làm tròn kết quả đến phần trăm.) ĐÁP SỐ:………..",
+        "image": null,
+        "table_html": null,
+        "answer": "0,38"
+      }
+    ]
+  }
+}

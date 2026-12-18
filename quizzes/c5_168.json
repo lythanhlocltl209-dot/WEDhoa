@@ -1,0 +1,365 @@
+{
+  "lesson_id": "c5_168",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 5 SỐ 03",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Key ngắn đã giải 1 lượt + kiểm chứng tính toán bằng Python. Đối chiếu lại bằng PDF đáp án viết tay khi cần.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Cho các cặp oxi hoá - khử của các kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá - khử Li+/Li Mg2+/Mg Zn2+/Zn Ag+/Ag Thế điện cực chuẩn,V -3,040 -2,356 -0,762 +0,799 Trong số các kim loại trên, kim loại có tính khử mạnh nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Zn.",
+          "C": "Ag.",
+          "D": "Li."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Trong số các ion: Na+, Fe3+, Mg2+, Cu2+, ion nào có tính oxi hoá yếu nhất ở điều kiện chuẩn?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+.",
+          "B": "Mg2+.",
+          "C": "Na+.",
+          "D": "Fe3+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Khi pin Galvani Zn – Cu hoạt động thì nồng độ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu2+ giảm, Zn2+ tăng.",
+          "B": "Cu2+ giảm, Zn2+ giảm.",
+          "C": "Cu2+ tăng, Zn2+ tăng.",
+          "D": "Cu2+ tăng, Zn2+ giảm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Cho phản ứng hoá học: Cu + 2Ag+ → Cu2+ + 2Ag. Phát biểu nào sau đây về phản ứng trên là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag+ khử Cu thành Cu2+.",
+          "B": "Cu2+ có tính oxi hoá mạnh hơn Ag+.",
+          "C": "Cu có tính khử yếu hơn Ag.",
+          "D": "Cu là chất khử, Ag+ là chất oxi hoá."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Trong quá trình điện phân KCl nóng chảy với các điện cực trơ, ở cathode xảy ra quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oxi hóa ion +K .",
+          "B": "khử ion +K .",
+          "C": "oxi hóa ion -Cl .",
+          "D": "khử ion -Cl ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Ion kim loại nào sau đây bị điện phân trong dung dịch (với điện cực graphite)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na+.",
+          "B": "2+Cu .",
+          "C": "2+Ca .",
+          "D": "+K ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "[Khi điện phân dung dịch gồm CuSO4 1,0 M và H2SO4 0,5 M, quá trình khử đầu tiên xảy ra ở cathode là.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2H2O + 2e → H2 + 2 -OH .",
+          "B": "2+Cu + 2e → Cu.",
+          "C": "2- + 4 2 2SO + 4H +2e SO + 2H O.→",
+          "D": "2 +H + 2e → H2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Cho các cặp oxi hóa – khử và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử + 22H /H 2+Cu /Cu 2+Fe /Fe +Ag /Ag Thế điện cực chuẩn (V) 0,00 +0,34 -0,44 +0,799 Khi điện phân dung dịch chứa đồng thời bốn loại cation ở trên với nồng độ mol bằng nhau, cation đầu tiên bị điện phân đầu tiên ở cathode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2+Cu .",
+          "B": "+Ag .",
+          "C": "+H .",
+          "D": "2+Fe ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Trong công nghiệp, việc tinh chế đồng từ đồng thô được thực hiện bằng phương pháp điện phân dung dịch với anode làm bằng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "graphite.",
+          "B": "platinum.",
+          "C": "thép.",
+          "D": "đồng thô."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Trong quá trình mạ bạc cho một chiếc vòng bằng thép thì ở anode xảy ra quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag → +Ag + 1e.",
+          "B": "Fe → 2+Fe + 2e.",
+          "C": "2H2O → 4 +H + O2 + 4e.",
+          "D": "C → 4+C + 4e."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Thứ tự một số cặp oxi hoá - khử trong dãy điện hoá như sau: Fe2+/Fe; Cu2+/Cu; Fe3+/Fe2+. Cặp chất không phản ứng với nhau là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe và dung dịch CuCl2.",
+          "B": "Fe và dung dịch FeCl3.",
+          "C": "dung dịch FeCl2 và dung dịch CuCl2.",
+          "D": "Cu và dung dịch FeCl3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Một pin Galvani được cấu tạo bởi hai cặp oxi hoá – khử sau: (1) Ag+ + 1e → Ag o Ag /AgE + = 0,799 V (2) Ni2+ + 2e → Ni o Ni / NiE + = -0,257 V Khi pin làm việc ở điều kiện chuẩn, nhận định nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag được tạo ra ở cực dương, Ni được tạo ra ở cực âm.",
+          "B": "Ag được tạo ra ở cực dương, Ni2+ được tạo ra ở cực âm.",
+          "C": "Ag+ được tạo ra ở cực âm và Ni được tạo ra ở cực dương.",
+          "D": "Ag được tạo ra ở cực âm và Ni2+ được tạo ra ở cực dương."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Cho bột Fe vào dung dịch AgNO3 dư, sau khi phản ứng xảy ra hoàn toàn, thu được dung dịch gồm các chất tan:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe(NO3)2, AgNO3.",
+          "B": "Fe(NO3)3, AgNO3.",
+          "C": "Fe(NO3)2, Fe(NO3)3.",
+          "D": "Fe(NO3)2, AgNO3, Fe(NO3)3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Khi điện phân dung dịch gồm CuSO4 và HCl (sử dụng điện cực trơ, có màng ngăn xốp), chất khí đầu tiên thoát ra ở anode là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "O2.",
+          "B": "Cl2.",
+          "C": "H2.",
+          "D": "SO2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Một học sinh thực hiện ba thí nghiệm ở điều kiện chuẩn và quan sát được các hiện tượng sau: (1) Đồng kim loại không phản ứng được với dung dịch Pb(NO3)2 1M. (2) Chì kim loại tan trong dung dịch AgNO3 1M và xuất hiện tinh thể Ag. (3) Bạc kim loại không phản ứng với dung dịch Cu(NO3)2 1M. Trật tự nào sau đây thể hiện đúng mức độ khử của 3 kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu > Pb > Ag.",
+          "B": "Pb > Cu > Ag.",
+          "C": "Cu > Ag > Pb.",
+          "D": "Pb > Ag > Cu."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Điện phân dung dịch CuSO4 với anode bằng đồng (anode tan) và điện phân dung dịch CuSO4 với anode bằng graphite (điện cực trơ) đều có đặc điểm chung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ở cathode xảy ra sự oxi hóa: 222H O 2e 2OH H−+ → +",
+          "B": "Ở anode xảy ra sự khử: 222H O O 4H 4e+→ + +",
+          "C": "Ở anode xảy ra sự oxi hóa: 2Cu Cu 2e+→+",
+          "D": "Ở cathode xảy ra sự khử: 2Cu 2e Cu+ +→"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Khi điện phân dung dịch (có màng ngăn) gồm NaCl, HCl, CuCl2 và quỳ tím. Màu dung dịch biến đổi như thế nào khi điện phân đến hết NaCl?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đỏ → không màu → xanh.",
+          "B": "Xanh → không màu → đỏ.",
+          "C": "Xanh → không màu → đỏ.",
+          "D": "Hồng → không màu → xanh."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Cho các phát biểu về pin nhiên liệu: (a) Khác với acquy, chất phản ứng của pin nhiên liệu phải được cung cấp liên tục từ nguồn bên ngoài. (b) Pin nhiên liệu tạo ra điện năng nhờ năng lượng mặt trời. (c) Pin nhiên liệu biến đổi trực tiếp năng lượng hoá học thành điện năng. (d) Một trong những hạn chế của pin nhiên liệu là sự lưu trữ nhiên liệu. (e) Khi sử dụng, pin nhiên liệu hydrogen không gây ô nhiễm môi trường. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Trong phòng thí nghiệm, một học sinh nhúng thanh đồng có khối lượng 12,340 g vào 255 mL dung dịch AgNO3 0,125M. Bằng quan sát, học sinh đó đã khẳng định có phản ứng xảy ra.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch từ không màu chuyển sang màu nâu đỏ.",
+          "b": "Phương trình hóa học của phản ứng: Cu + 2AgNO3 → Cu(NO3)2 + 2Ag",
+          "c": "Tính oxi hóa của Cu2+ mạnh hơn Ag+.",
+          "d": "Giả thuyết toàn bộ lượng Ag giải phóng đều bám vào thanh đồng thì khối lượng thanh đồng sau khi phản ứng kết thúc là 13,35."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Một pin điện hoá Zn - H2 được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có điện trở rất lớn).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá - khử Zn2+/Zn là 0,762V.",
+          "b": "Quá trình khử xảy ra ở cathode là: 2H+ + 2e → H2.",
+          "c": "Chất điện li trong cầu muối là KCl.",
+          "d": "Phản ứng hoá học xảy ra trong pin là: Zn + 2H+ ⟶ Zn2+ + H2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Xét quá trình điện phân dung dịch NaCl bão hoà không có màng ngăn:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quá trình xảy ra tại cathode là Na+ + 1e → Na",
+          "b": "Quá trình xảy ra tại anode là 2Cl- → Cl2 + 2e",
+          "c": "Dung dịch thu được sau phản ứng là dung dịch NaOH.",
+          "d": "Cho mẩu giấy màu vào dung dịch sau phản ứng thấy mẩu giấy mất màu."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Điện phân dung dịch MSO4 (M là kim loại) với điện cực trơ, cường độ dòng điện không đổi. Sau thời gian t giây, thu được a mol khí ở anode. Nếu thời gian điện phân là 2t giây thì tổng số mol khí thu được ở cả hai điện cực là 2,5a mol. Giả sử hiệu suất điện phân là 100%, khí sinh ra không tan trong nước.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại thời điểm 2t giây, có bọt khí ở cathode.",
+          "b": "Tại thời điểm t giây, ion M2+ chưa bị điện phân hết.",
+          "c": "Dung dịch sau điện phân có pH < 7.",
+          "d": "Khi thu được 1,8a mol khí ở anode thì vẫn chưa xuất hiện bọt khí ở cathode."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho kim loại Fe lần lượt phản ứng với các dung dịch: FeCl3, Cu(NO3)2, AgNO3, MgCl2. Có bao nhiêu trường hợp xảy ra phản ứng hóa học?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Điện phân dung dịch hỗn hợp gồm: NaCl, Mg(NO3)2, ZnCl2; CuSO4 và Fe2(SO4)3 điện cực graphite. Sau khi điện phân hoàn toàn thu được bao nhiêu kim loại ở cathode?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Một pin điện hoá được thiết lập từ hai điện cực tạo bởi hai cặp oxi hoá - khử là M2+/M và Ag+/Ag. Cho biết: Cặp oxi hoá - khử Fe2+/Fe Ni2+/Ni Sn2+/Sn Cu2+/Cu Ag+/Ag Thế điện cực chuẩn (V) -0,44 -0,257 -0,137 +0,340 +0,799 Nếu M là một trong số các kim loại: Fe, Ni, Sn, Cu thì sức điện động chuẩn lớn nhất của pin bằng bao nhiêu vôn? Kết quả làm tròn đến hàng phần trăm.",
+        "image": null,
+        "table_html": null,
+        "answer": "1,24"
+      },
+      {
+        "id": 4,
+        "question": "Điện phân với điện cực trơ, có màng ngăn những dung dịch sau: NaCl, CuSO4, K2SO4, AgNO3, CuCl2. Có bao nhiêu dung dịch sau điện phân có pH < 7?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Trong thí nghiệm điện phân dung dịch CuSO4, điện cực graphite (than chì). Cho các phát biểu sau: (1) Tại cathode xảy ra sự khử Cu2+ trước, sau đó mới đến sự khử của nước. (2) Tại anode chỉ xảy ra sự oxi hóa của nước tạo khí hydrogen. (3) Sau điện phân, khối lượng cathode tăng lên. (4) Theo thời gian điện phân, pH của dung dịch giảm dần. (5) Khi vừa bắt đầu điện phân, cả hai điện cực đều có khí thoát ra. Có bao nhiêu phát biểu đúng trong các phát biểu trên?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Muốn mạ đồng một tấm sắt có diện tích tổng cộng 200 cm2, người ta dùng tấm sắt làm cathode của một bình điện phân đựng dung dịch CuSO4 và anode là một thanh đồng nguyên chất, rồi cho dòng điện có cường độ I = 10 A chạy qua trong thời gian 2 giờ 40 phút 50 giây. Tìm bề dày lớp đồng bám trên mặt tấm sắt (mm). Cho biết đồng có khối lượng riêng D = 8,9.103 kg/m3.",
+        "image": null,
+        "table_html": null,
+        "answer": "0,18"
+      }
+    ]
+  }
+}
