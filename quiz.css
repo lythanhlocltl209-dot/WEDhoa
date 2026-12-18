@@ -1,0 +1,1365 @@
+/* ==========================================================================
+   quiz.css — Giao diện Làm Bài & Phòng Thi Online Native (Academic Blue)
+   Đồng bộ Design System với styles.css, hỗ trợ KaTeX, 2 cột & Mobile Drawer
+   ========================================================================== */
+
+:root {
+  --quiz-green-ink: hsl(152, 76%, 24%);
+  --quiz-green-bg: hsl(148, 72%, 95%);
+  --quiz-green-border: hsl(150, 56%, 72%);
+
+  --quiz-red-ink: hsl(4, 74%, 38%);
+  --quiz-red-bg: hsl(4, 86%, 96.5%);
+  --quiz-red-border: hsl(4, 70%, 78%);
+}
+
+/* ==========================================================================
+   1. NÚT MỞ DEMO TRÊN HEADER, DÒNG BÀI HỌC & THANH MODAL VIEWER
+   ========================================================================== */
+
+.header-right-cluster {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.demo-launch-group {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.demo-quiz-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 2.05rem;
+  padding-inline: 0.78rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+.demo-quiz-btn:active {
+  transform: translateY(1px);
+}
+
+.demo-quiz-btn--exam {
+  background: var(--blue-primary);
+  border: 1px solid var(--blue-primary);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgb(21 87 173 / 0.2);
+}
+
+.demo-quiz-btn--exam:hover {
+  background: var(--blue-primary-hover);
+  border-color: var(--blue-primary-hover);
+}
+
+.demo-quiz-btn--practice {
+  background: var(--blue-tint);
+  border: 1px solid hsl(213, 65%, 78%);
+  color: var(--blue-primary);
+}
+
+.demo-quiz-btn--practice:hover {
+  background: var(--blue-tint-strong);
+  border-color: var(--blue-primary);
+}
+
+/* Nút Làm bài / Phòng thi trên dòng bài học hoặc trong Modal */
+.action-btn--quiz {
+  background: hsl(215, 65%, 20%);
+  border: 1px solid hsl(215, 65%, 20%);
+  color: #ffffff;
+}
+
+.action-btn--quiz:hover {
+  background: var(--blue-primary);
+  border-color: var(--blue-primary);
+}
+
+.viewer-quiz-slot {
+  display: inline-flex;
+  align-items: center;
+}
+
+.viewer-quiz-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  min-height: 2.1rem;
+  padding: 0.32rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.viewer-quiz-btn--active {
+  background: var(--blue-primary);
+  border: 1px solid var(--blue-primary);
+  color: #ffffff;
+}
+
+.viewer-quiz-btn--active:hover {
+  background: var(--blue-primary-hover);
+}
+
+.viewer-quiz-btn--pending {
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-strong);
+  color: var(--text-muted);
+}
+
+.viewer-quiz-btn--pending:hover {
+  border-color: var(--blue-primary);
+  color: var(--blue-primary);
+  background: var(--bg-hover);
+}
+
+.viewer-quiz-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  padding: 0.6rem 1rem;
+  background: var(--blue-tint);
+  border-block-end: 1px solid hsl(213, 65%, 84%);
+  font-size: 0.82rem;
+  color: var(--blue-ink);
+}
+
+.viewer-quiz-notice[hidden] {
+  display: none;
+}
+
+.viewer-quiz-notice-actions {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* ==========================================================================
+   2. KHUNG PHÒNG THI NATIVE TOÀN MÀN HÌNH (<dialog id="quiz-dialog">)
+   ========================================================================== */
+
+dialog.quiz-dialog {
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--bg-page);
+  color: var(--text-main);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+dialog.quiz-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.quiz-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.quiz-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(11 28 52 / 0.75);
+}
+
+/* Thanh đầu Phòng thi (Sticky) */
+.quiz-topbar {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 40;
+  background: rgb(255 255 255 / 0.96);
+  backdrop-filter: blur(10px);
+  border-block-end: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-xs);
+}
+
+.quiz-topbar-inner {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding: 0.68rem clamp(0.85rem, 2.2vw, 1.6rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.quiz-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+
+.quiz-exit-btn {
+  flex: none;
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--blue-ink);
+  height: 2.2rem;
+  padding-inline: 0.8rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  white-space: nowrap;
+}
+
+.quiz-exit-btn:hover {
+  background: var(--bg-subtle);
+  border-color: var(--blue-primary);
+  color: var(--blue-primary);
+}
+
+.quiz-title-wrap {
+  min-width: 0;
+}
+
+.quiz-mode-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.quiz-mode-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.08rem 0.48rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--blue-tint);
+  color: var(--blue-primary);
+}
+
+.quiz-mode-badge--practice {
+  background: var(--quiz-green-bg);
+  color: var(--quiz-green-ink);
+}
+
+.quiz-draft-note {
+  font-size: 0.73rem;
+  color: var(--text-muted);
+}
+
+.quiz-room-title {
+  margin: 0.1rem 0 0;
+  font-family: var(--font-heading);
+  font-size: clamp(0.96rem, 1.55vw, 1.16rem);
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--blue-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quiz-topbar-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+/* Công tắc "Hiện đáp án ngay sau khi chọn" ở chế độ Practice */
+.instant-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--blue-ink);
+  cursor: pointer;
+  user-select: none;
+}
+
+.instant-switch[hidden] {
+  display: none;
+}
+
+.instant-switch input {
+  accent-color: var(--blue-primary);
+  width: 0.98rem;
+  height: 0.98rem;
+  margin: 0;
+  cursor: pointer;
+}
+
+.quiz-progress-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.72rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.quiz-progress-pill strong {
+  color: var(--blue-primary);
+}
+
+/* ==========================================================================
+   3. BỐ CỤC 2 CỘT (~75% TRÁI / ~25% PHẢI TRÊN >= 768px)
+   ========================================================================== */
+
+.quiz-stage {
+  flex: 1;
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding: 1.15rem clamp(0.85rem, 2.2vw, 1.6rem) 5.5rem;
+}
+
+@media (min-width: 768px) {
+  .quiz-stage {
+    padding-block-end: 2.5rem;
+  }
+}
+
+.quiz-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.35rem;
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .quiz-grid {
+    grid-template-columns: minmax(0, 1fr) 292px;
+  }
+}
+
+@media (min-width: 1080px) {
+  .quiz-grid {
+    grid-template-columns: minmax(0, 1fr) 316px;
+  }
+}
+
+.quiz-questions-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+/* ==========================================================================
+   4. BẢNG KẾT QUẢ SAU KHI NỘP BÀI & LỊCH SỬ ĐIỂM
+   ========================================================================== */
+
+.quiz-result-card {
+  background: linear-gradient(180deg, #ffffff 0%, hsl(213 65% 98%) 100%);
+  border: 1.5px solid hsl(213, 62%, 78%);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.quiz-result-card[hidden] {
+  display: none;
+}
+
+.result-main-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.result-score-box {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.85rem;
+}
+
+.result-score-big {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 2.3rem);
+  font-weight: 700;
+  color: var(--blue-primary);
+  line-height: 1.1;
+}
+
+.result-score-sub {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.result-metrics {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-block-start: 0.85rem;
+}
+
+.metric-pill {
+  padding: 0.26rem 0.68rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+}
+
+.metric-pill--correct {
+  background: var(--quiz-green-bg);
+  border-color: var(--quiz-green-border);
+  color: var(--quiz-green-ink);
+}
+
+.metric-pill--partial {
+  background: var(--amber-bg);
+  border-color: var(--amber-border);
+  color: var(--amber-ink);
+}
+
+.metric-pill--wrong {
+  background: var(--quiz-red-bg);
+  border-color: var(--quiz-red-border);
+  color: var(--quiz-red-ink);
+}
+
+.result-history {
+  margin-block-start: 0.9rem;
+  padding-block-start: 0.75rem;
+  border-block-start: 1px dashed var(--border-strong);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   5. TIÊU ĐỀ PHẦN & THẺ CÂU HỎI NATIVE (.q-card)
+   ========================================================================== */
+
+.quiz-part-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  scroll-margin-block-start: 4.75rem;
+}
+
+.quiz-part-header {
+  padding: 0.78rem 1.1rem;
+  background: linear-gradient(90deg, var(--blue-ink) 0%, var(--blue-primary) 100%);
+  color: #ffffff;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.quiz-part-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.quiz-part-desc {
+  margin: 0.18rem 0 0;
+  font-size: 0.78rem;
+  color: hsl(213, 85%, 90%);
+}
+
+.q-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.2rem;
+  box-shadow: var(--shadow-xs);
+  scroll-margin-block-start: 4.9rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.q-card.is-highlighted {
+  border-color: var(--blue-primary);
+  box-shadow: 0 0 0 3px rgb(21 87 173 / 0.16);
+}
+
+.q-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-block-end: 0.75rem;
+}
+
+.q-card-head-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.q-num-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.68rem;
+  border-radius: var(--radius-sm);
+  background: var(--blue-tint);
+  color: var(--blue-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.q-eval-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.56rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.q-eval-badge--correct {
+  background: var(--quiz-green-bg);
+  color: var(--quiz-green-ink);
+  border: 1px solid var(--quiz-green-border);
+}
+
+.q-eval-badge--partial {
+  background: var(--amber-bg);
+  color: var(--amber-ink);
+  border: 1px solid var(--amber-border);
+}
+
+.q-eval-badge--wrong {
+  background: var(--quiz-red-bg);
+  color: var(--quiz-red-ink);
+  border: 1px solid var(--quiz-red-border);
+}
+
+.q-flag-btn {
+  appearance: none;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  height: 1.9rem;
+  padding-inline: 0.6rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  transition: all 0.14s ease;
+}
+
+.q-flag-btn:hover {
+  border-color: var(--amber-border);
+  color: var(--amber-ink);
+}
+
+.q-flag-btn[aria-pressed="true"] {
+  background: var(--amber-bg);
+  border-color: var(--amber-border);
+  color: var(--amber-ink);
+}
+
+.q-stem {
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--text-main);
+  margin-block-end: 0.9rem;
+  overflow-wrap: break-word;
+}
+
+.q-stem p {
+  margin: 0 0 0.5rem;
+}
+
+.q-stem p:last-child {
+  margin-block-end: 0;
+}
+
+/* Bảng dữ liệu hóa học trong câu hỏi */
+.q-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-block: 0.65rem 0.9rem;
+}
+
+.q-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.q-table-wrap th,
+.q-table-wrap td {
+  border: 1px solid var(--border-strong);
+  padding: 0.48rem 0.7rem;
+  text-align: left;
+}
+
+.q-table-wrap th {
+  background: var(--bg-subtle);
+  color: var(--blue-ink);
+  font-weight: 600;
+}
+
+/* Hình minh họa câu hỏi (chỉ render khi image != null) */
+.q-figure {
+  margin: 0.65rem 0 0.95rem;
+  text-align: center;
+}
+
+.q-figure img {
+  max-width: 100%;
+  max-height: 320px;
+  height: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Tránh tràn ngang khi công thức KaTeX dài trên điện thoại */
+.q-card .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.25rem;
+  margin: 0.55rem 0;
+}
+
+/* ==========================================================================
+   6. PHƯƠNG ÁN TRẢ LỜI (PHẦN I, PHẦN II, SINGLE_TF, PHẦN III)
+   ========================================================================== */
+
+/* Phần I: 4 thẻ phương án A, B, C, D */
+.q-options-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.55rem;
+}
+
+@media (min-width: 640px) {
+  .q-options-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.q-option-btn {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 0.72rem;
+  padding: 0.68rem 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.q-option-btn:hover:not(:disabled) {
+  border-color: var(--blue-primary);
+  background: var(--bg-hover);
+}
+
+.q-option-letter {
+  flex: none;
+  width: 1.95rem;
+  height: 1.95rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--blue-ink);
+  font-size: 0.84rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  transition: all 0.14s ease;
+}
+
+.q-option-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.q-option-btn.is-selected {
+  border-color: var(--blue-primary);
+  background: var(--blue-tint);
+}
+
+.q-option-btn.is-selected .q-option-letter {
+  background: var(--blue-primary);
+  border-color: var(--blue-primary);
+  color: #ffffff;
+}
+
+.q-option-btn.is-correct {
+  border-color: var(--quiz-green-border);
+  background: var(--quiz-green-bg);
+}
+
+.q-option-btn.is-correct .q-option-letter {
+  background: var(--quiz-green-ink);
+  border-color: var(--quiz-green-ink);
+  color: #ffffff;
+}
+
+.q-option-btn.is-wrong {
+  border-color: var(--quiz-red-border);
+  background: var(--quiz-red-bg);
+}
+
+.q-option-btn.is-wrong .q-option-letter {
+  background: var(--quiz-red-ink);
+  border-color: var(--quiz-red-ink);
+  color: #ffffff;
+}
+
+.q-option-btn:disabled {
+  cursor: default;
+}
+
+/* Phần II: Chùm 4 ý a), b), c), d) kèm nút Đúng / Sai */
+.q-tf-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.q-tf-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.72rem 0.9rem;
+  border-block-end: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  flex-wrap: wrap;
+}
+
+.q-tf-row:last-child {
+  border-block-end: 0;
+}
+
+.q-tf-row.is-row-correct {
+  background: hsl(148, 65%, 97%);
+}
+
+.q-tf-row.is-row-wrong {
+  background: hsl(4, 80%, 98%);
+}
+
+.q-tf-statement {
+  flex: 1 1 220px;
+  min-width: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.q-tf-key {
+  font-weight: 700;
+  color: var(--blue-primary);
+  margin-inline-end: 0.35rem;
+}
+
+.q-tf-choices {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.tf-choice-btn {
+  appearance: none;
+  min-width: 4.1rem;
+  height: 2.05rem;
+  padding-inline: 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.tf-choice-btn:hover:not(:disabled) {
+  border-color: var(--blue-primary);
+  color: var(--blue-primary);
+}
+
+.tf-choice-btn.is-selected {
+  background: var(--blue-primary);
+  border-color: var(--blue-primary);
+  color: #ffffff;
+}
+
+.tf-choice-btn.is-correct {
+  background: var(--quiz-green-ink);
+  border-color: var(--quiz-green-ink);
+  color: #ffffff;
+}
+
+.tf-choice-btn.is-wrong {
+  background: var(--quiz-red-ink);
+  border-color: var(--quiz-red-ink);
+  color: #ffffff;
+}
+
+.tf-choice-btn:disabled {
+  cursor: default;
+}
+
+/* Loại single_tf: Câu Đúng/Sai đơn (2 thẻ lớn Đúng / Sai) */
+.q-single-tf-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  max-width: 440px;
+}
+
+/* Phần III: Ô nhập đáp án trả lời ngắn */
+.q-short-wrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.q-short-input {
+  width: min(240px, 100%);
+  height: 2.55rem;
+  padding-inline: 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--blue-ink);
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 600;
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.q-short-input:focus {
+  outline: none;
+  border-color: var(--blue-primary);
+  box-shadow: 0 0 0 3px rgb(21 87 173 / 0.14);
+}
+
+.q-short-input.is-correct {
+  border-color: var(--quiz-green-ink);
+  background: var(--quiz-green-bg);
+  color: var(--quiz-green-ink);
+}
+
+.q-short-input.is-wrong {
+  border-color: var(--quiz-red-ink);
+  background: var(--quiz-red-bg);
+  color: var(--quiz-red-ink);
+}
+
+.q-short-check-btn {
+  appearance: none;
+  height: 2.55rem;
+  padding-inline: 0.95rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--blue-primary);
+  background: var(--blue-tint);
+  color: var(--blue-primary);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.q-short-check-btn:hover {
+  background: var(--blue-primary);
+  color: #ffffff;
+}
+
+.q-short-answer-key {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--quiz-green-ink);
+}
+
+/* Khung lời giải chi tiết */
+.q-explanation {
+  margin-block-start: 0.95rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  background: hsl(213, 55%, 97.2%);
+  border: 1px solid hsl(213, 45%, 86%);
+  font-size: 0.89rem;
+  line-height: 1.62;
+  color: var(--text-main);
+}
+
+.q-explanation-title {
+  display: block;
+  font-weight: 700;
+  color: var(--blue-primary);
+  margin-block-end: 0.28rem;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* ==========================================================================
+   7. CỘT PHẢI STICKY (ĐỒNG HỒ, NHẢY PHẦN, DANH SÁCH CÂU & NÚT NỘP BÀI)
+   Trên Mobile (< 768px): Biến thành Bottom Sheet Drawer gọn sạch
+   ========================================================================== */
+
+.quiz-sidebar-backdrop {
+  display: none;
+}
+
+.quiz-sidebar {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .quiz-sidebar {
+    position: sticky;
+    inset-block-start: 4.8rem;
+    max-height: calc(100dvh - 5.8rem);
+    overflow-y: auto;
+  }
+
+  .quiz-drawer-close-row,
+  .quiz-mobile-bar {
+    display: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .quiz-sidebar-backdrop.is-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 48;
+    background: rgb(11 28 52 / 0.52);
+  }
+
+  .quiz-sidebar {
+    position: fixed;
+    inset-inline: 0;
+    inset-block-end: 0;
+    z-index: 50;
+    max-height: 80dvh;
+    overflow-y: auto;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -10px 34px rgb(10 28 54 / 0.24);
+    transform: translateY(105%);
+    visibility: hidden;
+    transition: transform 0.22s ease, visibility 0.22s ease;
+  }
+
+  .quiz-sidebar.is-drawer-open {
+    transform: translateY(0);
+    visibility: visible;
+  }
+}
+
+.quiz-drawer-close-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block-end: 0.55rem;
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.quiz-drawer-title {
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--blue-ink);
+}
+
+.quiz-drawer-close-btn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--blue-ink);
+  padding: 0.28rem 0.68rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Hộp đồng hồ đếm ngược / đếm xuôi */
+.quiz-timer-box {
+  text-align: center;
+  padding: 0.78rem 0.85rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.quiz-timer-box.is-warning {
+  background: var(--amber-bg);
+  border-color: var(--amber-border);
+}
+
+.quiz-timer-box.is-warning .quiz-timer-digits {
+  color: var(--amber-ink);
+}
+
+.quiz-timer-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.quiz-timer-digits {
+  display: block;
+  margin-block-start: 0.15rem;
+  font-family: var(--font-sans);
+  font-size: 1.72rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--blue-ink);
+  line-height: 1.15;
+}
+
+/* Nút nhảy nhanh theo Phần (chỉ render các phần có dữ liệu) */
+.quiz-part-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.quiz-part-jumps[hidden] {
+  display: none;
+}
+
+.part-jump-btn {
+  flex: 1 1 auto;
+  appearance: none;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  padding: 0.34rem 0.52rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.14s ease;
+}
+
+.part-jump-btn:hover {
+  background: var(--blue-tint);
+  color: var(--blue-primary);
+  border-color: hsl(213, 65%, 80%);
+}
+
+/* Lưới Danh sách câu */
+.palette-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.palette-group-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.38rem;
+}
+
+.palette-cell {
+  position: relative;
+  appearance: none;
+  height: 2.15rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: all 0.12s ease;
+}
+
+.palette-cell:hover {
+  border-color: var(--blue-primary);
+  color: var(--blue-primary);
+}
+
+.palette-cell.is-partial {
+  border-style: dashed;
+  border-color: var(--blue-primary);
+  background: var(--blue-tint);
+  color: var(--blue-primary);
+}
+
+.palette-cell.is-answered {
+  background: var(--blue-primary);
+  border-color: var(--blue-primary);
+  color: #ffffff;
+}
+
+.palette-cell.is-flagged::after {
+  content: "";
+  position: absolute;
+  inset-block-start: -3px;
+  inset-inline-end: -3px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: hsl(36, 95%, 48%);
+  border: 1.5px solid #ffffff;
+}
+
+.palette-cell.is-graded-correct {
+  background: var(--quiz-green-ink);
+  border-color: var(--quiz-green-ink);
+  color: #ffffff;
+}
+
+.palette-cell.is-graded-partial {
+  background: hsl(36, 92%, 38%);
+  border-color: hsl(36, 92%, 38%);
+  color: #ffffff;
+}
+
+.palette-cell.is-graded-wrong {
+  background: var(--quiz-red-ink);
+  border-color: var(--quiz-red-ink);
+  color: #ffffff;
+}
+
+.palette-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.75rem;
+  font-size: 0.73rem;
+  color: var(--text-muted);
+  padding-block-start: 0.25rem;
+  border-block-start: 1px solid var(--border-subtle);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.legend-dot {
+  width: 0.72rem;
+  height: 0.72rem;
+  border-radius: 3px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+}
+
+.legend-dot--answered {
+  background: var(--blue-primary);
+  border-color: var(--blue-primary);
+}
+
+.legend-dot--flagged {
+  background: hsl(36, 95%, 48%);
+  border-color: hsl(36, 95%, 48%);
+  border-radius: 50%;
+}
+
+/* Nút Nộp bài chính */
+.quiz-submit-btn {
+  appearance: none;
+  width: 100%;
+  height: 2.65rem;
+  border-radius: var(--radius-md);
+  border: 0;
+  background: linear-gradient(135deg, var(--blue-primary) 0%, var(--blue-ink) 100%);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgb(21 87 173 / 0.25);
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.quiz-submit-btn:hover {
+  opacity: 0.94;
+}
+
+.quiz-submit-btn:active {
+  transform: translateY(1px);
+}
+
+/* Thanh nổi dưới đáy cho Mobile (< 768px) */
+.quiz-mobile-bar {
+  position: fixed;
+  inset-inline: 0;
+  inset-block-end: 0;
+  z-index: 45;
+  background: rgb(255 255 255 / 0.97);
+  backdrop-filter: blur(10px);
+  border-block-start: 1px solid var(--border-strong);
+  padding: 0.58rem 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  box-shadow: 0 -4px 16px rgb(13 37 68 / 0.08);
+}
+
+.quiz-mobile-drawer-btn {
+  flex: 1;
+  appearance: none;
+  height: 2.4rem;
+  padding-inline: 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--blue-ink);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  cursor: pointer;
+}
+
+.quiz-mobile-submit-btn {
+  flex: none;
+  appearance: none;
+  height: 2.4rem;
+  padding-inline: 1rem;
+  border-radius: var(--radius-sm);
+  border: 0;
+  background: var(--blue-primary);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   8. HỘP THOẠI XÁC NHẬN NỘP BÀI / THOÁT PHÒNG THI (<dialog id="quiz-confirm-dialog">)
+   ========================================================================== */
+
+dialog.quiz-confirm-dialog {
+  width: min(440px, calc(100vw - 1.5rem));
+  padding: 1.35rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  box-shadow: var(--shadow-lg);
+}
+
+dialog.quiz-confirm-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.quiz-confirm-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(11 28 52 / 0.55);
+}
+
+.quiz-confirm-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--blue-ink);
+}
+
+.quiz-confirm-msg {
+  margin: 0 0 1.2rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.quiz-confirm-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

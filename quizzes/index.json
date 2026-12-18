@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-18T09:40:00",
+  "quizzes": {
+    "_demo": {
+      "file": "_demo.json",
+      "title": "Đề Minh Họa Hóa Học 12 — Cấu Trúc Mới BGD (3 Phần)",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "question_count": 8
+    },
+    "_demo_practice": {
+      "file": "_demo_practice.json",
+      "title": "Bộ Luyện Đúng/Sai Đơn — Lý Thuyết Trọng Tâm Hóa 12",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 6
+    }
+  }
+}

@@ -59,7 +59,17 @@ Nhờ cấu hình `Cache-Control: public, max-age=0, must-revalidate` trong [`ve
 
 ---
 
-## 3. Chạy Thử Cục bộ (Local Preview)
+## 3. Thêm Đề Thi / Bộ Luyện Tập Số Hóa (`quizzes/`)
+
+Hệ thống **Làm bài / Phòng thi Native** đọc câu hỏi từ `./quizzes/<lesson_id>.json` và kiểm tra danh mục tại `./quizzes/index.json`:
+
+1. Lấy `id` của bài học trong `hoa12.json` (ví dụ `c1_8`, `s100_hc_10`, `thuc_chien_5`...).
+2. Tạo tệp `quizzes/<lesson_id>.json` theo cấu trúc mẫu của [`quizzes/_demo.json`](./quizzes/_demo.json) (đề thi 3 phần `mode: "exam"`, `scoring_mode: "bgd"`) hoặc [`quizzes/_demo_practice.json`](./quizzes/_demo_practice.json) (bộ luyện chuyên đề `mode: "practice"`, `duration_minutes: null`, `scoring_mode: "scale_10"`). Các phần rỗng sẽ tự động ẩn trên giao diện.
+3. Khai báo `<lesson_id>` vào [`quizzes/index.json`](./quizzes/index.json) để nút **`Làm bài` / `Phòng thi`** của bài học đó tự động bật sáng.
+
+---
+
+## 4. Chạy Thử Cục bộ (Local Preview)
 
 ```bash
 python3 -m http.server 8000

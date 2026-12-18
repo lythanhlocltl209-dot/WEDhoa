@@ -8,6 +8,8 @@
  * - Không nạp sẵn bất kỳ <iframe> YouTube/Google Drive nào khi mở trang.
  */
 
+import { loadQuizRegistry, hasDigitizedQuiz, initQuizEngine } from "./quiz.js";
+
 const DATA_URLS = ["./hoa12.json", "./data/hoa12.json"];
 
 const state = {
@@ -353,8 +355,27 @@ function renderChapterDocBar(section) {
   `;
 }
 
+function getQuizButtonLabel(sectionId) {
+  const sec = state.sectionMap.get(sectionId);
+  return sec?.tab === "de_thi" ? "Phòng thi" : "Làm bài";
+}
+
 function renderLessonActions(lesson) {
   const buttons = [];
+
+  if (hasDigitizedQuiz(lesson.id)) {
+    const qLabel = getQuizButtonLabel(lesson.section);
+    buttons.push(`
+      <button
+        type="button"
+        class="action-btn action-btn--quiz"
+        data-open-quiz="${escapeHtml(lesson.id)}"
+        aria-label="${escapeHtml(qLabel)} online: ${escapeHtml(lesson._displayTitle)}"
+      >
+        <span>📝 ${escapeHtml(qLabel)}</span>
+      </button>
+    `);
+  }
 
   if (lesson.youtube_id) {
     buttons.push(`
@@ -696,6 +717,37 @@ function openLessonViewer(lessonId, mediaType) {
     switcherEl.innerHTML = "";
   }
 
+  // Gắn nút Làm bài / Phòng thi (hoặc trạng thái Chưa số hóa) cạnh Video | Đề PDF | Đáp án
+  const quizSlotEl = document.getElementById("viewer-quiz-slot");
+  const quizNoticeEl = document.getElementById("viewer-quiz-notice");
+  if (quizNoticeEl) quizNoticeEl.hidden = true;
+
+  if (quizSlotEl) {
+    const qLabel = getQuizButtonLabel(section.id);
+    if (hasDigitizedQuiz(lessonId)) {
+      quizSlotEl.innerHTML = `
+        <button
+          type="button"
+          class="viewer-quiz-btn viewer-quiz-btn--active"
+          data-open-quiz="${escapeHtml(lessonId)}"
+        >
+          📝 ${escapeHtml(qLabel)}
+        </button>
+      `;
+    } else {
+      quizSlotEl.innerHTML = `
+        <button
+          type="button"
+          class="viewer-quiz-btn viewer-quiz-btn--pending"
+          data-show-undigitized="${escapeHtml(lessonId)}"
+          aria-expanded="false"
+        >
+          ${escapeHtml(qLabel)} • Chưa số hóa
+        </button>
+      `;
+    }
+  }
+
   stageEl.classList.toggle("viewer-stage--video", descriptor.isVideo);
   if (iframeEl.src !== descriptor.embedUrl) {
     iframeEl.src = descriptor.embedUrl;
@@ -723,6 +775,11 @@ function openSectionDocViewer(sectionId) {
   switcherEl.hidden = true;
   switcherEl.innerHTML = "";
 
+  const quizSlotEl = document.getElementById("viewer-quiz-slot");
+  if (quizSlotEl) quizSlotEl.innerHTML = "";
+  const quizNoticeEl = document.getElementById("viewer-quiz-notice");
+  if (quizNoticeEl) quizNoticeEl.hidden = true;
+
   const stageEl = document.getElementById("viewer-stage");
   const iframeEl = document.getElementById("viewer-iframe");
   stageEl.classList.remove("viewer-stage--video");
@@ -737,6 +794,9 @@ function setupViewerDialog() {
   const dialog = document.getElementById("viewer-dialog");
   const iframeEl = document.getElementById("viewer-iframe");
   const switcherEl = document.getElementById("viewer-switcher");
+  const quizSlotEl = document.getElementById("viewer-quiz-slot");
+  const quizNoticeEl = document.getElementById("viewer-quiz-notice");
+  const quizNoticeText = document.getElementById("viewer-quiz-notice-text");
 
   // Chuyển đổi nhanh Video <-> Đề PDF <-> Đáp án ngay trong hộp thoại
   switcherEl.addEventListener("click", (event) => {
@@ -745,10 +805,22 @@ function setupViewerDialog() {
     openLessonViewer(state.viewerLessonId, btn.dataset.switchMedia);
   });
 
+  // Bấm vào badge "Chưa số hóa" -> báo hướng dẫn rõ ràng, không tạo request 404
+  quizSlotEl?.addEventListener("click", (event) => {
+    const pendingBtn = event.target.closest("[data-show-undigitized]");
+    if (!pendingBtn || !quizNoticeEl || !quizNoticeText) return;
+    const lid = pendingBtn.dataset.showUndigitized;
+    const willShow = quizNoticeEl.hidden;
+    quizNoticeText.textContent = `Bài này chưa có tệp câu hỏi số hóa (quizzes/${lid}.json). Bạn có thể xem Đề PDF / Đáp án bên cạnh, hoặc trải nghiệm trước trên 2 đề mẫu:`;
+    quizNoticeEl.hidden = !willShow;
+    pendingBtn.setAttribute("aria-expanded", willShow ? "true" : "false");
+  });
+
   // Dừng hẳn video/audio và giải phóng bộ nhớ iframe ngay khi đóng hộp thoại
   dialog.addEventListener("close", () => {
     iframeEl.removeAttribute("src");
     dialog.returnValue = "";
+    if (quizNoticeEl) quizNoticeEl.hidden = true;
     state.viewerLessonId = null;
     state.viewerMediaType = null;
   });
@@ -886,7 +958,8 @@ function bindEvents() {
       !event.altKey &&
       document.activeElement !== searchInput &&
       !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName || "") &&
-      !document.getElementById("viewer-dialog")?.open
+      !document.getElementById("viewer-dialog")?.open &&
+      !document.getElementById("quiz-dialog")?.open
     ) {
       event.preventDefault();
       searchInput.focus();
@@ -1020,7 +1093,7 @@ function renderLoadError(error) {
 
 async function initApp() {
   try {
-    const data = await fetchCourseJson();
+    const [data] = await Promise.all([fetchCourseJson(), loadQuizRegistry()]);
     state.data = data;
     indexCourseData(data);
 
@@ -1043,4 +1116,5 @@ async function initApp() {
 
 setupViewerDialog();
 bindEvents();
+initQuizEngine();
 initApp();

@@ -1,0 +1,59 @@
+{
+  "lesson_id": "_demo_practice",
+  "title": "Bộ Luyện Đúng/Sai Đơn — Lý Thuyết Trọng Tâm Hóa 12",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "parts": {
+    "single_tf": [
+      {
+        "id": 1,
+        "question": "Triolein có công thức $(C_{17}H_{33}COO)_3C_3H_5$, ở điều kiện thường là chất lỏng và có khả năng làm mất màu nước bromine ($Br_2$).",
+        "image": null,
+        "table_html": null,
+        "answer": true,
+        "explanation": "<strong>Đúng.</strong> Gốc oleate $-C_{17}H_{33}$ chứa $1$ liên kết đôi $C=C$ không no nên triolein là chất béo lỏng ở nhiệt độ thường và cộng hợp được với $Br_2$ theo tỉ lệ mol $1:3$."
+      },
+      {
+        "id": 2,
+        "question": "Saccharose và maltose đều có công thức phân tử $C_{12}H_{22}O_{11}$ và đều tham gia phản ứng tráng bạc với thuốc thử Tollens.",
+        "image": null,
+        "table_html": null,
+        "answer": false,
+        "explanation": "<strong>Sai.</strong> Saccharose không còn nhóm $-OH$ hemiacetal tự do nên <strong>không</strong> mở vòng tạo nhóm $-CHO$, do đó không có phản ứng tráng bạc; còn maltose vẫn mở vòng tráng bạc được."
+      },
+      {
+        "id": 3,
+        "question": "Dung dịch aniline ($C_6H_5NH_2$) trong nước có tính base yếu và làm giấy quỳ tím chuyển sang màu xanh.",
+        "image": null,
+        "table_html": null,
+        "answer": false,
+        "explanation": "<strong>Sai.</strong> Do gốc phenyl hút electron làm giảm mật độ electron trên nguyên tử $N$, aniline có lực base rất yếu (yếu hơn $NH_3$) nên <strong>không</strong> làm đổi màu quỳ tím."
+      },
+      {
+        "id": 4,
+        "question": "Tơ nylon-6,6 và tơ capron đều thuộc loại polyamide nên kém bền trong cả môi trường acid mạnh lẫn môi trường kiềm mạnh.",
+        "image": null,
+        "table_html": null,
+        "answer": true,
+        "explanation": "<strong>Đúng.</strong> Cả nylon-6,6 và capron đều chứa liên kết peptide/amide ($-CO-NH-$) trong mạch polymer nên dễ bị thủy phân trong môi trường acid hoặc kiềm."
+      },
+      {
+        "id": 5,
+        "question": "Trong quá trình điện phân dung dịch $CuSO_4$ với hai điện cực trơ (graphite), tại cathode xảy ra quá trình oxi hóa ion $Cu^{2+}$.",
+        "image": null,
+        "table_html": null,
+        "answer": false,
+        "explanation": "<strong>Sai.</strong> Tại cathode (cực âm) luôn xảy ra quá trình <strong>khử</strong>: $Cu^{2+} + 2e \\rightarrow Cu$."
+      },
+      {
+        "id": 6,
+        "question": "Để làm mềm nước cứng vĩnh cửu (chứa các ion $Ca^{2+}, Mg^{2+}, Cl^-, SO_4^{2-}$), có thể dùng dung dịch $Na_2CO_3$ hoặc $Na_3PO_4$ vừa đủ.",
+        "image": null,
+        "table_html": null,
+        "answer": true,
+        "explanation": "<strong>Đúng.</strong> Ion $CO_3^{2-}$ hoặc $PO_4^{3-}$ kết tủa hoàn toàn $Ca^{2+}$ và $Mg^{2+}$ dưới dạng $CaCO_3\\downarrow, MgCO_3\\downarrow$ (hoặc muối phosphate kết tủa), làm mất tính cứng của nước."
+      }
+    ]
+  }
+}

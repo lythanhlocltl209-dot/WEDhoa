@@ -221,13 +221,142 @@ def test_tl08_vercel_and_relative_paths() -> None:
     print("[PASS] TL-08 Vercel Zero-Build Config, Cache Headers, Fallback & Subpath Resolution.")
 
 
+def test_tl09_to_tl13_quiz_engine() -> None:
+    quiz_js_path = ROOT / "quiz.js"
+    quiz_css_path = ROOT / "quiz.css"
+    idx_path = ROOT / "quizzes" / "index.json"
+    demo_exam_path = ROOT / "quizzes" / "_demo.json"
+    demo_prac_path = ROOT / "quizzes" / "_demo_practice.json"
+
+    for p in (quiz_js_path, quiz_css_path, idx_path, demo_exam_path, demo_prac_path):
+        assert_true(p.is_file(), f"Thiếu tệp Phòng thi bắt buộc: {p.relative_to(ROOT)}")
+
+    # Kiểm tra cú pháp quiz.js
+    node_check = subprocess.run(
+        ["node", "--check", str(quiz_js_path)],
+        capture_output=True,
+        text=True,
+    )
+    assert_true(node_check.returncode == 0, f"Lỗi cú pháp trong quiz.js: {node_check.stderr}")
+
+    # Kiểm tra tích hợp KaTeX + mhchem + auto-render trong index.html
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert_true("katex.min.css" in html and "katex.min.js" in html, "Thiếu KaTeX CSS/JS trong index.html.")
+    assert_true("mhchem.min.js" in html and "auto-render.min.js" in html, "Thiếu extension mhchem / auto-render của KaTeX.")
+    assert_true('id="quiz-dialog"' in html and 'id="quiz-confirm-dialog"' in html, "Thiếu khung dialog Phòng thi trong index.html.")
+
+    # Kiểm tra danh mục quizzes/index.json & 2 đề Demo
+    idx_json = json.loads(idx_path.read_text(encoding="utf-8"))
+    quizzes_map = idx_json.get("quizzes", {})
+    assert_true("_demo" in quizzes_map and "_demo_practice" in quizzes_map, "quizzes/index.json phải khai báo đủ _demo và _demo_practice.")
+
+    demo_exam = json.loads(demo_exam_path.read_text(encoding="utf-8"))
+    assert_true(demo_exam.get("mode") == "exam" and demo_exam.get("scoring_mode") == "bgd", "_demo.json phải ở mode='exam', scoring_mode='bgd'.")
+    assert_true(Number_gt_zero := (demo_exam.get("duration_minutes") or 0) > 0, "_demo.json phải có duration_minutes > 0.")
+
+    demo_prac = json.loads(demo_prac_path.read_text(encoding="utf-8"))
+    assert_true(demo_prac.get("mode") == "practice" and demo_prac.get("scoring_mode") == "scale_10", "_demo_practice.json phải ở mode='practice', scoring_mode='scale_10'.")
+    assert_true(not demo_prac.get("duration_minutes"), "_demo_practice.json phải để duration_minutes là null hoặc 0 để đếm xuôi.")
+    assert_true(len(demo_prac.get("parts", {}).get("single_tf", [])) >= 4, "_demo_practice.json phải có danh sách câu single_tf.")
+
+    # Chạy Unit Test trực tiếp trên các hàm export của quiz.js bằng Node ES Module
+    node_unit = subprocess.run(
+        [
+            "node",
+            "--input-type=module",
+            "-e",
+            f"""
+            import fs from "node:fs";
+            import assert from "node:assert/strict";
+            import {{
+              getActiveParts,
+              isShortAnswerMatch,
+              gradeQuizPayload,
+            }} from {json.dumps(quiz_js_path.as_uri())};
+
+            const demoExam = JSON.parse(fs.readFileSync({json.dumps(str(demo_exam_path))}, "utf8"));
+            const demoPrac = JSON.parse(fs.readFileSync({json.dumps(str(demo_prac_path))}, "utf8"));
+
+            // 1. Dynamic Part Rendering: ẩn phần rỗng
+            const examParts = getActiveParts(demoExam).map((x) => x.def.key);
+            assert.deepEqual(examParts, ["part1", "part2", "part3"]);
+
+            const pracParts = getActiveParts(demoPrac).map((x) => x.def.key);
+            assert.deepEqual(pracParts, ["single_tf"]);
+
+            // 2. Chuẩn hóa đáp án trả lời ngắn Phần III (',' <-> '.', khoảng trắng)
+            assert.equal(isShortAnswerMatch(" 12.5 ", "12,5"), true);
+            assert.equal(isShortAnswerMatch("12,50", "12,5"), true);
+            assert.equal(isShortAnswerMatch("62,5", "62.5"), true);
+            assert.equal(isShortAnswerMatch("12,6", "12,5"), false);
+            assert.equal(isShortAnswerMatch("", "12,5"), false);
+
+            // 3. Chấm điểm lũy tiến Phần II chuẩn BGD (0.1 / 0.25 / 0.5 / 1.0)
+            // Câu 1 P2 đáp án: a:true, b:false, c:true, d:true
+            const mkP2Test = (picked) =>
+              gradeQuizPayload(
+                {{ scoring_mode: "bgd", parts: {{ part2: [demoExam.parts.part2[0]] }} }},
+                {{ part2: {{ "1": picked }} }}
+              ).rawScore;
+
+            assert.equal(mkP2Test({{ a: false, b: true, c: false, d: false }}), 0);
+            assert.equal(mkP2Test({{ a: true, b: true, c: false, d: false }}), 0.1);
+            assert.equal(mkP2Test({{ a: true, b: false, c: false, d: false }}), 0.25);
+            assert.equal(mkP2Test({{ a: true, b: false, c: true, d: false }}), 0.5);
+            assert.equal(mkP2Test({{ a: true, b: false, c: true, d: true }}), 1.0);
+
+            // 4. Chấm full điểm đề _demo (4 câu P1 = 1.0đ, 2 câu P2 = 2.0đ, 2 câu P3 = 0.5đ -> tổng 3.50đ)
+            const fullExamReport = gradeQuizPayload(demoExam, {{
+              part1: {{ "1": "B", "2": "C", "3": "C", "4": "A" }},
+              part2: {{
+                "1": {{ a: true, b: false, c: true, d: true }},
+                "2": {{ a: true, b: false, c: true, d: true }},
+              }},
+              part3: {{ "1": " 62.5 ", "2": "12.5" }},
+            }});
+            assert.equal(fullExamReport.rawScore, 3.5);
+            assert.equal(fullExamReport.maxRawScore, 3.5);
+            assert.equal(fullExamReport.scale10Score, 10);
+            assert.equal(fullExamReport.correctCount, 8);
+
+            // 5. Chấm thang 10 (scale_10) cho bộ luyện single_tf (đúng 3/6 câu -> 5.00/10)
+            const pracReport = gradeQuizPayload(demoPrac, {{
+              single_tf: {{
+                "1": true,   // đúng
+                "2": false,  // đúng
+                "3": false,  // đúng
+                "4": false,  // sai
+                "5": true,   // sai
+              }},
+            }});
+            assert.equal(pracReport.scoringMode, "scale_10");
+            assert.equal(pracReport.correctCount, 3);
+            assert.equal(pracReport.wrongCount, 2);
+            assert.equal(pracReport.skippedCount, 1);
+            assert.equal(pracReport.scale10Score, 5);
+            """,
+        ],
+        capture_output=True,
+        text=True,
+    )
+    assert_true(node_unit.returncode == 0, f"Unit test logic quiz.js thất bại:\n{node_unit.stderr}")
+
+    # Kiểm tra vercel.json có header cho /quizzes/(.*)
+    vercel_cfg = json.loads((ROOT / "vercel.json").read_text(encoding="utf-8"))
+    sources = {entry["source"] for entry in vercel_cfg.get("headers", [])}
+    assert_true("/quizzes/(.*)" in sources, "vercel.json phải có cấu hình cache headers cho /quizzes/(.*).")
+
+    print("[PASS] TL-09..TL-13 Quiz Schemas, Dynamic Part Hiding, BGD Progressive & Scale-10 Grading.")
+
+
 def main() -> None:
     data = test_tl01_data_contract()
     test_tl02_zero_eager_iframes_and_static_markup()
     test_tl04_vietnamese_search_logic(data)
     test_tl06_build_data_cli_contract()
     test_tl08_vercel_and_relative_paths()
-    print("\nALL STATIC TEST LOCK CHECKS PASSED!")
+    test_tl09_to_tl13_quiz_engine()
+    print("\nALL STATIC & UNIT TEST LOCK CHECKS PASSED!")
 
 
 if __name__ == "__main__":

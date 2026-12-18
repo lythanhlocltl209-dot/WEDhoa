@@ -16,6 +16,14 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap">
 
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./quiz.css">
+
+  <!-- KaTeX + mhchem để hiển thị sắc nét công thức Hóa học & Toán học -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/mhchem.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
   <script type="module" src="./app.js"></script>
 </head>
 <body>
@@ -34,15 +42,26 @@
           </div>
           <div class="brand-copy">
             <h1 class="brand-title">Ôn Thi Hóa Học 12</h1>
-            <p class="brand-subtitle" id="brand-subtitle">Hệ thống bài giảng video, đề PDF &amp; đáp án theo chuyên đề</p>
+            <p class="brand-subtitle" id="brand-subtitle">Hệ thống bài giảng video, đề PDF &amp; phòng thi online theo chuyên đề</p>
           </div>
         </div>
 
-        <div class="stats-strip" id="header-stats" aria-label="Thống kê kho học liệu">
-          <span class="stat-chip"><strong id="stat-lessons">--</strong> bài &amp; đề</span>
-          <span class="stat-chip"><strong id="stat-sections">--</strong> chuyên đề</span>
-          <span class="stat-chip"><strong id="stat-videos">--</strong> video</span>
-          <span class="stat-chip stat-chip--priority"><strong id="stat-priority">--</strong> ưu tiên ôn</span>
+        <div class="header-right-cluster">
+          <div class="demo-launch-group" aria-label="Thi thử đề mẫu số hóa">
+            <button type="button" class="demo-quiz-btn demo-quiz-btn--exam" id="open-demo-exam-btn" data-open-quiz="_demo">
+              📝 Phòng thi mẫu
+            </button>
+            <button type="button" class="demo-quiz-btn demo-quiz-btn--practice" id="open-demo-practice-btn" data-open-quiz="_demo_practice">
+              ⚡ Luyện Đ/S mẫu
+            </button>
+          </div>
+
+          <div class="stats-strip" id="header-stats" aria-label="Thống kê kho học liệu">
+            <span class="stat-chip"><strong id="stat-lessons">--</strong> bài &amp; đề</span>
+            <span class="stat-chip"><strong id="stat-sections">--</strong> chuyên đề</span>
+            <span class="stat-chip"><strong id="stat-videos">--</strong> video</span>
+            <span class="stat-chip stat-chip--priority"><strong id="stat-priority">--</strong> ưu tiên ôn</span>
+          </div>
         </div>
       </div>
 
@@ -146,12 +165,23 @@
         <div class="viewer-switcher" id="viewer-switcher" role="group" aria-label="Chuyển đổi tài liệu trong bài học">
           <!-- Nút chuyển nhanh Video / Đề PDF / Đáp án của bài đang mở -->
         </div>
+        <div class="viewer-quiz-slot" id="viewer-quiz-slot">
+          <!-- Nút Làm bài / Phòng thi hoặc badge Chưa số hóa -->
+        </div>
         <a id="viewer-external-link" class="viewer-ext-link" href="#" target="_blank" rel="noopener noreferrer">
           Mở tab mới ↗
         </a>
         <form method="dialog" class="viewer-close-form">
           <button type="submit" class="viewer-close-btn" id="viewer-close-btn" aria-label="Đóng trình xem">Đóng ✕</button>
         </form>
+      </div>
+    </div>
+
+    <div class="viewer-quiz-notice" id="viewer-quiz-notice" role="status" hidden>
+      <span id="viewer-quiz-notice-text"></span>
+      <div class="viewer-quiz-notice-actions">
+        <button type="button" class="demo-quiz-btn demo-quiz-btn--exam" data-open-quiz="_demo">Mở Phòng thi mẫu</button>
+        <button type="button" class="demo-quiz-btn demo-quiz-btn--practice" data-open-quiz="_demo_practice">Mở Luyện Đ/S mẫu</button>
       </div>
     </div>
 
@@ -165,6 +195,97 @@
         referrerpolicy="strict-origin-when-cross-origin"
       ></iframe>
     </div>
+  </dialog>
+
+  <!-- Giao diện Làm Bài / Phòng Thi Online Native Toàn Màn Hình -->
+  <dialog id="quiz-dialog" class="quiz-dialog" closedby="none" aria-labelledby="quiz-room-title">
+    <header class="quiz-topbar">
+      <div class="quiz-topbar-inner">
+        <div class="quiz-topbar-left">
+          <button type="button" class="quiz-exit-btn" id="quiz-exit-btn">← Thoát</button>
+          <div class="quiz-title-wrap">
+            <div class="quiz-mode-row">
+              <span class="quiz-mode-badge" id="quiz-mode-badge">PHÒNG THI</span>
+              <span class="quiz-draft-note" id="quiz-draft-note">Tự động lưu nháp</span>
+            </div>
+            <h1 class="quiz-room-title" id="quiz-room-title">Đề thi Hóa học 12</h1>
+          </div>
+        </div>
+
+        <div class="quiz-topbar-right">
+          <label class="instant-switch" id="quiz-instant-wrap" hidden>
+            <input type="checkbox" id="quiz-instant-toggle" checked>
+            <span>Hiện đáp án ngay sau khi chọn</span>
+          </label>
+          <span class="quiz-progress-pill">
+            Đã làm <strong id="quiz-progress-count">0/0</strong>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <div class="quiz-stage">
+      <div class="quiz-grid">
+        <!-- Cột trái (~75%): Bảng kết quả (sau nộp) + Luồng thẻ câu hỏi Native -->
+        <div class="quiz-questions-col">
+          <section class="quiz-result-card" id="quiz-result-card" aria-label="Kết quả bài làm" hidden>
+            <!-- Render động kết quả chấm điểm & lịch sử -->
+          </section>
+
+          <div id="quiz-parts-container" class="quiz-questions-col">
+            <!-- Render động các phần có câu hỏi (part1, part2, single_tf, part3) -->
+          </div>
+        </div>
+
+        <!-- Lớp nền mờ cho Mobile Bottom Drawer -->
+        <div class="quiz-sidebar-backdrop" id="quiz-sidebar-backdrop"></div>
+
+        <!-- Cột phải Sticky (~25% Desktop / Bottom Sheet Drawer trên Mobile < 768px) -->
+        <aside class="quiz-sidebar" id="quiz-sidebar" aria-label="Bảng điều hướng câu hỏi và đồng hồ">
+          <div class="quiz-drawer-close-row">
+            <span class="quiz-drawer-title">Danh sách câu hỏi</span>
+            <button type="button" class="quiz-drawer-close-btn" id="quiz-drawer-close-btn">Đóng ✕</button>
+          </div>
+
+          <div class="quiz-timer-box" id="quiz-timer-box">
+            <span class="quiz-timer-label" id="quiz-timer-label">Thời gian còn lại</span>
+            <span class="quiz-timer-digits" id="quiz-timer-digits">50:00</span>
+          </div>
+
+          <div class="quiz-part-jumps" id="quiz-part-jumps" role="group" aria-label="Nhảy nhanh tới phần thi">
+            <!-- Render động chỉ những phần có dữ liệu -->
+          </div>
+
+          <div id="quiz-palette-container" class="quiz-questions-col">
+            <!-- Lưới ô số 1, 2, 3... theo từng phần -->
+          </div>
+
+          <div class="palette-legend" aria-hidden="true">
+            <span class="legend-item"><span class="legend-dot legend-dot--answered"></span> Đã làm</span>
+            <span class="legend-item"><span class="legend-dot"></span> Chưa làm</span>
+            <span class="legend-item"><span class="legend-dot legend-dot--flagged"></span> Gắn cờ</span>
+          </div>
+
+          <button type="button" class="quiz-submit-btn" id="quiz-submit-btn">Nộp bài</button>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Thanh điều khiển nổi dưới đáy trên Mobile (< 768px) -->
+    <div class="quiz-mobile-bar" id="quiz-mobile-bar">
+      <button type="button" class="quiz-mobile-drawer-btn" id="quiz-mobile-drawer-btn" aria-expanded="false" aria-controls="quiz-sidebar">
+        <span id="quiz-mobile-summary">Danh sách câu (0/0) ▲</span>
+        <strong id="quiz-mobile-clock">50:00</strong>
+      </button>
+      <button type="button" class="quiz-mobile-submit-btn" id="quiz-mobile-submit-btn">Nộp bài</button>
+    </div>
+  </dialog>
+
+  <!-- Hộp thoại xác nhận Nộp bài khi còn câu trống / Thoát khi chưa nộp -->
+  <dialog id="quiz-confirm-dialog" class="quiz-confirm-dialog" aria-labelledby="quiz-confirm-title">
+    <h1 class="quiz-confirm-title" id="quiz-confirm-title">Xác nhận</h1>
+    <p class="quiz-confirm-msg" id="quiz-confirm-msg"></p>
+    <div class="quiz-confirm-actions" id="quiz-confirm-actions"></div>
   </dialog>
 
   <footer class="site-footer">

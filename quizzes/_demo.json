@@ -1,0 +1,126 @@
+{
+  "lesson_id": "_demo",
+  "title": "Đề Minh Họa Hóa Học 12 — Cấu Trúc Mới BGD (3 Phần)",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Ester nào sau đây có mùi thơm của chuối chín và được điều chế từ phản ứng ester hóa giữa acetic acid với isoamyl alcohol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethyl acetate ($CH_3COOC_2H_5$).",
+          "B": "Isoamyl acetate ($CH_3COOCH_2CH_2CH(CH_3)_2$).",
+          "C": "Benzyl acetate ($CH_3COOCH_2C_6H_5$).",
+          "D": "Ethyl butyrate ($CH_3CH_2CH_2COOC_2H_5$)."
+        },
+        "answer": "B",
+        "explanation": "Isoamyl acetate có công thức $CH_3COOCH_2CH_2CH(CH_3)_2$, tạo ra mùi chuối chín đặc trưng khi đun nóng $CH_3COOH$ với $(CH_3)_2CHCH_2CH_2OH$ có xúc tác $H_2SO_4$ đặc."
+      },
+      {
+        "id": 2,
+        "question": "Trong máu người trưởng thành khỏe mạnh lúc đói, nồng độ của carbohydrate $X$ được duy trì ổn định trong khoảng $4{,}4 - 7{,}2\\text{ mmol/L}$. Chất $X$ là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose ($C_{12}H_{22}O_{11}$).",
+          "B": "Fructose ($C_6H_{12}O_6$).",
+          "C": "Glucose ($C_6H_{12}O_6$).",
+          "D": "Maltose ($C_{12}H_{22}O_{11}$)."
+        },
+        "answer": "C",
+        "explanation": "Glucose ($C_6H_{12}O_6$) là đường huyết trong máu người, cung cấp năng lượng trực tiếp cho tế bào hoạt động."
+      },
+      {
+        "id": 3,
+        "question": "Cho dung dịch chứa các amino acid ở giá trị $pH = 6{,}0$. Amino acid nào dưới đây tồn tại chủ yếu ở dạng ion lưỡng cực và hầu như <strong>không</strong> dịch chuyển trong điện trường?",
+        "image": null,
+        "table_html": "<table><thead><tr><th>Amino acid</th><th>Công thức cấu tạo thu gọn</th><th>Điểm đẳng điện ($pI$)</th></tr></thead><tbody><tr><td>Glutamic acid</td><td>$HOOC-[CH_2]_2-CH(NH_2)-COOH$</td><td>$3{,}2$</td></tr><tr><td>Glycine</td><td>$H_2N-CH_2-COOH$</td><td>$6{,}0$</td></tr><tr><td>Lysine</td><td>$H_2N-[CH_2]_4-CH(NH_2)-COOH$</td><td>$9{,}7$</td></tr></tbody></table>",
+        "options": {
+          "A": "Glutamic acid.",
+          "B": "Lysine.",
+          "C": "Glycine.",
+          "D": "Cả Glycine và Lysine."
+        },
+        "answer": "C",
+        "explanation": "Tại $pH = pI = 6{,}0$, Glycine tồn tại chủ yếu dưới dạng ion lưỡng cực $H_3N^+-CH_2-COO^-$ có tổng điện tích bằng $0$, nên hầu như không di chuyển trong điện trường."
+      },
+      {
+        "id": 4,
+        "question": "Cho thế điện cực chuẩn: $E^\\circ_{Zn^{2+}/Zn} = -0{,}76\\text{ V}$ và $E^\\circ_{Cu^{2+}/Cu} = +0{,}34\\text{ V}$. Sức điện động chuẩn $E^\\circ_{\\text{pin}}$ của pin Galvani $Zn - Cu$ bằng:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "$1{,}10\\text{ V}$.",
+          "B": "$0{,}42\\text{ V}$.",
+          "C": "$-1{,}10\\text{ V}$.",
+          "D": "$0{,}76\\text{ V}$."
+        },
+        "answer": "A",
+        "explanation": "Cathode là cặp có thế điện cực lớn hơn ($Cu^{2+}/Cu$), anode là ($Zn^{2+}/Zn$). Ta có: $$E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = 0{,}34 - (-0{,}76) = 1{,}10\\text{ V}.$$"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Tiến hành thí nghiệm xà phòng hóa ethyl acetate ($CH_3COOC_2H_5$) bằng dung dịch $NaOH$ đun nóng trong ống nghiệm theo phương trình: $$CH_3COOC_2H_5 + NaOH \\xrightarrow{t^\\circ} CH_3COONa + C_2H_5OH$$ Xét tính đúng/sai của các phát biểu sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trước khi đun nóng, chất lỏng trong ống nghiệm tách thành hai lớp do ethyl acetate ít tan trong nước.",
+          "b": "Phản ứng xà phòng hóa ester trong môi trường kiềm là phản ứng thuận nghịch.",
+          "c": "Sau khi phản ứng xảy ra hoàn toàn và để nguội, hỗn hợp thu được trở nên đồng nhất.",
+          "d": "Có thể thay dung dịch $NaOH$ bằng dung dịch $KOH$ thì phản ứng vẫn xảy ra tương tự tạo muối potassium acetate."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "explanation": "<strong>a) Đúng:</strong> Ethyl acetate nhẹ hơn nước và rất ít tan nên nổi lên thành lớp trên.<br><strong>b) Sai:</strong> Thủy phân ester trong môi trường kiềm (xà phòng hóa) là phản ứng <strong>một chiều</strong>; chỉ thủy phân trong môi trường acid mới thuận nghịch.<br><strong>c) Đúng:</strong> Sản phẩm $CH_3COONa$ và $C_2H_5OH$ đều tan tốt trong nước tạo dung dịch đồng nhất.<br><strong>d) Đúng:</strong> $CH_3COOC_2H_5 + KOH \\xrightarrow{t^\\circ} CH_3COOK + C_2H_5OH$."
+      },
+      {
+        "id": 2,
+        "question": "Nhỏ từ từ dung dịch $NH_3$ đến dư vào ống nghiệm đựng dung dịch $CuSO_4$. Ban đầu xuất hiện kết tủa xanh nhạt, sau đó kết tủa tan tạo dung dịch màu xanh lam thẫm chứa ion phức $[Cu(NH_3)_4(H_2O)_2]^{2+}$ (thường viết gọn là $[Cu(NH_3)_4]^{2+}$).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kết tủa xanh nhạt xuất hiện ở giai đoạn đầu là $Cu(OH)_2$.",
+          "b": "Trong phức chất $[Cu(NH_3)_4]^{2+}$, nguyên tử trung tâm là nitrogen và phối tử là $Cu^{2+}$.",
+          "c": "Liên kết giữa phối tử $NH_3$ với ion trung tâm $Cu^{2+}$ là liên kết cho – nhận (cộng hóa trị phối trí).",
+          "d": "Số oxi hóa của đồng ($Cu$) trong phức chất $[Cu(NH_3)_4]^{2+}$ bằng $+2$."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "explanation": "<strong>a) Đúng:</strong> $Cu^{2+} + 2NH_3 + 2H_2O \\rightarrow Cu(OH)_2\\downarrow + 2NH_4^+$.<br><strong>b) Sai:</strong> Ion trung tâm là $Cu^{2+}$, còn các phân tử $NH_3$ là phối tử.<br><strong>c) Đúng:</strong> Nguyên tử $N$ trong $NH_3$ dùng cặp electron riêng tạo liên kết cho – nhận với orbital trống của $Cu^{2+}$.<br><strong>d) Đúng:</strong> Phối tử $NH_3$ trung hòa điện nên điện tích $+2$ của cầu nội chính là số oxi hóa $+2$ của $Cu$."
+      }
+    ],
+    "single_tf": [],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Đun nóng $12{,}0\\text{ gam}$ acetic acid ($CH_3COOH$, $M = 60$) với lượng dư ethanol ($C_2H_5OH$) có mặt $H_2SO_4$ đặc làm xúc tác. Sau phản ứng thu được $11{,}0\\text{ gam}$ ethyl acetate ($CH_3COOC_2H_5$, $M = 88$). Tính hiệu suất ($\\%$) của phản ứng ester hóa (kết quả làm tròn đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "62,5",
+        "explanation": "Số mol acetic acid ban đầu: $n_{CH_3COOH} = \\frac{12{,}0}{60} = 0{,}20\\text{ mol}$.<br>Số mol ethyl acetate thực tế thu được: $n_{\\text{ester}} = \\frac{11{,}0}{88} = 0{,}125\\text{ mol}$.<br>Hiệu suất phản ứng: $$H = \\frac{0{,}125}{0{,}20} \\times 100\\% = 62{,}5\\%.$$"
+      },
+      {
+        "id": 2,
+        "question": "Thủy phân hoàn toàn $34{,}2\\text{ gam}$ saccharose ($C_{12}H_{22}O_{11}$, $M = 342$) trong môi trường acid, trung hòa dung dịch rồi cho toàn bộ sản phẩm tác dụng với thuốc thử Tollens dư, đun nóng nhẹ. Biết hiệu suất toàn bộ quá trình đạt $100\\%$ và $M_{Ag} = 108$; khối lượng bạc ($Ag$) kết tủa chia cho $3{,}456$ bằng bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "12,5",
+        "explanation": "Ta có $n_{\\text{saccharose}} = \\frac{34{,}2}{342} = 0{,}10\\text{ mol}$. Thủy phân thu được $0{,}10\\text{ mol}$ glucose và $0{,}10\\text{ mol}$ fructose.<br>Cả hai đều tráng bạc tạo $2Ag$ mỗi phân tử: $n_{Ag} = 2 \\times (0{,}10 + 0{,}10) = 0{,}40\\text{ mol} \\Rightarrow m_{Ag} = 0{,}40 \\times 108 = 43{,}2\\text{ gam}$.<br>Giá trị cần tìm: $\\frac{43{,}2}{3{,}456} = 12{,}5$."
+      }
+    ]
+  }
+}
