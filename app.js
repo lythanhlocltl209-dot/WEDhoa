@@ -150,9 +150,11 @@ function readUrlHash(tabs) {
 }
 
 function writeUrlHash(tabId, secId = "") {
-  const params = new URLSearchParams();
+  const params = new URLSearchParams(window.location.hash.slice(1));
   if (tabId) params.set("tab", tabId);
+  else params.delete("tab");
   if (secId) params.set("sec", secId);
+  else params.delete("sec");
   const nextHash = `#${params.toString()}`;
   if (window.location.hash !== nextHash) {
     window.history.replaceState(null, "", nextHash);

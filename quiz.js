@@ -72,8 +72,10 @@ const quizState = {
   submitted: false,
   isCountdown: true,
   remainingSeconds: 0,
+  deadlineAt: null,
   elapsedSeconds: 0,
   timerId: null,
+  draftDebounceId: null,
   onQuizCloseCallback: null,
 };
 
@@ -167,12 +169,65 @@ export function getQuestionCompletion(partKey, q, answers) {
 /**
  * Chấm điểm toàn bộ đề theo `scoring_mode`: "bgd" hoặc "scale_10"
  */
-export function gradeQuizPayload(quizData, answers) {
-  const scoringOverride = quizData?.scoring || {};
+function gradeSingleQuestion(partKey, q, answers, scoringOverride = {}) {
+  const id = String(q.id);
+  const completion = getQuestionCompletion(partKey, q, answers);
   const p1Weight = Number(scoringOverride.part1_each ?? 0.25);
   const stfWeight = Number(scoringOverride.single_tf_each ?? 0.25);
   const p3Weight = Number(scoringOverride.part3_each ?? 0.25);
 
+  if (partKey === "part1") {
+    const chosen = answers.part1?.[id] || null;
+    const expected = String(q.answer || "").trim().toUpperCase();
+    if (completion === "empty") return { status: "skipped", earned: 0, max: p1Weight, chosen, expected };
+    if (chosen === expected) return { status: "correct", earned: p1Weight, max: p1Weight, chosen, expected };
+    return { status: "wrong", earned: 0, max: p1Weight, chosen, expected };
+  }
+  if (partKey === "single_tf") {
+    const chosen = answers.single_tf?.[id];
+    const expected = normalizeBooleanAnswer(q.answer);
+    if (completion === "empty") return { status: "skipped", earned: 0, max: stfWeight, chosen: null, expected };
+    if (chosen === expected) return { status: "correct", earned: stfWeight, max: stfWeight, chosen, expected };
+    return { status: "wrong", earned: 0, max: stfWeight, chosen, expected };
+  }
+  if (partKey === "part3") {
+    const chosen = answers.part3?.[id] ?? "";
+    const expected = String(q.answer ?? "");
+    if (completion === "empty") return { status: "skipped", earned: 0, max: p3Weight, chosen: "", expected };
+    if (isShortAnswerMatch(chosen, expected)) return { status: "correct", earned: p3Weight, max: p3Weight, chosen, expected };
+    return { status: "wrong", earned: 0, max: p3Weight, chosen, expected };
+  }
+  if (partKey === "part2") {
+    const qMax = 1.0;
+    const pickedObj = answers.part2?.[id] || {};
+    const ansObj = q.answer || {};
+    const itemKeys = Object.keys(q.items || { a: "", b: "", c: "", d: "" });
+
+    let rightItems = 0;
+    const itemEval = {};
+    for (const k of itemKeys) {
+      const expectedBool = normalizeBooleanAnswer(ansObj[k]);
+      const userBool = typeof pickedObj[k] === "boolean" ? pickedObj[k] : null;
+      const isHit = userBool !== null && userBool === expectedBool;
+      if (isHit) rightItems += 1;
+      itemEval[k] = { userBool, expectedBool, isHit };
+    }
+
+    const clampedHits = Math.min(4, Math.max(0, rightItems));
+    const earned = itemKeys.length === 4
+      ? BGD_PART2_PROGRESSIVE[clampedHits]
+      : (rightItems / Math.max(1, itemKeys.length)) * qMax;
+
+    if (completion === "empty") return { status: "skipped", earned: 0, max: qMax, rightItems: 0, itemEval };
+    if (rightItems === itemKeys.length) return { status: "correct", earned, max: qMax, rightItems, itemEval };
+    if (rightItems > 0) return { status: "partial", earned, max: qMax, rightItems, itemEval };
+    return { status: "wrong", earned: 0, max: qMax, rightItems: 0, itemEval };
+  }
+  return { status: "skipped", earned: 0, max: 0 };
+}
+
+export function gradeQuizPayload(quizData, answers) {
+  const scoringOverride = quizData?.scoring || {};
   const activeParts = getActiveParts(quizData);
   let rawScore = 0;
   let maxRawScore = 0;
@@ -186,93 +241,15 @@ export function gradeQuizPayload(quizData, answers) {
   for (const { def, questions } of activeParts) {
     for (const q of questions) {
       totalQuestions += 1;
-      const id = String(q.id);
       const qKey = makeQKey(def.key, q.id);
-      const completion = getQuestionCompletion(def.key, q, answers);
-
-      if (def.key === "part1") {
-        maxRawScore += p1Weight;
-        const chosen = answers.part1?.[id] || null;
-        const expected = String(q.answer || "").trim().toUpperCase();
-        if (completion === "empty") {
-          skippedCount += 1;
-          perQuestion[qKey] = { status: "skipped", earned: 0, max: p1Weight, chosen, expected };
-        } else if (chosen === expected) {
-          rawScore += p1Weight;
-          correctCount += 1;
-          perQuestion[qKey] = { status: "correct", earned: p1Weight, max: p1Weight, chosen, expected };
-        } else {
-          wrongCount += 1;
-          perQuestion[qKey] = { status: "wrong", earned: 0, max: p1Weight, chosen, expected };
-        }
-      } else if (def.key === "single_tf") {
-        maxRawScore += stfWeight;
-        const chosen = answers.single_tf?.[id];
-        const expected = normalizeBooleanAnswer(q.answer);
-        if (completion === "empty") {
-          skippedCount += 1;
-          perQuestion[qKey] = { status: "skipped", earned: 0, max: stfWeight, chosen: null, expected };
-        } else if (chosen === expected) {
-          rawScore += stfWeight;
-          correctCount += 1;
-          perQuestion[qKey] = { status: "correct", earned: stfWeight, max: stfWeight, chosen, expected };
-        } else {
-          wrongCount += 1;
-          perQuestion[qKey] = { status: "wrong", earned: 0, max: stfWeight, chosen, expected };
-        }
-      } else if (def.key === "part3") {
-        maxRawScore += p3Weight;
-        const chosen = answers.part3?.[id] ?? "";
-        const expected = String(q.answer ?? "");
-        if (completion === "empty") {
-          skippedCount += 1;
-          perQuestion[qKey] = { status: "skipped", earned: 0, max: p3Weight, chosen: "", expected };
-        } else if (isShortAnswerMatch(chosen, expected)) {
-          rawScore += p3Weight;
-          correctCount += 1;
-          perQuestion[qKey] = { status: "correct", earned: p3Weight, max: p3Weight, chosen, expected };
-        } else {
-          wrongCount += 1;
-          perQuestion[qKey] = { status: "wrong", earned: 0, max: p3Weight, chosen, expected };
-        }
-      } else if (def.key === "part2") {
-        const qMax = 1.0;
-        maxRawScore += qMax;
-        const pickedObj = answers.part2?.[id] || {};
-        const ansObj = q.answer || {};
-        const itemKeys = Object.keys(q.items || { a: "", b: "", c: "", d: "" });
-
-        let rightItems = 0;
-        const itemEval = {};
-        for (const k of itemKeys) {
-          const expectedBool = normalizeBooleanAnswer(ansObj[k]);
-          const userBool = typeof pickedObj[k] === "boolean" ? pickedObj[k] : null;
-          const isHit = userBool !== null && userBool === expectedBool;
-          if (isHit) rightItems += 1;
-          itemEval[k] = { userBool, expectedBool, isHit };
-        }
-
-        const clampedHits = Math.min(4, Math.max(0, rightItems));
-        const earned = itemKeys.length === 4
-          ? BGD_PART2_PROGRESSIVE[clampedHits]
-          : (rightItems / Math.max(1, itemKeys.length)) * qMax;
-
-        rawScore += earned;
-
-        if (completion === "empty") {
-          skippedCount += 1;
-          perQuestion[qKey] = { status: "skipped", earned: 0, max: qMax, rightItems: 0, itemEval };
-        } else if (rightItems === itemKeys.length) {
-          correctCount += 1;
-          perQuestion[qKey] = { status: "correct", earned, max: qMax, rightItems, itemEval };
-        } else if (rightItems > 0) {
-          partialCount += 1;
-          perQuestion[qKey] = { status: "partial", earned, max: qMax, rightItems, itemEval };
-        } else {
-          wrongCount += 1;
-          perQuestion[qKey] = { status: "wrong", earned: 0, max: qMax, rightItems: 0, itemEval };
-        }
-      }
+      const qEval = gradeSingleQuestion(def.key, q, answers, scoringOverride);
+      perQuestion[qKey] = qEval;
+      maxRawScore += qEval.max;
+      rawScore += qEval.earned;
+      if (qEval.status === "correct") correctCount += 1;
+      else if (qEval.status === "partial") partialCount += 1;
+      else if (qEval.status === "skipped") skippedCount += 1;
+      else wrongCount += 1;
     }
   }
 
@@ -397,6 +374,10 @@ function readDraft(lessonId) {
 }
 
 function writeDraft() {
+  if (quizState.draftDebounceId) {
+    window.clearTimeout(quizState.draftDebounceId);
+    quizState.draftDebounceId = null;
+  }
   if (!quizState.currentId || quizState.submitted) return;
   try {
     const payload = {
@@ -405,6 +386,7 @@ function writeDraft() {
       flags: quizState.flags,
       instantFeedback: quizState.instantFeedback,
       remainingSeconds: quizState.remainingSeconds,
+      deadlineAt: quizState.deadlineAt,
       elapsedSeconds: quizState.elapsedSeconds,
       updated_at: Date.now(),
     };
@@ -414,7 +396,21 @@ function writeDraft() {
   }
 }
 
+function scheduleDraftSave(delayMs = 300) {
+  if (quizState.draftDebounceId) {
+    window.clearTimeout(quizState.draftDebounceId);
+  }
+  quizState.draftDebounceId = window.setTimeout(() => {
+    quizState.draftDebounceId = null;
+    writeDraft();
+  }, delayMs);
+}
+
 function clearDraft(lessonId) {
+  if (quizState.draftDebounceId) {
+    window.clearTimeout(quizState.draftDebounceId);
+    quizState.draftDebounceId = null;
+  }
   if (!lessonId) return;
   try {
     window.localStorage.removeItem(`${DRAFT_PREFIX}${lessonId}`);
@@ -976,7 +972,9 @@ function updateSingleQuestionDOM(partKey, q, gradingMap = null) {
   // Nhãn đánh giá câu & Lời giải chi tiết
   const evalBadge = document.getElementById(`q-eval-${qKey}`);
   const expBox = document.getElementById(`q-exp-${qKey}`);
-  const qEval = gradingMap ? gradingMap[qKey] : gradeQuizPayload(quizState.quizData, quizState.answers).perQuestion[qKey];
+  const qEval = gradingMap
+    ? gradingMap[qKey]
+    : gradeSingleQuestion(partKey, q, quizState.answers, quizState.quizData?.scoring);
 
   if (evalBadge) {
     if (revealFull && qEval) {
@@ -1091,6 +1089,9 @@ function renderClockUI() {
 
 function startQuizTimer() {
   stopQuizTimer();
+  if (quizState.isCountdown && !quizState.submitted && !quizState.deadlineAt) {
+    quizState.deadlineAt = Date.now() + quizState.remainingSeconds * 1000;
+  }
   renderClockUI();
   if (quizState.submitted) return;
 
@@ -1102,7 +1103,7 @@ function startQuizTimer() {
     }
     tickCounter += 1;
     if (quizState.isCountdown) {
-      quizState.remainingSeconds = Math.max(0, quizState.remainingSeconds - 1);
+      quizState.remainingSeconds = Math.max(0, Math.ceil((quizState.deadlineAt - Date.now()) / 1000));
       renderClockUI();
       if (quizState.remainingSeconds <= 0) {
         stopQuizTimer();
@@ -1385,9 +1386,17 @@ function initializeSessionState(lessonId, data, savedDraft) {
     quizState.flags = savedDraft.flags || {};
     quizState.instantFeedback =
       typeof savedDraft.instantFeedback === "boolean" ? savedDraft.instantFeedback : true;
-    quizState.remainingSeconds = quizState.isCountdown
-      ? Math.max(1, Number(savedDraft.remainingSeconds ?? durationMin * 60))
-      : 0;
+    if (quizState.isCountdown) {
+      const savedDeadline = Number(savedDraft.deadlineAt);
+      const fallbackRemaining = Math.max(1, Number(savedDraft.remainingSeconds ?? durationMin * 60));
+      quizState.deadlineAt = Number.isFinite(savedDeadline) && savedDeadline > 0
+        ? savedDeadline
+        : Date.now() + fallbackRemaining * 1000;
+      quizState.remainingSeconds = Math.max(0, Math.ceil((quizState.deadlineAt - Date.now()) / 1000));
+    } else {
+      quizState.deadlineAt = null;
+      quizState.remainingSeconds = 0;
+    }
     quizState.elapsedSeconds = Number(savedDraft.elapsedSeconds || 0);
     document.getElementById("quiz-draft-note").textContent = "Đã khôi phục bản nháp đang làm";
   } else {
@@ -1395,6 +1404,9 @@ function initializeSessionState(lessonId, data, savedDraft) {
     quizState.flags = {};
     quizState.instantFeedback = true;
     quizState.remainingSeconds = quizState.isCountdown ? Math.round(durationMin * 60) : 0;
+    quizState.deadlineAt = quizState.isCountdown
+      ? Date.now() + quizState.remainingSeconds * 1000
+      : null;
     quizState.elapsedSeconds = 0;
     document.getElementById("quiz-draft-note").textContent = "Tự động lưu nháp";
   }
@@ -1552,7 +1564,13 @@ export function initQuizEngine({ onQuizClose } = {}) {
     const qObj = findQuestionObj("part3", qId);
     if (qObj) updateSingleQuestionDOM("part3", qObj);
     updateProgressSummary();
-    writeDraft();
+    scheduleDraftSave(300);
+  });
+
+  window.addEventListener("pagehide", () => {
+    if (quizState.draftDebounceId && !quizState.submitted) {
+      writeDraft();
+    }
   });
 
   partsContainer.addEventListener("keydown", (event) => {

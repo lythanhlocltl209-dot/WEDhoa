@@ -259,6 +259,14 @@ def test_tl09_to_tl13_quiz_engine() -> None:
     quizzes_map = idx_json.get("quizzes", {})
     assert_true("_demo" in quizzes_map and "_demo_practice" in quizzes_map, "quizzes/index.json phải khai báo đủ _demo và _demo_practice.")
 
+    expected_quiz_files = {
+        (q_meta.get("file", f"{q_id}.json") if isinstance(q_meta, dict) else f"{q_id}.json")
+        for q_id, q_meta in quizzes_map.items()
+    }
+    actual_quiz_files = {p.name for p in (ROOT / "quizzes").glob("*.json")} - {"index.json"}
+    stray_files = sorted(actual_quiz_files - expected_quiz_files)
+    assert_true(not stray_files, f"Phát hiện file *.json lạc ngoài quizzes/index.json: {stray_files}")
+
     for q_id, q_meta in quizzes_map.items():
         expected_filename = f"{q_id}.json"
         actual_filename = q_meta.get("file", expected_filename) if isinstance(q_meta, dict) else expected_filename

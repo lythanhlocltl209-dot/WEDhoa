@@ -3,18 +3,6 @@
    Thuần Vanilla CSS, tối ưu tốc độ tải, khả năng đọc dài hạn & responsive
    ========================================================================== */
 
-@property --fade-start {
-  syntax: "<length>";
-  inherits: false;
-  initial-value: 0px;
-}
-
-@property --fade-end {
-  syntax: "<length>";
-  inherits: false;
-  initial-value: 0px;
-}
-
 :root {
   /* Bảng màu Xanh Dương Học Thuật (HSL Tailored Palette) */
   --bg-page: hsl(213, 42%, 97.5%);
