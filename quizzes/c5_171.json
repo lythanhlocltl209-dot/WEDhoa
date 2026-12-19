@@ -137,7 +137,7 @@
       {
         "id": 8,
         "question": "Nhúng thanh kim loại X và thanh kim loại Y (cùng hoá trị II) vào các dung dịch muối sulfate nồng độ 1 M của chúng ở 25 °C. Quá trình thí nghiệm được mô tả như hình dưới:",
-        "image": null,
+        "image": "quizzes/images/c5_171_p2_q8.png",
         "table_html": null,
         "items": {
           "a": "Bề mặt thanh kim loại X mang điện tích âm và bề mặt thanh kim loại Y mang điện tích dương.",
@@ -425,7 +425,7 @@
       {
         "id": 24,
         "question": "Xét pin Galvani tạo bởi hai điện cực kim loại:",
-        "image": null,
+        "image": "quizzes/images/c5_171_p4_q24.png",
         "table_html": null,
         "items": {
           "a": "A là anode, E là cathode, C là cầu muối.",
@@ -443,7 +443,7 @@
       {
         "id": 25,
         "question": "Một pin điện hoá Zn − H2 được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có điện trở rất lớn).",
-        "image": null,
+        "image": "quizzes/images/c5_171_p4_q25.png",
         "table_html": null,
         "items": {
           "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá − khử Zn2+/Zn là 0,762 V.",
@@ -623,7 +623,7 @@
       {
         "id": 35,
         "question": "Cho pin điện hoá có cấu tạo như sau:",
-        "image": null,
+        "image": "quizzes/images/c5_171_p6_q35.png",
         "table_html": null,
         "items": {
           "a": "Sức điện động chuẩn của pin là 0,76 V.",
@@ -641,7 +641,7 @@
       {
         "id": 36,
         "question": "Một pin Galvani có cấu tạo như sau: Trong đó, màng bán thấm chỉ cho nước và các anion đi qua. Biết rằng thể tích của các dung dịch đều là 0,50 L và nồng độ chất tan trong dung dịch là 1,00 M. Cho biết: o Zn /ZnE 0,763 V+ =− , o Cu /CuE 0,340 V+ =+ .",
-        "image": null,
+        "image": "quizzes/images/c5_171_p6_q36.png",
         "table_html": null,
         "items": {
           "a": "Khối lượng điện cực zinc (Zn) giảm đúng bằng khối lượng điện cực copper (Cu) tăng.",
@@ -659,7 +659,7 @@
       {
         "id": 37,
         "question": "Tiến hành thí nghiệm như hình vẽ dưới đây: Mỗi phát biểu sau là đúng hay sai?",
-        "image": null,
+        "image": "quizzes/images/c5_171_p7_q37.png",
         "table_html": null,
         "items": {
           "a": "Tại thanh aluminium (Al) xảy ra quá trình oxi hoá Al thành cation Al3+ và tan vào nước.",
@@ -677,7 +677,7 @@
       {
         "id": 38,
         "question": "Acquy chì có cấu tạo như hình vẽ dưới đây: Cực dương là thanh than chì (C) được phủ PbO2 và cực âm là tấm chì (Pb), cùng nhúng vào dung dịch H2SO4 nồng độ 28%. Phản ứng xảy ra khi acquy xả điện là: Pb(s) + PbO2(s) + 2H2SO4(aq) -> 2PbSO4(s) + 2H2O(l) Biết rằng PbSO4 sinh ra từ điện cực nào đều bám hết vào điện cực đó.",
-        "image": null,
+        "image": "quizzes/images/c5_171_p7_q38.png",
         "table_html": null,
         "items": {
           "a": "Tại anode, Pb bị khử và tạo thành PbSO4.",

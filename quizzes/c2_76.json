@@ -1,0 +1,251 @@
+{
+  "lesson_id": "c2_76",
+  "section": "c2",
+  "title": "Dạng toán chương 2-DẠNG TOÁN PHẢN ỨNG TRÁNG BẠC",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Đun nóng dung dịch chứa 27 gam glucose với AgNO3 trong dung dịch NH3 (dư) thì khối lượng Ag tối đa thu được là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "16,2 gam.",
+          "B": "10,8 gam.",
+          "C": "21,6 gam.",
+          "D": "32,4 gam."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Cho m gam glucose phản ứng hoàn toàn với lượng dư dung dịch AgNO3 trong NH3 (đun nóng), thu được 21,6 gam Ag. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "18,0.",
+          "B": "16,2.",
+          "C": "9,0.",
+          "D": "36,0."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Đun nóng 37,5 gam dung dịch glucose với lượng AgNO3/dung dịch NH3 dư, thu được 6,48 gam Ag. Nồng độ % của dung dịch glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "11,4 %",
+          "B": "14,4 %",
+          "C": "13,4 %",
+          "D": "12,4 %"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Cho 50ml dung dịch glucose chưa rõ nồng độ tác dụng với một lượng dư AgNO3 trong dung dịch NH3 thu được 2,16 gam silver kết tủa. Nồng độ mol (hoặc mol/l) của dung dịch glucose đã dùng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "0,20M",
+          "B": "0,01M",
+          "C": "0,02M",
+          "D": "0,10M"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Cho m g glucose và fructose tác dụng với lượng dư dung dịch AgNO3/NH3 tạo ra 43,2 g Ag. Cũng m g hỗn hợp này tác dụng vừa hết với 8 g Br2 trong dung dịch. Số mol glucose và fructose trong hỗn hợp này lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "0,05 mol và 0,15 mol.",
+          "B": "0,10 mol và 0,15 mol.",
+          "C": "0,2 mol và 0,2 mol",
+          "D": "0,05 mol và 0,35 mol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Cho 13,00 gam glucose tác dụng với lượng dư dung dịch AgNO3 trong NH3, đun nóng (hiệu suất phản ứng tráng bạc (silver) đạt 80%), khối lượng kết tủa silver (gam) thu được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "7,80.",
+          "B": "6,24.",
+          "C": "15,60.",
+          "D": "12,48."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Cho m gam dung dịch glucose 20% tráng silver, phản ứng hoàn toàn sinh ra 64,8 gam silver. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "270 gam",
+          "B": "135 gam",
+          "C": "54 gam",
+          "D": "108 gam"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Để tráng silver một chiếc gương soi, người ta phải đun nóng dung dịch chứa 36 gam glucose với lượng vừa đủ dung dịch AgNO3 trong ammonia. Khối lượng silver đã sinh ra bám vào mặt kính của gương và khối lượng AgNO3 cần dùng lần lượt là (biết các phản ứng xảy ra hoàn toàn).",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "21,6 gam; 68,0 gam.",
+          "B": "43,2 gam; 34,0 gam.",
+          "C": "43,2 gam; 68,0 gam.",
+          "D": "68,0 gam; 43,2 gam."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Cho 7,2 gam hỗn hợp gồm glucose và fructose tác dụng với AgNO3 dư (trong dung dịch NH3, đun nóng). Sau khi phản ứng xảy ra hoàn toàn, thu được m gam Ag. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3,24.",
+          "B": "2,16.",
+          "C": "4,32.",
+          "D": "8,64."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Một loại gương soi có diện tích bề mặt là 0,8 m2. Để tráng được 450 chiếc gương trên với độ dày lớp bạc được tráng là 0,2 m thì cần dùng m gam glucose tác dụng với lượng dư dung dịch AgNO3 trong NH3. Biết hiệu suất phản ứng tráng bạc là 70% và khối lượng riêng của bạc là 10,49 g/cm3. Giá trị của m gần nhất với giá trị nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "889,1.",
+          "B": "4746.",
+          "C": "1525.",
+          "D": "1007."
+        },
+        "answer": "A",
+        "key_note": "Tính đúng m = 899,1 g (phương án A ghi 889,1 g do lỗi đánh máy)."
+      },
+      {
+        "id": 11,
+        "question": "Để tráng một số lượng gương soi có diện tích bề mặt 0,35 m² với độ dày 0,1 μm người ta đun nóng dung dịch chứa 26,77 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm³, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được khoảng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "80.",
+          "B": "70.",
+          "C": "85.",
+          "D": "90."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Một ruột phích có diện tích bề mặt là 0,35 m2. Để tráng được 2000 ruột phích như trên với độ dày lớp bạc là 0,1 m thì cần dùng m gam glucose 10% tác dụng với lượng dư dung dịch AgNO3 trong NH3. Biết hiệu suất phản ứng tráng bạc là 75% và khối lượng của bạc là 10,49 g/cm3. Giá trị của m gần nhất với giá trị nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "8160",
+          "B": "655,7.",
+          "C": "843,6.",
+          "D": "724,5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Để tráng 100 chiếc gương soi có diện tích bề mặt 0,4 m² với độ dày 0,1 μm người ta cho m gam glucose thực hiện phản ứng với lượng dư dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm³ và hiệu suất của quá trình là 65%. Giá trị gần nhất của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "26,9.",
+          "B": "53,8g.",
+          "C": "21,0.",
+          "D": "31,2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Để tráng một số lượng gương soi có diện tích bề mặt 0,35 m2 với độ dày 0,1 m người ta đun nóng dung dịch chứa 30,6 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của bạc là 10,49 g/cm3, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "70.",
+          "B": "80.",
+          "C": "90.",
+          "D": "100."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Gương chiếu hậu ô tô, gương cầu lồi kích thước 16x26cm. Để tráng một số lượng gương soi có diện tích bề mặt như trên với độ dày 0,1 μm người ta đun nóng dung dịch chứa 26,77 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm³, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được khoảng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "569",
+          "B": "589.",
+          "C": "895.",
+          "D": "598."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Một gương soi ở các nhà vệ sinh hình tròn có đường kính 40cm. Để tráng 200 tấm gương soi có diện tích bề mặt như trên với độ dày 0,2 μm người ta đun nóng dung dịch chứa m gam glucose 5% với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm³, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Xác định giá trị của m (làm tròn đến phần nguyên).",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1094",
+          "B": "875 .",
+          "C": "54,7.",
+          "D": "870."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Một người thợ xây trong buổi sáng kéo được 500kg vật liệu xây dựng lên tầng cao 10m. Để bù vào năng lượng đã tiêu hao, người đó cần uống cốc nước hoàn tan m gam glucose. Biết nhiệt lượng tỏa ra khi oxi hóa hoàn toàn glucose C6H12O6 thành CO2 và H2O là 2804,8 kJ.. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "31,20",
+          "B": "3,15",
+          "C": "0,32",
+          "D": "314,7"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Dung dịch glucose (C6H12O6) 5%, có khối lượng riêng là 1,02 g/mL, phản ứng oxi hoá 1 mol glucose tạo thành CO2 (g) và H2O(l) tỏa ra nhiệt lượng là 2 803,0 kJ. Một người bệnh được truyền một chai chứa 500 mL dung dịch glucose 5%. Năng lượng tối đa từ phản ứng oxi hoá hoàn toàn glucose mà bệnh nhân đó có thể nhận được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "+397,09 kJ.",
+          "B": "-397,09 kJ.",
+          "C": "+416,02 kJ.",
+          "D": "-416,02 kJ"
+        },
+        "answer": "A",
+        "key_note": "Năng lượng cơ thể nhận được là +397,09 kJ (ΔrH của phản ứng tỏa nhiệt = -397,09 kJ)."
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

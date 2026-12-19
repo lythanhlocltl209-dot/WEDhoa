@@ -1,0 +1,998 @@
+{
+  "lesson_id": "c2_75",
+  "section": "c2",
+  "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 2",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "complete",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Chất nào sau đây thuộc loại monosaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Maltose.",
+          "D": "Cellulose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Phát biểu nào sau đây về fructose không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fructose có công thức phân tử C₆H₁₂O₆.",
+          "B": "Fructose phản ứng được với Cu(OH)₂ trong môi trường kiềm ở điều kiện thường.",
+          "C": "Fructose thuộc loại monosaccharide.",
+          "D": "Fructose làm mất màu nước bromine ở điều kiện thường. ♦ Phát triển đề minh họa-đề thi của BGD Trắc nghiệm nhiều phương án lựa chọn ➢ Mức độ BIẾT"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "[QG.21 - 203] Chất nào sau đây thuộc loại monosaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Cellulose.",
+          "C": "Fructose.",
+          "D": "Saccharose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "[KNTT - SBT] Glucose và fructose thuộc loại carbohydrate nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Monosaccharide.",
+          "B": "Disaccharide.",
+          "C": "Polysaccharide.",
+          "D": "Oligosaccharide."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "[MH - 2021] Chất nào sau đây là disaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Tinh bột.",
+          "D": "Cellulose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "[QG.21 - 201] Carbohydrate nào sau đây thuộc loại polysaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Fructose.",
+          "D": "Glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "[QG.21 - 202] Carbohydrate nào sau đây thuộc loại polysaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Tinh bột.",
+          "C": "Fructose.",
+          "D": "Saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Chất phản ứng được với AgNO3/NH3, đun nóng tạo ra kim loại Ag là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "saccharose.",
+          "C": "cellulose.",
+          "D": "tinh bột."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Trong điều kiện thích hợp glucose lên men tạo thành khí CO2 và",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH.",
+          "B": "CH3COOH.",
+          "C": "HCOOH.",
+          "D": "CH3CHO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "(204 – Q.17). Để tráng một lớp bạc lên ruột phích, người ta cho chất X phản ứng với lượng dư dung dịch AgNO3 trong NH3, đun nóng. Chất X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "glucose.",
+          "C": "tinh bột.",
+          "D": "saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "(QG.18 - 204): Saccharose là một loại disaccharide có nhiều trong cây mía, hoa thốt nốt, củ cải đường. Công thức phân tử của saccharose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H12O6.",
+          "B": "(C6H10O5)n",
+          "C": "C12H22O11.",
+          "D": "C2H4O2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Maltose là một loại disaccharide có nhiều trong mạch nha. Công thức phân tử của maltose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H12O6.",
+          "B": "(C6H10O5)n",
+          "C": "C12H22O11.",
+          "D": "C3H6O2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "[CTST - SBT] Mạch nha là tên gọi khác của carbohydrate nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Saccharose.",
+          "D": "Maltose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "[KNTT - SBT] Saccharose thường được tìm thấy trong loại thực vật nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cây đậu nành.",
+          "B": "Cây lúa mì.",
+          "C": "Cây mía.",
+          "D": "Cây cà phê."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "(A.10): Một phân tử saccharose có",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "một đơn vị β-glucose và một đơn vị β-fructose.",
+          "B": "một đơn vị β-glucose và một đơn vị α-fructose.",
+          "C": "hai đơn vị α-glucose.",
+          "D": "một đơn vị α-glucose và một đơn vị β-fructose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Một phân tử maltose có",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "một đơn vị β-glucose và một đơn vị β-fructose.",
+          "B": "một đơn vị β-glucose và một đơn vị α-fructose.",
+          "C": "hai đơn vị glucose.",
+          "D": "một đơn vị fructose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Đơn vị glucose và đơn vị fructose trong phân tử saccharose liên kết với nhau qua nguyên tử",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "hydrogen.",
+          "B": "nitrogen.",
+          "C": "carbon.",
+          "D": "oxygen."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "[CTST - SGK] Carbohydrate nào dưới đây không có nhóm -OH hemiacetal (hoặc hemikatal)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Saccharose.",
+          "D": "Maltose"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 19,
+        "question": "[QG.21 - 201] Chất nào sau đây bị thủy phân khi đun nóng trong môi trường acid?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Glycerol.",
+          "C": "Glucose.",
+          "D": "Fructose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "question": "Tinh bột thuộc loại polysaccharide, có nhiều trong các loại ngũ cốc như hạt lúa, hạt ngô, củ khoai, củ sắn, …. Công thức của tinh bột là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C6H10O5)n.",
+          "B": "C12H22O11.",
+          "C": "C6H12O6.",
+          "D": "C2H4O2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 21,
+        "question": "(QG.18 - 203): Cellulose thuộc loại polysaccharide, là thành phần chính tạo nên màng tế bào thực vật, có nhiều trong gỗ, bông gòn. Công thức của cellulose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C6H10O5)n.",
+          "B": "C12H22O11.",
+          "C": "C6H12O6.",
+          "D": "C2H4O2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 22,
+        "question": "Cellulose có cấu tạo mạch không phân nhánh, mỗi đơn vị C6H10O5 có 3 nhóm OH, nên có thể viết là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[C6H5O2(OH)3]n.",
+          "B": "[C6H8O2(OH)3]n.",
+          "C": "[C6H7O2(OH)3]n.",
+          "D": "[C6H7O3(OH)2]n."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "question": "[CD - SBT] Tinh bột và cellulose là các polymer lần lượt tạo bởi các mắt xích",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "α-fructose và β -glucose.",
+          "B": "β -fructose và β -glucose.",
+          "C": "α -glucose và β -glucose.",
+          "D": "α -glucose và β -fructose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 24,
+        "question": "[CD - SBT] Polysaccharide mạch phân nhánh, có nhiều trong các loại ngũ cốc, thường được sử dụng làm lương thực là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cellulose.",
+          "B": "amylose.",
+          "C": "amylopectin.",
+          "D": "glycogen."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "[KNTT - SBT] Cellulose không tan trong nước nhưng tan trong dung dịch nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch NaOH.",
+          "B": "Dung dịch ethanol.",
+          "C": "Nước Schweizer.",
+          "D": "Nước bromine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 26,
+        "question": "(203 – Q.17). Thủy phân hoàn toàn tinh bột trong môi trường acid, thu được chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Ethyl alcohol.",
+          "D": "Fructose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "(MH1.17): Polymer thiên nhiên X được sinh ra trong quá trình quang hợp của cây xanh. Ở nhiệt độ thường, X tạo với dung dịch iodine hợp chất có màu xanh tím. Polymer X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh bột.",
+          "B": "cellulose.",
+          "C": "saccharose.",
+          "D": "glicogen."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "[CD – SBT] Monosaccharide X dùng trong công nghiệp để tráng bạc lên bề mặt thuỷ tinh trong sản xuất ruột phích. Cùng với Ag, sản phẩm hữu cơ được tạo thành khi cho X tác dụng với lượng dư dung dịch AgNO3 trong NH3 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ammonium carbonate.",
+          "B": "ammonium gluconate.",
+          "C": "gluconic acid.",
+          "D": "khí carbon dioxide."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 29,
+        "question": "[CD - SBT] Công thức nào dưới đây phù hợp với công thức cấu tạo của  -glucose?",
+        "image": "quizzes/images/c2_75_p3_q29.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "A"
+      },
+      {
+        "id": 30,
+        "question": "[CD - SBT] Trong công thức của fructose ở hình dưới Nhóm-OH hemiketal là nhóm OH− được đánh số",
+        "image": "quizzes/images/c2_75_p3_q30.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "[CD – SBT] Cho hai chất M1 và M2 có công thức cấu tạo như sau: M1 M2 Sản phẩm tạo thành khi dẫn khí hydrogen chloride vào dung dịch của glucose trong methanol.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "không là M1 hoặc M2.",
+          "B": "chỉ là M1.",
+          "C": "chỉ là M2.",
+          "D": "là hỗn hợp của M1 và M2. ➢ Mức độ HIỂU"
+        },
+        "answer": "D",
+        "key_note": "Thiếu hình công thức M1, M2 (α/β-methyl glucoside); theo SGK GDPT 2018 tạo hỗn hợp 2 đồng phân α và β."
+      },
+      {
+        "id": 32,
+        "question": "(C.07): Cho sơ đồ chuyển hoá: Glucose → X → Y → CH3COOH. Hai chất X, Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3CH2OH và CH2=CH2.",
+          "B": "CH3CHO và CH3CH2OH.",
+          "C": "CH3CH2OH và CH3CHO.",
+          "D": "CH3CH(OH)COOH và CH3CHO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 33,
+        "question": "[CTST - SBT] Trong các phát biểu sau đây, phát biểu nào không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose và fructose là hai đồng phân cấu tạo.",
+          "B": "Saccharose và maltose là hai đồng phân cấu tạo.",
+          "C": "Tinh bột và cellulose là hai đồng phân cấu tạo.",
+          "D": "Glucose, fructose, saccharose, maltose, tinh bột, cellulose đều là carbohydrate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "Carbohydrate X là một disacchride có nhiều trong củ cải đường. Thủy phân hoàn toàn X trong môi trường acid thu được Y có khả năng làm mất màu nước bromine. Tên gọi của X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose, glucose.",
+          "B": "Saccharose, fructose.",
+          "C": "Saccharose, glucose.",
+          "D": "Maltose, fructose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 35,
+        "question": "[CD – SBT] Khi cho dung dịch saccharose vào ống nghiệm chứa Cu(OH)2/NaOH, lắc nhẹ ống nghiệm thì thấy có hiện tượng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kim loại màu vàng sáng bám trên bề mặt ống nghiệm.",
+          "B": "Kết tủa màu đỏ gạch xuất hiện trong ống nghiệm.",
+          "C": "Dung dịch trở nên đồng nhất và có màu xanh lam.",
+          "D": "Chất lỏng trong ống nghiệm tách thành hai lớp và xuất hiện kết tủa màu xanh nhạt lắng xuống đáy ống nghiệm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 36,
+        "question": "[CTST - SBT] Carbohydrate nào có cấu trúc phân tử được biểu diễn dưới đây?",
+        "image": "quizzes/images/c2_75_p4_q36.png",
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Maltose.",
+          "D": "Amylose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 37,
+        "question": "[CTST - SBT] Quan sát cấu trúc phân tử carbohydrate X được cho dưới đây: Phát biểu nào sau đây là đúng về carbohydrate X?",
+        "image": "quizzes/images/c2_75_p4_q37.png",
+        "table_html": null,
+        "options": {
+          "A": "X có nhiều trong trái cây chín.",
+          "B": "X chỉ có cấu trúc mạch không phân nhánh.",
+          "C": "X có vị ngọt hơn glucose.",
+          "D": "X là thành phần chính của các loại hạt như ngô, gạo, đậu,..."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 38,
+        "question": "(QG.19 - 201). Tinh thể chất rắn X không màu, vị ngọt, dễ tan trong nước. X có nhiều trong mật ong nên làm cho mật ong có vị ngọt sắc. Trong công nghiệp, X được điều chế bằng phản ứng thủy phân chất Y. Tên gọi của X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose và fructose.",
+          "B": "saccharose và glucose.",
+          "C": "saccharose và cellulose.",
+          "D": "fructose và saccharose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 39,
+        "question": "[MH2 - 2020] Chất X được tạo thành trong cây xanh nhờ quá trình quang hợp, điều kiện thường, X là chất rắn vô định hình. Thủy phân X nhờ xúc tác acid hoặc enzyme, thu được chất Y có ứng dụng làm thuốc tăng lực trong y học. Chất X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh bột và glucose.",
+          "B": "tinh bột và saccharose.",
+          "C": "cellulose và saccharose.",
+          "D": "saccharose và glucose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "(C.08): Cho sơ đồ chuyển hóa sau (mỗi mũi tên là một phương trình phản ứng): Tinh bột → X → Y → Z → methyl acetate. Các chất Y, Z trong sơ đồ trên lần lượt là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH, CH3COOH.",
+          "B": "CH3COOH, CH3OH",
+          "C": "CH3COOH, C2H5OH.",
+          "D": "C2H4, CH3COOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 41,
+        "question": "[CD – SBT] Trong quá trình sản xuất bia bằng phương pháp lên men sinh học, dưới tác dụng của enzyme sẽ xảy ra quá trình chuyển hoá: X → maltose → Y. X, Y tương ứng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh bột và fructose.",
+          "B": "cellulose và glucose.",
+          "C": "cellulose và fructose.",
+          "D": "tinh bột và glucose. Trắc nghiệm đúng sai"
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 42,
+        "question": "Glucose có cấu tạo cả dạng mạch hở và mạch vòng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của glucose là C6H12O6.",
+          "b": "Dạng mạch hở glucose có 5 nhóm -OH cạnh nhau và 1 nhóm -CHO.",
+          "c": "Dạng mạch vòng glucose có 2 dạng α và β đều là vòng 6 cạnh.",
+          "d": "Trong dung dịch dạng mạch hở và mạch vòng có thể chuyển hóa qua lại lẫn nhau trong đó dạng tồn tại chủ yếu của glucose là dạng mạch hở."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 43,
+        "question": "Fructose có cấu tạo cả dạng mở hở và mạch vòng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Fructose là đồng phân của glucose.",
+          "b": "Dạng mạch hở fructose có 5 nhóm -OH cạnh nhau và 1 nhóm -CO-.",
+          "c": "Dạng mạch vòng fructose có 2 dạng α và β đều là vòng 6 cạnh.",
+          "d": "Trong dung dịch dạng mạch hở và mạch vòng có thể chuyển hóa qua lại lẫn nhau trong đó dạng tồn tại chủ yếu của fructose là dạng mạch vòng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 44,
+        "question": "Glucose và fructose là hai monosaccharide có cấu tạo cả dạng mạch hở và mạch vòng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dạng mạch hở glucose và fructose đều có 5 nhóm -OH và 1 nhóm -CHO.",
+          "b": "Dạng mạch vòng glucose và fructose đều có nhóm -OH hemiacetal (hoặc hemiketal).",
+          "c": "Trong dung dịch, glucose và fructose đều tồn tại chủ yếu ở dạng mạch vòng 6 cạnh.",
+          "d": "Trong môi trường acid, glucose và fructose có thể chuyển hóa qua lại lẫn nhau."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 45,
+        "question": "Glucose và fructose có những tính chất hóa học giống và khác nhau.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose đều có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam.",
+          "b": "Có thể phân biệt được glucose và fructose bằng thuốc thử Tollens.",
+          "c": "Có thể phân biện glucose và fructose bằng nước bromine.",
+          "d": "Glucose và fructose đều có khả năng phản ứng với Cu(OH)2 trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch chứng tỏ cả glucose và fructose đều có nhóm -CHO trong phân tử."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 46,
+        "question": "[QG.21 - 203] Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 5 giọt dung dịch CuSO4 0,5% vào ống nghiệm sạch. Bước 2: Thêm 1 mL dung dịch NaOH 10% vào ống nghiệm, lắc đều; gạn phần dung dịch, giữ lại kết tủa. Bước 3: Thêm tiếp 2 mL dung dịch glucose 1% vào ống nghiệm, lắc đều.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 3, kết tủa đã bị hòa tan, thu được dung dịch màu xanh lam.",
+          "b": "Ở bước 2, trong ống nghiệm xuất hiện kết tủa màu xanh.",
+          "c": "Ở bước 3, glucose bị oxygen hóa thành gluconic acid.",
+          "d": "Thí nghiệm trên chứng minh glucose có nhiều nhóm OH liền kề nhau."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 47,
+        "question": "[QG.21 - 204] Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch NH3, lắc đều cho đến khi kết tủa tan hết. Bước 3: Thêm tiếp khoảng 1 mL dung dịch glucose 1% vào ống nghiệm, đun nóng nhẹ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sản phẩm hữu cơ thu được sau bước 3 là sorbitol (CH2OH – (CHOH)4 – CH2OH).",
+          "b": "Thí nghiệm trên chứng minh glucose có tính chất của aldehyde.",
+          "c": "Sau bước 3, có lớp bạc kim loại bám trên thành ống nghiệm.",
+          "d": "Ở bước 3, có thể thay việc đun nóng nhẹ bằng cách ngâm ống nghiệm trong nước nóng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 48,
+        "question": "[KNTT - SBT] Các phát biểu về trạng thái tự nhiên và ứng dụng của saccharose và maltose:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Saccharose và maltose thường được sử dụng trong sản xuất bánh kẹo.",
+          "b": "Saccharose là nguồn cung cấp năng lượng quan trọng cho con người.",
+          "c": "Saccharose có nhiều trong cây mía, củ cải đường và hoa thốt nốt.",
+          "d": "Maltose có trong một số hạt nảy mầm từ quá trình thuỷ phân tính bột."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 49,
+        "question": "[KNTT - SBT] Các phát biểu về cấu tạo của saccharose và maltose:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Maltose được tạo thành từ hai đơn vị fructose.",
+          "b": "Maltose có liên kết a-1,4-glycoside giữa hai đơn vị glucose.",
+          "c": "Phân từ saccharose chứa một liên kết β-1,2-glycoside.",
+          "d": "Phân từ saccharose chỉ tồn tại dạng mạch vòng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 50,
+        "question": "Xét tính chất hóa học của saccharose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Saccharose có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam.",
+          "b": "Saccharose bị thủy phân trong môi trường acid, base hoặc xúc tác enzyme.",
+          "c": "Thủy phân hoàn toàn saccharose trong môi trường acid thu được glucose và fructose.",
+          "d": "Saccharose có khả năng phản ứng với thuốc thử Tollens."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 51,
+        "question": "Cho các carbohydrate: glucose, fructose, saccharose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có 3 chất tham gia phản ứng tráng bạc.",
+          "b": "Có 2 chất làm mất màu nước bromine.",
+          "c": "Có 1 chất tham gia phản ứng thủy phân.",
+          "d": "Có 3 chất hòa tan được Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 52,
+        "question": "Xét đặc điểm cấu tạo của tinh bột.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tinh bột có hai loại là amylose và amylopectin.",
+          "b": "Amylose có mạch không nhánh, xoắn lại, gồm nhiều đơn vị α – glucose liên kết với nhau bằng liên kết α – 1,2 – glycoside.",
+          "c": "Amylopectin có mạch phân nhánh, gồm nhiều đơn vị α – glucose liên kết với nhau bằng liên kết α – 1,4 – glycoside và α – 1,6 – glycoside.",
+          "d": "Các đơn vị α – glucose trong tinh bột liên kết với nhau qua nguyên tử carbon."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 53,
+        "question": "Xét đặc điểm cấu tạo của cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Gồm nhiều đơn vị β – glucose.",
+          "b": "Các đơn vị β – glucose trong cellulose liên kết với nhau bằng liên kết β – 1, 6 – glycoside.",
+          "c": "Cellulose có mạch dài không phân nhánh.",
+          "d": "Mỗi đơn vị glucose trong cellulose có 3 nhóm -OH nên công thức cellulose có thể viết ở dạng [C6H7O2(OH)3]n."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 54,
+        "question": "Tinh bột và cellulose đều thuộc loại polysaccharide.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tinh bột và cellulose đều có công thức (C6H10O5)n nên là đồng phân của nhau.",
+          "b": "Tinh bột gồm nhiều đơn vị α – glucose còn cellulose gồm nhiều đơn vị β – glucose.",
+          "c": "Amylopectin có mạch phân nhánh còn cellulose có mạch không phân nhánh.",
+          "d": "Amylose và cellulose đều có mạch không phân nhánh, xoắn lại."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 55,
+        "question": "Cho các carbohydrate: glucose, fructose, saccharose, maltose, tinh bột, cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose, fructose, tinh bột, cellulose đều có 6 nguyên tử carbon trong một phân tử.",
+          "b": "Saccharose và maltose đều có cùng công thức phân tử là C12H22O11.",
+          "c": "Maltose, tinh bột và cellulose đều gồm các gốc glucose liên kết với nhau.",
+          "d": "Tinh bột và cellulose đều thuộc loại polysaccharide."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 56,
+        "question": "Cho các carbohydrate: glucose, fructose, saccharose, tinh bột, cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có 3 chất có khả năng tham gia phản ứng thủy phân trong môi trường acid hoặc xúc tác enzyme.",
+          "b": "Có 2 chất có khả năng tham gia phản ứng tráng bạc.",
+          "c": "Có 3 chất có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam.",
+          "d": "Có 2 chất có khả năng làm mất màu nước bromine. Trắc nghiệm trả lời ngắn"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 2,
+        "question": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ 1 tới 4 dưới đây: (1) ( )6 10 5 nC H O (tinh bột) H ,t 2 6 12 6nH O nC H O + + -> (glucose) (2) 6 12 6C H O (glucose) enzyme 2 5 22C H OH 2CO -> + (3) 6 12 6C H O (glucose) enzyme 32CH CH(OH)COOH -> (4) 6 12 6C H O (glucose) + 2[Ag(NH3)2]OH ot -> CH2OH(CHOH)4COONH4 + 2Ag + 3NH3 + H2O Gán số thứ tự phương trình hoá học của các phản ứng theo tên gọi: lên men rượu, thủy phân, lên men lactic, tráng gương và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234,4321, ….).",
+        "image": null,
+        "table_html": null,
+        "answer": "2134"
+      },
+      {
+        "id": 57,
+        "question": "Fructose là một monosaccharide có nhiều trong mật ong. Số nguyên tử C trong một phân tử fructose bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 58,
+        "question": "Maltose là một disaccharide có nhiều mầm lúa mạch. Số nguyên tử H trong một phân tử maltose bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "22"
+      },
+      {
+        "id": 59,
+        "question": "Glucose là một monosaccharide có nhiều trong quả chín. Phân tử khối của glucose bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "180"
+      },
+      {
+        "id": 60,
+        "question": "Saccharose là một disaccharide có nhiều trong mía, củ cải đường, .... Phân tử khối của saccharose bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "342"
+      },
+      {
+        "id": 61,
+        "question": "Cellulose trinitrate được sử dụng làm thuốc súng không khói. Phân tử khối của cellulose nitrate bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "297"
+      },
+      {
+        "id": 62,
+        "question": "[CTST - SGK] Cho các carbohydrate sau: (1) glucose, (2) fructose, (3) saccharose và (4) maltose. Hãy sắp xếp các carbohydrate có khả năng mở vòng trong dung dịch với dung môi nước thành bộ số theo số thứ tự tăng dần (ví dụ: 23, 134, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 63,
+        "question": "(C.12): Cho dãy các chất: (1) acetaldehyde, (2) acetylene, (3) glucose, (4) acetic acid, (5) methyl acetate. Hãy sắp xếp các chất có khả năng tham gia phản ứng tráng bạc thành bộ số theo số thứ tự tăng dần (ví dụ: 23, 134, 2345, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "13"
+      },
+      {
+        "id": 64,
+        "question": "[QG.22 - 201] Cho dãy các chất sau: (1) glucose, (2) fructose, (3) saccharose, (4) cellulose. Hãy sắp xếp các chất có khả năng tham gia phản ứng tráng bạc thành bộ số theo số thứ tự tăng dần (ví dụ: 23, 134, 234, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "12"
+      },
+      {
+        "id": 65,
+        "question": "Cho dãy các dung dịch: (1) glucose, (2) saccharose, (3) ethanol, (4) glycerol. Hãy sắp xếp các chất có khả năng tham gia phản ứng với Cu(OH)2 ở nhiệt độ thường tạo thành dung dịch có màu xanh lam thành bộ số theo số thứ tự tăng dần (ví dụ: 23, 134, 234, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 66,
+        "question": "Cho các chất: (1) methanol, (2) ethylene glycol, (3) formic aldehyde, (4) glucose, (5) acetic acid, (6) triolein, (7) fructose. Hãy sắp xếp các chất có khả năng tham gia phản ứng với Cu(OH)2 trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch thành bộ số theo số thứ tự tăng dần (ví dụ: 23, 134, 2345, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "347"
+      },
+      {
+        "id": 67,
+        "question": "(B.08): Cho các chất: (1) ethyl alcohol, (2) glycerol, (3) glucose, (4) dimethyl ether và (5) formic acid. Hãy sắp xếp các chất có khả năng tham gia phản ứng với Cu(OH)2 thành bộ số theo số thứ tự tăng dần (ví dụ: 23, 134, 2345, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 68,
+        "question": "(C.11): Cho các chất: (1) saccharose, (2) glucose, (3) fructose, (4) ethyl formate, (5) formic acid và (6) acetaldehyde. Hãy sắp xếp các chất vừa có khả năng tham gia phản ứng tráng bạc vừa có khả năng phản ứng với Cu(OH)2 ở điều kiện thường thành bộ số theo số thứ tự tăng dần (ví dụ: 23, 134, 2345, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 69,
+        "question": "Cho các chất: (1) methyl alcohol, (2) methyl acetat, (3) tripalmitin, (4) glucose, (5) fructose, (6) saccharose. Hãy sắp xếp các chất có khả năng tham gia phản ứng thủy phân thành bộ số theo số thứ tự tăng dần (ví dụ: 23, 134, 2345, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "236"
+      },
+      {
+        "id": 70,
+        "question": "Cho các công thức: (1) CH2OH[CHOH]4CHO, (2) CH2OH[CHOH]4COOH, (3) CH2OH[CHOH]4COONH4, (4) [C6H7O2(ONO2)3]n. Gán số thứ tự các chất trên theo tên gọi: gluconic acid, glucose, cellulose trinitrate, ammonium gluconate và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321, ….). ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "2143"
+      },
+      {
+        "id": 71,
+        "question": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ 1 tới 4 dưới đây: (1) ( )6 10 5 nC H O (tinh bột) , 2 6 12 6nH O nC H O + + -> Ht (glucose) (2) 6 12 6C H O (glucose) enzyme 2 5 22C H OH 2CO -> + (3) 6 12 6C H O (glucose) enzyme 32CH CH(OH)COOH -> (4) 6 12 6C H O (glucose) ( )3 2 4 4 3 222 Ag NH OH CH OH(CHOH) COONH 2Ag 3NH H O  + -> + + + t Gán số thứ tự phương trình hoá học của các phản ứng theo tên gọi: thủy phân , lên men rượu, tráng gương, lên men lactic và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321, …. ). ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "1243"
+      },
+      {
+        "id": 72,
+        "question": "Ester của glucose với acid béo là các chất hoạt động bề mặt không ion, không độc và có khả năng phân hủy sinh học. Chúng đóng vai trò là chất nhũ hóa, chất giặt rửa, chất làm ẩm, chất tạo bọt, … trong các ngành công nghiệp mĩ phẩm, thực phẩm, nông nghiệp và dược phẩm. Ester của glucose và acid béo được tổng hợp dựa trên quá trình ester hóa ở nhiệt độ cao với sự có mặt của chất xúc tác cùng dung môi hữu cơ. Cho ester của glucose và acid béo X dưới đây Phân tử khối của X là? ĐÁP SỐ:.................",
+        "image": "quizzes/images/c2_75_p8_q72.png",
+        "table_html": null,
+        "answer": "446"
+      },
+      {
+        "id": 73,
+        "question": "Ester của carboxylic acid với saccharose còn được gọi là saccharose ester, ví dụ saccharose monostearate với công thức được cho bên dưới, được tổng hợp từ phản ứng giữa saccharose và stearic acid hoặc với tristearine, là một chất hoạt động bề mặt. Phân tử saccharose monostearate cũng có một đầu ưa nước gắn với một đuôi dài kị nước, nên vừa ưa dầu, vừa ưa nước. Nhờ tính chất này, saccharose monostearate hoạt động như một chất nhũ hóa do chúng có khả năng liên kết đồng thời với cả dầu lẫn nước, nhờ đó duy trì trạng thái ổn định cho sản phẩm, giúp sản phẩm tránh tình trạng tách lớp, chảy nước,… Cho biết phân tử khôi của saccharose monostearate. ĐÁP SỐ:.................",
+        "image": "quizzes/images/c2_75_p9_q73.png",
+        "table_html": null,
+        "answer": "608"
+      },
+      {
+        "id": 74,
+        "question": "Cho các tính chất sau: (1) tác dụng với nước (xt HCl, t°), (2) tác dụng HNO3đ/H2SO4(đ, t°), (3) tác dụng với nước schweitzer, (4) tác dụng với H2 (xt Ni, t°), (5) tác dụng với O2 (t°), (6) tác dụng Cu(OH)2/OH- (ở điều kiện thường). Số tính chất đúng với cellulose là ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 75,
+        "question": "Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, sau đó thêm 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ ống nghiệm thấy xuất hiện kết tủa màu xanh. Cho tiếp 3 mL dung dịch glucose 2% vào ống nghiệm, lắc đều, kết tủa màu xanh bị hòa tan và dung dịch có màu (1) ..., chứng tỏ glucose có tính chất của một (2) ... Đun nóng ống nghiệm thấy xuất hiện kết tủa màu (3) ..., chứng tỏ glucose có tính chất của một (4) ... Gắn các số thứ tự ở trên theo thứ tự các cụm từ sau: đỏ gạch, polyalcohol, aldehyde, xanh lam và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321,...). ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "3241"
+      },
+      {
+        "id": 76,
+        "question": "Cho các phát biểu sau: (1) Saccharose, amylose và cellulose đều tham gia phản ứng thủy phân trong môi trường acid đun nóng. (2) Tinh bột và cellulose đều có công thức là (C6H10O5)n và là đồng phân của nhau. (3) Cellulose được tạo bởi các gốc β-glucose liên kết với nhau bởi liên kết β-1,4-glycoside. (4) Có thể phân biệt glucose và fructose bằng thuốc thử Tollens. (5) Khi lên men 1 tấn ngô chứa 65% tinh bột thu được thể tích ethyl alcohol 46o là 802 L. Biết khối lượng riêng của ethyl alcohol là 0,8 g/mL, hiệu suất cả quá trình là 80% (làm tròn kết quả đến hàng đơn vị). Liệt kê các phát biểu đúng theo số thứ tự tăng dần. ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "135"
+      },
+      {
+        "id": 77,
+        "question": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ (1) tới (4) dưới đây: (1). ( )3 3 3 4 3 22CH CH O 2 Ag NH OH CH COONH 2Ag 3NH H O− = + → − + + + (2). 3 2 3 2CH CH O 3I 4NaOH CHI H COONa 3NaI 3H O− = + + → + − + + (3). enzyme 6 12 6 2 5 2C H O 2C H OH 2CO -> + (4). ( ) enzyme 6 10 5 2 6 12 6nC H O nH O nC H O+ -> Gán số thứ tự phương trình hoá học của các phản ứng theo tên gọi: Phản ứng với thuốc thử Tollens, phản ứng lên men rượu, phản ứng tạo iodoform, phản ứng thủy phân và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234,4321, ... ). ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "1324"
+      },
+      {
+        "id": 78,
+        "question": "Cho bảng thông tin sau: Cột A Cột B (1) Tinh bột (a) Mono saccharide có phản ứng làm mất màu nước bromine (b) Tạo phức màu xanh tím với iodine (c) Dung dịch nước hòa tan được Cu(OH)2 ở điều kiện thường nhưng không có phản ứng tráng bạc. (d) Điều chế tơ visco, tơ acetate (2) Glucose (3) Cellulose (4) Fructose (5) Saccharose (6) Maltose Ghép chất ở cột A phù hợp với thông tin ở cột B và ghi số thứ tự ở cột A ứng với thứ tự abcd (ví dụ: theo thứ tự thông tin abcd thì chất ở cột A là: 1234, 5146,..) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "2153"
+      },
+      {
+        "id": 79,
+        "question": "Cho các phát biểu sau: (a) Cellulose là polymer thiên nhiên và là nguyên liệu để sản xuất tơ acetate; (b) Cho nhúm bông vào dung dịch H2SO4 70% dư, đun nóng nhẹ thu được dung dịch trong suốt; (c) Trong công nghiệp dược phẩm, saccharose được dùng để pha chế thuốc (d) Ở điều kiện thường glucose, fructose và saccharose đều tan tốt trong nước; (e) Amylose trong tinh bột chứa liên kết α-1,4-glycoside và α-1,6-glycoside; (f) Glucose và fructose đều bị oxi hóa bởi khí H2 (xúc tác Ni, đun nóng). Trong các phát biểu trên, số phát biểu đúng là bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 80,
+        "question": "Glucose tồn tại đồng thời dạng mạch hở và mạch vòng (α và β). Glucose có tính chất của aldehyde và của polyalcohol. Cho các chất sau: Cu(OH)2, nước bromine, dung dịch I2 trong KI, thuốc thử Tollens và CH3OH/HCl khan? Ở điều kiện thích hợp, số chất tác dụng được với glucose là bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      }
+    ]
+  },
+  "answer_source": "solved_pass2_python_verified"
+}

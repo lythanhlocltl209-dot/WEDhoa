@@ -1,0 +1,322 @@
+{
+  "lesson_id": "hk1_2526_200_d4",
+  "title": "BỘ ĐỀ ÔN THI HỌC KỲ 1 HÓA 12 NĂM HỌC 2025-2026 (Số 04) — PHẦN I. Câu trắc nghiệm nhiều phư",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Quá trình lưu hoá cao su thuộc loại phản ứng",
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "tăng mạch polymer.",
+          "C": "phân huỷ polymer.",
+          "D": "giữ nguyên mạch polymer."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Khi điện phân nóng chảy CaCl2 nóng chảy (điện cực trơ), ở anode xảy ra",
+        "options": {
+          "A": "sự khử ion Cl-.",
+          "B": "sự oxi hóa ion Ca2+.",
+          "C": "sự khử ion Ca2+.",
+          "D": "sự oxi hóa ion Cl-."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_2526_200_d4_p1_part1_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Có bốn dung dịch muối không màu (AgNO3, Pb(NO3)2, Zn(NO3)2 và Ni(NO3)2) được đựng trong bốn ống nghiệm riêng biệt. Cho thêm vào 4 ống nghiệm này một sợi dây đồng. Sau một thời gian, dung dịch nào chuyển xanh? (các phản ứng đều được thực hiện ở điều kiện chuẩn).",
+        "options": {
+          "A": "Pb(NO3)2.",
+          "B": "Zn(NO3)2.",
+          "C": "AgNO3.",
+          "D": "Ni(NO3)2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Cho dãy sắp xếp các kim loại theo chiều giảm dần tính khử: Na, Mg, Al, Fe. Trong số các cặp oxi hoá - khử sau, cặp nào có giá trị thế điện cực chuẩn nhỏ nhất?",
+        "options": {
+          "A": "Al3+/Al.",
+          "B": "Mg2+/Mg.",
+          "C": "Na+/Na.",
+          "D": "Fe2+/Fe."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Để khử nhanh mùi tanh của cá do các amine gây ra người ta thường rửa cá bằng",
+        "options": {
+          "A": "nước lạnh.",
+          "B": "nước vôi.",
+          "C": "nước muối.",
+          "D": "giấm ăn."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Chất nào sau đây là thành phần chính của chất giặt rửa tổng hợp?",
+        "options": {
+          "A": "CH3(CH2)11C6H4SO3Na.",
+          "B": "CH3(CH2)3COONa.",
+          "C": "CH3(CH2)16COONa.",
+          "D": "C3H5(OH)3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Cellulose có khả năng tham gia phản ứng nào sau đây?",
+        "options": {
+          "A": "Phản ứng với Cu(OH)2.",
+          "B": "Phản ứng với Br2.",
+          "C": "Phản ứng với I2.",
+          "D": "Thủy phân trong môi trường acid."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Polymer nào sau đây được sử dụng làm chất dẻo?",
+        "options": {
+          "A": "Polyethylene.",
+          "B": "Amylose.",
+          "C": "Nylon-6,6.",
+          "D": "Nylon- 6."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "X là kim loại phản ứng được với dung dịch H2SO4 loãng, Y là kim loại tác dụng được với dung dịch Fe(NO3)3. Hai kim loại X, Y lần lượt là",
+        "options": {
+          "A": "Ag, Mg.",
+          "B": "Fe, Cu.",
+          "C": "Mg, Ag.",
+          "D": "Cu, Fe."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Trong công nghiệp, việc tinh chế đồng từ đồng thô được thực hiện bằng phương pháp điện phân dung dịch với cathode làm bằng",
+        "options": {
+          "A": "platinum.",
+          "B": "graphite.",
+          "C": "đồng thô.",
+          "D": "đồng tinh khiết."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Lòng trắng trứng phản ứng với Cu(OH)2 tạo sản phẩm có",
+        "options": {
+          "A": "màu vàng.",
+          "B": "màu tím.",
+          "C": "màu da cam.",
+          "D": "màu đỏ"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Trong pin điện hóa, sự oxi hóa",
+        "options": {
+          "A": "xảy ra ở cực âm.",
+          "B": "không xảy ra ở cực âm và cực dương.",
+          "C": "xảy ra ở cực dương.",
+          "D": "xảy ra ở cực âm và cực dương."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Phản ứng thủy phân ester trong môi trường kiềm, đun nóng gọi là",
+        "options": {
+          "A": "hydrate hoá.",
+          "B": "tráng bạc.",
+          "C": "hydrogen hóa.",
+          "D": "xà phòng hóa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Công thức cấu tạo dạng mạch hở của glucose là",
+        "options": {
+          "A": "CH2OH(CHOH)4CH2OH.",
+          "B": "CH2OH(CHOH)4CHO.",
+          "C": "[C6H7O2(OH)3]n.",
+          "D": "CH2OH(CHOH)3COCH2OH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Hình dưới đây là ký hiệu của 6 polymer nhiệt dẻo phổ biến có thể tái chế: Các ký hiệu này thường được in trên bao bì, vỏ hộp, đồ dùng,… để giúp nhận biết vật liệu polymer cũng như thuận lợi cho việc thu gom, tái chế. Polymer có ký hiệu số 3 được điều chế bằng phản ứng trùng hợp monomer nào dưới đây?",
+        "options": {
+          "A": "CH2=CH–Cl.",
+          "B": "CH2=CH–CH3.",
+          "C": "CH2=CH–C6H5.",
+          "D": "CH2=CH2."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_200_d4_p1_part1_q15.png"
+      },
+      {
+        "id": 16,
+        "question": "Chất nào sau đây vừa phản ứng với dung dịch NaOH vừa phản ứng với dung dịch HCl?",
+        "options": {
+          "A": "Alanine.",
+          "B": "Methylamine.",
+          "C": "Aniline.",
+          "D": "Acetic acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Maltose là thành phần chính của đường mạch nha. Trong dung dịch nước, maltose tồn tại chủ yếu ở hai dạng cấu tạo (I) và (II). Các dạng này tồn tại trong cân bằng (*) sau: Maltose thủy phân trong môi trường acid hoặc enzyme maltase tạo thành glucose. Cho các nhận định sau: (a) Dạng (I) có nhiều liên kết sigma hơn dạng (II). (b) Liên kết giữa hai đơn vị monosaccharide trong phân tử maltose là liên kết β-1,4-glycoside. (c) Enzyme maltase xúc tác đặc hiệu cho phản ứng thủy phân maltose. (d) Khi thêm thuốc thử Tollens vào dung dịch maltose, cân bằng (*) chuyển dịch về phía thuận. Số nhận định đúng là",
+        "options": {
+          "A": "2.",
+          "B": "4.",
+          "C": "3.",
+          "D": "1."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_200_d4_p2_part1_q17.png"
+      },
+      {
+        "id": 18,
+        "question": "Doping là một trong những loại chất kích thích bị cấm sử dụng trong thể thao có công thức hóa học như hình bên. Phát biểu nào dưới đây là đúng khi nói về doping?",
+        "options": {
+          "A": "Doping tham gia phản ứng với hydrogen theo tỉ lệ mol 1:1.",
+          "B": "Công thức phân tử của doping là C9H11O3N.",
+          "C": "Doping có khả năng tham gia phản ứng với NaOH theo tỉ lệ mol 1:3.",
+          "D": "Doping có khả năng làm mất màu nước bromine."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_2526_200_d4_p2_part1_q18.png"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Pin nhiên liệu hydrogen là một nguồn sản xuất điện sạch với hiệu suất cao. Pin hoạt động thông qua phản ứng điện hoá giữa nhiên liệu là hydrogen và chất oxi hoá là oxygen. Khi pin hoạt động, hydrogen có vai trò tương tự như kim loại mạnh hơn trong pin Galvani; ở cathode, oxygen nhận electron và kết hợp với ion H+ để tạo thành nước. Dòng electron di chuyển qua mạch ngoài tạo ra dòng điện, cung cấp năng lượng cho các thiết bị hoặc động cơ.",
+        "items": {
+          "a": "Phản ứng điện hoá xảy ra trong pin: 2H2 + O2 → 2H2O",
+          "b": "Tại cực dương xảy ra quá trình khử: O2 + 4H+ + 4e → 2H2O.",
+          "c": "Giả thiết, một ô tô chạy bằng pin nhiên liệu hydrogen đã nạp vào 0,432 kg H2. Khi vận hành, pin hoạt động với hiệu suất 55% và tạo ra dòng điện có cường độ trung bình 300A để cung cấp cho động cơ. Giả sử không có tổn hao nào khác và các điều kiện khác đầy đủ, thời gian tối đa mà xe có thể chạy liên tục là 21,23 giờ. (Cho biết: điện tích của 1 mol electron là 96500 C/mol; công thức: q = I.t, trong đó q là điện tích (C), I là cường độ dòng điện (A), t là thời gian (s)).",
+          "d": "Ưu điểm của pin nhiên liệu là giá thành rẻ."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_2526_200_d4_p2_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Mỗi năm, lượng dầu ăn phế thải từ các nhà hàng, quán ăn thải ra môi trường gây ô nhiễm, làm lãng phí tài nguyên. Xuất phát từ thực trạng đó, một nhóm nghiên cứu khoa học đã sử dụng dầu ăn thải để tổng hợp nhiên liệu sinh học biodiesel. Biodiesel được sản xuất thông qua phản ứng giữa chất béo và các alcohol mạch ngắn (thường là methanol 3CH OH ) với xúc tác kiềm (thường dùng NaOH), thu được biodiesel (dạng methyl ester) và glycerol. Phản ứng tổng quát như sau: NaOH 3 3 5 3 3 3 5 3(RCOO) C H 3CH OH 3RCOOCH C H (OH)+ -> + Nhóm học sinh đưa ra giả thuyết: \"Xúc tác NaOH không gây phản ưng phụ trong quá trình sản xuất biodiesel, do đó dùng lượng xúc tác càng nhiều sẽ cho hiệu suất thu hồi biodiesel càng cao. \" Để kiểm chứng, nhóm này tiến hành phản ứng ở cùng điều kiện nhiệt độ và cố định tỷ lệ mol dầu: methanol, chỉ thay đổi lượng xúc tác NaOH(0,5 g 2,5 g)→ . Kết quả được ghi lại như sau: Khối lượng NaOH (gam) 0,5 1,0 1,5 2,0 2,5 Hiệu suất thu biodiesel (%) 71,2 86,4 90,0 88,0 85,6",
+        "items": {
+          "a": "Lượng NaOH nếu dùng dư có thể gây phản ứng phụ tạo xà phòng, làm nhũ tương hóa sản phẩm và giảm hiệu suất tách biodiesel.",
+          "b": "Khi dùng lượng xúc tác là 1,5 gam NaOH, hiệu suất thu hồi biodiesel đạt cao nhất.",
+          "c": "Kết quả thực nghiệm cho thấy giả thuyết ban đầu của nhóm học sinh đặt ra hoàn toàn chính xác.",
+          "d": "Một loại dầu ăn phế thải đã qua xử lý có chứa 60,2% chất béo (M =860 amu). Nếu từ 500 kg dầu đó có khả năng chuyển hóa tối đa thành 302,4 kg biodiesel dạng methyl ester với hiệu suất đạt 90%."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_2526_200_d4_p3_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Trong công nghiệp, nhôm được sản xuất từ quặng bauxite theo hai giai đoạn chính: Giai đoạn 1: Tinh chế quặng bauxite. Giai đoạn 2: Điện phân Al2O3 nóng chảy.",
+        "items": {
+          "a": "Thành phần chính của quặng bauxite là Al2O3.2H2O.",
+          "b": "Cryolite làm giảm nhiệt độ nóng chảy của Al2O3.",
+          "c": "Tại cathode xảy ra quá trình oxi hóa Al3+, tại anode xảy ra quá trình khử ion O2-.",
+          "d": "Khí O2 tạo thành ở nhiệt độ cao, đốt cháy dần điện cực anode than chì thành CO và CO2. Do vậy, trong quá trình điện phân phải hạ thấp dần các điện cực anode vào thùng điện phân."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_200_d4_p3_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Trên bao bì một số sản phẩm được làm từ polymer X có kí hiệu như hình bên.",
+        "items": {
+          "a": "Trong công nghiệp, PVC được sản xuất từ ethylene với hiệu suất gia định cho từng bước theo sơ đồ sau: C2H4 → C2H4Cl2 → CH2=CHCl → PVC (hiệu suất lần lượt là 85%, 68%, 79%). Để sản xuất 1,0 tấn PVC theo sơ đồ và hiệu suất trên thì cần dùng 1,2 tấn ethylene (đã làm tròn kết quả đến hàng phần chục).",
+          "b": "Polymer X được điều chế bằng phản ứng trùng ngưng vinyl chloride.",
+          "c": "Kí hiệu 3 mũi tên tạo vòng khép kín có nghĩa sản phẩm làm từ PVC có thể tái chế, tái sử dụng và hạn chế sử dụng tránh ô nhiễm môi trường.",
+          "d": "Polimer X là Poly(vinyl chloride) (PVC)"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_200_d4_p3_part2_q4.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho bảng số liệu và các phản ứng sau đây: Cặp oxi hóa - khử Al3+/Al Fe2+/Fe Zn2+/Zn Ag+/Ag Cu2+/Cu E0(V) -1,676 -0,440 -0,762 0,799 0,340 (1) Cu + Fe2+ → (2) Cu + 2Ag+ → (3) Zn + Cu2+ → (4) Al + Zn2+ → (5) Cu + Al3+→ Có bao nhiêu phản ứng có thể xảy ra ở điều kiện chuẩn? Đáp số:……………",
+        "answer": "3",
+        "image": "quizzes/images/hk1_2526_200_d4_p4_part3_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Cho dãy gồm các polymer: polybuta-1,3-diene; polyacrylonitrile; poly(hexamethylenediamine); poly(vinyl chloride). Số polymer được điều chế bằng phương pháp trùng hợp là bao nhiêu? Đáp số:……………",
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Trong các tính chất sau đây: 1. Có vị ngọt; 2. Dễ tan trong nước nóng; 3. Có phản ứng tráng bạc; 4. Bị thủy phân trong môi trường acid; 5. Hòa tan Cu(OH)2 thành dung dịch màu xanh lam; 6. Tác dụng với I2 tạo thành hợp chất có màu xanh lục. Các tính chất của saccharose có số thứ tự xếp theo chiều tăng dần tạo ra con số là (ví dụ 13; 134; 2345; …). Đáp số:……………",
+        "answer": "1245"
+      },
+      {
+        "id": 4,
+        "question": "Tùy thuộc vào pH của môi trường mà glutamic acid tồn tại chủ yếu ở các dạng sau: (1) (2) (3) (4) Hãy sắp xếp theo chiều tăng dần pH của các dạng tồn tại đó? Đáp số:……………",
+        "answer": "1234",
+        "image": "quizzes/images/hk1_2526_200_d4_p4_part3_q4.png",
+        "key_note": "Hình chỉ cắt được dạng (1); kiểm tra đủ 4 dạng (1)–(4) trên trang 4 đề gốc."
+      },
+      {
+        "id": 5,
+        "question": "Trong công nghiệp chlorine-kiềm, công nghệ sử dụng phổ biến để điều chế khí Cl2 và NaOH là điện phân dung dịch NaCl bão hòa có màng ngăn. Mô hình thiết bị điện phân được thể hiện trong hình vẽ sau: (1) Khí X là hydrogen và khí Y là chlorine. (2) Để thu được dung dịch NaOH tinh khiết hơn (nồng độ 50%) có thể tăng nồng độ dung dịch NaCl ban đầu. (3) Ở cathode, nước bị khử thay cho Na+ do thế điện cực của cặp 2H+/H2 nhỏ hơn Na+/Na. (4) Dung dịch NaCl được đưa vào từ anode và được duy trì ở mức cao hơn bên cathode giúp chất lỏng chảy từ trái sang phải, ngăn không cho dung dịch NaOH chảy sang anode. Liệt kê các phát biểu đúng (theo thứ tự tăng dần)? Đáp số:……………",
+        "answer": "4",
+        "image": "quizzes/images/hk1_2526_200_d4_p5_part3_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Trong công nghiệp, sản xuất nước Javel xảy ra qua hai giai đoạn chính sau: - Giai đoạn 1: điện phân dung dịch NaCl bão hòa không có màng ngăn điện cực: 2NaCl(aq) + 2H2O(l) → 2NaOH(aq) + H2(g) + Cl2(g) - Giai đoạn 2: khí Cl2 phản ứng với dung dịch NaOH tạo ra nước Javel: Cl2(g) + 2NaOH(aq) → NaCl(aq) + NaClO(aq) + H2O(l) Một loại nước Javel (có khối lượng riêng 1,15 g/cm³) được bán trên thị trường với chai dung tích 1,0 L có nồng độ NaClO, NaCl và NaOH lần lượt là 10%; 8% và 0,8%. Để sản xuất 1000 chai nước Javel ở trên cần bao nhiêu kg dung dịch NaCl 18,5% (làm tròn kết đến hàng đơn vị)? Đáp số:……………",
+        "answer": "1058",
+        "key_note": "Tính theo bảo toàn Na (n_Na = 3,346 kmol → 1058 kg dung dịch NaCl 18,5%)."
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

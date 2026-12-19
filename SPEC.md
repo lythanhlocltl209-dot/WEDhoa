@@ -21,7 +21,9 @@ WEDhoa/
 ├── app.js                  # Tải hoa12.json, tìm kiếm tiếng Việt không dấu, lọc, modal bài học
 ├── quiz.js                 # Engine Phòng thi & Luyện tập, KaTeX, chấm điểm BGD/scale_10, lưu nháp
 ├── quizzes/
-│   ├── index.json          # Danh mục bài/đề đã số hóa (tránh 404 cho các bài chưa số hóa)
+│   ├── index.json          # Danh mục 148 đề số hóa (146 đề thật C1–C8 & HK1 + 2 demo)
+│   ├── images/             # 1.003 ảnh PNG minh họa (1.049 lượt tham chiếu, 0 ảnh thiếu)
+│   ├── c1_*.json .. c8_*.json, hk1_*.json  # 146 đề thật (6.742 câu)
 │   ├── _demo.json          # Đề thi mẫu 3 phần chuẩn BGD (exam, đếm ngược 50p, chấm bgd)
 │   └── _demo_practice.json # Bộ luyện Đúng/Sai đơn (practice, đếm xuôi, hiện đáp án ngay, scale_10)
 ├── vercel.json             # Cấu hình Vercel zero-build, Cache-Control ETag & clean fallback

@@ -1,0 +1,515 @@
+{
+  "lesson_id": "hk1_2526_195_d10",
+  "title": "ĐỀ 10-ĐỀ THI HỌC KỲ I-SỞ CẦN THƠ (Tham khảo) — Phần I: Câu trắc nghiệm nhiều phương án lựa",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Số nhóm chức ester có trong mỗi phân tử chất béo là",
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Dung dịch amino acid nào sau đây làm quỳ tím chuyển sang màu xanh?",
+        "options": {
+          "A": "Glycine.",
+          "B": "Alanine.",
+          "C": "Lysine.",
+          "D": "Glutamic acid."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d10_p1_part1_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Phát biểu nào sau đây không đúng khi nhận xét về aniline?",
+        "options": {
+          "A": "Là arylamine bậc một.",
+          "B": "Có công thức phân tử là C6H7N.",
+          "C": "Làm xanh giấy quỳ tím ẩm.",
+          "D": "Tác dụng với nitrous acid ở nhiệt độ thấp tạo thành muối diazonium."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Chất nào sau đây không phải polymer tự nhiên?",
+        "options": {
+          "A": "Amylose.",
+          "B": "Amylopectin.",
+          "C": "Cellulose.",
+          "D": "Saccharose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Loại polymer nào sau đây được điều chế bằng phản ứng trùng hợp?",
+        "options": {
+          "A": "Poly(vinyl chloride).",
+          "B": "Nylon-6,6.",
+          "C": "Poly(ethylene terephthalate).",
+          "D": "Poly(phenol formaldehyde)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Tơ nào sau đây sẽ không bị thuỷ phân khi ngâm và giặt trong xà phòng có độ kiềm cao?",
+        "options": {
+          "A": "Tơ tằm.",
+          "B": "Tơ nylon-6,6.",
+          "C": "Tơ capron.",
+          "D": "Tơ nitron."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Cặp oxi hoá - khử nào sau đây có giá trị thế điện cực chuẩn lớn hơn 0?",
+        "options": {
+          "A": "K+/K.",
+          "B": "Li+/Li.",
+          "C": "Fe2+/Fe.",
+          "D": "Au3+/Au."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Loại liên kết được hình thành giữa các -amino acid trong peptide được gọi là",
+        "options": {
+          "A": "liên kết ion.",
+          "B": "liên kết hydrogen.",
+          "C": "liên kết peptide.",
+          "D": "liên kết cộng hoá trị."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Nguồn điện hoá học nào sau đây không dựa vào các phản ứng hoá học?",
+        "options": {
+          "A": "Pin Galvani.",
+          "B": "Pin nhiên liệu.",
+          "C": "Acquy.",
+          "D": "Pin mặt trời."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Từ 1 phân tử Valine và 1 phân tử Glycine có thể tạo được tối đa bao nhiêu dipeptide?",
+        "options": {
+          "A": "2.",
+          "B": "4.",
+          "C": "3.",
+          "D": "6."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Trong quá trình lên men một carbohydrate, biểu đồ nào dưới đây thể hiện tốt nhất vai trò xúc tác của enzyme cho sự hình thành sản phẩm [P] theo thời gian?",
+        "options": {
+          "A": ".",
+          "B": ".",
+          "C": ".",
+          "D": "."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d10_p1_part1_q11.png"
+      },
+      {
+        "id": 12,
+        "question": "Công thức nào sau đây là một dạng cấu tạo của glucose?",
+        "options": {
+          "A": ".",
+          "B": ".",
+          "C": ".",
+          "D": "."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d10_p1_part1_q12.png",
+        "key_note": "Dạng vòng chuẩn của glucose là C (nhưng hình PDF gốc cắt sát, chọn theo dạng vòng α/β-glucopyranose)."
+      },
+      {
+        "id": 13,
+        "question": "Phát biểu nào sau đây là không đúng về carbohydrate?",
+        "options": {
+          "A": "Sợi bông là cellulose gần như tinh khiết. Cellulose có công thức phân tử là (C6H10O5)n, với n có giá trị hàng trăm.",
+          "B": "Phân tử cellulose gồm các đơn vị glucose liên kết với nhau bằng liên kết -1,4-glycoside tạo thành mạch dài.",
+          "C": "Trong tự nhiên, saccharose có nhiều trong cây mía hoặc củ cải đường, quả thốt nốt.",
+          "D": "Phân tử saccharose gồm một đơn vị glucose và một đơn vị fructose liên kết với nhau bằng liên kết - 1,2-glycoside."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Cao su thiên nhiên có cấu tạo như sau Cho các phát biểu sau: (1) Thành phần chính của cao su thiên nhiên là polyisoprene. (2) Cao su thiên nhiên có khả năng phản ứng Br2, lưu huỳnh. (3) Quá trình lưu hóa cao su xảy ra phản ứng tăng mạch polymer. (4) Một loại cao su lưu hóa có 2% sulfur về khối lượng. Trung bình 44 nhiêu mắc xích isoprene có một cầu disulfide (-S-S-). Số phát biểu đúng là",
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d10_p2_part1_q14.png",
+        "key_note": "Tính theo 2% S được ~46 mắt xích isoprene (không phải 44), nên ý (4) sai; (1),(2),(3) đúng."
+      },
+      {
+        "id": 15,
+        "question": "Thế điện cực chuẩn (E) của cặp oxi hoá – khử càng nhỏ thì tính oxi hoá của dạng oxi hóa càng …(1)… và tính khử của dạng khử càng ...(2)... Thông tin phù hợp điền vào (1) và (2) lần lượt là",
+        "options": {
+          "A": "(1): mạnh; (2): yếu.",
+          "B": "(1): yếu; (2): mạnh.",
+          "C": "(1): mạnh; (2): mạnh.",
+          "D": "(1): yếu; (2): yếu."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Trong quá trình hoạt động của pin điện hóa Zn - Cu, chiều của dòng điện (chiều chuyển động của các điện tích dương) được quy ước là từ",
+        "options": {
+          "A": "cực kẽm sang cực đồng.",
+          "B": "cực bên trái sang cực bên phải.",
+          "C": "anode sang cathode.",
+          "D": "cực dương sang cực âm."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "options": {
+          "A": "Chất dẻo là vật liệu polymer có tính dẻo.",
+          "B": "Cao su là vật liệu polymer có tính đàn hồi.",
+          "C": "Keo dán epoxy dùng để dán các vật liệu kim loại, gỗ, thủy tinh, bê tông,…",
+          "D": "Tơ là những polymer hình sợi dài, có độ bền nhất định, có mạch không phân nhánh, xếp song song với nhau và được lấy từ nguồn thiên nhiên."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Một peptide X có cấu trúc như sau: NH2 CH CH3 C N O CH CH2 C H CH2 COOH O N CH2 COOH H Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "X có đầu N là Gly.",
+          "B": "X có phản ứng màu biuret.",
+          "C": "1 mol X phản ứng tối đa với 2 mol NaOH.",
+          "D": "X thuộc loại dipeptide."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Cho biết sức điện động chuẩn của các pin sau: Sự sắp xếp nào sau đây đúng với tính khử của các kim loại X, Y, Z, M?",
+        "options": {
+          "A": "Y < X < Z < M.",
+          "B": "M < Z < Y < X.",
+          "C": "X < Y < M < Z.",
+          "D": "X < Y < Z < M."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_2526_195_d10_p2_part1_q19.png"
+      },
+      {
+        "id": 20,
+        "question": "Pin Zn-Cu được thiết lập ở điều kiện chuẩn với cầu muối chứa KNO3 bão hòa như sau: Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Trong cầu muối, K+ di chuyển về dung dịch bên cathode, NO3- di chuyển về bên anode.",
+          "B": "Sức điện động của pin là -1,102 V.",
+          "C": "Khi pin hoạt động, nồng độ Zn2+ giảm.",
+          "D": "Tại anode xảy ra quá trình khử: Zn → Zn2+ + 2e."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d10_p2_part1_q20.png"
+      },
+      {
+        "id": 21,
+        "question": "Thủy phân một chất béo (trong môi trường acid) tạo ra stearic acid, palmitic acid và glycerol. Có thể có bao nhiêu chất béo thỏa mãn tính chất trên?",
+        "options": {
+          "A": "6.",
+          "B": "2.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "C",
+        "key_note": "Phân tử chất béo phải chứa CẢ gốc stearic và palmitic: 2 loại S-S-P (2 đp vị trí) + 2 loại S-P-P (2 đp) = 4 chất béo? Xem lại: đề hỏi có thể có bao nhiêu -> 4 (S-S-P, S-P-S, P-P-S, P-S-P)."
+      },
+      {
+        "id": 22,
+        "question": "Cho hợp kim Cu-Fe vào dung dịch HNO3, sau phản ứng thu được dung dịch X chỉ một chất tan. Dung dịch X là",
+        "options": {
+          "A": "Fe(NO3)2.",
+          "B": "Fe(NO3)3.",
+          "C": "Cu(NO3)2.",
+          "D": "HNO3."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d10_p3_part1_q22.png",
+        "key_note": "Hợp kim Cu-Fe vào HNO3 thu được 1 chất tan duy nhất chỉ có thể là Fe(NO3)2 (Fe dư đẩy hết Cu2+ và Fe3+)."
+      },
+      {
+        "id": 23,
+        "question": "Cho sơ đồ phản ứng: (a) CH≡CH HCN+ -> X (b) X -> Polymer Y (c) X + CH2=CH-CH=CH2 -> Polymer Z. Các chất Y và Z lần lượt dùng để chế tạo vật liệu polymer nào sau đây?",
+        "options": {
+          "A": "Tơ nitron và cao su buna-S.",
+          "B": "Tơ capron và cao su buna.",
+          "C": "Tơ nylon-6,6 và cao su chloroprene.",
+          "D": "Tơ olon và cao su buna-N."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 24,
+        "question": "Cho các chất sau: keratin, ethylamine, hemoglobin, aniline (kí hiệu ngẫu nhiên là X, Y, Z, T) với kết quả thí nghiệm như sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch phenolphtalein Hóa hồng Y H2O Vẩn đục Z H2O Không tan T H2O Tan tạo dung dịch keo Cho các phát biểu sau: (1) Chất X tác dụng với nitrous acid ở nhiệt độ thường tạo thành ethanol và giải phóng N2 (2) Chất Y là aniline xuất hiện peak của ion phân tử [M+] có giá trị m/z = 93 trên phổ MS. (3) Chất Z là một loại protein dạng hình cầu. (4) Chất T là một protein, có chức năng vận chuyển oxygen từ phổ đến các cơ quan khác nhau của cơ thể. Số phát biểu không đúng là",
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "question": "Arginine là hợp chất có tác dụng giãn mạch nên được sử dụng để điều trị cho những người bị suy tim mãn tính, người có nồng độ cholesterol cao…Với mỗi môi trường có giá trị pH bằng 3,0; 7,5; 11,0. Coi Arginine chỉ tồn tại dưới đây: H3N N NH H COO NH3 + - + H2N N NH H COO NH3 + - H2N N NH H COO NH2 - Dạng I (pH = 3,0) Dạng II (pH = 7,5) Dạng III (pH = 11,0) Cho các nhận định: (a) Ở pH = 3,0, dạng I di chuyển về phía cực âm. (b) Ở pH = 7,5, dạng II hầu như không di chuyển. (c) Ở pH = 11,0, dạng III di chuyển về phía cực dương. (d) Ở pH = 7,5, dạng II di chuyển về phía cực âm. Các nhận định đúng là",
+        "options": {
+          "A": "(a), (b), (d)",
+          "B": "(a), (c), (d)",
+          "C": "(a), (b), (c)",
+          "D": "(b), (c), (d)"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 26,
+        "question": "Điện phân 200 mL dung dịch FeSO4 0,1M bằng điện cực trơ với cường độ dòng điện 2A trong 2895s, thu được V lít (đkc) khí thoát ra. Giá trị của V là",
+        "options": {
+          "A": "0,61975 lít.",
+          "B": "0,31785 lít.",
+          "C": "0,4958 lít.",
+          "D": "0,2479 lít."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "Cho thí nghiệm điều chế xà phòng như sau : Bước 1: Cho vào bát sứ 20 mL dầu ăn và 50 mL dung dịch NaOH 40% (dư) Bước 2: Đun hỗn hợp sôi nhẹ và liên tục khuấy đều. Thỉnh thoảng thêm nước cất. Bước 3: Sau 10 phút, ngừng đun để nguội và thêm 5 mL dung dịch NaCl bão hòa, khuấy nhẹ. Để yên. Cho các phát biểu sau: (1) Dung dịch NaCl có vai trò tăng hiệu suất phản ứng điều chế xà phòng. (2) Có thể thay dung dịch NaCl bão hòa bằng dung dịch CaCl2. (3) Liên tục khuấy đều để tăng khả năng tiếp xúc giữa chất béo với oxygen trong không khí, giúp phản ứng xảy ra nhanh hơn. (4) Thí nghiệm trên xảy ra phản ứng xà phòng hóa. (5) Nếu sử dụng 20 mL dầu ăn (thành phần chính triolein 95%) có khối lượng riêng là 0,9087 g/mL thì điều chế được tối đa 14,25 gam xà phòng (Hiệu suất 90%). Số phát biểu đúng là",
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "Whey protein là một nguồn protein chất lượng, chứa nhiều amino acid thiết yếu và dễ hấp thụ nhanh chóng hơn so với các thực phẩm chứa protein mà chúng ta ăn hằng ngày. Nhiều nghiên cứu cho thấy bột whey protein có thể giúp bạn tăng sức mạnh, hỗ trợ phục hồi cơ bắp sau khi tập luyện giúp tăng cơ và giảm lượng mỡ thừa đáng kể. Nhìn chung whey protein là sản phẩm an toàn với liều lượng khoảng 1-2 muỗng tức khoảng 25-50 gam protein (hoặc cao hơn một chút) mỗi ngày, thường dùng sau khi tập luyện. Cho bảng sau về một số nguồn cung cấp protein trong các thực phẩm: Tên thực phẩm Số gam protein Whey protein 27g protein/1 muỗng 32g Ức gà nấu chín 31g protein/100g ức gà Thịt cá ngừ (chưa chế biến) 29g protein/100g thịt cá ngừ Trứng cỡ vừa (đã luộc chín) 6,3g protein/1 quả trứng. Hằng ngày, một vận động viên thể hình khoảng 80 kg, sử dụng 2,5 gam protein/kg trọng lượng cơ thể/ngày cần bổ sung khoảng x gam ức gà, 40 gam thịt cá ngừ, 12 quả trúng cỡ vừa, kèm theo 2 muỗng whey protein. Giá trị của x là",
+        "options": {
+          "A": "276,8.",
+          "B": "200.",
+          "C": "191,7.",
+          "D": "189,7."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Lysine là một trong những amino acid thiết yếu có nhiều trong thịt, sữa, cá, trứng nhưng lại có rất ít trong bánh mì và gạo. Lysine có điểm đẳng điện tại pH = 9,7. Cho công thức cấu tạo Lysine như sau:",
+        "items": {
+          "a": "Dung dịch glycine làm quỳ tím hóa xanh.",
+          "b": "Trong dung dịch có pH = 9,7, Lysine tồn tại chủ yếu ở dạng: H2N-[CH2]4-CH(NH3+)-COO-.",
+          "c": "Trong dung dịch có pH = 5,5, Lysine tồn tại chủ yếu ở dạng: H3N+-[CH2]4-CH(NH3+)-COO-.",
+          "d": "Trong dung dịch có pH = 2, Lysine tồn tại dưới dạng anion và di chuyển về cực dương."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_2526_195_d10_p4_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Cho các vật liệu polymer thuộc loại chất dẻo mô tả như hình dưới đây.",
+        "items": {
+          "a": "Tất cả các các polymer trên đều là polymer nhiệt dẻo.",
+          "b": "Trong 6 polymer trên, có 2 polymer chứa 3 nguyên tố hóa học trong phân tử.",
+          "c": "HDPE và LDPE đều là các polymer của ethylene, đều có mạch không phân nhánh.",
+          "d": "Một đoạn polymer có cấu trúc: -CH2-CH(CH3)-CH2-CH(CH3)- là polypropylene."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d10_p4_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho khoảng 5 mL dung dịch hồ tinh bột 1% vào một ống nghiệm, thêm tiếp khoảng 1 mL dung dịch HCl 1M, lắc đều. Đặt ống nghiệm trong một cốc thủy tinh chứa nước nóng khoảng 10 phút, sau đó để nguội. Bước 2: Thêm từ từ NaHCO3 rắn vào ống nghiệm đến khi ngừng sủi bọt khí. Bước 3: Cho 0,5 mL dung dịch CuSO4 5% vào một ống nghiệm khác chứa 2 mL dung dịch NaOH 10% lắc nhẹ. Bước 4: Cho khoảng 2 mL dung dịch ở bước 2 vào ống nghiệm ở bước 3, sau đó đặt ống nghiệm trong cốc thủy tinh, đun nóng khoảng 5 phút.",
+        "items": {
+          "a": "Ở bước 1 xảy ra quá trình thủy phân tinh bột thành glucose.",
+          "b": "Ở bước 2, nếu thay NaHCO3 bằng NaOH rắn thì hiện tượng thí nghiệm vẫn không thay đổi.",
+          "c": "Sau bước 3, ống nghiệm chứa Cu(OH)2 màu xanh và NaOH dư.",
+          "d": "Sau bước 4, dung dịch trong ống nghiệm có màu xanh lam."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_2526_195_d10_p5_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Cho triglyceride X có công thức cấu tạo như sau:",
+        "items": {
+          "a": "X có công thức phân tử là C57H98O6.",
+          "b": "Đun nóng X với NaOH hoặc KOH đặc thu được sản phẩm có tính chất tẩy rửa.",
+          "c": "X ở trạng thái lỏng ở điều kiện thường.",
+          "d": "Các gốc acid béo không trong X đều có cấu hình dạng cis."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d10_p5_part2_q4.png"
+      },
+      {
+        "id": 5,
+        "question": "Poly(vinyl chloride) (PVC) là một chất dẻo có tính cách điện tốt, không thấm nước, bền với acid vì vậy nó được dùng để sản xuất vật liệu cách điện, ống dẫn nước,… Khi đun nóng, PVC mềm ra rồi nóng chảy và để nguội nó đóng rắn. Hiện nay, trong công nghiệp sản xuất OVC người ta đi từ nguyên liệu là khí ethylen và chlorine. Quy trình sản xuất thực hiện theo sơ đồ khép kín như sau:",
+        "items": {
+          "a": "Phản ứng (3) giúp giảm thải khí gây ô nhiễm môi trường và tăng hiệu quả của quá trình sản xuất.",
+          "b": "Đốt cháy là một phương pháp xử lí chất thải nhựa PVC mà không làm ô nhiễm môi trường.",
+          "c": "PVC thuộc loại polymer nhiệt dẻo.",
+          "d": "Biết chỉ có 1,4% lượng chlorine bị thất thoát vì vậy để sản xuất 1 tấn PVC cần 576 kg chlorine (làm tròn số đến hàng đơn vị)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d10_p5_part2_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Để làm đậu phụ từ đậu tương, ban đầu người ta xay đậu tương với nước lọc và đun sôi. Sau đó, người ta thêm nước chua vào dung dịch nước đậu tương đã được nấu chín, khi đó \"óc đậu\" sẽ bị kết tủa, sau khi trải qua quá trình lọc, ép, chế biến, sẽ thu được thành phẩm tương ứng. Nước chua có thể làm từ nước đậu phụ lên men hoặc giấm ăn. Để thu hồi đậu phụ nhanh và mịn, thay vì dùng nước chua để làm óc đậu, người ta có thể sử dụng thạch cao với hàm lượng an toàn với sức khỏe là không quá 1g/1kg đậu phụ.",
+        "items": {
+          "a": "Nước chua có tính kiềm nên làm protein trong nước đậu bị đông tụ.",
+          "b": "Thành phần chính của thạch cao là calcium carbonate.",
+          "c": "Bản chất sự tạo thành “óc đậu” từ nước đậu là quá trình đông tụ protein.",
+          "d": "Nếu hàm lượng thạch cao và đậu phụ có tỉ lệ khối lượng 4:5 thì ảnh hưởng không tốt đến sức khỏe người tiêu dùng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Cho sơ đồ phản ứng sau, các chất đúng tỉ lệ mol: (1) X + H2O men -> Y (2) 2Y + Cu(OH)2 → T + 2H2O (3) X + 3nHNO3 24H SO -> Z +3nH2O (4) Y enzyme -> 2Q",
+        "items": {
+          "a": "Phản ứng (1) có thể thay enzyme bằng dung dịch H2SO4, đun nóng.",
+          "b": "Chất Q có thể tham gia phản ứng trùng ngưng.",
+          "c": "Chất X không tan trong nước lạnh, trong nước nóng trương nở thành dung dịch được dùng làm keo tự nhiên.",
+          "d": "Phản ứng (2) chứng tỏ chất Y có tính chất của một polyalcohol."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d10_p6_part2_q7.png"
+      },
+      {
+        "id": 8,
+        "question": "Một quả cầu làm bằng sắt có bán kính 5 cm cần được mạ đồng để tăng khả năng chống ăn mòn và nâng cao thẩm mỹ. Lớp mạ đồng phải đồng nhất và có độ dày là 2 µm với cường độ dòng điện 5A, hiệu suất của quá trình mạ là 80%.",
+        "items": {
+          "a": "Người ta dùng phương pháp điện phân lượng dư dung dịch CuSO4 với cathode là quả cầu sắt và anode làm bằng đồng.",
+          "b": "Cực anode của bình điện phân nối với cực dương của nguồn điện.",
+          "c": "Ở cathode xảy ra quá trình khử: Cu2+ + 2e → Cu",
+          "d": "Thời gian cần thiết đểr mạ xong quả cầu trên là 7 phút, biết khối lượng riêng của Cu là 8,96 g/cm3. Cho hằng số Faraday F = 96500 C/mol). (Làm tròn kết quả đến hàng đơn vị)"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho biết: /Zn ZnE + = –0,763 V; /Ag AgE + = +0,799V. Một pin điện hoá được tạo bởi hai cặp oxi hoá - khử là Zn2+/Zn và Ag+/Ag. Sức điện động chuẩn của pin là bao nhiêu milivolt (mV)? Điền kết quả vào ô:",
+        "answer": "1562"
+      },
+      {
+        "id": 2,
+        "question": "Tripsin là enzyme đặc hiệu xúc tác cho phản ứng thuỷ phân liên kết peptide để tạo thành lysine (Lys) hoặc peptide ngắn hơn có đầu N là lysine. Thuỷ phân peptide ứng với công thức cấu tạo là Gly-Ala-Lys- Val-Lys-Val-Gly khi có mặt enzyme tripsin có thể thu được bao nhiêu dipeptide? Điền kết quả vào ô:",
+        "answer": "2"
+      },
+      {
+        "id": 3,
+        "question": "Cho dung dịch ở pH = 6 gồm glycine (1), lysine (2) và glutamic acid (3) được kí hiệu ngẫu nhiên là X, Y, Z. Đặt dung dịch trong điện trường thì hiện tượng điện di của các amino acid được biểu diễn như hình vẽ dưới đây. Gán các số thứ tự của các chất theo thứ tự kí hiệu X, Y, Z thành dãy ba chữ số (ví dụ: 123, 231,…). Điền kết quả vào ô:",
+        "answer": "312",
+        "image": "quizzes/images/hk1_2526_195_d10_p6_part3_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Cho các polymer sau: protein, polypropylene, polyethylene, poly(vinyl chloride), polystyrene, tinh bột. Khi đun nóng mỗi chất với dung dịch acid hoặc dung dịch kiềm, có bao nhiêu chất bị phân cắt mạch polymer? Điền kết quả vào ô:",
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Hộp nhựa chế tạo từ polypropylene (PP) chịu được nhiệt độ lên tới 160oC nên có thể dung hâm nóng thức ăn trong lò vi sóng. Từ 1 tấn propylene, sản xuất được tối đa k.103 hộp nhựa với hiệu suất cả quá trình đạt 80% theo sơ đồ: Biết khối lượng của mỗi hộp nhựa là 50g và polypropylene chiếm 90% khối lượng hộp nhựa. Giá trị của k là bao nhiêu? (Làm tròn kết quả đến phần mười). Điền kết quả vào ô:",
+        "answer": "17,8",
+        "image": "quizzes/images/hk1_2526_195_d10_p7_part3_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Paracetamol là hoạt chất giúp giảm đau và hạ sốt,… được sử dụng nhiều trong y học. Thuốc paracetamol được tổng hợp từ phenol qua nhiều giai đoạn, trong đó có giai đoạn tạo ra từ p-amino phenol và acetic anhydride xảy ra theo phương trình hóa học sau Để sản xuất 450 hộp thuốc paracetamol 500 mg (mỗi hộp gồm 10 vỉ, mỗi vỉ gồm 10 viên, mỗi viên chứa 500 mg paracetamol) cần dùng tối thiểu m kg p-amino phenol. Biết hiệu suất phản ứng tính theo p-amino phenol là 80%. Tính giá trị m. (Làm tròn kết quả đến hàng phần mười). Điền kết quả vào ô:",
+        "answer": "20,3",
+        "image": "quizzes/images/hk1_2526_195_d10_p7_part3_q6.png"
+      },
+      {
+        "id": 7,
+        "question": "Cho các phát biểu sau: (1) Tính khử giảm dần theo thứ tự: K > Na > Zn > H2 > Cu > Fe2+ (2) Khi không có cầu muối/màng ngăn thì sức điện động của pin Zn-Cu bằng 0. (3) Cho AgNO3 dư vào dung dịch FeCl2 thu được dung dịch X và kết tủa Y. Số chất tan và chất rắn có trong X và Y lần lượt là 2, 2. (4) Cho quá trình nạp điện của acquy: PbSO4(s) + H2O(l)→ Pb(s) + PbO2(s) + H2SO4(aq). Ở cực dương của acquy thu được kim loại chì. Điền kết quả vào ô:",
+        "answer": "3",
+        "key_note": "Đề PDF thiếu dòng câu hỏi 'Có bao nhiêu phát biểu đúng?' nhưng 4 ý có (1),(2),(3) đúng => 3."
+      },
+      {
+        "id": 8,
+        "question": "Bột ngọt (muối monosodium của glutamic acid) là một loại gia vị, được sản xuất từ dung dịch NaOH 40% và tinh thể glutamic acid (chứa 80% khối lượng glutamic acid) bằng cách dùng dung dịch NaOH trung hòa dung dịch glutamic acid đến pH = 6,8. Sau đó đem lọc, cô đặc và kết tinh dung dịch sản phẩm bằng phương pháp sấy chân không ở nhiệt độ thấp. Bột ngọt thu được có độ tinh khiết 99%. Giả thiết hiệu suất của cả quá trình tính theo glutamic acid là 90%. Để sản xuất được 1500 gói bột ngọt, mỗi gói có trọng lượng 1kg cần m tấn tinh thể glutamic acid. Cho công thức của glutamic acid như sau: Tính giá trị của m? (Làm tròn kết quả đến hàng đơn vị). Điền kết quả vào ô:",
+        "answer": "2",
+        "image": "quizzes/images/hk1_2526_195_d10_p7_part3_q8.png",
+        "key_note": "Tính ra 1,794 tấn tinh thể glutamic acid (80%), làm tròn hàng đơn vị là 2."
+      }
+    ]
+  }
+}

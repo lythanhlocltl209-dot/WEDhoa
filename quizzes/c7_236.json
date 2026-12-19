@@ -1,0 +1,554 @@
+{
+  "lesson_id": "c7_236",
+  "section": "c7",
+  "title": "BÀI TẬP ĐÚNG SAI KIM LOẠI NHÓM IA VÀ IIA",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã giữ nguyên ảnh sơ đồ Solvay ở câu 15; kiểm chứng tính toán câu 14b, 25b, 28a, 29d, 30a/b bằng Python.",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Kim loại kiềm (nhóm IA):",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có xu hướng dễ dàng nhường đi 1 electron ở lớp vỏ ngoài cùng.",
+          "b": "Kim loại kiềm có độ cứng cao hơn so với kim loại kiềm thổ.",
+          "c": "Trong tự nhiên, kim loại kiềm chủ yếu tồn tại ở dạng hợp chất.",
+          "d": "Tính khử của kim loại kiềm tăng dần từ lithium (Li) đến cesium (Cs)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Trong các phản ứng hóa học, kim loại kiềm:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dễ dàng phản ứng với nước tạo thành dung dịch kiềm và giải phóng khí hydrogen.",
+          "b": "Tạo ra các muối sunfate khi tác dụng với sulfuric acid.",
+          "c": "Phản ứng mãnh liệt với khí chorine, tạo ra muối halide.",
+          "d": "Khi phản ứng với oxygen tạo ra oxide kim loại kiềm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Các muối của kim loại kiềm:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sodium chloride (NaCl) là một trong những muối phổ biến nhất trong tự nhiên.",
+          "b": "Potassium nitrate (KNO₃) được sử dụng làm phân bón trong nông nghiệp.",
+          "c": "Muối lithium thường được dùng để làm thuốc chữa bệnh tâm thần.",
+          "d": "Sodium bicarbonate (NaHCO₃) được sử dụng trong nấu ăn để làm bột nở."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Các kim loại kiềm có tính chất vật lí:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả kim loại kiềm đều có nhiệt độ sôi và nhiệt độ nóng chảy thấp.",
+          "b": "Kim loại kiềm có tính dẫn điện tốt nhờ có electron tự do.",
+          "c": "Độ cứng của kim loại kiềm tăng dần từ Li đến Cs.",
+          "d": "Kim loại kiềm có tính dẻo."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Kim loại kiềm và hợp chất của chúng có nhiều ứng dụng thực tế:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sodium hydroxide (NaOH) được sử dụng để sản xuất xà phòng và giấy.",
+          "b": "Lithium carbonate (Li₂CO₃) được sử dụng trong pin lithium-ion.",
+          "c": "Potassium chlorate (KClO₃) là thành phần trong thuốc nổ và pháo hoa.",
+          "d": "Sodium chloride (NaCl) không tan trong nước."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Quá trình điện phân dung dịch muối kim loại kiềm:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sản phẩm ở cực âm thường là kim loại kiềm.",
+          "b": "Sản phẩm ở cực dương là khí oxygen.",
+          "c": "Dung dịch sau điện phân có tính kiềm.",
+          "d": "Quá trình điện phân có thể được sử dụng để sản xuất kim loại kiềm từ muối của chúng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Kim loại kiềm phản ứng với các phi kim:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi đốt cháy kim loại kiềm trong không khí, thu được oxide kim loại kiềm.",
+          "b": "Kim loại kiềm phản ứng với lưu huỳnh tạo ra muối sunfua.",
+          "c": "Khi tác dụng với hydrogen, kim loại kiềm tạo thành các hydride kim loại.",
+          "d": "Các phản ứng của kim loại kiềm với phi kim thường tỏa nhiệt mạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Trong quá trình bảo quản kim loại kiềm:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại kiềm phải được bảo quản trong dầu hỏa để tránh phản ứng với không khí.",
+          "b": "Lithium là kim loại kiềm duy nhất không cần bảo quản trong dầu hỏa.",
+          "c": "Kim loại kiềm khó bị oxi hóa khi tiếp xúc với không khí.",
+          "d": "Kim loại kiềm được bảo quản trong các chất lỏng không chứa oxygen."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Tính chất hóa học đặc trưng của kim loại kiềm:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại kiềm dễ dàng nhường đi 1 electron để tạo thành ion dương.",
+          "b": "Các kim loại kiềm phản ứng với nước tạo ra dung dịch có pH < 7.",
+          "c": "Kim loại kiềm không phản ứng với acid.",
+          "d": "Kim loại kiềm tạo thành các oxide bền với nhiệt."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Cấu trúc electron của kim loại kiềm:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại kiềm có 1 electron ở lớp vỏ ngoài cùng.",
+          "b": "Các kim loại kiềm có xu hướng nhường đi electron để đạt cấu hình bền vững giống khí hiếm.",
+          "c": "Các kim loại kiềm có độ âm điện cao.",
+          "d": "Kim loại kiềm trong bảng tuần hoàn có số oxi hóa duy nhất là +1."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Dùng panh lấy các mẫu kim loại (Li, Na hoặc K) có kích cỡ xấp xỉ nhau đã thấm khô dầu và cho vào các chậu thủy tinh đã chứa khoảng 1/3 thể tích nước. Thêm 2 – 3 giọt dung dịch phenolphthalein vào chậu sau khi kim loại tan hết. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các dung dịch thu được sau phản ứng đều có màu hồng.",
+          "b": "Trong nước, potassium tan nhanh hơn so với sodium, sodium tan nhanh hơn so với lithium.",
+          "c": "Các cặp oxi hóa – khử M+/M (M: Li, Na, K) đều có giá trị thế điện cực chuẩn lớn hơn giá trị thế điện cực chuẩn của cặp oxi hóa – khử 2H2O/H2 + 2OH–.",
+          "d": "Kết quả thí nghiệm cho kết luận tính khử của các kim loại tăng dần theo dãy K, Na, Li."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 12,
+        "question": "Công đoạn chính của công nghiệp chlorine – kiềm là điện phân dung dịch sodium chlorine bão hòa trong bể điện phân có màng ngăn xốp. Phương trình hóa học của quá trình điện là: 2NaCl + 2H2O -> ñpdd coù maøng ngaên 2NaOH + H2 + Cl2. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Anion Cl – bị khử thành khí chlorine tại anode.",
+          "b": "Tại cathode, thu được đồng thời dung dịch bão hòa và tinh thể sodium hydroxide.",
+          "c": "Nếu không có màng ngăn xốp, nước Javel được hình thành trong bể điện phân.",
+          "d": "Hydrogen cũng là một sản phẩm có giá trị của công nghiệp chlorine – kiềm."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Soda được sản xuất theo phương pháp Solxay theo các phương trình hóa học sau: NaCl(aq) + CO2(g) + H2O(l) + NH3(aq) -> NaHCO3(s) + NH4Cl(aq) (1) 2NaHCO3(s) ot -> Na2CO3(s) + CO2(g) + H2O(g) (2) 2NH4Cl(aq) + CaO(s) -> 2NH3(g) + CaCl2(aq) + H2O(l) (3) Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng (1) cho thấy H2CO3 (CO2 + H2O) có tính acid mạnh hơn dung dịch HCl.",
+          "b": "Muối sodium hydrogencarbonate ít tan trong nước và kém bền khi bị nung nóng.",
+          "c": "Phản ứng (3) nhằm thu hồi và tái sử dụng NH3.",
+          "d": "Trong phản ứng (2) khối lượng chất rắn giảm 45% sau khi nung (giả sử hiệu suất nung là 100%)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Nhiệt tạo thành của một số chất được cho trong bảng sau: Chất Na2CO3(s) NaHCO3(s) Na2O(s) CO2(g) H2O(l) 298f H (kJ.mol – 1) -1130,70 -950,81 -414,20 -393,51 -285,83 Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quá trình hình thành muối NaHCO3 từ các đơn chất thuận lợi về năng lượng hơn so với quá trình hình thành muối Na2CO3 từ các đơn chất.",
+          "b": "Giá trị biến thiên enthalpy chuẩn bị của phản ứng 2NaHCO3(s) -> Na2CO3(s) + H2O(l) + CO2(g) là -91,28kJ.",
+          "c": "Phản ứng Na2CO3(s) -> Na2O(s) + CO2(g) không diễn ra ở điều kiện thường, phù hợp với giá trị biến thiên enthalpy chuẩn của phản ứng khá dương.",
+          "d": "Na2CO3 bền với nhiệt hơn NaHCO3."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Phương pháp Solvay để sản xuất Na2CO3 trong công nghiệp được minh họa ở sơ đồ sau:",
+        "image": "quizzes/images/c7_236_p3_q15.png",
+        "table_html": null,
+        "items": {
+          "a": "Ion hydrogencarbonate được tạo thành tại tháp carbonate hóa.",
+          "b": "Ở giai đoạn làm lạnh, NaHCO3 được tách biệt bằng phương pháp kết tủa.",
+          "c": "Phản ứng chuyển hóa NaHCO3 thành Na2CO3 là phản ứng tỏa nhiệt.",
+          "d": "Ammonia và carbon dioxide được sử dụng quay vòng trong quá trình sản xuất."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Nhóm IIA gồm các nguyên tố: beryllium (Be), magnesium (Mg), calcium (Ca), strontium (Sr), barium (Ba) và radium (Ra). Các nguyên tố này:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đều có tính khử mạnh.",
+          "b": "Đều tan trong nước.",
+          "c": "Đều là kim loại nhẹ.",
+          "d": "Có cùng kiểu mạng tinh thể."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Magnesium (Mg) và calcium (Ca) là hai nguyên tố phổ biến nhất trong nhóm IIA và có vai trò quan trọng với sự sinh trưởng, phát triển của động vật và thực vật.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Magnesium và calcium cùng có mức oxi hóa đặc trưng là +2.",
+          "b": "Magnesium tan chậm trong nước hơn so với calcium.",
+          "c": "Bán kính nguyên tử của magnesium lớn hơn của calcium.",
+          "d": "Khi cho soda vào dung dịch chứa cation Ca²⁺ và Mg²⁺, các cation này sẽ bị tách ra khỏi dung dịch."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Trong bảng tuần hoàn, Sodium (Na) và Magnesium (Mg) đứng kề nhau trong một chu kỳ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Mg và Na đều là các kim loại có tính khử mạnh.",
+          "b": "Mg có tính khử mạnh hơn Na.",
+          "c": "Mg và Na đều phản ứng mãnh liệt với nước ở điều kiện thường.",
+          "d": "Ion Mg²⁺ có tính oxi hóa mạnh hơn ion Na⁺."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Các kim loại nhóm IIA thường có nhiệt độ nóng chảy khác nhau.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính khử của kim loại tăng khi bán kính nguyên tử tăng.",
+          "b": "Tính oxi hóa của ion kim loại tăng khi bán kính nguyên tử tăng.",
+          "c": "Nhiệt độ nóng chảy của kim loại giảm khi bán kính nguyên tử tăng.",
+          "d": "Độ tan của các hydroxide kim loại nhóm IIA tăng dần từ Be(OH)2 đến Ba(OH)2. Nước muối bão hòa Tháp carbonate hóa Sản phẩm NaHCO3 (s) Sản phẩm Na2CO3 (s) NH4Cl (aq) Làm lạnh, lọc toC CO2 NH3"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Magnesium sulfate (MgSO4) và calcium sulfate (CaSO4) đều tan tốt trong nước.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cả hai muối đều tạo kết tủa khi thêm dung dịch Na2CO3.",
+          "b": "MgSO4 tan tốt hơn CaSO4 trong nước.",
+          "c": "CaSO4 ít tan trong nước nên dùng để chế tạo thạch cao.",
+          "d": "Kết tủa của CaSO4 trong nước được sử dụng để kiểm tra độ cứng của nước."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Các dung dịch riêng biệt chứa một trong các chất: Na2CO3, BaCl2, MgCl2, H2SO4, NaOH.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cả 5 dung dịch đều trong suốt, không màu.",
+          "b": "Thí nghiệm với quỳ tím có thể phân biệt được 5 dung dịch này.",
+          "c": "Dung dịch H2SO4 có thể tác dụng với tất cả các dung dịch còn lại tạo kết tủa hoặc giải phóng khí.",
+          "d": "MgCl2 không tác dụng với NaOH trong dung dịch loãng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Các hợp chất của calcium thường được sử dụng trong xây dựng và y tế.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "CaCO3 là thành phần chính của đá vôi và được sử dụng để sản xuất xi măng.",
+          "b": "CaSO4 được dùng làm thạch cao trong xây dựng.",
+          "c": "Ca(OH)2 được dùng để điều chỉnh độ pH trong nông nghiệp.",
+          "d": "CaCl2 có tính hút ẩm mạnh, thường được dùng trong dược phẩm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Các muối carbonate của kim loại kiềm thổ đều bị phân hủy bởi nhiệt.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các phản ứng phân hủy đều là phản ứng thuận lợi về mặt năng lượng.",
+          "b": "Độ bền nhiệt của các muối carbonate tăng dần khi số hiệu nguyên tử của kim loại tăng.",
+          "c": "Khi để vôi bột (CaO) lâu ngoài không khí, CaO có thể chuyển hóa lại thành CaCO3.",
+          "d": "Sản xuất vôi từ đá vôi (CaCO3) thải ra khí CO2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Kim loại kiềm thổ chỉ điều chế được bằng phương pháp điện phân nóng chảy.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Không thể điều chế kim loại kiềm thổ bằng phương pháp nhiệt luyện.",
+          "b": "CaO được điều chế bằng cách nung đá vôi ở nhiệt độ cao.",
+          "c": "Be được điều chế bằng phương pháp nhiệt luyện của BeO với Mg.",
+          "d": "Điện phân nóng chảy các muối chloride của kim loại kiềm thổ sẽ thu được kim loại kiềm thổ ở cathode."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Cho độ tan của CaSO4.2H2O trong nước ở các nhiệt độ như sau: Nhiệt độ (0°C) 0 10 20 40 60 80 Độ tan (g/100 g nước) 0,223 0,244 0,255 0,265 0,244 0,234",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Độ tan của CaSO4.2H2O trong nước tăng dần theo nhiệt độ từ 0°C đến 80°C.",
+          "b": "Ở 20°C, dung dịch CaSO4 bão hoà pha chế từ CaSO4.2H2O có nồng độ 0,25%.",
+          "c": "CaSO4.2H2O là hợp chất dễ tan ở nhiệt độ 80°C.",
+          "d": "Calcium sulfate dễ tan nhất trong các muối sulfate của kim loại nhóm IIA."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Một học sinh thực hiện các thí nghiệm để nhận biết hai dung dịch chất X và chất Y, thu được một số kết quả như sau: - Dung dịch chất X và chất Y đều làm dung dịch phenolphtalein chuyển sang màu hồng. - Trộn X và Y thu được kết tủa trắng. - Chất X cháy với ngọn lửa màu lục trên đèn khí, trong khi chất Y cháy với ngọn lửa màu tím. Mỗi kết luận sau đây của học sinh đó về chất X và chất Y là đúng hay sai? Biết mỗi chất X. Y đều chỉ chứa một loại cation và một loại anion.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X có chứa cation Ba2+, chất Y chứa cation K+.",
+          "b": "Chất X không thể là barium chloride.",
+          "c": "Chất Y phải là potassium carbonate.",
+          "d": "Chất kết tủa màu trắng phải là hợp chất của barium."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 27,
+        "question": "Xét các phản ứng phân hủy sau: CaCO3 (s) CaO (s) + CO2 (g) (1) BaCO3 (s) BaO (s) + CO2 (g) (2) Biến thiên enthalpy chuẩn ( r 298ΔH ) của phản ứng thuận ở mỗi cân bằng (1) và (2) khi phân hủy 1 mol mỗi chất lần lượt có giá trị là 108,7 kJ và 271,5 kJ. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhiệt lượng tỏa ra khi phân hủy 1 mol BaCO3 lớn hơn nhiệt lượng tỏa ra khi phân hủy 1 mol CaCO3.",
+          "b": "BaCO3 bị phân hủy ở nhiệt độ cao hơn CaCO3.",
+          "c": "Khi tăng nhiệt độ, cả hai phản ứng đều dịch chuyển theo chiều thuận.",
+          "d": "CO2 cần được lấy ra khỏi lò nung để tăng hiệu suất của phản ứng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 28,
+        "question": "Beryllium carbonate (BeCO3) khan là chất bột màu trắng, dễ phân hủy ngay trong điều kiện thường, tạo thành beryllium oxide. Do đó, BeCO3 thường được bảo quản trong khí quyển tạo bởi chất X. Giống như các muối carbonate của các kim loại nhóm IIA khác, BeCO3 ít tan trong nước; tuy nhiên, điểm khác biệt là chất này dễ bị thủy phân tạo thành các dạng tồn tại khác của beryllium như 3Be(OH) − , 4Be(OH) − . Điều này chủ yếu là do cation Be2+ có bán kính nhỏ hơn nhiều so với các cation kim loại cùng nhóm IIA. Việc thường xuyên hít phải BeCO3 hay BeO đều có thể dẫn tới ung thư phổi. Nếu đi vào cơ thể, các cation Be2+ có thể vô hiệu hóa chức năng của các enzyme, đặc biệt là các enzyme chứa phức chất có nguyên tử trung tâm được hình thành từ cation Mg2+. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng của beryllium trong beryllium carbonate tinh khiết khan là 6,25%.",
+          "b": "Khí X là carbon dioxide.",
+          "c": "Mật độ điện tích của ion bằng điện tích của ion chia cho thể tích của ion đó. Ion được coi có dạng cầu nên thể tích của ion tỉ lệ với lũy thừa 3 của bán kính ion. Cation Be2+ dễ bị thủy phân hơn so với cation Ca2+ là do mật độ điện tích trên cation Be2+ nhỏ hơn so với cation Ca2+.",
+          "d": "Cation Be2+ có khả năng thay thế nguyên tử trung tâm magnesium của phức chất trong một số enzyme, tạo phức chất bền hơn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Các muối carbonate của kim loại nhóm IIA đều bị phân hủy bởi nhiệt: MCO3(s) 𝑡˚ → MO (s) + CO2 (g) ∆rH˚298 Biến thiên enthalpy chuẩn của quá trình trên được cho trong bảng sau: Muối MgCO3 (s) CaCO3 (s) SrCO3 (s) BaCO3 (s) o r 298H (kJ) 100,70 179,20 234,60 271,50",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng phân hủy muối carbonate của các kim loại nhóm IIA trên đều là phản ứng thuận lợi về mặt năng lượng.",
+          "b": "Độ bền nhiệt các muối carbonate của kim loại nhóm IIA tăng dần khi số hiệu nguyên tử của M tăng dần.",
+          "c": "Khi để vôi bột (thành phần chính là CaO) lâu ngoài không khí có hiện tượng vôi bột dần bị chuyển hóa lại thành đá vôi (thành phần chính là CaCO3).",
+          "d": "Để sản xuất 1 tấn vôi bột theo phương pháp thủ công, người ta nung đá vôi (có hàm lượng CaCO3 là 72%, còn lại là tạp chất trơ) với than đá (giả sử chỉ chứa carbon và tạp chất trơ), biết o f 298H (CO2)= 393,50 kJ.mol-1. Khi đó, thể tích khí CO2 tối thiểu đã thải ra môi trường ở điều kiện chuẩn nhiều hơn 82,0 m3."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 30,
+        "question": "Gói làm nóng thức ăn (FRH: Flameless Ration Heater) được phát minh nhằm hâm nóng các bữa ăn tiện lợi cho người lính trên chiến trường. Một số gói lẩu tự sôi cũng sử dụng công nghệ này. FRH có thành phần chính gồm bột kim loại Mg trộn với một lượng nhỏ bột Fe và NaCl. Khi sử dụng, chỉ cần cho khoảng 30 mL nước vào hỗn hợp FRH, hỗn hợp này phản ứng mãnh liệt theo phương trình Mg + 2H2O → Mg(OH)2 + H2 và tỏa rất nhiều nhiệt, đủ để làm nóng thức ăn nhanh chóng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Một gói FRH chứa khoảng 8 gam hỗn hợp (Mg 90%, Fe 4% và NaCl 4% về khối lượng) có thể tỏa ra tối đa 642,6 kJ. Biết rằng enthalpy tạo thành chuẩn ( f 298ΔH ) của Mg(OH)2 (s) và H2O (l) lần lượt là -928,4 kJ mol-1 và-285,8 kJ mol-1.",
+          "b": "Gói FRH trên có đủ làm nóng 300 g súp từ 30 oC lên 100 oC . Biết nhiệt dung của súp khoảng 4,2 J g-1 C-1, giả sử gói súp chỉ nhận được 50% lượng nhiệt tối đa tỏa ra, phần nhiệt còn lại làm nóng các vật dụng khác và thất thoát vào môi trường.",
+          "c": "Magnesium phản ứng chậm với nước ở nhiệt độ thường, nhưng magnesium trong gói FRH lại có thể phản ứng nhanh chóng với nước.",
+          "d": "người ta chỉ dùng khoảng 30 mL nước mà không dùng lượng nước nhiều hơn."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ]
+  }
+}

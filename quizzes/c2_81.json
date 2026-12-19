@@ -1,0 +1,368 @@
+{
+  "lesson_id": "c2_81",
+  "section": "c2",
+  "title": "ĐỀ LUYỆN TẬP ESTER-CARBOHYDRATE",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Tên gọi của ester CH3COOC2H5 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "methyl propionate.",
+          "C": "ethyl propionate.",
+          "D": "methyl acetate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Phản ứng điều chế ester từ carboxylic acid và alcohol còn được gọi là phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ester hóa.",
+          "B": "xà phòng hóa.",
+          "C": "trung hòa.",
+          "D": "trùng ngưng."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Carbohydrate nào sau đây thuộc loại polysaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Fructose.",
+          "D": "Glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Trong điều kiện thích hợp glucose lên men tạo thành khí CO2 và",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH.",
+          "B": "CH3COOH.",
+          "C": "HCOOH.",
+          "D": "CH3CHO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Saccharose thường được tìm thấy trong loại thực vật nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cây đậu nành.",
+          "B": "Cây lúa mì.",
+          "C": "Cây mía.",
+          "D": "Cây cà phê."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Trong dung dịch, saccharose phản ứng với Cu(OH)2 cho dung dịch màu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "vàng.",
+          "B": "xanh lam.",
+          "C": "tím.",
+          "D": "nâu đỏ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Để biến một số dầu thành mỡ rắn hoặc bơ nhân tạo người ta thực hiện quá trình này sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cô cạn ở nhiệt độ cao.",
+          "B": "Hydrogen hóa (xt, to, p).",
+          "C": "Làm lạnh.",
+          "D": "Phản ứng xà phòng hóa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Cellulose có cấu tạo mạch không phân nhánh, mỗi đơn vị C6H10O5 có 3 nhóm OH, nên có thể viết là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[C6H5O2(OH)3]n.",
+          "B": "[C6H8O2(OH)3]n.",
+          "C": "[C6H7O2(OH)3]n.",
+          "D": "[C6H7O3(OH)2]n."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Chất nào sau đây không thuộc loại acid béo omega-6?",
+        "image": "quizzes/images/c2_81_p1_q9.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Phần kị nước trong xà phòng và chất giặt rửa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfate.",
+          "C": "gốc hydrocarbon dài.",
+          "D": "nhóm sulfonate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Dung dịch nào sau đây là chất giặt rửa tự nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nước quả cam.",
+          "B": "Nước quả chanh.",
+          "C": "Nước quả bồ kết.",
+          "D": "Nước quả dâu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Công thức nào dưới đây phù hợp với công thức cấu tạo của  -glucose?",
+        "image": "quizzes/images/c2_81_p1_q12.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose không có nhóm -OH hemiacetal.",
+          "B": "Một phân tử saccharose gồm hai đơn vị α – glucose.",
+          "C": "Hai đơn vị glucose trong maltose liên kết với nhau bằng liên kết α – 1, 2 – glycoside.",
+          "D": "Saccharose và maltose có cùng công thức phân tử."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Ester X có công thức phân tử C4H8O2. Thủy phân X trong dung dịch NaOH dư, thu được sản phẩm gồm sodium propionate và alcohol Y. Công thức của Y là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C3H5(OH)3.",
+          "B": "C2H5OH.",
+          "C": "C3H7OH.",
+          "D": "CH3OH."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Tinh bột và cellulose đều tham gia phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng thuỷ phân.",
+          "B": "Phản ứng màu với dung dịch iodine.",
+          "C": "Phản ứng với thuốc thử Tollens.",
+          "D": "Phản ứng với nước bromine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Dung dịch (1) chứa CuSO4 trong nước, dung dịch (2) là dung dịch ammonia có hoà tan một lượng AgNO3, dung dịch (3) là dung dịch ammonia có hoà tan một lượng Cu(OH)2. Dung dịch nào trong số các dung dịch trên có khả năng hoà tan cellulose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch (1).",
+          "B": "Dung dịch (2).",
+          "C": "Dung dịch (3).",
+          "D": "Không dung dịch nào."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Cho 4 hợp chất: methyl formate, acetic acid, propyl alcohol, ethyl formate kí hiệu ngẫu nhiên lần lượt là X, Y, Z, T. Nhiệt độ sôi của các chất được cho ở bảng sau: Hợp chất X Y Z T Khối lượng phân tử 60 60 60 74 Nhiệt độ sôi (oC) 97 118 32 54 Trong chất trên, methyl formate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Y.",
+          "B": "T.",
+          "C": "X.",
+          "D": "Z."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Cho các chất sau: (1) CH3[CH2]7CH=CH[CH2]7COONa, (2) CH3[CH2]15SO3Na, (3) CH3[CH2]14COOK, (4) CH3[CH2]10COOK và (5) CH3COONa. Trong các chất nêu trên, những chất có thể là thành phần chính của xà phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2), (3).",
+          "B": "(2), (5).",
+          "C": "(1), (3), (4).",
+          "D": "(1), (2), (3), (4)."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Methyl methacrylate (MMA) là một hợp chất hữu cơ quan trọng trong nhiều ngành công nghiệp. Ở điều kiện thường, methyl methacrylate tồn tại ở trạng thái lỏng không màu và có mùi trái cây. Methyl methacrylate có nhiều ứng dụng rộng rãi như sản xuất nhựa acrylic và nhựa ABS, làm keo gắn xương trong phẫu thuật, thành phần trong sơn và chất phủ, xử lý vải, và trong sản xuất keo dán và vật liệu nha khoa.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của methyl methacrylate là CH2=C(CH3)COOCH3.",
+          "b": "Ở điều kiện thường, methyl methacrylate là chất khí có mùi hoa quả.",
+          "c": "Thủy phân hoàn toàn methyl methacrylate thu được alcohol có khối lượng phân tử là 32 amu.",
+          "d": "Methyl methacrylate tan trong nước tốt hơn methyl formate."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Chất béo là một trong ba chất dinh dưỡng chính cung cấp năng lượng cho cơ thể (gồm chất béo, chất đạm và chất bột đường), ngoài ra chất béo còn thực hiện nhiều nhiệm vụ quan trọng khác. Nhờ có chất béo, chúng ta có thể hấp thụ các loại vitamin tan trong dầu, như vitamin A, vitamin D và vitamin E. Chất béo còn giúp duy trì nhiệt độ cơ thể, duy trì sức khỏe của da và tóc…",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở điều kiện thường, chất béo ở trạng thái lỏng hoặc rắn.",
+          "b": "Chất béo có khả năng hòa tan vitamin A, vitamin D và vitamin E.",
+          "c": "Chất béo có chứa nhiều gốc acid béo không no ở trạng thái rắn điều kiện thường như mỡ lợn, mỡ bò, mỡ cừu, …",
+          "d": "Chất béo có chứa nhiều gốc acid béo no ở trạng thái lỏng điều kiện thường như dầu lạc, dầu vừng, dầu cá, …"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch NH3, lắc đều cho đến khi kết tủa tan hết. Bước 3: Thêm tiếp khoảng 1 mL dung dịch glucose 1% vào ống nghiệm, đun nóng nhẹ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sản phẩm hữu cơ thu được sau bước 3 là gluconic acid (CH2OH – (CHOH)4 – COOH).",
+          "b": "Thí nghiệm trên chứng minh glucose có tính chất của alcohol đa chức.",
+          "c": "Sau bước 3, có lớp bạc kim loại bám trên thành ống nghiệm.",
+          "d": "Ở bước 3, có thể thay việc đun nóng nhẹ bằng cách ngâm ống nghiệm trong nước nóng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Maltose còn được gọi là đường mạch nha, chủ yếu được nên từ quá trình thủy phân tinh bột. Maltose được sử dụng làm nguyên liệu sản xuất bia và chất tạo ngọt cho một số loại bánh kẹo.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Maltose thuộc loại monosaccharide.",
+          "b": "Hai đơn vị glucose trong phân tử maltose liên kết với nhau bằng liên kết α – 1,4 – glycoside.",
+          "c": "Maltose có cả cấu tạo dạng mạch vòng và mạch hở.",
+          "d": "Phân tử maltose không có nhóm -OH hemiacetal."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Đun nóng một loại mỡ động vật với dung dịch NaOH, sản phẩm thu được có chứa muối sodium oleate (C17H33COONa). Phân tử khối của sodium oleate là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "304"
+      },
+      {
+        "id": 2,
+        "question": "Saccharose là một disaccharide có nhiều trong mía, củ cải đường, .... Phần trăm khối lượng của nguyên tố oxygen trong saccharose bằng bao nhiêu %? Kết quả làm tròn đến hàng đơn vị.",
+        "image": null,
+        "table_html": null,
+        "answer": "51"
+      },
+      {
+        "id": 3,
+        "question": "Cho các chất: (1) palmitic acid, (2) tristearin, (3) sodium hydroxide, (4) chlohidric acid, (5) sodium chloride, (6) glycerol. Hãy sắp xếp các chất được sử dụng trong quá trình điều chế xà phòng bằng phản ứng xà phòng hóa thành một bộ số theo số thứ tự tăng dần (ví dụ 23, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "235",
+        "key_note": "Dùng (2) tristearin, (3) NaOH phản ứng và (5) NaCl tách xà phòng (nếu chỉ tính chất phản ứng: 23)."
+      },
+      {
+        "id": 4,
+        "question": "Cho các công thức: (1) CH2OH[CHOH]4CHO, (2) CH2OH[CHOH]4COOH, (3) CH2OH[CHOH]4COONH4, (4) [C6H7O2(ONO2)3]n. Gán số thứ tự các chất trên theo tên gọi: glucose, cellulose trinitrate, gluconic acid, ammonium gluconate và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321, ….).",
+        "image": null,
+        "table_html": null,
+        "answer": "1423"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phương trình hóa học của các phản ứng được gán số thứ tự dưới đây: (1) (C15H31COO)C3H5 + 3NaOH ot -> 3C15H31COONa + C3H5(OH)3 (2) CH3COOH + C2H5OH   24H SO ®Æc CH3COOC2H5 + H2O (3) (C17H33COO)3C3H5 + 3H2 oxt,t ,p -> (C17H35COO)3C3H5 (4) C2H5COOC2H5 + H2O oH ,t+   C2H5COOH + C2H5OH Gán số thứ tự phương trình hóa học của các phản ứng theo thứ tự tên gọi: ester hóa, hydrogen hóa, xà phòng hóa, thủy phân trong môi trường acid và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 2341, 3421, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "2314"
+      },
+      {
+        "id": 6,
+        "question": "Trong mỗi đơn vị glucose cấu thành nên phân tử cellulose có ba nhóm hydroxy. Khi đun nóng cellulose với hỗn hợp HNO3 đặc và H2SO4 đặc, tùy theo điều kiện phản ứng mà một, hai hay cả ba nhóm hydroxy này có thể phản ứng với nitric acid tạo thành cellulose nitrate. Khi phân tích một mẫu cellulose nitrate người ta thấy có 58,29% oxygen về khối lượng. Trung bình trong một đơn vị glucose trong mẫu cellulose trên có bao nhiêu nhóm nitrate? Kết quả làm tròn đến hàng phần mười.",
+        "image": null,
+        "table_html": null,
+        "answer": "2,5"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

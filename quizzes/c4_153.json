@@ -1,0 +1,1288 @@
+{
+  "lesson_id": "c4_153",
+  "section": "c4",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ POLYMER",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Chất dẻo nào sau đây chứa chlorine",
+        "table_html": null,
+        "options": {
+          "A": "PE.",
+          "B": "PVC.",
+          "C": "PS.",
+          "D": "PPF."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Trùng hợp stirene thu được polymer có kí hiệu viết tắt lá.",
+        "table_html": null,
+        "options": {
+          "A": "PE.",
+          "B": "PP.",
+          "C": "PVC.",
+          "D": "PS."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Poly(vinyl chloride) (PVC) là một loại chất dẻo phổ biến, được sử dụng làm vỏ dây điện, ống dẫn nước thải, áo mưa, vải giả da, … PCV có công thức cấu tạo là:",
+        "table_html": null,
+        "options": {
+          "A": "(- CH2 – CH2 -)n.",
+          "B": "(- CH2 – CH(CH3) -)n.",
+          "C": "(- CH2 – CHCl -)n.",
+          "D": "(- CH2 – CH(C6H5) -)n."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Tơ tằm, sợ bông, len thuộc loại tơ nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Tơ thiên nhiên.",
+          "B": "Tơ tổng hợp.",
+          "C": "Tơ bán tổng hợp.",
+          "D": "Tơ nhân tạo."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Tính chất đặc trưng của cao su là:",
+        "table_html": null,
+        "options": {
+          "A": "Tính đàn hồi.",
+          "B": "Tính dẻo.",
+          "C": "Dễ kéo thành sợi mảnh.",
+          "D": "Dễ tan trong nước."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Trùng hợp chất nào sau đây thu được cao su isoprene?",
+        "table_html": null,
+        "options": {
+          "A": "CH2 = CH – CH = CH2.",
+          "B": "CH2 = CCl – CH = CH2.",
+          "C": "CH2 = C(CH3) – CH = CH2.",
+          "D": "CH2 = C(CH3) – C(CH3) = CH2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Chất nào sau đây có thể tham gia phản ứng trùng ngưng?",
+        "table_html": null,
+        "options": {
+          "A": "CH2 = CH2.",
+          "B": "CH2 = CH(CH3).",
+          "C": "CH2 = CHC6H5.",
+          "D": "H2N[CH2]5COOH."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Polymer nào sau đây không thuộc loại cao su?",
+        "table_html": null,
+        "options": {
+          "A": "Poly(methyl methacrylate).",
+          "B": "Polychloprene.",
+          "C": "Polyisoprene.",
+          "D": "Polybuta – 1,2 - dinene"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Tơ nào sau đây thuộc loại tơ bán tổng hợp?",
+        "table_html": null,
+        "options": {
+          "A": "Tơ nylon-6,6.",
+          "B": "Tơ cellulose acetate.",
+          "C": "Tơ capron.",
+          "D": "Tơ tằm."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Loại polymer nào sau đây được tổng hợp từ một loại monomer?",
+        "table_html": null,
+        "options": {
+          "A": "Cao su buna-S.",
+          "B": "Nylon-6,6.",
+          "C": "Capron.",
+          "D": "PET."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Loại polymer nào sau đây được điều chế bằng phản ứng trùng hợp?",
+        "table_html": null,
+        "options": {
+          "A": "PVC.",
+          "B": "PET.",
+          "C": "Nylon-6,6.",
+          "D": "Poly(phenol formaldehyde)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Loại polymer nào sau đây có khả năng tham gia phản ứng cộng tương tự alkene?",
+        "table_html": null,
+        "options": {
+          "A": "PVC.",
+          "B": "PE.",
+          "C": "Cao su buna.",
+          "D": "Capron."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Loại polymer nào sau đây dễ bị thuỷ phân trong môi trường kiềm?",
+        "table_html": null,
+        "options": {
+          "A": "PE.",
+          "B": "Cao su buna.",
+          "C": "PS.",
+          "D": "Nylon-6,6."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Polymer Z được tổng hợp theo phương trình hoá học sau: nH2N[CH2]6NH2 + nHOOC[CH2]4COOH ot , xt -> Z + (n − 1)H2O Polymer Z được điều chế bằng phản ứng",
+        "table_html": null,
+        "options": {
+          "A": "trùng hợp.",
+          "B": "trùng ngưng.",
+          "C": "thế.",
+          "D": "trao đổi."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "PE là một polymer thông dụng, dùng làm chất dẻo (chất dẻo chứa PE chiếm gần 1/3 tổng lượng chất dẻo được sản xuất hàng năm). Trong đời sống, PE dùng làm màng bọc thực phẩm, túi nylon, bao gói, chai lọ đựng mĩ phẩm,… PE được điều chế từ monomer nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Ethylene.",
+          "B": "Propylene.",
+          "C": "Styrene.",
+          "D": "Vynyl chloride."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Nylon-6,6 thuộc loại polymer trùng ngưng.",
+          "B": "Amylose, cellulose là polymer thiên nhiên.",
+          "C": "Polyethylene (PE) là polymer tổng hợp.",
+          "D": "Các loại tơ như: tơ tằm, len, nylon-6,6,… đều là polymer thiên nhiên."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Cho các polymer sau: polypeptide, poly(vinyl chloride), polystyrene, tinh bột, poly(vinyl acetate). Khi đun nóng mỗi chất trong dung dịch kiềm, có bao nhiêu chất có phản ứng mà mạch polymer không thay đổi?",
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Cao su buna – N (hay còn gọi là cao su nitrile, có kí hiệu là NBR) là loại cao su tổng hợp có khả năng chịu dầu mỡ tốt nên dùng làm ống dẫn nhiên liệu, gioăng phớt làm kín trong các máy móc. Thực hiện phản ứng trùng hợp các chất nào dưới đây thu được sản phẩm cao su buna – N?",
+        "table_html": null,
+        "options": {
+          "A": "CH2=CHCH=CH2 và C6H5CH = CH2.",
+          "B": "CH2=C(CH3)CH=CH2 và CH2=CHCN.",
+          "C": "CH2=CHCH=CH2 và N2.",
+          "D": "CH2=CHCH=CH2 và CH2=CHCN."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 19,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Trùng hợp buta-l,3-diene thu được polybuta-1,3-diene.",
+          "B": "Amylopetin có cấu trúc mạch polymer không phân nhánh.",
+          "C": "Tơ cellulose acetate và tơ visco đều là tơ tổng hợp.",
+          "D": "Polystyrene được điều chế bằng phản ứng trùng ngưng styrene."
+        },
+        "answer": "A",
+        "extra_images": [
+          "quizzes/images/c4_153_p18_q19.png"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Polymer là hợp chất có phân tử khối lớn do nhiều mắt xích liên kết với nhau tạo nên.",
+          "B": "Những phân tử nhỏ có liên kết đôi hoặc vòng kém bền được gọi là monomer.",
+          "C": "Hệ số mắt xích trong công thức polymer gọi là hệ số trùng hợp.",
+          "D": "Polymer tổng hợp được tạo thành nhờ phản ứng trùng hợp hoặc phản ứng trùng ngưng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Polymer là hợp chất do nhiều phân tử monomer hợp thành.",
+          "B": "Polymer là hợp chất có phân tử khối lớn.",
+          "C": "Polymer là hợp chất có phân tử khối rất lớn do nhiều đơn vị nhỏ liên kết với nhau tạo nên.",
+          "D": "Các polymer đều được tổng hợp bằng phản ứng trùng hợp."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 22,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Các polymer không bay hơi.",
+          "B": "Đa số polymer khó hoà tan trong các dung môi thông thường.",
+          "C": "Các polymer không có nhiệt độ nóng chảy xác định.",
+          "D": "Các polymer đều bền vững dưới tác dụng của acid."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 23,
+        "question": "Phát biểu nào sau đây sai?",
+        "table_html": null,
+        "options": {
+          "A": "Trùng ngưng buta-1,3-diene thu được polymer dùng để sản xuất chất dẻo.",
+          "B": "Trùng hợp ethylene thu được polymer dùng để sản xuất chất dẻo.",
+          "C": "Trùng ngưng ε-aminocaproic acid thu được polycaproamide.",
+          "D": "Trùng hợp vinyl cyanide thu được polymer dùng để sản xuất tơ nitron (tơ olon)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Cho các phát biểu sau: (a) Dựa vào nguồn gốc, polymer được chia thành: polymer thiên nhiên, polymer tổng hợp và polymer bán tổng hợp. (b) Tất cả các polymer đều bền với dung dịch acid hoặc base. (c) Những polymer khi đun nóng không bị nóng chảy mà bị phân huỷ thì được gọi là chất nhiệt rắn. (d) Tất cả các polymer đều tham gia phản ứng phân cắt mạch polymer. Số phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 25,
+        "question": "Phân tử khối của một đoạn mạch cellulose là 2430000 . Số lượng mắt xích trong đoạn mạch cellulose nêu trên là",
+        "table_html": null,
+        "options": {
+          "A": "15000 .",
+          "B": "12500 .",
+          "C": "12000 .",
+          "D": "16000 ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 26,
+        "question": "Khối lượng của một đoạn mạch nylon-6,6 là 27 346 amu và của một đoạn mạch capron (nylon-6) là 17 176 amu. Số lượng mắt xích trong đoạn mạch nylon-6,6 và capron nêu trên lần lượt là",
+        "table_html": null,
+        "options": {
+          "A": "113 và 152.",
+          "B": "121 và 152.",
+          "C": "121 và 114.",
+          "D": "113 và 114."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 27,
+        "question": "Chất thải nhựa và túi nylon (PE, PVC…) gây ảnh hưởng nghiêm trọng đến môi trường còn gọi là “ô nhiễm trắng”. Giải pháp nào sau đây không giúp giảm thiểu tác động của rác thải nhựa đến môi trường?",
+        "table_html": null,
+        "options": {
+          "A": "Phân loại rác thải nhựa từ đầu nguồn để tái chế.",
+          "B": "Tái sử dụng đồ nhựa, chai nhựa làm đồ dùng.",
+          "C": "Thay thế túi lylon bằng túi giấy, túi vải tái sử dụng nhiều lần.",
+          "D": "Tiêu huỷ các chất thải nhựa và túi nylon bằng phương pháp đốt hoặc chôn lấp."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 28,
+        "question": "Cho các chất: Vinyl acetate, styrene, ethylene glycol, caprolactam, hexamethylenediamine, acrylonitrile. Số chất thỏa mãn điều kiện của monomer tham gia phản ứng trùng hợp là",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 29,
+        "question": "Trong số các polymer sau : (1) (-NH[CH2]6NHCO[CH2]4CO-)n; (2) (-NH[CH2]5CO-)n; (3) (-NH[CH2]6CO-)n ; (4) [C6H7O2(OOCCH3)3]n; (5) (-CH2-CH2-)n; (6) (-CH2-CH=CH-CH2-)n. Polymer được dùng để sản xuất tơ là :",
+        "table_html": null,
+        "options": {
+          "A": "(3), (4), (1), (6).",
+          "B": "(1), (2), (6).",
+          "C": "(1), (2), (3), (4).",
+          "D": "(1), (2), (3)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 30,
+        "question": "Cho phản ứng sau: CH2 CH n CH3COO + nNaOH CH2 CH OH n + nCH3COONat° Phản ứng cho thuộc loại phản ứng nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng phân cắt mạch polymer.",
+          "B": "Phản ứng tăng mạch polymer.",
+          "C": "Phản ứng giữ nguyên mạch polymer.",
+          "D": "Phản ứng trùng ngưng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 31,
+        "question": "Chất bị thủy phân trong môi trường kiềm là",
+        "table_html": null,
+        "options": {
+          "A": "polyethylene.",
+          "B": "tinh bột.",
+          "C": "Gly-Ala-Gly.",
+          "D": "saccharose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 32,
+        "question": "Trong các phản ứng sau, phản ứng nào làm giảm mạch carbon?",
+        "table_html": null,
+        "options": {
+          "A": "Poly(vinyl chloride) + Cl2.",
+          "B": "Cao su thiên nhiên + HCl.",
+          "C": "Poly(vinyl acetate) + H2O.",
+          "D": "Amylose + H2O."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 33,
+        "question": "Giải trùng hợp polymer có cấu tạo CH2 CH CH CH2 C6H5CH3 n ta sẽ thu được monome nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "2-methyl-3-phenylbut-2-ene.",
+          "B": "2-methyl-3-phenylbutane.",
+          "C": "Propylene và styrene.",
+          "D": "Isoprene và toluene."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 34,
+        "question": "Phát biểu nào sau đây là đúng về polymer:",
+        "table_html": null,
+        "options": {
+          "A": "Dựa vào nguồn gốc, polymer được chia thành: polymer thiên nhiên, polymer tổng hợp và polymer bán tổng hợp.",
+          "B": "Tất cả các polymer đều bền với dung dịch acid hoặc base.",
+          "C": "Những polymer khi đun nóng không bị nóng chảy mà bị phân huỷ thì được gọi là chất nhiệt dẻo.",
+          "D": "Tất cả các polymer đều tham gia phản ứng phân cắt mạch polymer."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "question": "Cho các polymer sau: PE, PVC, cao su buna, poly(methyl methacrylate), tơ olon, tơ nylon-6,6. Số polymer được điều chế bằng phản ứng trùng hợp là",
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "2.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 36,
+        "question": "Trong công nghiệp, người ta có thể điều chế poly(vinyl alcohol) bằng cách đun nóng PVC trong dung dịch kiềm theo phương trình: (-CHCl-CH2-)n + nNaOH → (-CH(OH)-CH2-)n + nNaCl. Phản ứng trên thuộc loại phản ứng",
+        "options": {
+          "A": "giữ nguyên mạch polymer.",
+          "B": "phân cắt mạch polymer.",
+          "C": "oxi hoá - khử.",
+          "D": "tăng mạch polymer."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 37,
+        "question": "Trong các polymer sau tinh bột, cellulose, protein, polyethylene, poly(vinyl chloride) Có bao nhiêu chất có thể bị phân huỷ sinh học?",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 38,
+        "question": "Cho các polymer sau polybuta-1,3-diene, polyisoprene, polyethylene, tơ capron. Trong số các polymer trên, có bao nhiêu chất có thể tham gia phản ứng cộng trong điều kiện thích hợp?",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 39,
+        "question": "Cho các polymer sau: protein, polypropylene, polyethylene, poly(vinyl chloride), polystyrene, tinh bột. Khi đun nóng mỗi chất với dung dịch acid hoặc dung dịch kiềm, có bao nhiêu chất bị phân cắt mạch polymer?",
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 40,
+        "question": "Cho các polymer sau: polypeptide, poly(vinyl chloride), polystyrene, tinh bột, poly(vinyl acetate). Khi đun nóng mỗi chất trong dung dịch kiềm, có bao nhiêu chất có phản ứng mà mạch polymer không thay đổi?",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "5.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 41,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Khi đun poly(vinyl acetate) trong dung dịch NaOH thu được poly(vinyl alcohol) và sodium acetate. Khi đó xảy ra phản ứng phân cắt mạch polymer.",
+          "B": "Khi đun nóng polyisoprene với bột sulfur thu được polymer có nhiều tính chất tốt hơn. Khi đó đã xảy ra phản ứng tăng mạch polymer.",
+          "C": "Polybuta-1,3-diene có thể phản ứng với hydrogen trong điều kiện thích hợp. Khi đó xảy ra phản ứng giữ nguyên mạch polymer.",
+          "D": "Khi đun nóng polybuta-1,3-diene với dung dịch KMnO4 có H2SO4 xảy ra phản ứng oxi hoá phân cắt mạch polymer."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 42,
+        "question": "Nhựa novolac là chất rắn, dễ nóng chảy, dễ tan trong một số dung môi hữu cơ, được dùng để sản xuất bột ép, sơn. Nhựa novolac được tổng hợp bằng phương pháp trùng ngưng từ các monomer là",
+        "table_html": null,
+        "options": {
+          "A": "buta-1,3-diene và styrene.",
+          "B": "ethylen glycol và terephthalic acid.",
+          "C": "phenol và formaldehyde.",
+          "D": "hexamethylenediamine và adipic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 43,
+        "question": "Để giảm thiểu nguy hiểm cho người điều khiển phương tiện và người tham gia giao thông, các loại kính chắn gió của ôtô thường được làm bằng thủy tinh hữu cơ. Polymer nào sau đây là thành phần chính của thủy tinh hữu cơ?",
+        "table_html": null,
+        "options": {
+          "A": "Polyethylene.",
+          "B": "Poly(vinyl chloride).",
+          "C": "Polybutadiene.",
+          "D": "Poly(methyl methacrylate)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 44,
+        "question": "Polymer dùng để sản xuất tơ lapsan có cấu tạo như sau: O O O O n Tên gọi của polymer trên là",
+        "table_html": null,
+        "options": {
+          "A": "polyacrylonitrile.",
+          "B": "poly(hexamethylene adipamide).",
+          "C": "poly(ethylene terephthalate).",
+          "D": "polycaproamide."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "Cho hợp chất cao phân tử có cấu tạo như sau: Theo bạn, hợp chất trên được dùng để chế tạo vật liệu polymer nào?",
+        "table_html": null,
+        "options": {
+          "A": "Tơ lapsan.",
+          "B": "Keo dán urea-formaldehyde.",
+          "C": "Nhựa novolac.",
+          "D": "Cao su buna-S."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 46,
+        "question": "Trong các polymer sau: polyethylene; poly(vinyl chloride); nylon -6,6; tơ nitron; cao su buna-S; poly(phenol formaldehyde);tơ visco; poly(methyl methacrylate). Số polymer được điều chế từ phản ứng trùng hợp là",
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "4.",
+          "C": "6",
+          "D": "3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 47,
+        "question": "Các nhà hoá học đã phát triển một phương pháp tái chế vật liệu polymer là poly(lactic acid) (PLA). Sơ đồ tái chế như sau: H O OH O CH3OH − O O PLA MP HCHO Cu-LuSiO3 O O MMA Phát biểu nào sau đây không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "PLA có thể bị thuỷ phân bởi dung dịch kiềm",
+          "B": "Tên gọi của MP là methyl propionate",
+          "C": "Có ba đồng phân cấu tạo chứa nhóm carboxyl có cùng công thức phân tử với MP.",
+          "D": "MMA có thể bị polymer hoá tạo thành polymer là CH2 C COOCH3 CH3 n ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 48,
+        "question": "Công thức cấu tạo đơn giản của vật liệu đàn hồi như hình bên. Monome của tổng hợp lên polymer trên có thể là CH2 CH CH [CH2]2 CH CH2 CH N CH3 n (1) CH2 C CH CH2 CH3 (2) CH2 CH (3) CH2 CH CH CH2 (4) CH3 CH CH CH2 (5) CH2 CH N CH3 (6) CH2=CH N CH3 ; ; ; ; ; . Sự kết hợp đúng là",
+        "table_html": null,
+        "options": {
+          "A": "(2), (3), (6)",
+          "B": "(2), (3), (5).",
+          "C": "(1), (2), (6).",
+          "D": "(2), (4), (6)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 49,
+        "question": "Hãy ghép thông tin ở cột A với vật liệu polymer thích hợp ở cột B. Cột A Cột B 1. Polymer có thành phần không chứa nguyên tử nitrogen a) Sợi từ cây bông 2. Polymer mà mỗi mắt xích đều tạo bởi bốn nguyên tố b) Tơ visco 3. Polymer thành phần chính chứa protein c) Tơ cellulose acetate 4. Vật liệu polymer có nguồn gốc từ cellulose d) Tơ capron 5. Vật liệu polymer thiên nhiên e) Tơ olon 6. Polymer thuộc loại bán tổng hợp g) Tơ tằm",
+        "table_html": null,
+        "options": {
+          "A": "1–a, b, c; 2–d, g; 3–g; 4–a, b, c; 5–a; 6–b, c.",
+          "B": "1–a, b, c; 2–d, g; 3–g; 4–a, c; 5–a; 6–b, c.",
+          "C": "1–a, b, c; 2–d, g; 3–g; 4–a, b, c; 5–a; 6–b.",
+          "D": "1–a, b, c, d; 2–d, g; 3–g; 4–a, b, c; 5–a; 6–b, c."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 50,
+        "question": "Cho các phát biểu sau : (a) Nhỏ vài giọt dung dịch nitric acid đặc vào ống nghiệm đựng dung dịch lòng trắng trứng (anbumin) thì có kết tủa vàng. (b) Trong phản ứng ester hoá giữa acetic acid và ethanol, nguyên tử O của phân tử H2O có nguồn gốc từ acid. (c) Ở dạng mạch vòng của glucose, nhóm OH ở vị trí carbon số 2 được gọi là nhóm -OH hemiacetal có khả năng phản ứng với methanol khi có mặt xúc tác HCl khan tạo thành methyl glycoside. (d) 6-aminohexanoic acid là nguyên liệu để sản xuất tơ nylon-6,6. (e) Chế biến các món ăn từ cá kết hợp với các loại có vị chua như dứa, dưa chua, sấu, me. để giảm mùi tanh của cá. (f) Thành phần của các vật liệu composite gồm một vật liệu nền và một vật liệu cốt. Số phát biểu đúng là :",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Xét các phát biểu về polymer:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "polypropylene là một polymer có cấu trúc mạch phân nhánh.",
+          "b": "Cao su sau khi lưu hoá có các tính chất lí, hoá nổi trội hơn cao su ban đầu.",
+          "c": "Tơ nylon – 6,6 kém bền trong môi trường kiềm mạnh.",
+          "d": "Nhựa polymer thường được dùng làm vật liệu nền trong composite"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Xét các phát biểu về polymer:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các polymer nhiệt rắn bị nóng chảy khi đun nóng.",
+          "b": "Mạch polymer trong tơ thường có cấu tạo không phân nhánh.",
+          "c": "Cao su buna – S thu được khi cho cao su buna tác dụng với sulfur.",
+          "d": "Vật liệu cốt đảm bảo cho composite có được các đặc tính cơ học cần thiết."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Tơ capron và polyacrylonitrile có công thức cấu tạo như hình dưới:",
+        "image": "quizzes/images/c4_153_p6_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Cả hai loại đều dùng để chế tạo tơ.",
+          "b": "Polyacrylonitrile được điều chế bằng phản ứng trùng ngưng.",
+          "c": "Capron thuộc loại polypeptide.",
+          "d": "Hai polymer đều có phản ứng phân huỷ mạch trong môi trường kiềm."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cho các loại cao su: cao su thiên nhiên, cao su buna-S, cao su chloroprene.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cả ba loại đều là cao su tổng hợp.",
+          "b": "Cao su buna-S và cao su chloroprene được điều chế bằng phản ứng đồng trùng hợp.",
+          "c": "Cao su chloroprene có tính kháng dầu tốt.",
+          "d": "Cả ba loại cao su đều chứa liên kết đôi trong phân tử."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Cho các chất dẻo sau: polyethylene, polystyrene, poly(vinyl chloride), poly(methyl methacrylate) và poly(phenol formaldehyde).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các polymer để sản xuất các chất dẻo này đều được điều chế bằng phản ứng trùng hợp.",
+          "b": "Các chất dẻo này đều dễ tái chế.",
+          "c": "Poly(methyl methacrylate) được dùng để sản xuất thuỷ tinh hữu cơ.",
+          "d": "Polystyrene được dùng để sản xuất các hộp bằng xốp."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Kevlar là một polyamide có độ bền rất cao. Loại vật liệu này được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Một đoạn mạch của Kevlar được mô tả như hình sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kevlar được tổng hợp trực tiếp từ benzene-1,4-dioic acid với benzene-1,4-diamine bằng phản ứng trùng hợp.",
+          "b": "Benzene-1,4-diamine thuộc arylamine.",
+          "c": "Để sản xuất được 10 tấn kevlar với hiệu suất của cả quá trình sản xuất là 88% thì tổng khối lượng của 2 monomer cần dùng là 13 tấn. (làm tròn đáp án đến hàng đơn vị, chỉ làm tròn phép tính cuối cùng, các phép tính trung gian không làm tròn).",
+          "d": "Trong số monomer điều chế Kevlar có một monomer có tính acid và một monomer có tính base."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "PMMA (poly(methyl methacrylate) – tên thương mại là mica, plexiglas) là một loại nhựa trong suốt, nhẹ, khó vỡ và có độ truyền sáng cao được sử dụng để sản xuất thủy tinh hữu cơ dùng làm kính oto, tròng kính mắt. Một nhà máy sản suất PMMA dạng tấm có kích cỡ mỗi tấm như sau :",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "PMMA có thể tham gia phản ứng thủy phân trong môi trường acid và base.",
+          "b": "PMMA thuộc loại polymer tổng hợp.",
+          "c": "PMMA được điều chế từ phản ứng trùng hợp methyl methacrylate.",
+          "d": "Để sản xuất 1000 tấm mica ở trên thì (khối lượng riêng của tấm kính là D = 1,2 g/cm³) người ta cần tối thiểu 348,3 kg acid tương ứng. Biết trong mỗi tấm kính khối lượng PMMA chiếm 90% và hiệu suất phản ứng của toàn bộ quá trình tính theo acid là 85%. (Biết nguyên tử khối của các nguyên tố: C=12; H=1; O=16. Kết quả làm tròn đến chữ số thập phân thứ nhất, chỉ làm tròn phép tính cuối cùng, các phép tính trung gian không làm tròn)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Polycarbonate là một loại polymer nhựa nhiệt dẻo trong suốt, chịu lực tốt vì vậy nó được dùng để sản xuất tấm nhựa, linh kiện ô tô, thiết bị y tế,... Polycarbonate được sản xuất từ các nguyên liệu là phenol và acetone theo sơ đồ sau với hiệu suất chuyển hóa của phenol thành polycarbonate là 94% . Biết rằng: (1), (2), (3) là kí hiệu của các phản ứng; các chất ghi bên dưới mũi tên là các sản phẩm của phản ứng.",
+        "image": "quizzes/images/c4_153_p7_q8.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong phản ứng (2), mỗi mol bisphenol A phản ứng với 2 mol NaOH .",
+          "b": "Phản ứng (3) thuộc loại phản ứng trùng hợp.",
+          "c": "Trong polycarbonate, vòng benzene của mắt xích này liên kết với vòng benzene của mắt xích liền kề bằng các chức ester.",
+          "d": "Từ nguyên liệu ban đầu là 1,0 tấn phenol thì sau chuỗi phản ứng trên thu được 0,94 tấn polycarbonate. (Không làm tròn các phép tính trung gian, kết quả cuối cùng được làm tròn đến hàng phần trăm). 20 cm 15 cm 1 cm"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Cao su thiên nhiên là một loại polymer có chứa các mắt xích isoprene. Cao su thiên nhiên có phản ứng với lưu huỳnh tạo ra cao su lưu hóa có tính đàn hồi, lâu mòn, chịu nhiệt tốt hơn. Cấu trúc một đoạn mạch cao su thiên nhiên và sơ đồ lưu hóa cao su được cho ở hình 1 và hình 2 như dưới đây. Hình 1. Một đoạn mạch cao su thiên nhiên Hình 2. Sơ đồ lưu hóa cao su",
+        "image": "quizzes/images/c4_153_p8_q9.png",
+        "table_html": null,
+        "items": {
+          "a": "Các liên kết đôi trong đoạn mạch cao su thiên nhiên (mô tả ở hình 1) đều ở dạng cis.",
+          "b": "Một loại cao su isoprene lưu hóa chứa 24,06 % sulfur về khối lượng. Giả thiết rằng một nguyên tử S thay thế cho một nguyên tử H ở nhóm –CH2– trong mạch cao su thì số mắt xích isoprene trung bình có một cầu disulfide (-S-S-) là 3. (Chỉ làm tròn số ở phép tính cuối cùng và số mắt xích làm tròn số đến phần nguyên).",
+          "c": "Vì có liên kết đôi trong phân tử nên cao su thiên nhiên tham gia được phản ứng cộng với H2, HCl.",
+          "d": "Vì các đoạn mạch isoprene trong cao su thiên nhiên và cao su lưu hóa không bị thay đổi nên phản ứng lưu hóa cao su thuộc loại phản ứng giữ nguyên mạch polymer."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Poly(lactic acid) (PLA) là polymer nhiệt dẻo có khả năng phân hủy sinh học tốt được sử dụng nhiều trong công nghệ in 3D và trong y học để làm các bộ phận cấy ghép, được sản xuất với quy mô lớn bằng quá trình lên men carbohydrate trong cây ngô theo sơ đồ dưới đây:",
+        "image": "quizzes/images/c4_153_p16_q10.png",
+        "table_html": null,
+        "items": {
+          "a": "Khi đun nóng, PLA không nóng chảy mà bị phân hủy.",
+          "b": "PLA là vật liệu polymer thân thiện với môi trường, có nguồn gốc từ các nguồn nguyên liệu tái tạo và được điều chế từ phản ứng trùng ngưng lactide.",
+          "c": "Poly(lactic acid) (PLA) là một polymer loại polyester.",
+          "d": "Thủy phân PLA trong trong dung dịch NaOH là phản ứng cắt depolymer hoá và thu được CH3-CH(OH)- COONa."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Nomex (poly(m-phenylene isophthalamide)) là một loại polymer đặc biệt, được biết đến với khả năng chịu nhiệt và chống cháy tuyệt vời. Nomex chủ yếu được sử dụng để sản xuất quần áo bảo hộ cho công nhân trong các ngành công nghiệp có rủi ro cháy nổ cao như ngành dầu khí, hóa chất và cứu hỏa. Đặc tính chịu nhiệt của Nomex cho phép nó chịu được nhiệt độ rất cao mà không bị biến dạng hoặc cháy. Trong công nghiệp, Nomex được sản xuất từ phản ứng trùng ngưng m-phenylenediamine và isophhaloyl chloride theo phương trình sau:",
+        "image": "quizzes/images/c4_153_p8_q11.png",
+        "table_html": null,
+        "items": {
+          "a": "M-phenylenediamine tác dụng với dung dịch HCl theo tỉ lệ mol tương ứng là 1:2.",
+          "b": "Để sản xuất 2 tấn Nomex với hiệu suất phản ứng bằng 80%, khối lượng m-phenylenediamine tối thiểu cần là 726 kg (làm tròn đến hàng đơn vị).",
+          "c": "Nomex là polypeptide tạo thành từ phản ứng trùng ngưng giữa amine thơm hai chức và dẫn xuất của acid thơm hai chức.",
+          "d": "Khi bện thành sợi, các mạch polymer liên kết với nhau bằng các liên kết hydrogen giữa nhóm N-H và C=O giữa hai mạch polymer cạnh nhau làm cho polymer có độ bền cao."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Poly(butadiene–styrene) là polymer dùng để sản xuất cao su buna–S, loại cao su tổng hợp phổ biến có tính đàn hồi cao chịu mài mòn tốt hơn cao su tự nhiên, thường dùng để sản xuất lốp xe và các vật liệu cách điện. Poly(butadiene–styrene) được sản xuất thông qua phản ứng đồng trùng hợp giữa buta–1,3-diene và styrene với chất xúc tác là kim loại Na. Tại một nhà máy, để sản xuất ra loại cao su buna–S có tính năng linh hoạt và độ bền tốt, quá trình trùng hợp được thực hiện với số mol buta–1,3-diene gấp k lần số mol styrene. Sau khi phản ứng kết thúc, thu được cao su buna–S có thành phần nguyên tố: 90,43% C và 9,57% H về khối lượng.",
+        "image": "quizzes/images/c4_153_p9_q12.png",
+        "table_html": null,
+        "items": {
+          "a": "Poly(butadiene–styrene) có mạch carbon phân nhánh.",
+          "b": "Giá trị của k bằng 2,3. (Làm tròn kết quả đến hàng phần mười.)",
+          "c": "Poly(butadiene–styrene) có tính đàn hồi cao chịu mài mòn tốt hơn cao su tự nhiên.",
+          "d": "Cao su buna–S là cao su tổng hợp nên không cần phải thực hiện quá trình lưu hóa cao su như cao su tự nhiên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Trong y học, Dexon là một loại vật liệu polymer y sinh được sử dụng rộng rãi làm chỉ khâu phẫu thuật tự tiêu. Nhờ sự có mặt của các nhóm chức kém bền trong môi trường sinh lý, Dexon bị thủy phân chậm thành các phân tử monomer là glycolic acid (HO-CH2-COOH), chất này sau đó được cơ thể hấp thụ và chuyển hóa hoàn toàn qua chu trình Krebs (chuỗi các phản ứng sinh hóa) thành CO2 và H2O. Cho cấu tạo của một đoạn mạch polymer Dexon gồm các mắt xích -O-CH2-CO- nối tiếp nhau.",
+        "image": "quizzes/images/c4_153_p9_q13.png",
+        "table_html": null,
+        "items": {
+          "a": "Dexon được điều chế bằng phản ứng trùng hợp các phân tử glycolic acid.",
+          "b": "Quá trình tự tiêu của chỉ Dexon trong cơ thể là phản ứng thủy phân polymer.",
+          "c": "Trong một ca phẫu thuật, bác sĩ sử dụng đoạn chỉ Dexon dài 2,5 m. Biết loại chỉ này có khối lượng 0,15 gam trên mỗi mét chiều dài và hàm lượng polymer Dexon nguyên chất chiếm 92% về khối lượng. Tổng khối lượng polymer Dexon nguyên chất có trong đoạn chỉ trên là 0,534 gam.",
+          "d": "Dexon là một loại polyester."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Tại các vùng biển như Quảng Ninh hay Hải Phòng, ngư dân đang thực hiện một cuộc cách mạng: Thay thế toàn bộ phao xốp (dễ vỡ vụn thành hạt vi nhựa gây ô nhiễm) bằng phao nhựa HDPE. HDPE là loại polymer được tổng hợp từ các mắt xích ethylene (C2H4) dưới áp suất thấp và hệ xúc tác đặc biệt (Ziegler-Natta). Khác với người anh em LDPE (nhựa dẻo túi nilon), các mạch phân tử của HDPE ít phân nhánh, xếp khít nhau một cách trật tự. Nhờ cấu trúc tinh thể cao này, HDPE sở hữu \"sức mạnh đặc biệt\": Khả năng chịu lực cực tốt, kháng tia UV từ ánh nắng mặt trời và không bị ăn mòn bởi nước muối đại dương. Những chiếc phao HDPE có độ bền lên tới 50 năm, có thể tái chế 100%, trở thành \"người gác đền\" bảo vệ hệ sinh thái biển khỏi thảm họa rác thải nhựa.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhựa HDPE là sản phẩm của quá trình trùng hợp các phân tử ethylene (CH2=CH2).",
+          "b": "Việc thay thế phao xốp bằng phao HDPE giúp bảo vệ môi trường biển vì nhựa HDPE có tính kháng hóa chất cao, không bị mài mòn tạo thành vi nhựa và có khả năng tái chế hoàn toàn.",
+          "c": "Sở dĩ HDPE có tỉ trọng cao và độ bền cơ học tốt hơn LDPE là do cấu trúc mạch polymer của nó phân nhánh rất nhiều, tạo ra các khoảng trống lớn giữa các phân tử.",
+          "d": "Phao HDPE sử dụng lâu ngày có rêu bám vào. Để tẩy rửa phần rêu bám vào này, ngư dân dùng một loại acid mạnh, hành động này sẽ làm phao nhựa bị tan chảy và biến dạng ngay lập tức do phản ứng hóa học với acid."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Keo dán epoxy gồm hai thành phần: - Thành phần thứ nhất là các epoxy có công thức cấu tạo sau: - Thành phần thứ hai: thường là các amine, ví dụ diethylene triamine 2 2 2 2 2 2H N-CH -CH -NH-CH -CH -NH . Khi trộn hai thành phần với nhau, các amine sẽ mở vòng epoxy (vòng 3 cạnh chứa oxygen) theo hướng sau: Kết quả là các mạch epoxy sẽ được kết nối với nhau bằng các cầu nối amine. Bên cạnh đó, các nhóm OH− còn lại của mạch chứa vòng epoxy tạo liên kết hoá học với bề mặt kim loại và tạo sự bám dính giữa vật liệu với mạch polymer.",
+        "image": "quizzes/images/c4_153_p10_q15.png",
+        "table_html": null,
+        "items": {
+          "a": "Nếu thành phần thứ hai trong keo dán epoxy là các amine đơn chức thì khả năng đóng rắn (hình thành mạng không gian) sẽ nhanh hơn so với amine đa chức.",
+          "b": "Keo dán epoxy chứa đồng thời nhóm chức hydroxy và nhóm chức ester.",
+          "c": "Liên kết hoá học giữa bề mặt kim loại với nhóm OH− trong keo dán epoxy là liên kết ion.",
+          "d": "Phản ứng giữa hai thành phần trong keo dán epoxy là phản ứng tăng mạch polymer."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Cho biết công thức cấu tạo của monomer tương ứng với polymer trong hình sau.",
+        "image": "quizzes/images/c4_153_p10_q16.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong mỗi mắt xích của polymer T, nguyên tử oxygen chiếm 14% phần trăm về khối lượng.",
+          "b": "Các polymer trên đều được tổng hợp theo phương pháp trùng hợp và đều được ứng dụng để sản xuất các loại chất dẻo.",
+          "c": "Phản ứng nhiệt phân polymer Y thu được styrene là phản ứng cắt mạch polymer.",
+          "d": "Khi cho polymer X tác dụng với dung dịch NaOH, đun nóng thuộc loại phản ứng giữ nguyên mạch polymer."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "PBS – Poly(butylene succinate), có tên thương mại Bionolle, là một polymer phân huỷ sinh học (bioplastic) có tính dẻo và bền nhiệt tương tự polyethylene (PE). Nhờ cấu trúc mạch chính chứa các nhóm ester, PBS có khả năng phân rã trong môi trường tự nhiên. Với đặc tính này, PBS được ứng dụng rộng rãi trong sản xuất bao bì và túi nylon thân thiện với môi trường, trở thành giải pháp tiềm năng thay thế các loại nhựa truyền thống khó phân huỷ. PBS được tổng hợp từ hai monomer sau:",
+        "image": "quizzes/images/c4_153_p10_q17.png",
+        "table_html": null,
+        "items": {
+          "a": "Khối lượng của một mắt xích PBS là 172 amu.",
+          "b": "PBS tạo bởi acid có tên thay thế là butane-1,4-dioic acid.",
+          "c": "PBS có khả năng bị thuỷ phân trong môi trường acid.",
+          "d": "Phản ứng tổng hợp PBS thuộc loại phản ứng trùng ngưng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Poly(p-phenylene terephthalamide) (viết tắt là PPTA) là một polymer có độ bền cao, được sử dụng làm tơ để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Biết PPTA có thể bị thủy phân trong môi trường acid và kiềm. Sơ đồ bên dưới mô tả quá trình tổng hợp PPTA từ hai monomer X và Y theo sơ đồ sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Amine Y thuộc dãy đồng đẳng của aniline.",
+          "b": "Khi thủy phân PPTA trong môi trường kiềm thu được carboxylic acid X và amine Y.",
+          "c": "Tổng số nguyên tử trong phân tử X và phân tử Y là 34.",
+          "d": "Quá trình thủy phân PPTA xảy ra sự cắt đứt các liên kết C-N."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Poly(vinyl chloride) (PVC) được ứng dụng rộng rãi nhờ tính bền, cách điện tốt, chống thấm nước và giá thành thấp. PVC được tổng hợp từ vinyl chloride theo phương trình hóa học sau:",
+        "image": "quizzes/images/c4_153_p11_q19.png",
+        "table_html": null,
+        "items": {
+          "a": "PVC được tổng hợp từ phản ứng trùng ngưng.",
+          "b": "Vì PVC có tính dẻo, dễ tạo hình khi gia công nên được sử dụng để sản xuất ống nhựa, vỏ bọc dây điện.",
+          "c": "Để bảo vệ môi trường, các sản phẩm PVC sau sử dụng cần được thu gom và tái chế hợp lí, thay vì đốt hoặc chôn trực tiếp trong đất.",
+          "d": "Mỗi tấm ốp tường có diện tích bề mặt 3 m2 và độ dày 3 mm được làm từ PVC. Để sản xuất 4 nghìn tấm ốp tường như trên, cần dùng 50,4 tấn vinyl chloride. Biết khối lượng riêng của PVC là 1,4 g cm−3 và hiệu suất cả quá trình là 80%. (Kết quả các phép tính trung gian không được làm tròn, chỉ làm tròn kết quả cuối cùng đến hàng phần mười)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "extra_images": [
+          "quizzes/images/c4_153_p18_q19.png"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Polypropylene (PP) có khả năng chịu nhiệt cao, bền cơ học, không mùi và an toàn, được dùng làm bao bì thực phẩm, đồ gia dụng, thiết bị y tế, linh kiện ô tô, ống dẫn nước,... PP được tổng hợp từ propylene theo phương trình hóa học: CH2 CH CH3 xúc tác, p, to CH2 CH CH3 n n",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "PP được tạo thành từ phản ứng trùng hợp.",
+          "b": "PP bị biến dạng khi chịu tác dụng của nhiệt, áp lực bên ngoài và vẫn giữ được sự biến dạng đó khi thôi tác dụng nên được dùng làm chất dẻo.",
+          "c": "Để hạn chế ô nhiễm môi trường, PP được sử dụng một lần, rồi đốt hoặc chôn trong đất.",
+          "d": "Để sản xuất 1 triệu túi nylon từ PP (khối lượng riêng bằng 0,92 g mL−1), mỗi túi có tổng diện tích 0,04 m2 và độ dày 0,02 mm thì cần dùng 625,6 kg propylene. Biết hiệu suất toàn bộ quá trình đạt 85%. (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Poly (lactic acid) là một loại polymer nhiệt dẻo được sản xuất từ các nguồn nguyên liệu tự nhiên như tinh bột ngô, rễ sắn hoặc mía. Trong môi trường ủ công nghiệp (độ ẩm cao và nhiệt độ trên 60 °C), PLA phân hủy hoàn toàn thành CO2 và H2O. Trong hóa học và kỹ thuật vật liệu, đây là một trong những loại nhựa sinh học phổ biến nhất hiện nay. Từ nguyên liệu là lactic acid, PLA được tổng hợp theo sơ đồ sau.",
+        "image": "quizzes/images/c4_153_p11_q21.png",
+        "table_html": null,
+        "items": {
+          "a": "Lactic acid là hợp chất hữu cơ tạp chức vì chứa đồng thời nhóm carboxyl và nhóm hydroxy.",
+          "b": "Khi thuỷ phân hoàn toàn PLA trong dung dịch kiềm, thu được lactic acid.",
+          "c": "Để phân hủy hoàn toàn PLA thành CO2 và H2O, quá trình ủ công nghiệp PLA cần có sự tham gia của khí O2.",
+          "d": "Phản ứng số (2) thuộc loại trùng hợp, phản ứng số (3) thuộc loại trùng ngưng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "PLA (polylactic acid) là loại nhựa được làm từ tinh bột ngô hoặc mía. Việc sản xuất PLA từ tinh bột ngô là một quy trình chuyển hóa sinh học (biotransformation) kết hợp với các phản ứng hóa học công nghiệp tiến hành theo sơ đồ sau: Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau:",
+        "image": "quizzes/images/c4_153_p12_q22.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong công nghiệp, để tổng hợp PLA có phân tử khối lớn, phương pháp trùng hợp mở vòng lactide được ưu tiên sử dụng thay vì trùng ngưng trực tiếp lactic acid.",
+          "b": "Nhựa PLA dễ bị phân hủy sinh học trong môi trường tự nhiên hơn so với nhựa PE (polyethene) do phân tử PLA có chứa các liên kết ester .",
+          "c": "Trên phổ hồng ngoại của lactic acid, tín hiệu (peak) ở 11733 cm− đặc trưng cho liên kết OH− .",
+          "d": "Từ 500 kg ngô (hàm lượng tinh bột 80% ), nhà máy có thể sản xuất tối đa 7877 chiếc cốc nhựa PLA dạng hình trụ rỗng. Biết: mỗi chiếc cốc có bán kính ngoài 3 cm , chiều cao 10 cm , độ dày thành cốc và đáy cốc đều bằng 0,1 cm ; khối lượng riêng của nhựa PLA là 31,25 g / cm ; hiệu suất của toàn bộ quy trình đạt 60% (lấy 3,14= , kết quả các phép tính trung gian không được làm tròn, chi kết quả cuối cùng được làm tròn đến hàng đơn vị)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 23,
+        "question": "Chlorine hóa PVC thu được CPVC là một polimer chịu nhiệt, chịu hóa chất, chống nứt và có độ bền cơ học tốt hơn PVC. Giả thiết cứ 3 mắt xích C2H3Cl trong PVC tác dụng được với 4 phân tử Cl2 tạo thành đoạn mạch CPVC theo sơ đồ sau: Như vậy CPVC thu được có công thức (C6H5Cl7)n. Một nhà máy sản xuất loại nhựa CPVC có công thức (C16H19Cl13)n",
+        "image": "quizzes/images/c4_153_p12_q23.png",
+        "table_html": null,
+        "items": {
+          "a": "Trung bình cứ 1,8 mắt xích C2H3Cl trong PVC tác dụng được với 1 phân tử Cl2.",
+          "b": "Từ 1 tấn PVC, với hiệu suất toàn bộ quá trình là 85%, nhà máy thu được tối đa 1,14 tấn CPVC nêu trên (kết quả được làm tròn đến hàng phần trăm).",
+          "c": "Có thể xử lí rác thải nhựa PVC hoặc CPVC bằng cách đốt.",
+          "d": "Phản ứng giữa PVC và chlorine là phản ứng giữ nguyên mạch polymer và không nhất thiết xảy ra ở tất cả các mắt xích C2H3Cl của PVC."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Hình 1.a biểu diễn công thức polymer trong nhựa novolac. Polymer này thu được khi đun nóng hỗn hợp formaldehyde và lượng dư phenol với xúc tác acid. Trong trường hợp lấy dư formaldehyde, polymer thu được (dùng làm nhựa rezol) cũng có mạch khá giống polymer trong nhựa novolac, tuy nhiên, polymer trong nhựa rezol còn có một số nhóm –CH₂OH còn tự do ở vị trí số 4 hoặc 2 của nhân benzene (Hình 1.b). (Hình 1.a) (Hình 1.b) Như vậy, trong polymer của nhựa rezol, trung bình cứ k mắt xích kiểu nhựa novolac (–C₆H₃(OH)–CH₂) thì lại có thêm 1 nhóm –CH₂OH gắn vào vòng benzene.",
+        "image": "quizzes/images/c4_153_p13_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Polymer trong nhựa novolac có tên gọi là poly(phenol formaldehyde).",
+          "b": "Polymer trong nhựa novolac được điều chế bằng phản ứng trùng hợp.",
+          "c": "Polymer trong nhựa rezol chứa nhóm –OH phenol.",
+          "d": "Nếu lượng phenol và formaldehyde đã phản ứng để tạo nhựa rezol lần lượt là 1 tấn và 0,4 tấn, thì trung bình cứ 3,95 mắt xích kiểu nhựa novolac (–C₆H₃(OH)–CH₂) thì lại có thêm 1 nhóm –CH₂OH gắn vào vòng benzene. (Các bước tính trung gian không làm tròn, giá trị số mắt xích trung bình được làm tròn đến hàng phần trăm)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Tơ capron là polymer có tính dai, đàn hồi, ít thấm nước, mềm mại, giặt mau khô. Tơ capron được dùng để dệt vải may mặc, làm võng, lưới bắt cá, chỉ khâu, sợi dây thừng,... Một quy trình sản xuất tơ capron từ cyclohexanol theo sơ đồ sau:",
+        "image": "quizzes/images/c4_153_p13_q25.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong giai đoạn (3), phản ứng chuyển hóa caprolactam thành tơ capron thuộc loại phản ứng trùng hợp.",
+          "b": "Trong mỗi mắt xích của tơ capron, phần trăm khối lượng nitrogen là x%. Giá trị của x là 12,4. (Kết quả làm tròn đến hàng phần mười)",
+          "c": "Tơ capron thuộc loại polyamide.",
+          "d": "Theo quy trình trên, nếu dùng 1 tấn cyclohexanol với hiệu suất cả quá trình sản xuất là 80% thì thu được 0,94 tấn tơ capron. (Kết quả làm tròn đến hàng phần trăm)"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Trong y học hiện đại, poly(lactic acid) (PLA) là một polymer sinh học quan trọng được dùng để sản xuất chỉ khâu phẫu thuật tự tiêu, các thanh cố định xương gãy và máng niềng răng trong suốt. PLA được tổng hợp từ acid lactic (2-hydroxypropanoic acid), nguồn nguyên liệu này thu được từ quá trình lên men các loại nông sản như ngô, sắn. Một ưu điểm vượt trội của PLA là có khả năng bị thủy phân thành các sản phẩm không độc hại và được cơ thể đào thải tự nhiên qua quá trình trao đổi chất.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng tổng hợp trực tiếp PLA từ các phân tử acid lactic thuộc loại phản ứng trùng ngưng, trong đó có sự tách ra các phân tử nước.",
+          "b": "Sử dụng các sản phẩm từ PLA giúp giảm thiểu ô nhiễm môi trường do chúng có khả năng bị phân hủy sinh học bởi vi sinh vật.",
+          "c": "Acid lactic, đơn vị cấu tạo nên PLA, là một hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm chức carboxyl (–COOH) và nhóm chức hydroxyl (–OH).",
+          "d": "Từ 10 kg ngô (chứa 81% tinh bột về khối lượng), nếu hiệu suất toàn bộ quá trình điều chế đạt 80% thì khối lượng polymer PLA thu được là 2,88 kg."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 27,
+        "question": "Tơ capron là loại tơ có tính dai, độ đàn hồi và độ bóng cao, ít thấm nước và được sử dụng để dệt vải may mặc, chỉ khâu. Tơ capron được tổng hợp từ caprolactam theo phương trình hóa học sau:",
+        "image": "quizzes/images/c4_153_p14_q27.png",
+        "table_html": null,
+        "items": {
+          "a": "Do tơ capron có các nhóm -CO-NH– nên tơ capron là peptide.",
+          "b": "Phản ứng (1) là phản ứng trùng hợp.",
+          "c": "Một loại chỉ khâu có chứa 95% về khối lượng là tơ capron. Để sản xuất được 100 cuộn chỉ khâu cùng loại, mỗi cuộn chỉ có khối lượng 500 gam (chỉ gồm chỉ khâu) thì cần 45 kg caprolactam với hiệu suất toàn bộ quá trình là 90%.",
+          "d": "Tơ capron là tơ bán tổng hợp."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Cho sơ đồ phản ứng tổng hợp polymer như sau: Polymer tạo thành được sử dụng làm sợi aramide, một loại sợi rất bền. Để thực hiện quy mô bán công nghiệp, người ta hòa tan 59,4 kg p-phenylenediamine (chứa 10% tạp chất trơ) vào dung môi thích hợp để tạo thành dung dịch X có nồng độ 1,5M. Cho dung dịch X phản ứng với lượng dư terephthaloyl chloride thu được 101,15 kg polymer khô.",
+        "image": "quizzes/images/c4_153_p14_q28.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng điều chế polymer trên thuộc loại phản ứng trùng hợp.",
+          "b": "Sợi aramide có bản chất là các polypeptide giống như cấu trúc của các sợi tơ tằm",
+          "c": "Khi bện thành sợi, các mạch polymer liên kết với nhau bằng các liên kết hydrogen giữa nhóm N-H và C=O giữa hai mạch polymer cạnh nhau làm cho polymer có độ bền cực cao.",
+          "d": "Hiệu suất của quá trình tổng hợp polymer trên đạt 85%. (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị)"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 29,
+        "question": "Lactomer là một loại polymer phân hủy sinh học, được ứng dụng nhiều trong ngành y tế. Lactomer có khả năng phân hủy một cách tự nhiên trong cơ thể mà không gây tác dụng phụ nên được sử dụng để sản xuất chỉ khâu tự tiêu. Loại chỉ khâu này có thể tan và phân hủy từ từ trong cơ thể tạo thành glycolic acid, lactic acid rồi bị đào thải nhờ các quá trình sinh hoá. Sau khoảng 2 tuần thì chỉ khâu hoàn thành nhiệm vụ của nó, lúc này các mô tổn thương đã kịp lành. Lactomer được tạo ra từ lactic acid và glycolic acid theo phương trình hoá học:",
+        "image": "quizzes/images/c4_153_p14_q29.png",
+        "table_html": null,
+        "items": {
+          "a": "Lactomer bị phân huỷ là do sự thuỷ phân các nhóm chức ester trong phân tử.",
+          "b": "Phản ứng điều chế lactomer là phản ứng trùng hợp.",
+          "c": "Trong một quy trình sản xuất, người ta trộn glycolic acid và lactic acid theo tỉ lệ mol 1 : 1. Để thu được 26 kg polymer Lactomer, với hiệu suất của toàn bộ quá trình đạt 80% thì tổng khối lượng glycolic acid và lactic acid cần dùng là 41,5 kg.",
+          "d": "Glycolic acid và lactic acid đều thuộc loại carboxylic acid no, đơn chức."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Nhựa ABS được làm từ polymer có tên đầy đủ là Poly(Acrylonitrile Butadiene Styrene), nhựa ABS có đặc tính cứng, rắn nhưng không giòn, cách điện, không thấm nước, bền với nhiệt độ và hóa chất. Nhựa này được sử dụng khá rộng rãi: làm vật liệu xây dựng, đồ chơi trẻ em, đồ gia dụng, mũ bảo hiểm. Công thức cấu tạo của ABS được trình bày dưới đây:",
+        "image": "quizzes/images/c4_153_p15_q30.png",
+        "table_html": null,
+        "items": {
+          "a": "Nhựa ABS là vật liệu polymer kém bền với nhiệt độ.",
+          "b": "Trong Poly(Acrylonitrile Butadiene Styrene) có tỉ lệ khối lượng Acrylonitrile (15,41%), Butadiene (39,24 %) còn lại là Styrene thì tỉ lệ giữa các mắt xích a : b : c là 1 : 5 : 3.",
+          "c": "Nhựa ABS là chất dẻo dễ phân hủy sinh học, có thể xử lý bằng cách chôn lấp.",
+          "d": "Các monomer tạo nên Poly(Acrylonitrile Butadiene Styrene) là: CH2=CH−CN, CH2=CH−CH=CH2, CH2=CH−C6H5."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Khối lượng sodium adipate tạo thành khi thuỷ phân hoàn toàn 22,6 g tơ nylon-6,6 bằng NaOH là bao nhiêu?",
+        "table_html": null,
+        "answer": "19"
+      },
+      {
+        "id": 2,
+        "question": "Có bao nhiêu loại polymer có thể tạo thành từ adipic acid; 1,2-ethylene diamine và ethylene glycol bằng phản ứng trùng ngưng?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Có bao nhiêu polymer thiên nhiên trong các vật liệu sau: bông, tơ tằm, len, cellulose, tơ nitron?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Cho các tơ sau: tơ cellulose acetate, tơ capron, tơ nitron, tơ visco, tơ nylon-6,6. Có bao nhiêu tơ thuộc loại tơ polyamide?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Cho dãy các chất: CH2=CHCl, CH2=CH2, CH2=CH-CH=CH2, H2NCH2COOH. Có bao nhiêu chất trong dãy có khả năng tham gia phản ứng trùng hợp?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Cho các ester sau: allyl acetate, vinyl acetate, methyl propionate, methyl acrylate. Có bao nhiêu ester tham gia phản ứng trùng hợp tạo thành polymer?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 7,
+        "question": "Trong các polymer sau: (1) poly(methyl methacrylate); (2) polystyrene; (3) capron; (4) poly(ethylene terephthalate); (5) nylon-6,6; (6) poly(vinyl acetate). Có bao nhiêu polymer là sản phẩm của phản ứng trùng ngưng?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 8,
+        "question": "Cho các polime sau: poly(vinyl chloride), poly(methyl acrylate), poly(ethylene terephthalate), nylon-6,6. Có bao nhiêu polime được điều chế bằng phản ứng trùng ngưng?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 9,
+        "question": "Cho phương trình phản ứng hóa của các polymer sau: Số phản ứng hóa học thuộc loại phản ứng giữ nguyên mạch polymer là",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 10,
+        "question": "Polyethylene (PE) là loại nhựa nhiệt dẻo phổ biến được cấu tạo từ các chuỗi ethylene. Một trong các phương pháp để tổng hợp PE là thực hiện phản ứng ở áp suất cao và có mặt các hợp chất peroxide hữu cơ. Phản ứng xảy ra theo các giai đoạn sau: - Giai đoạn 1: Khơi mào - Giai đoạn 2: Phát triển mạch - Giai đoạn 3: Tắt mạch Với R là 𝐶6𝐻5𝐶𝑂𝑂 và một phân tử PE có chứa 0,11% oxygen về khối lượng, tính giá trị của n. (Kết quả các phép tính trung gian không được làm tròn, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "image": "quizzes/images/c4_153_p16_q10.png",
+        "table_html": null,
+        "answer": "2068"
+      },
+      {
+        "id": 11,
+        "question": "Cho các polymer: (1) polyethylene, (2) poly(methyl methacrylate), (3) polybuta-1,3-diene, (4) polystyrene, (5) poly(vinyl acetate) và (6) tơ nylon-6,6. Trong các polymer trên, số polymer có thể bị thuỷ phân trong dung dịch acid và dung dịch kiềm là bao nhiêu?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 12,
+        "question": "Cho các polymer: nylon-6,6, cellulose trinitrate, poly(methyl methacrylate), poly(vinyl chloride) và polystyrene. Số polymer bị thuỷ phân trong môi trường kiềm là bao nhiêu?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 13,
+        "question": "Thuỷ tinh hữu cơ còn được gọi là thuỷ tinh plexiglass hoặc thuỷ tinh acrylic. Đây là một loại polymer có tên gọi là poly(methyl methacrylate) được điều chế từ methyl methacrylate (CH2=C(CH3)COOCH3). Số liên kết π trong phân tử methyl methacrylate là bao nhiêu?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 14,
+        "question": "Terephthalic acid (hay 1,4-benzenedicarboxylic acid) là chất rắn màu trắng, là nguyên liệu chính trong quá trình sản xuất sợi polyester, nhựa tổng hợp, các sản phẩm sơn cách điện, nhựa, chất hóa dẻo,... Tơ Sorona® được điều chế từ PTT (poly(trimethylene terephthalate)). Tơ này được sử dụng rộng rãi trong công nghiệp dệt, đặc biệt để sản xuất các loại đồ bơi. Poly(trimethylene terephthalate) được tổng hợp từ phản ứng trùng ngưng của terephthalic acid và propane-1,3-diol. Một đoạn mạch poly(trimethylene terephthalate) có khối lượng là 415 708 (amu). Số mắc xích trung bình có trong đoạn mạch poly(trimethylene terephthalate) là bao nhiêu?",
+        "table_html": null,
+        "answer": "2018"
+      },
+      {
+        "id": 15,
+        "question": "Polymer A trong suốt được sử dụng làm đồ chơi trẻ em, hộp đựng thực phẩm, vỏ đĩa CD, DVD,. Trong công nghiệp sản xuất chất dẻo, polymer A được điều chế theo sơ đồ: C6H6 (benzene) 22CH CH (1) = -> C6H5 – CH2CH3 xt (2) -> C6H5 – CH=CH2 oxt, t , p (3) -> A Từ 100 kg benzene và 32 m3 ethylene (ở 25 oC, 1 bar), với hiệu suất mỗi quá trình (1), (2), (3) lần lượt là 60%, 55%, 60%, khối lượng polymer A thu được là bao nhiêu kg.",
+        "table_html": null,
+        "answer": "26,4"
+      },
+      {
+        "id": 16,
+        "question": "Cho hợp chất X có công thức phân tử là C11H20O4 tác dụng với dung dịch NaOH, đun nóng thu được muối của acid hữu cơ Y; 2 alcohol Z và T (MZ < MT). Biết Y là nguyên liệu dùng để sản xuất tơ nylon-6,6. Khi đun Z hoặc T với H2SO4 đặc (170 °C) đều thu được alkene. Phân tử khối của Z là bao nhiêu?",
+        "table_html": null,
+        "answer": "46"
+      },
+      {
+        "id": 17,
+        "question": "Polyisoprene là một loại polymer tự nhiên hoặc tổng hợp, được biết đến rộng rãi vì có các tính chất giống cao su tự nhiên. Nó được sử dụng trong nhiều ứng dụng khác nhau nhờ vào tính đàn hồi, khả năng chống mài mòn, và khả năng chống tác động môi trường. Khối lượng một mắt xích của polyisoprene bằng bao nhiêu amu?",
+        "table_html": null,
+        "answer": "68"
+      },
+      {
+        "id": 18,
+        "question": "Trong công nghiệp, để điều chế cao su buna người ta có thể đi từ nguyên liệu khí ethylene thu được từ dầu mỏ theo sơ đồ sau: C2H4 (1) -> C2H5OH (2) -> buta-1,3-diene (3) -> cao su buna Tính số m3 ethylene (ở 25 oC và 1 bar) cần lấy để điều chế được 1 tấn cao su buna theo sơ đồ trên. Giả sử hiệu suất phản ứng của mỗi quá trình (1), (2) và (3) trong sơ đồ trên lần lượt là 65%, 50% và 70%. (Làm tròn kết quả đến hàng đơn vị).",
+        "table_html": null,
+        "answer": "4036"
+      },
+      {
+        "id": 19,
+        "question": "Caprolactam được tổng hợp từ cuối thế kỉ XIX. Hiện nay, nhu cầu sản xuất caprolactam trên thế giới khoảng 10 triệu tấn/năm; 90% trong đó dùng để tổng hợp tơ capron. Trong công nghiệp, caprolactam được điều chế theo sơ đồ sau: Để đáp ứng đủ nhu cầu sản xuất caprolactam trên thế giới trong 5 năm cần sử dụng bao nhiêu triệu tấn cyclohexanone (giả sử hiệu suất trung bình của cả quá trình trên là 60%)? (Làm tròn kết quả đến hàng phần mười).",
+        "table_html": null,
+        "answer": "72,3",
+        "extra_images": [
+          "quizzes/images/c4_153_p18_q19.png"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Chlorinated poly(vinyl chloride) (CPVC) có tính năng tương tự PVC, nhưng khả năng chịu nhiệt cao hơn, chống cháy tốt hơn và chịu được áp suất cao hơn. Người ta điều chế CPVC bằng cách cho khí chlorine đi vào dung dịch PVC trong tetrachloroethane ở 50 °C – 100 °C. Từ 9 tấn PVC thu được bao nhiêu tấn CPVC? Giả thiết CPVC thu được chứa 67,62% chlorine theo khối lượng và hiệu suất phản ứng đạt 95%. (Làm tròn kết quả đến hàng phần mười).",
+        "table_html": null,
+        "answer": "11,2"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

@@ -115,7 +115,7 @@
       {
         "id": 9,
         "question": "Cho dãy sắp xếp các kim loại theo chiều giảm dần tính khử: Na, Mg, Al, Fe. Trong số các cặp oxi hoá − khử sau, cặp nào có giá trị thế điện cực chuẩn nhỏ nhất?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p6_q9.png",
         "table_html": null,
         "options": {
           "A": "Mg2+/Mg.",
@@ -128,7 +128,7 @@
       {
         "id": 10,
         "question": "Cho thứ tự sắp xếp các cặp oxi hoá − khử trong dãy điện hoá: Mg2+/Mg; H2O/H2, OH−; 2H+/H2; Ag+/Ag. Cặp oxi hoá − khử có giá trị thế điện cực chuẩn lớn nhất trong dãy là",
-        "image": null,
+        "image": "quizzes/images/c5_176_p6_q10.png",
         "table_html": null,
         "options": {
           "A": "2H+/H2.",
@@ -245,7 +245,7 @@
       {
         "id": 20,
         "question": "Ở điều kiện chuẩn, Fe khử được ion kim loại nào sau đây trong dung dịch?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p8_q20.png",
         "table_html": null,
         "options": {
           "A": "Mg2+.",
@@ -258,7 +258,7 @@
       {
         "id": 21,
         "question": "Ở điều kiện chuẩn, kim loại nào sau đây khử được ion H+ thành H2?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p8_q21.png",
         "table_html": null,
         "options": {
           "A": "Mg.",
@@ -271,7 +271,7 @@
       {
         "id": 22,
         "question": "Kim loại Fe không phản ứng với chất nào sau đây trong dung dịch?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p8_q22.png",
         "table_html": null,
         "options": {
           "A": "CuSO4.",
@@ -284,7 +284,7 @@
       {
         "id": 23,
         "question": "Để khử ion Fe3+ trong dung dịch thành ion Fe2+ có thể dùng một lượng dư",
-        "image": null,
+        "image": "quizzes/images/c5_176_p9_q23.png",
         "table_html": null,
         "options": {
           "A": "kim loại Mg.",
@@ -336,7 +336,7 @@
       {
         "id": 27,
         "question": "Thứ tự một số cặp oxi hoá – khử trong dãy điện hoá như sau: Mg2+/Mg; Fe2+/Fe; Cu2+/Cu; Fe3+/Fe2+; Ag+/Ag. Dãy chỉ gồm các chất, ion tác dụng được với ion Fe3+ trong dung dịch là:",
-        "image": null,
+        "image": "quizzes/images/c5_176_p10_q27.png",
         "table_html": null,
         "options": {
           "A": "Mg, Fe2+, Ag.",
@@ -362,7 +362,7 @@
       {
         "id": 29,
         "question": "Cho từ từ đến dư kim loại X vào dung dịch FeCl3, sau khi phản ứng xảy ra hoàn toàn thu được dung dịch Y chứa hai muối. X là kim loại nào sau đây?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p10_q29.png",
         "table_html": null,
         "options": {
           "A": "Mg.",
@@ -375,7 +375,7 @@
       {
         "id": 30,
         "question": "Cho thứ tự sắp xếp một số cặp oxi hoá – khử trong dãy điện hoá: Al3+/Al, Fe2+/Fe, Sn2+/Sn, Cu2+/Cu. Kim loại nào sau đây có phản ứng với dung dịch muối tương ứng?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p11_q30.png",
         "table_html": null,
         "options": {
           "A": "Fe và CuSO4.",
@@ -794,7 +794,7 @@
       {
         "id": 9,
         "question": "Xét pin Galvani tạo bởi hai điện cực kim loại:",
-        "image": null,
+        "image": "quizzes/images/c5_176_p6_q9.png",
         "table_html": null,
         "items": {
           "a": "A là anode, E là cathode, C là cầu muối.",
@@ -812,7 +812,7 @@
       {
         "id": 10,
         "question": "Một pin điện hoá Zn − H2 được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có điện trở rất lớn).",
-        "image": null,
+        "image": "quizzes/images/c5_176_p6_q10.png",
         "table_html": null,
         "items": {
           "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá − khử Zn2+/Zn là 0,762 V.",
@@ -992,7 +992,7 @@
       {
         "id": 20,
         "question": "Cho pin điện hoá có cấu tạo như sau:",
-        "image": null,
+        "image": "quizzes/images/c5_176_p8_q20.png",
         "table_html": null,
         "items": {
           "a": "Sức điện động chuẩn của pin là 0,76 V.",
@@ -1010,7 +1010,7 @@
       {
         "id": 21,
         "question": "Một pin Galvani có cấu tạo như sau: Trong đó, màng bán thấm chỉ cho nước và các anion đi qua. Biết rằng thể tích của các dung dịch đều là 0,50 L và nồng độ chất tan trong dung dịch là 1,00 M. Cho biết: o Zn /ZnE 0,763 V+ =− , o Cu /CuE 0,340 V+ =+ .",
-        "image": null,
+        "image": "quizzes/images/c5_176_p8_q21.png",
         "table_html": null,
         "items": {
           "a": "Khối lượng điện cực zinc (Zn) giảm đúng bằng khối lượng điện cực copper (Cu) tăng.",
@@ -1028,7 +1028,7 @@
       {
         "id": 22,
         "question": "Tiến hành thí nghiệm như hình vẽ dưới đây: Mỗi phát biểu sau là đúng hay sai?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p8_q22.png",
         "table_html": null,
         "items": {
           "a": "Tại thanh aluminium (Al) xảy ra quá trình oxi hoá Al thành cation Al3+ và tan vào nước.",
@@ -1046,7 +1046,7 @@
       {
         "id": 23,
         "question": "Acquy chì có cấu tạo như hình vẽ dưới đây: Cực dương là thanh than chì (C) được phủ PbO2 và cực âm là tấm chì (Pb), cùng nhúng vào dung dịch H2SO4 nồng độ 28%. Phản ứng xảy ra khi acquy xả điện là: Pb(s) + PbO2(s) + 2H2SO4(aq) -> 2PbSO4(s) + 2H2O(l) Biết rằng PbSO4 sinh ra từ điện cực nào đều bám hết vào điện cực đó.",
-        "image": null,
+        "image": "quizzes/images/c5_176_p9_q23.png",
         "table_html": null,
         "items": {
           "a": "Tại anode, Pb bị khử và tạo thành PbSO4.",
@@ -1118,7 +1118,7 @@
       {
         "id": 27,
         "question": "Xét quá trình hoạt động của một pin điện hoá Cu – Ag được thiết lập ở các điều kiện như hình vẽ. Cho thế điện cực chuẩn của các cặp Cu2+/Cu và Ag+/Ag lần lượt là +0,340 V và +0,799 V.",
-        "image": null,
+        "image": "quizzes/images/c5_176_p10_q27.png",
         "table_html": null,
         "items": {
           "a": "Giá trị sức điện động chuẩn của pin điện hoá trên là 0,459 V.",
@@ -1154,7 +1154,7 @@
       {
         "id": 29,
         "question": "Khi nghiên cứu về pin điện hóa, một nhóm học sinh đưa ra giả thuyết: “Hiệu điện thế giữa hai điện cực trong một pin điện hóa phụ thuộc không chỉ vào bản chất kim loại mà còn vào nồng độ ion trong dung dịch”. Nhóm học sinh đã tiến hành 2 thí nghiệm như hình bên: - Thí nghiệm 1: Dựng pin gồm: điện cực Zn nhúng trong ZnSO4 1 M; điện cực Cu nhúng trong CuSO4 1 M; nối 2 nửa pin bằng cầu muối và dây dẫn có vôn kế. Quan sát thấy vôn kế chỉ khoảng 1,10 V. - Thí nghiệm 2: Giữ nguyên điện cực Zn trong ZnSO4 1 M, thay dung dịch CuSO4 bằng CuSO4 0,01 M (loãng hơn 100 lần). Quan sát thấy vôn kế chỉ khoảng 0,85V.",
-        "image": null,
+        "image": "quizzes/images/c5_176_p10_q29.png",
         "table_html": null,
         "items": {
           "a": "Sự giảm hiệu điện thế chứng tỏ nồng độ ion Cu2+ ảnh hưởng đến khả năng xảy ra phản ứng khử tại cathode, giả thuyết của nhóm học sinh là đúng.",
@@ -1172,7 +1172,7 @@
       {
         "id": 30,
         "question": "Một nhóm học sinh làm thí nghiệm để nghiên cứu sự phụ thuộc của sức điện động vào nồng độ của ion kim loại. Giả thuyết mà nhóm học sinh này đặt ra là: “Khi giảm nồng độ ion kim loại trong dung dịch thì sức điện động của pin cũng giảm”. Để kiểm chứng giả thuyết trên, nhóm học sinh tiến hành thí nghiệm như sau: - Bước 1: Chuẩn bị 5 cốc chứa dung dịch CuSO4 1 M; 5 cốc chứa dung dịch ZnSO4 có nồng độ lần lượt là 1 M; 0,5 M; 0,1 M; 0,05 M; 0,01 M; Các thanh điện cực Zn và Cu có kích thước như nhau; cầu muối; điện kế để đo sức điện động. - Bước 2: Tiến hành lắp các dụng cụ theo sơ đồ như hình vẽ bên. - Bước 3: Lần lượt thay các cốc chứa ZnSO4 có nồng độ khác nhau, tiến hành đo sức điện động của pin. Kết quả thí nghiệm được học sinh thu thập được theo bảng sau: Nồng độ ZnSO4 (mol/L) 1,00 0,50 0,10 0,05 0,01 Sức điện động của pin (V) 1,102 1,109 1,130 1,138 1,159",
-        "image": null,
+        "image": "quizzes/images/c5_176_p11_q30.png",
         "table_html": null,
         "items": {
           "a": "Khi nồng độ ZnSO4 là 0,05 M thì sức điện động chuẩn của pin là 1,138 V.",
@@ -1248,14 +1248,14 @@
       {
         "id": 9,
         "question": "Cho dãy các kim loại: Cu, Ni, Zn, Mg, Fe, Ag. Số kim loại trong dãy phản ứng được với dung dịch FeCl3 là bao nhiêu?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p6_q9.png",
         "table_html": null,
         "answer": "5"
       },
       {
         "id": 10,
         "question": "Cho kim loại Fe lần lượt phản ứng với các dung dịch: FeCl3, Cu(NO3)2, AgNO3, MgCl2. Số trường hợp xảy ra phản ứng hóa học là bao nhiêu?",
-        "image": null,
+        "image": "quizzes/images/c5_176_p6_q10.png",
         "table_html": null,
         "answer": "3"
       },
@@ -1325,7 +1325,7 @@
       {
         "id": 20,
         "question": "Cho sức điện động chuẩn của các pin sau: Pin điện hóa Fe – Ni Al – X Ni – X Sức điện động chuẩn (V) 0,183 2,016 0,413 Biết X là một kim loại. Sức điện động chuẩn của pin Al – Fe bằng bao nhiêu? (Làm trong kết quả đến hàng phần trăm).",
-        "image": null,
+        "image": "quizzes/images/c5_176_p8_q20.png",
         "table_html": null,
         "answer": "1,42"
       }

@@ -1,0 +1,323 @@
+{
+  "lesson_id": "hk1_2526_195_d09",
+  "title": "ĐỀ 09-ĐỀ THI HỌC KỲ I-THPT PHAN ĐÌNH PHÙNG HÀ NỘI — PHẦN I. (4,5 điểm) Câu trắc nghiệm nhi",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Chọn phát biểu sai khi nói về tính chất hóa học của amine.",
+        "options": {
+          "A": "Aniline phản ứng với nước bromine, tạo hợp chất 2,4,6-tribomoaniline, dễ tan trong nước.",
+          "B": "Dung dịch methylamine làm quỳ tím đổi màu xanh, còn dung dịch aniline không làm đổi màu quỳ tím.",
+          "C": "Alkylamine bậc một tác dụng với HNO2 tạo thành alcohol và khí N2 ở nhiệt độ thường.",
+          "D": "Aniline tạo thành muối diazonium với HNO2 ở 0–5oC, dùng trong phẩm nhuộm azo."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d09_p1_part1_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Aminoethanoic acid (glycine) là một amino acid đơn giản nhất. Trong phân tử aminoethanoic acid, số nhóm chức carboxyl (–COOH) là",
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Một công ty sản xuất nilon-6,6 từ adipic acid và hexamethylenediamine theo phương trình phản ứng:     0t ,p 2 2 2 2 xt46n HOOC CH COOH n H N CH NH (- - -− + ->    2 2 n46OC CH CO HN CH NH )- - - - - 22nH O+ Trong một lô hàng nhập nguyên liệu: • Adipic acid: Nhập kho 1460 kg, nhưng 10% khối lượng bị hư hỏng trong quá trình bảo quản. • Hexamethylenediamine: Nhập kho 713 kg (khối lượng đảm bảo không có hỏng hóc hay thiếu hụt). Khối lượng nilon-6,6 tối đa có thể thu được trong điều kiện thực tế là bao nhiêu gam, biết rằng hiệu suất phản ứng của quá trình sản xuất đạt 92%. (kết quả bài toán làm tròn đến số nguyên).",
+        "options": {
+          "A": "1385 kg",
+          "B": "1278 kg",
+          "C": "1229 kg",
+          "D": "1872 kg"
+        },
+        "answer": "B",
+        "key_note": "Lỗi đơn vị PDF: hỏi 'bao nhiêu gam' nhưng các đáp án đều tính theo kg (1278 kg)."
+      },
+      {
+        "id": 4,
+        "question": "Ethyl propionate là một ester góp phần tạo nên hương thơm đặc trưng trong nhiều loại trái cây và đồ uống có cồn. Công thức cấu tạo của ethyl propionate là",
+        "options": {
+          "A": "H-COO-C2H5.",
+          "B": "C2H5-COO-CH3.",
+          "C": "C2H5-COO-C2H5.",
+          "D": "CH3-COO-CH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Saccharose là một loại disaccharide, có cấu trúc được hình thành từ hai monosaccharide liên kết với nhau qua liên kết -1,2-glycoside như hình bên. Một phân tử saccharose có thành phần cấu tạo từ",
+        "options": {
+          "A": "một đơn vị β-glucose và một đơn vị α-fructose.",
+          "B": "một đơn vị β-glucose và một đơn vị β-fructose.",
+          "C": "hai đơn vị α-glucose.",
+          "D": "một đơn vị α-glucose và một đơn vị β-fructose."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_2526_195_d09_p1_part1_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Khi đun nóng một hợp chất X có công thức phân tử C3H6O2 với dung dịch NaOH dư, phản ứng thu được muối Y có công thức là C2H3O2Na. Công thức cấu tạo của X là",
+        "options": {
+          "A": "CH3-COO-C2H5",
+          "B": "CH3-COO-CH3.",
+          "C": "H-COO-C2H5.",
+          "D": "C2H5-COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Một sản phẩm bổ sung collagen dạng viên chứa tổng cộng 390 viên trong một hộp. Mỗi viên cung cấp 1 g collagen, trong đó collagen bao gồm 33% glycine, 5% glutamic acid, và các amino acid khác. Một người trưởng thành sử dụng sản phẩm này với liều lượng 2 viên mỗi ngày để bổ sung collagen theo khuyến nghị. Sau khi sử dụng hết toàn bộ hộp thuốc, tổng lượng glutamic acid mà người đó đã hấp thụ qua thực phẩm bổ xung là x gam. Giá trị của x là",
+        "options": {
+          "A": "15,6.",
+          "B": "19,5.",
+          "C": "22,5.",
+          "D": "33,0."
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_2526_195_d09_p1_part1_q7.png"
+      },
+      {
+        "id": 8,
+        "question": "Poly(methyl methacrylate) (PMMA) là một nhựa nhiệt dẻo trong suốt thường được sử dụng rộng rãi trong công nghiệp, quang học, sản xuất thủy tinh hữu cơ. Monomer được sử dụng để điều chế poly(methyl methacrylate) bằng phản ứng trùng hợp là",
+        "options": {
+          "A": "CH3-COO-CH=CH2.",
+          "B": "CH2=C(CH3)-COO-CH3.",
+          "C": "C6H5-CH=CH2.",
+          "D": "CH2=CH-COO-CH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Chất nào sau đây không phản ứng với NaOH trong dung dịch?",
+        "options": {
+          "A": "Methyl formate.",
+          "B": "Glycine.",
+          "C": "Gly-Ala.",
+          "D": "Methylamine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Hợp chất amine X có công thức phân tử là CH3-CH2-NH2. Tên gọi của X theo danh pháp gốc - chức là",
+        "options": {
+          "A": "ethylamin.",
+          "B": "methylamine",
+          "C": "aniline.",
+          "D": "đimethylamine."
+        },
+        "answer": "A",
+        "key_note": "Lỗi chính tả PDF: 'ethylamin' (thiếu e)."
+      },
+      {
+        "id": 11,
+        "question": "Aniline là một hợp chất hữu cơ có tính base yếu và ít tan trong nước. Trong phòng thí nghiệm để làm sạch ống nghiệm đựng aniline đạt hiệu quả tốt nhất, người ta sẽ lựa chọn rửa ống nghiệm bằng cách sau:",
+        "options": {
+          "A": "rửa bằng dung dịch NaOH, sau đó rửa lại bằng nước.",
+          "B": "rửa bằng nước lạnh.",
+          "C": "rửa bằng dung dịch HCl, sau đó rửa lại bằng nước.",
+          "D": "rửa bằng xà phòng."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d09_p2_part1_q11.png"
+      },
+      {
+        "id": 12,
+        "question": "Cao su là một loại polymer được ứng dụng rộng rãi trong đời sống và công nghiệp. Cao su X được sản xuất từ sản phẩm đồng trùng hợp giữa CH2=CH−CH=CH2 và acrylonitrile có cấu trúc như hình vẽ sau: Loại cao su X này có khả chịu dầu tốt và thường được sử dụng để làm gioăng, ống dẫn. Tên gọi thông thường của loại cao su X này là",
+        "options": {
+          "A": "cao su Buna-N.",
+          "B": "cao su chloroprene.",
+          "C": "cao su Buna-S.",
+          "D": "cao su Buna."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d09_p2_part1_q12.png"
+      },
+      {
+        "id": 13,
+        "question": "Dipeptide Gly-Ala được tạo thành từ glycine (Gly) và alanine (Ala). Số nguyên tử carbon có trong phân tử dipeptide Gly-Ala là:",
+        "options": {
+          "A": "4.",
+          "B": "7.",
+          "C": "5.",
+          "D": "6."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Peptitde là các hợp chất hữu cơ được hình thành từ các đơn vị  − amino acid liên kết với nhau qua liên kết peptite ( )CO NH .− − − Chất thuộc loại dipeptide là",
+        "options": {
+          "A": "H2N-CH2-CO-NH-CH(CH3)-CH2-COOH",
+          "B": "H2N-CH2-CH2-CO-NH-CH2- COOH",
+          "C": "H2N-CH2-CH2-CO-NH-CH2-CO-NH-CH2-COOH",
+          "D": "H2N-CH(CH3)-CO-NH-CH2- COOH"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Polymer có vai trò quan trọng trong tự nhiên và nhân tạo, với nhiều ứng dụng khác nhau trong đời sống. Polymer X có nguồn gốc thiên nhiên, là thành phần chính cấu tạo nên vách tế bào thực vật. Tên gọi của polymer X là",
+        "options": {
+          "A": "Poly(vinyl chloride).",
+          "B": "Cellulose.",
+          "C": "Polyethylene.",
+          "D": "Polyacrylonitrile."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Tơ nitron (hay olon) được tổng hợp từ phản ứng trùng hợp acrylonitrile. Tơ này có tính bền, chống thấm nước và được sử dụng trong các sản phẩm như vải, thảm và sợi tổng hợp. Monomer tham gia vào phản ứng trùng hợp để tạo thành tơ nitron là",
+        "options": {
+          "A": "Cl-CH=CH2.",
+          "B": "CH3-CH=CH2.",
+          "C": "CH2=CH2.",
+          "D": "CH2=CH-CN."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Glucose là một monosaccharide quan trọng với nhiều tính chất hóa học đặc trưng và ứng dụng thực tiễn trong đời sống. Phát biểu đúng khi nói về tính chất của phân tử glucose là",
+        "options": {
+          "A": "- glucose có thể tạo methyl - glucoside khi phản ứng với methanol (HCl khan).",
+          "B": "Glucose và fructose hòa tan Cu(OH)₂ trong môi trường kiềm, tạo dung dịch màu tím.",
+          "C": "Dưới tác dụng của các enzyme từ các vi sinh vật khác nhau, glucose bị thủy phân tạo thành ethanol và acid lactic.",
+          "D": "Nhóm -CHO của glucose bị khử bởi thuốc thử Tollens và bởi nước bromine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Dưới đáy chai hoặc các vật dụng bằng nhựa thường có các kí hiệu các con số đại diện cho loại nhựa được sử dụng như hình sau: Số 6 là kí hiệu của nhựa polystryrene (PS). Loại nhựa này đang được sử dụng để sản xuất đồ nhựa như cốc, chén dùng cho một lần hoặc hộp đựng thức ăn nguội mang về. Ở nhiệt độ cao, nhựa PS bị phân hủy sinh ra các chất có hại cho sức khỏe. Phát biểu sai khi nói về nhựa PS là",
+        "options": {
+          "A": "Nhựa PS được tổng hợp bằng phương pháp trùng hợp các monomer là stryrene.",
+          "B": "Nhựa PS bị nhiệt phân thu được styrene và thuộc loại polymer bán tổng hợp.",
+          "C": "Nhựa PS được sử dụng để đựng bao gói thực phẩm hoặc đồ ăn ở nhiệt độ thường.",
+          "D": "Nhựa PS được khuyến cao không nên sử dụng trong các lò vi sóng để quay nóng thức ăn."
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_2526_195_d09_p2_part1_q18.png"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Vải cotton là chất liệu vải được dùng phổ biến trong công nghiệp dệt may. Sợi cotton là một loại sợi an toàn cho da, được lấy từ cây bông (Gossypium), vải cotton có nhiều ưu điểm như mềm mại, thoáng khí, hấp thụ mồ hôi tốt, dễ nhuộm màu. Vải 100% sợi cotton Quả bông Vải chỉ có 80% sợi cotton Từ quả bông, vải cotton được chế biến theo sơ đồ sau: Quả bông → Xơ bông → Xơ bông tinh chế → Sợi bông → Vải cotton. Xác định nhận định đúng/sai trong các nhận định sau:",
+        "items": {
+          "a": "Vải 100% cotton được làm từ sợi bông tự nhiên, không pha trộn với sợi tổng hợp.",
+          "b": "Thành phần chính của xơ bông là cellulose, một loại polysaccharide có công thức tổng quát là (C6H12O5)n.",
+          "c": "Vải 80% cotton được chế tạo bằng cách pha trộn 80% sợi bông và 20% cellulose.",
+          "d": "Trong xơ bông tự nhiên, cellulose chiếm khoảng 20% khối lượng sợi bông."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_2526_195_d09_p3_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Peptide X có công thức cấu tạo như sau: Xác định nhận định đúng/sai của các phát biểu sau về peptide X:",
+        "items": {
+          "a": "Tên viết tắt của peptide X là Val-Gly-Ala.",
+          "b": "X là tripeptide mạch hở, có 2 liên kết peptide.",
+          "c": "Peptide X khi bị thủy phân không hoàn toàn có thể tạo thành dipeptide là Ala-Val.",
+          "d": "Valine là amino acid đầu C, tức amino acid có nhóm -COOH tự do."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d09_p3_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Polymer là vật liệu quan trọng và được ứng dụng rộng rãi trong nhiều lĩnh vực nhờ những tính chất ưu việt của chúng. Các polymer được sản xuất chủ yếu thông qua phản ứng trùng hợp hoặc trùng ngưng; một số khác được xử lý hóa học từ polymer tự nhiên. Xác định nhận định đúng/sai trong các nhận định sau:",
+        "items": {
+          "a": "Polyethylene (PE) là một loại chất dẻo, được sản xuất từ phản ứng trùng hợp monomer ethylene (CH₂=CH₂).",
+          "b": "Poly(vinyl chloride) là một loại chất dẻo, được tổng hợp bằng phản ứng trùng hợp monomer vinyl chloride.",
+          "c": "Nylon-6,6 là một loại tơ tổng hợp, được điều chế bằng phản ứng trùng hợp giữa H2N[CH2]6NH2 và HOOC[CH2]4COOH.",
+          "d": "Cao su X thu được bằng phản ứng trùng hợp buta-1,3-diene có mặt của sodium có cấu trúc tương tự cao su thiên nhiên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Các amino acid có khả năng di chuyển khác nhau trong điện trường tuỳ thuộc vào pH của môi trường (tính chất điện di). Thí nghiệm phân tích tính chất điện di của glycine trong các dung dịch có pH khác nhau (pH = 2, 6 và 10) bằng cách đặt trong điện trường (thiết bị điện di). Kết quả ghi nhận được như sau: • Ở pH = 2, glycine di chuyển về cực âm. • Ở pH = 6, glycine đứng yên. • Ở pH = 10, glycine di chuyển về cực dương. Cách giải thích và đánh giá kết quả dựa trên lý thuyết về tính chất điện di của amino acid nào sau đây đúng/sai:",
+        "items": {
+          "a": "Ở pH = 2, glycine tồn tại chủ yếu ở dạng ion âm ( )22NH CH COO-- − .",
+          "b": "Ở pH = 6, glycine tồn tại chủ yếu ở dạng ion lưỡng cực ( 32NH CH COO--+− ).",
+          "c": "Ở pH = 10, glycine tồn tại chủ yếu dưới dạng ion dương ( )32NH CH COOH--+ .",
+          "d": "Tiến hành thí nghiệm tương tự với glutamic acid (glu), ở giá trị pH = 2, glu nhận proton H+ và di chuyển về cực âm (-)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d09_p4_part2_q4.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Biết X là hợp chất hữu cơ mạch hở, có công thức phân tử là C9H16O4. Cho X thực hiện sự chuyển hóa theo sơ đồ phản ứng sau:  2 2 2624 H N CH NHH SONaOHX Y Z dö truøng ngöng Tô nylon-6,6 + − −++ -> -> -> Số công thức cấu tạo của X thỏa mãn sơ đồ phản ứng trên là?",
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Cellulose là polymer thiên nhiên, có công thức phân tử là (C6H10O5)n. Phân tử cellulose cấu tạo từ nhiều đơn vị -glucose qua liên kết -1,4-glycoside và hình thành chuỗi không nhánh. Trong mỗi đơn vị -glucose cấu tạo thành cellulose sẽ có x nhóm hydroxy. Giá trị của x là",
+        "answer": "3",
+        "image": "quizzes/images/hk1_2526_195_d09_p4_part3_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Benzyl acetate là ester có mùi thơm của hoa nhài, được tạo ra từ sự chưng chất rượu benzyl alcohol và acetic acid. Công thức cấu tạo của benzyl acetate như hình vẽ bên. Số nguyên tử carbon có trong phân tử benzyl acetate là?",
+        "answer": "9",
+        "image": "quizzes/images/hk1_2526_195_d09_p4_part3_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Một công ty dược phẩm đang phát triển sản phẩm mới chứa Glycine, một amino acid quan trọng trong việc sản xuất thuốc bổ sung dinh dưỡng. Quy trình sản xuất glycine đạt hiệu suất 70% và diễn ra theo sơ đồ phản ứng sau: Công ty sử dụng 384 kg nguyên liệu thô, có chứa 2,5% tạp chất trơ và còn lại là monochloroacetic acid (C₂H₃ClO₂) làm nguyên liệu đầu vào. Ammonia được cung cấp dư để đảm bảo phản ứng hoàn toàn. Khối lượng glycine (kg) tối đa thu được trong quy trình sản xuất là",
+        "answer": "208",
+        "image": "quizzes/images/hk1_2526_195_d09_p4_part3_q4.png",
+        "key_note": "Tính ra 208,00 kg (làm tròn 208)."
+      },
+      {
+        "id": 5,
+        "question": "Số đồng phân amine bậc một ứng với công thức phân tử C3H9N là",
+        "answer": "2"
+      },
+      {
+        "id": 6,
+        "question": "Tơ là một vật liệu đa dạng và được chia thành ba nhóm chính: tơ tự nhiên, tơ bán tổng hợp và tơ tổng hợp. Xét các loại tơ sau: tơ tằm, tơ nitron (hay tơ olon), tơ visco, tơ capron, tơ xenlulozo axetat. Trong các loại tơ trên số loại là tơ tổng hợp được sản xuất hoàn toàn từ các hợp chất hóa học là Cho biết nguyên tử khối của các nguyên tố: H=1; C=12; N=14; O=16; Cl=35,5.",
+        "answer": "2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "lesson_id": "c3_117",
+  "section": "c3",
+  "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 8",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Bồ kết (tên khoa học: Gleditsia fera) là một loại cây thân gỗ thuộc họ Đậu (Fabaceae). Quả bồ kết đã được sử dụng từ lâu trong dân gian như một nguyên liệu tự nhiên để gội đầu, giặt rửa và làm sạch nhờ vào các hợp chất saponin có trong nó. Saponin-một hợp chất có khả năng tạo bọt tự nhiên, giúp làm sạch bụi bẩn, dầu mỡ và vi khuẩn. Nhờ chứa saponin, bồ kết có thể được sử dụng để giặt quần áo, làm sạch đồ dùng mà không cần dùng đến hóa chất công nghiệp. Nguyên nhân nào làm cho bồ kết có khả năng giặt rửa:",
+        "table_html": null,
+        "options": {
+          "A": "Vì bồ kết có thành phần là ester của glycine.",
+          "B": "Vì trong bồ kết có những chất oxi hóa mạnh.",
+          "C": "Vì trong bồ kết có chất khử mạnh.",
+          "D": "Vì bồ kết có những chất có cấu tạo kiểu đầu phân cực gắn với đuôi không phân cực."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Trong đời sống hằng ngày, tinh bột là một thành phần quan trọng có trong nhiều loại thực phẩm như cơm, bánh mì, khoai lang, khoai tây và ngô. Một học sinh tiến hành phương pháp đơn giản và hiệu quả để xác định tinh bột là sử dụng thuốc thử X nhỏ vài giọt vào mặt cắt củ khoai lang, quan sát thấy màu xanh tím đặc trưng xuất hiện. Thuốc thử X là",
+        "table_html": null,
+        "options": {
+          "A": "Thuốc thử Tollens.",
+          "B": "Cu(OH)2/NaOH.",
+          "C": "Dung dịch iodine.",
+          "D": "Dung dịch HCl."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Thuỷ phân ester X trong môi trường kiềm, thu được sodium acetate và ethyl alcohol. Công thức của X là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H3COOC2H5",
+          "B": "C2H5COOCH3",
+          "C": "CH3COOC2H5",
+          "D": "CH3COOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào sau đây về fructose không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Fructose có công thức phân tử C6H12O6.",
+          "B": "Fructose phản ứng được với Cu(OH)2 trong môi trường kiềm ở điều kiện thường.",
+          "C": "Fructose thuộc loại monosaccharide.",
+          "D": "Fructose làm mất màu nước bromine ở điều kiện thường."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Maltose được cấu tạo từ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "hai đơn vị glucose qua liên kết α-1,4-glycoside.",
+          "B": "một đơn vị glucose và một đơn vị fructose qua liên kết α-1,4-glycoside.",
+          "C": "hai đơn vị fructose qua liên kết β-1,4-glycoside.",
+          "D": "một đơn vị glucose và một đơn vị fructose qua liên kết α-1,2-glycoside."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Cho methylamine tác dụng với HNO2 ở nhiệt độ thường thì thu được hợp chất hữu cơ Y. Kết luận nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Y là methanol.",
+          "B": "Y tác dụng với dung dịch NaOH.",
+          "C": "Y tác dụng với Na.",
+          "D": "Y có nhiệt độ sôi cao hơn methylamine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Chất nào sau đây thuộc loại polysaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Saccharose.",
+          "D": "Cellulose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Chất nào sau đây là amine bậc một?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethylmethylamine.",
+          "B": "Dimethylamine.",
+          "C": "Aniline.",
+          "D": "Alanine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Đồng phân mạch hở và mạch vòng của glucose có thể chuyển hóa lẫn nhau. Cấu tạo dạng mạch hở của glucose và dạng vòng 6 cạnh α-glucose được cho ở hình dưới đây: Liên kết nào trong số các liên kết được đánh số (1), (2), (3), (4) sẽ bị phá vỡ khi mở vòng α-glucose để chuyển hóa thành dạng mạch hở?",
+        "image": "quizzes/images/c3_117_p2_q9.png",
+        "table_html": null,
+        "options": {
+          "A": "(1).",
+          "B": "(3).",
+          "C": "(2).",
+          "D": "(4)."
+        },
+        "answer": "A",
+        "key_note": "Giả sử liên kết (1) là liên kết C1-O trong vòng 6 cạnh."
+      },
+      {
+        "id": 10,
+        "question": "Ở điều kiện nhiệt độ phòng (khoảng 25℃) và áp suất khí quyển, chất nào sau đây là chất béo tồn tại ở trạng thái lỏng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Triolein.",
+          "B": "Ethyl acetate.",
+          "C": "Tristearin.",
+          "D": "Methyl ethanoate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Tên gọi theo danh pháp thay thế của chất có công thức cấu tạo CH3 – NH2 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methanamine.",
+          "B": "ethylamine.",
+          "C": "methylamine.",
+          "D": "ethanamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Hợp chất hữu cơ X có công thức hóa học là H2N-CH2-COOH. Phát biểu nào sau đây đúng về hợp chất X?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "X là hợp chất hữu cơ đa chức.",
+          "B": "X là chất rắn, không tan trong nước.",
+          "C": "X thuộc loại chất béo.",
+          "D": "X có tên gọi là glycine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Một loại dầu hướng dương chứa chất béo (gồm hai gốc linoleate, một gốc oleate) có chỉ số ester là 175. Phần trăm khối lượng chất béo trong dầu thực vật trên là a%. Tính a. (Phép tính trung gian không làm tròn, chỉ làm tròn phép tính cuối cùng đến hàng đơn vị). (Biết chỉ số ester là số miligam KOH dùng để xà phòng hoá hết lượng triglyceride có trong 1 gam chất béo).",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "84.",
+          "B": "92",
+          "C": "85.",
+          "D": "91."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Trong các phản ứng hữu cơ thường có sự tạo thành các tiểu phân trung gian hoạt động như gốc tự do, carbanion, carbocation. Carbanion là ion mang điện tích âm trên nguyên tử carbon. Có bao nhiêu carbanion trong số các tiểu phân sau:   + - + - + 3 3 2 3 2 3 3 3 6 5 2CH ; (CH ) CH; CH CH ; (CH ) C; CH - C C; C H CH ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Kết quả thí nghiệm của các dung dịch X, Y, Z, T với thuốc thử được ghi ở bảng sau: Chất Thuốc thử Hiện tượng X, Y Cu(OH)2 Dung dịch xanh lam Y Thuốc thử Tollens Kết tủa Ag trắng sáng Z Nước bromine Kết tủa trắng T Quỳ tím Quỳ tím chuyển màu xanh X, Y, Z, T lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "saccharose, glucose, aniline, ethylamine.",
+          "B": "aniline, ethylamine, saccharose, glucose.",
+          "C": "saccharose, aniline, glucose, ethylamine.",
+          "D": "glucose, saccharose, aniline, ethylamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Glutamic acid có các dạng tồn tại và giá trị pH mà dạng tồn tại đó là chủ yếu (≈ 100%) như sau: Giá trị pH của dung dịch bằng bao nhiêu thì glutamic acid không bị điện di?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1,50.",
+          "B": "11,50.",
+          "C": "3,22.",
+          "D": "6,96. HOOC COOH NH3 + pH = 1,50 pH = 3,22 pH = 6,96 pH = 11,50 HOOC COO NH3 + − OOC COO NH3 + − − OOC COO NH2 − −"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Keo sữa là loại keo dán phổ biến được sử dụng cho các vật liệu như gỗ và giấy, có thành phần chính là poly(vinyl acetate). Poly(vinyl acetate) được điều chế từ phản ứng trùng hợp chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH–COO–CH3.",
+          "B": "CH3–COO–CH=CH2.",
+          "C": "CH2=C(CH3)–COO–CH3.",
+          "D": "CH3–CH2–COO–CH=CH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho các phát biểu sau: (1) Glucose và fructose không tham gia phản ứng thủy phân. (2) Có thể phân biệt glucose và fructose bằng nước bromine. (3) Carbohydrate là những hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H2O)m. (4) Fructose chuyển hóa thành glucose trong môi trường kiềm. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Aspirin được tổng hợp bằng cách đun hỗn hợp salicylic acid và anhydride acetic khi có mặt xúc tác sulfuric acid đặc theo phương trình hóa học sau: Hỗn hợp sau phản ứng được làm lạnh để tạo tinh thể aspirin. Sau đó tiến hành lọc, rửa, làm khô sản phẩm và đem cân để tính hiệu suất phản ứng.",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng tổng hợp aspirin là phản ứng oxi hóa – khử trong đó acid đóng vai trò xúc tác.",
+          "b": "Nếu không làm khô sản phẩm thì hiệu suất phản ứng tính được sẽ cao hơn thực tế.",
+          "c": "Quá trình rửa sản phẩm giúp tăng độ tinh khiết của aspirin tổng hợp được.",
+          "d": "1 mol aspirin tác dụng tối đa với 1 mol NaOH trong dung dịch."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Lysine (2,6-diaminohexanoic acid) và cadaverine là hai hợp chất liên quan đến quá trình phân hủy protein. Lysine là một amino acid thiết yếu, còn cadaverine được hình thành từ sự khử carboxyl của Lysine dưới tác động của enzyme trong môi trường. Về cấu tạo, từ phân tử lysine, thay thế nhóm chức carboxyl bằng một nguyên tử hydrogen thì thu được phân tử cadaverine.",
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của cadaverine là C₅H₁₄N₂.",
+          "b": "Lysine và cadaverine đều có hai nhóm amine trong phân tử.",
+          "c": "Lysine thuộc loại α-amino acid, còn cadaverine không phải amino acid.",
+          "d": "Ở pH = 7, cả hai chất đều có thể tồn tại ở dạng ion lưỡng cực."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Các công đoạn chính trong quy trình sản xuất đường kính từ cây mía được biểu diễn theo sơ đồ bên.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thành phần chính của đường kính là glucose.",
+          "b": "Nhà máy X thu mua 1 tấn cây mía nguyên liệu để sản xuất đường kính. Hàm lượng đường trong loại mía này thường dao động từ 12 đến 20%. Với hiệu suất cả quá trình đạt 90% thì khối lượng đường kính tối đa thu được là 180 kg.",
+          "c": "Phương pháp kết tinh được sử dụng trong công đoạn (5) của quy trình sản xuất.",
+          "d": "Trong công nghiệp, bã mía (thân cây mía sau khi ép lấy nước) chứa nhiều cellulose nên được thủy phân, rồi lên men để sản xuất ethanol."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Khí thiên nhiên có vai trò quan trọng trong nhiều lĩnh vực của đời sống và công nghiệp. Khí thiên nhiên chưa được xử lý thường lẫn H2S, CO2, gây ăn mòn thiết bị, ảnh hưởng đến quá trình chế biến, do đó, khí thiên nhiên cần được khử H2S, CO2 trước khi đưa vào sử dụng. Phương pháp khử H2S, CO2 phổ biến hiện nay là hấp thụ bằng dung dịch của các alkanolamine như MEA, DEA, MDEA (sau đây gọi chung là AEA). Công thức cấu tạo của các AEA như sau:",
+        "image": "quizzes/images/c3_117_p4_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "MEA, DEA, MDEA có công thức phân tử lần lượt là C2H7NO, C4H11NO2, C5H13NO2.",
+          "b": "MEA, DEA và MDEA đều là các hợp chất hữu cơ đa chức, lần lượt chứa nhóm chức amine bậc một, bậc hai và bậc ba.",
+          "c": "Dung dịch của AEA có tính base nên tác dụng được với H2S, CO2.",
+          "d": "Thành phần khí thiên nhiên tại một mỏ dầu thuộc bể Nam Côn Sơn - Việt Nam như sau: Khí/ hơi Methane Ethane Propane Butane Dầu nhẹ (C5 trở lên) N2 CO2 H2S % thể tích 76,111 7,1 4,337 2,135 0,942 0,814 8,354 1 Nguồn: Nguyễn Bá Khoa. Tạp chí Dầu khí, (Số 8), tr. 18 Một nhà máy cần khử H2S, CO2 trong 100.000 m3 (đkc) khí thiên nhiên nêu trên. Dung dịch các AEA được dùng chứa MEA, DEA, MDEA theo tỷ lệ mol lần lượt là 1 : 2 : 2. Giả thiết trong điều kiện vận hành, 1,0 mol AEA hấp thụ tối đa 0,4 mol H2S hoặc CO2. Khối lượng AEA tối thiểu cần sử dụng cho quy trình trên là 96 tấn. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng đơn vị)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Một loại bếp dã ngoại sử dụng nhiên liệu lỏng là methanol (CH₃OH) hoặc ethanol (C₂H₅OH). Để đun sôi 1,0 kg nước từ 25°C đến 100°C cần cung cấp 315 kJ nhiệt lượng. Khi sử dụng, hiệu suất của bếp đốt methanol là 75%, còn của bếp đốt ethanol là 80%. Giả sử các nhiên liệu cháy hoàn toàn. Gọi m₁ và m₂ lần lượt là khối lượng methanol và ethanol cần dùng để đun sôi lượng nước trên. Tỉ số mức tiêu hao nhiên liệu k được tính theo biểu thức sau: 𝑘 = 𝑚1 𝑚2 Cho biết nhiệt tạo thành chuẩn (kJ/mol): Chất CH₃OH(l) C₂H₅OH(l) CO₂(g) H₂O(l) Δ𝐻𝑓 ∘ –238,7 –277,6 –393,5 –285,8 Tính giá trị của k (Kết quả làm tròn đến hàng phần mười).",
+        "table_html": null,
+        "answer": "1,4"
+      },
+      {
+        "id": 2,
+        "question": "Phần trăm khối lượng hydrogen trong benzenamine (aniline) là a%. Giá trị của a là bao nhiêu? (Kết quả làm tròn đến hàng phần trăm).",
+        "table_html": null,
+        "answer": "7,53"
+      },
+      {
+        "id": 3,
+        "question": "Số đồng phân cấu tạo tripeptide mạch hở mà phân tử chứa đồng thời các amino acid Gly, Ala, Val là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 4,
+        "question": "Nghệ là một loại gia vị đặc trưng được sử dụng với số lượng lớn trong ẩm thực. Nghiên cứu gần đây chỉ ra rằng cần phải thận trọng khi sử dụng quá nhiều gia vị này, vì một số trong chúng có thể chứa các hợp chất độc hại tự nhiên bên cạnh các thành phần có lợi. Ví dụ, nghệ có chứa một lượng lớn oxalic acid. Oxalic acid được bài tiết qua nước tiểu và có thể kết hợp với ion Ca2+ tạo thành kết tủa CaC2O4, trong trường hợp nghiêm trọng có thể gây tắc nghẽn thận. Biết rằng lượng oxalic acid tiêu thụ hằng ngày khuyến nghị là dưới 50 mg. Oxalic acid trong nghệ có thể được xác định bằng KMnO4 theo phản ứng sau: 5HOOC-COOH + 6H+ + 2MnO4- → 10CO2 + 8H2O + 2Mn2+ Phản ứng giữa oxalic acid và ion permanganate lúc đầu diễn ra chậm nhưng khi Mn2+ có tác dụng xúc tác làm cho phản ứng nhanh hơn. Do đó, quá trình chuẩn độ được thực hiện trong dung dịch nóng và Mn2+ được thêm vào ngay từ đầu. Quá trình chuẩn độ chọn lọc oxalic acid từ nghệ được tiến hành theo các bước: - Cân một lượng chính xác 1,00 gam bột nghệ, cho vào cốc thủy tinh. - Khuấy bột nghệ với nước để hòa tan oxalic acid trong nước, lọc hỗn hợp để loại bỏ các thành phần không hòa tan. - Kết tủa chọn lọc oxalic acid bằng dung dịch CaCl2, sau đó lọc tách kết tủa calcium oxalate bằng giấy lọc. - Hòa tan kết tủa trên giấy lọc bằng dung dịch H2SO4 20% (dùng 3 lần, mỗi lần 3 mL). - Chuẩn độ bằng KMnO4 (trước khi bắt đầu chuẩn độ, thêm 1,00 mL dung dịch MnSO4 1M để xúc tác quá trình oxi hóa và đun nóng lượng chứa trong bình đến khoảng 50°C). Thể tích trung bình của dung dịch KMnO4 0,01 M sau ba lần chuẩn độ là 5,70 mL. Cho các phát biểu sau: (1) Phần trăm khối lượng oxalic acid trong mẫu bột nghệ trên là 1,28% (Làm tròn kết quả đến hàng phần trăm) (2) Nếu một người ăn trung bình 10,00 gam bột nghệ trên mỗi ngày không tiềm ẩn nguy cơ đối với sức khỏe thận. (3) Việc rửa calcium oxalate không hoàn hảo có thể gây ra sai số nếu ion chloride vẫn còn trong mẫu. Sai số này sẽ làm cho hàm lượng oxalic acid tính được thấp hơn thực tế. (4) Quế cũng giống như nghệ, có hàm lượng oxalic acid cao, nhưng do hàm lượng calcium cao trong loại gia vị này nên phần đáng kể oxalic acid tồn tại ở dạng calcium oxalate. Cho một số điều chỉnh của quy trình đo tổng hàm lượng oxalic acid (gồm lượng oxalic acid tự do và lượng ở dạng calcium oxalate) trong quế dưới đây: (i). Không cần thay đổi quy trình. (ii). Bước hòa tan đầu tiên, sử dụng dung dịch H2SO4 20% thay vì dùng nước, phần còn lại không thay đổi. (iii). Bước hòa tan đầu tiên, sử dụng dung dịch HCl 2M thay vì dùng nước, phần còn lại không thay đổi. (iv). Bước hòa tan đầu tiên, sử dụng dung dịch NaOH 2M thay vì dùng nước, phần còn lại không thay đổi. (v). Bước hòa tan đầu tiên, sử dụng dung dịch H2SO4 20% thay vì dùng nước. Mẫu được hòa tan trước khi thêm dung dịch CaCl2. (vi). Trong bước hòa tan đầu tiên, sử dụng HCl 2M thay vì dùng nước. Mẫu được trung hòa trước khi thêm dung dịch CaCl2. Biết rằng chỉ một trong những điều chỉnh cần thiết trên là đúng. Điều chỉnh đúng là (vi) Liệt kê phát biểu đúng theo thứ tự tăng dần:",
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 5,
+        "question": "Dung dịch tiêm truyền Glucose 5% là dung dịch đẳng trương phổ biến trong y tế. Để kiểm tra lại nồng độ Glucose (C6H12O6, 𝑀 = 180 g/mol) trong một chai dịch truyền, phòng kiểm nghiệm tiến hành phân tích theo các bước sau: • Bước 1: Dùng pipette lấy chính xác 10,0 mL dung dịch dịch truyền Glucose cho vào bình định mức 100 mL, thêm nước cất vừa đủ đến vạch, thu được dung dịch B. • Bước 2: Lấy chính xác 10,0 mL dung dịch B cho vào bình tam giác. Thêm vào bình 20,0 mL dung dịch I2 0,050 M và 15 mL dung dịch NaOH 0,5 M. Đậy kín bình và để trong tối 15 phút. (Trong môi trường kiềm, I2 phản ứng với NaOH tạo thành NaIO, sau đó NaIO oxi hóa glucose thành sodium gluconate C5H11O5COONa). Các phản ứng ở bước 2 như sau: I2 + NaOH → NaI + NaIO + H2O C6H12O6 + NaIO + NaOH → C5H11O5COONa + NaI + H2O • Bước 3: Thêm tiếp 10 mL dung dịch H2SO4 loãng vào bình tam giác để giải phóng lại lượng I2 dư theo phản ứng sau: NaIO + NaI + H2SO4 → I2 + Na2SO4 + H2O • Bước 4: Tiến hành chuẩn độ lượng I2 dư bằng dung dịch chuẩn Na2S2O3 0,10 M với chỉ thị hồ tinh bột. Thể tích dung dịch Na2S2O3 tiêu tốn ở điểm tương đương là 12,4 mL. Biết phản ứng chuẩn độ với Na2S2O3: I2 + Na2S2O3 → NaI + Na2S4O6 • Bước 5: Làm một mẫu trắng (thay 10,0 mL dung dịch B bằng 10,0 mL nước cất và thực hiện lại các bước tương tự), thể tích dung dịch Na2S2O3 0,10 M tiêu tốn cho mẫu trắng là 20,0 mL. Tính nồng độ phần trăm khối lượng/thể tích (% w/v, tức số gam Glucose có trong 100 mL dung dịch) của chai dịch truyền ban đầu. (Làm tròn kết quả đến hàng phần trăm). Biết các phương trình phản ứng đã cho chưa cân bằng.",
+        "image": null,
+        "table_html": null,
+        "answer": "6,84"
+      },
+      {
+        "id": 6,
+        "question": "Petrodiesel có nguồn gốc từ dầu khí, có thành phần gồm 75% hydrocarbon no (gồm mạch thẳng, nhánh và vòng) và 25% hydrocarbon thơm (naphthalene và alkylbenzene). Petrodiesel có công thức phân tử trung bình là 13 24CH và chứa hỗn hợp hydrocarbon từ 8C đến 19C có nhiệt độ sôi 175 375 C− . Biodiesel (diesel sinh học) là hỗn hợp các methyl ester của acid béo. Có thể chuyển hoá dầu thực vật, mỡ động vật [công thức tổng quát (CxHyCOO)3C3H5] thành dầu biodiesel bằng phản ứng với lượng dư methanol, có mặt xúc tác KOH hoặc NaOH. Ngoài biodiesel còn có một sản phẩm Z tan trong nước. Thành phần của 100 g biodiesel được phân tích và cho kết quả sau: 15 31 3C H COOCH 17 33 3C H COOCH 17 31 3C H COOCH 17 29 3C H COOCH 14 g 23 g 51 g 12 g Cho các phát biểu sau: (1) Biodiesel được coi là nguồn năng lượng tái tạo được còn Petrodiesel không được coi là nguồn năng lượng tái tạo. (2) Phương trình phản ứng điều chế biodiesel theo công thức tổng quát. (CxHyCOO)3C3H5 + 3CH3OH → 3CxHyCOOCH3 + (HO)3C3H5 (3) Cách đơn giản nhất để tinh chế biodiesel từ quá trình điều chế trên là rửa hỗn hợp sau phản ứng bằng nước, biodiesel không tan trong nước, methanol, glycerol, và NaOH/KOH tan trong nước. Chất béo còn lại không đáng kể. (4) Từ bảng số liệu trên hãy tính giá trị trung bình x và y lần lượt xấp xỉ 16,70 và 31,21 (5) Đốt cháy hoàn toàn 1 lít biodiesel (khối lượng riêng 0,880 kg / lít, có thành phần như trong bảng số liệu đề cho), thể tích CO2 (m3) tạo thành ở điều kiện 1 bar và 25oC là 1,4 m3 (làm tròn tới hàng phần mười) (6) Đốt cháy hoàn toàn 1 lít petrodiesel (khối lượng riêng 0,835kg/ lit có công thức phân tử trung bình là 13 24CH ), thể tích CO2 (m3) tạo thành ở điều kiện 1 bar và 25 C là 1,5 m³ (làm tròn tới hàng phần mười) (7) Khi đốt cháy hoàn toàn 1 lít biodiesel thu được 34,6 MJ (megaJoule) nhiệt lượng so với 1 lít petrodiesel tạo thành 37,9 MJ. Hệ số phát thải của nhiên liệu là tỷ số của khối lượng CO2 tạo thành (g) trên lượng nhiệt tạo thành khi cháy (MJ). Sau khi tính toán kết luận rằng hệ số phát thải của biodiesel cao hơn petrodiesel. Tổng số thứ tự các phát biểu đúng là?",
+        "image": null,
+        "table_html": null,
+        "answer": "28"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

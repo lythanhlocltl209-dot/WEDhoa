@@ -1,0 +1,319 @@
+{
+  "lesson_id": "hk1_2526_195_d06",
+  "title": "ĐỀ 06-ĐỀ THI HỌC KỲ I-THPT NGUYỄN KHUYẾN-NAM ĐỊNH — PHẦN I. Câu trắc nghiệm nhiều phương á",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Tên gọi của HCOOC2H5 là",
+        "options": {
+          "A": "methyl formate.",
+          "B": "ethyl formate.",
+          "C": "methyl acetate.",
+          "D": "ethyl acetate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Chất nào sau đây có thể là chất giặt rửa tổng hợp?",
+        "options": {
+          "A": "CH3[CH2]14COONa.",
+          "B": "CH3[CH2]16COOK.",
+          "C": "CH3[CH2]10CH2OSO3Na.",
+          "D": "CH3[CH2]11CO3Na."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d06_p1_part1_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Phản ứng giữa C2H5OH với CH3COOH (xúc tác H2SO4 đặc, đun nóng) là phản ứng",
+        "options": {
+          "A": "Xà phòng hóa.",
+          "B": "ester hóa.",
+          "C": "Trùng hợp.",
+          "D": "Trùng ngưng"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Để đảm bảo sức khỏe tim mạch ổn định, cần bổ sung hai loại chất nào đây là tốt nhất?",
+        "options": {
+          "A": "Palmitic acid và stearic acid.",
+          "B": "Acid béo omega-3 và omega-6.",
+          "C": "ethanol và gluocose.",
+          "D": "methanol và lactic acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Glucose là một trong hai dạng monosaccharide phổ biến trong đời sống. Glucose có một dạng mạch hở và hai dạng mạch vòng chuyển hóa qua lại lẫn nhau: (1) (2) (3) Ở dạng mạch vòng, nhóm -OH hemiacetal của glucose ở vị trí C số.",
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "5.",
+          "D": "6."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Đường mía có thành phần chính là",
+        "options": {
+          "A": "glucose.",
+          "B": "fructose.",
+          "C": "saccharose.",
+          "D": "amylose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Tơ acetate hay hỗn hợp gồm cellulose triacetate và cellulose diacetate được điều chế bằng cách cho cellulose tác dụng với anhydride acetic theo phương trình phản ứng sau: [C6H7O2(OH)3]n + nk(CH3CO)2O -> [C6H7O2(OH)3 – k(OOC – CH3)k]n + nkCH3COOH (với k = 2,5). Hiệu suất chuyển hóa từ cellulose thành tơ acetate là 80% theo cellulose. Từ 1 tấn cellulose ban đầu, khối lượng tơ acetate thu được là",
+        "options": {
+          "A": "1,28 tấn.",
+          "B": "1,45 tấn.",
+          "C": "1,32 tấn.",
+          "D": "1,56 tấn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Amylose và cellulose đều là polysaccharide được kí hiệu C, D ngẫu nhiên.Cho cấu tạo của polysaccharide C và D dưới đây:",
+        "options": {
+          "A": "Polysaccharide D chứa liên kết α-1,4-glycoside.",
+          "B": "Con người có thể tiêu hóa được polysaccharide",
+          "C": "C.Polysaccharide D được lưu trữ trong gan và cơ.",
+          "D": "Polysaccharide C bao gồm các đơn vị α-glucose."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d06_p1_part1_q8.png"
+      },
+      {
+        "id": 9,
+        "question": "Insulin là hormon có tác dụng điều tiết lượng đường trong máu. Thủy phân một phần insulin thu được heptapeptide X mạch hở. Khi thủy phân không hoàn toàn X, thu được hỗn hợp có chứa các peptide: Glu- Gln-Cys, Gly-lle-Val, Gln-Cys-Cys, Val-Glu-Gln. Nếu đánh số thứ tự amino acid đầu N là số 1 thì amino acid ở vị trí số 4 trong X là",
+        "options": {
+          "A": "Gln.",
+          "B": "Val.",
+          "C": "Glu.",
+          "D": "Cys."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Có thể phân loại amine theo bậc, gồm amine bậc I (R-NH2), amine bậc II (R-NH-R1) và amine bậc III (RNR1R2).",
+          "B": "CH3-NH-CH3 có tên thay thế là methylmethanamine.",
+          "C": "Alkylamine thường được điều chế bằng cách khử hợp chất nitro theo sơ đồ: R-NO2 → R-NH2.",
+          "D": "Các amine thường có nhiệt độ sôi thấp hơn hydrocarbon có cùng số nguyên tử carbon."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Lysine (Lys)có công thức cấu tạo như hình bên dưới. Thêm dung dịch acid HCl (dư) vào ống nghiệm đựng dung dịch Lys, sau đó đặt ống nghiệm vào trong điện trường. Khi đó, Lys",
+        "options": {
+          "A": "di chuyển về phía điện cực âm của điện trường.",
+          "B": "di chuyển về phía điện cực dương của điện trường.",
+          "C": "không di chuyển.",
+          "D": "di chuyển về cực âm, sau đó lại di chuyển theo chiều ngược lại."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d06_p2_part1_q11.png"
+      },
+      {
+        "id": 12,
+        "question": "Polymer là hợp chất có phân tử khối …..(1)….. do nhiều …..(2)….. liên kết với nhau tạo nên. Cụm từ thích hợp điền vào (1), (2) lần lượt là",
+        "options": {
+          "A": "(1) nhỏ, (2) mắt xích.",
+          "B": "(1) nhỏ, (2) đơn vị lớn.",
+          "C": "(1) lớn, (2) mắt xích.",
+          "D": "(1) lớn, (2) đơn vị lớn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Cho phản ứng sau: Phản ứng trên thuộc loại phản ứng",
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "tăng mạch polymer.",
+          "C": "giữ nguyên mạch polymer.",
+          "D": "trùng ngưng tạo polymer."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d06_p2_part1_q13.png"
+      },
+      {
+        "id": 14,
+        "question": "Hiện nay, túi nylon được sử dụng phổ biến để đựng đồ mua sắm hằng ngày. Ngoài các tiện ích, túi nylon sau khi sử dụng đã trở thành rác thải bền, khó bị phân huỷ, gây ô nhiễm môi trường lâu dài. Để bảo vệ môi trường, người tiêu dùng được khuyến nghị nên thay túi nylon bằng loại túi giá rẻ và dễ bị phân huỷ nào sau đây?",
+        "options": {
+          "A": "Túi da.",
+          "B": "Túi vải.",
+          "C": "Túi giấy.",
+          "D": "Túi nhựa."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Điện phân nóng chảy hỗn hợp gồm aluminium oxide (Al2O3) và cryolite (Na3AlF6) để sản xuất nhôm (Al) trong công nghiệp. Cho các vai trò sau của cryolite: (1) Tạo với Al2O3 thành hỗn hợp có nhiệt độ nóng chảy thấp hơn nhiều nhiệt độ nóng chảy Al2O3. (2) Tăng khả năng dẫn điện của hỗn hợp điện phân do sự điện li tạo thành các ion. (3) Hình thành lớp màng ngăn cản sự tiếp xúc giữa Al(l) mới sinh với không khí. Hãy cho biết những vai trò nào đúng với cryolite trong quá trình sản xuất nhôm trong công nghiệp. A. (1), (2) và (3). B . (1) và (2). C. (1) và (3). D. (2) và (3).",
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "A",
+        "key_note": "Các phương án A/B/C/D bị gộp vào cuối nội dung câu hỏi do parser PDF."
+      },
+      {
+        "id": 16,
+        "question": "Nguồn điện hoá học nào sau đây không dựa vào các phản ứng hoá học?",
+        "options": {
+          "A": "Pin Galvani.",
+          "B": "Pin nhiên liệu.",
+          "C": "Acquy.",
+          "D": "Pin mặt trời."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Một pin Galvani được cấu tạo bởi hai cặp oxi hoá – khử sau: (1) Ag+ + e -> Ag; o Ag /AgE 0,799 V+ = (2) Ni2+ + 2e -> Ni; o Ni /NiE 0,257 V+ =− Khi pin làm việc ở điều kiện chuẩn, nhận định nào sau đây là đúng?",
+        "options": {
+          "A": "Ag được tạo ra ở cực dương, Ni được tạo ra ở cực âm.",
+          "B": "Ag được tạo ra ở cực dương, Ni2+ được tạo ra ở cực âm.",
+          "C": "Ag+ được tạo ra ở cực âm và Ni được tạo ra ở cực dương.",
+          "D": "Ag+ được tạo ra ở cực âm và Ni2+ được tạo ra ở cực dương."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Trong các chất:phenol, methanol, albumine, acetic acid, ethyl acetate. Số chất tác dụng được với dung dịch NaOH là",
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Kết quả phân tích nguyên tố của ester đơn chức X cho thấy X có %C=60%, %H= 8% (về khối lượng) còn lại là %O. Trên phổ MS của 𝐗 thấy xuất hiện tín hiệu của ion phân tử [M+] có giá trị m/z=100. Biết X được tạo bởi từ phản ứng ester hoá giữa alcohol Y mạch không nhánh với carboxylic acid Z mạch phân nhánh.",
+        "items": {
+          "a": "X có công thức phân tử C5H8O2 và có tên gọi là ethyl acrylate.",
+          "b": "X là monomer dùng để sản xuất thuỷ tinh hữu cơ.",
+          "c": "Trong phân tử của X có chứa 2 liên kết pi (π) và 14 liên kết xích ma (ϭ).",
+          "d": "Y là một chất cực độc, khi vào cơ thể sẽ gây tổn thương tế bào, đặc biệt là mắt, não, gây mù và thậm chí là tử vong."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d06_p3_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Tiến hành thí nghiệm thử tính chất của cellulose theo các bước sau: Bước 1: Cho lần lượt 4,0 ml HNO3, 8,0 ml H2SO4 đặc vào cốc thủy tinh, lắc đều và làm lạnh. Bước 2: Thêm tiếp vào cốc một nhúm bông. Đặt cốc chứa hỗn hợp phản ứng vào nồi nước nóng (khoảng 60-70°C) khuấy nhẹ trong 5 phút. Bước 3: Lọc lấy chất rắn rửa sạch bằng nước, ép khô bằng giấy lọc sau đó sấy khô.",
+        "items": {
+          "a": "Sau bước 3, sản phẩm thu được có màu vàng.",
+          "b": "Có thể thay thế nhúm bông bằng tinh bột.",
+          "c": "Từ 16,2 tấn mùn cưa (chứa 50% xenlulozơ) người ta sản xuất được 13,35 tấn thuốc súng không khói (xenlulozơ trinitrat) với hiệu suất phản ứng tính theo xenlulozơ 90%.",
+          "d": "Sau bước 3, lấy sản phẩm thu được đốt cháy thấy có khói trắng xuất hiện."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Insulin là một loại hormone thuộc loại protein,được sản sinh bởi tuyến tuỵ, có chức năng điều hoà quá trình chuyển hoá glucose trong cơ thể. Insulin thúc đẩy sự hấp thu glucose của các tế bào và dự trữ glucose dư thừa trong gan và cơ. Insulin có cấu tạo được mô tả như hình sau:",
+        "items": {
+          "a": "Nguyên nhân bị bệnh tiểu đường là do thiếu insulin trong máu hoặc do suy giảm chức năng insulin.",
+          "b": "Insulin được cấu tạo bởi hai polypeptide mạch A và mạch B nối với nhau bởi ba cầu nối disulfide.",
+          "c": "Thuỷ phân insulin bằng enzyme thu được tối đa 51 amino acid.",
+          "d": "Insulin có cấu trúc không gian và cho màu vàng khi phản ứng với HNO3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d06_p3_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Một chiếc khuyên tai dạng đĩa tròn mỏng có đường kính 5,00 cm được mạ với lớp phủ vàng dày 0,02 mm từ dung dịch Au3+. Cho: - Khối lượng riêng của vàng là D = 19,3 g/cm3. - q = It = ne.F; F = 96500 C/mol; I = 0,10 A. - Giá vàng là 50 triệu đồng/troy ounce (1 troy ounce = 31,10 g).",
+        "items": {
+          "a": "Trong quá trình mạ, chiếc khuyên tai đóng vai trò là cathode.",
+          "b": "Khối lượng vàng cần mạ lên hai mặt của chiếc khuyên tai là 6,60 g.",
+          "c": "Thời gian để mạ vàng cho chiếc khuyên tai là 24,7 giờ.",
+          "d": "Chi phí mua vàng để mạ chiếc khuyên tai là 9.247.000 đồng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Methyl salicylate dùng làm thuốc xoa bóp giảm đau, được điều chế theo phản ứng sau: salicylic acid methanol methyl salicylate Để sản xuất 1,9 triệu tuýp thuốc xoa bóp giảm đau cần tối thiểu m tấn salicylic acid. Biết mỗi tuýp thuốc chứa 2,7 gam methyl salicylate và hiệu suất phản ứng tính theo salicylic acid là 75%. Giá trị của m là bao nhiêu?",
+        "answer": "6,21",
+        "image": "quizzes/images/hk1_2526_195_d06_p3_part3_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Cho một số thông tin sau:(1) là chất rắn, (2) tan tốt trong nước và tạo dung dịch có vị ngọt; (3) phản ứng với Cu(OH)2/OH- ở nhiệt độ thường;(4) tồn tại ở dạng mạch vòng và mạch hở;(5) có phản ứng với thuốc thử Tollens; (6) thủy phân trong môi trường acid thu được glucose và fructose. Có bao nhiêu thông tin đúng với saccharose?(Liệt kê theo số thứ tựtăng dần)",
+        "answer": "1236",
+        "key_note": "Đề hỏi 'Có bao nhiêu thông tin đúng' nhưng lại ghi '(Liệt kê theo số thứ tự tăng dần)'; trả về '1236' theo hướng dẫn trong ngoặc."
+      },
+      {
+        "id": 3,
+        "question": "Enzyme tripsine chủ yếu xúc tác cho phản ứng thủy phân liên kết peptide tạo bởi nhóm carboxyl của amino acid mà gốc R có tính base. Thủy phân peptide Val-Lys-Ala-Gly-Lys-Gly-Val-Lys-Gly-Lys-Val với xúc tác là enzyme tripsinne thì có thể thu được tối đa bao nhiêu tripeptide?",
+        "answer": "2",
+        "image": "quizzes/images/hk1_2526_195_d06_p4_part3_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Cho các phát biểu sau: (a) Khi trộn keo dán poly(urea-formaldehyde) cần bổ sung chất đóng rắn như ammonium chloride để tạo polymer có mạchphân nhánh. (b) PET là copolyester được điều chế bằng phản ứng trùng hợp. (c) Trong phản ứng lưu hóa cao su, các nguyên tử lưu huỳnh phá vỡ các liên kết C=C. (d) Thành phần của vật liệu nền thường dạng hạt hoặc dạng sợi (sợi thuỷ tinh, sợi hữu cơ, sợi carbon,..). (đ) Tơ tổng hợp có độ bền, khả năng chống nước, chống vết bẩn, Số phát biểu đúng là",
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Một nhà máy luyện kim sản xuất Al từ 20 tấn quặng bauxite (chứa 60% Al2O3 về khối lượng, còn lại là tạp chất không chứa nhôm) với hiệu suất quá trình đạt 90% theo sơ đồ sau: 2Al2O3 ñpnc criolit -> 4Al + 3O2 Toàn bộ lượng nhôm tạo ra được đúc thành k thanh nhôm hình hộp chữ nhật có chiều dài 110 cm, chiều rộng 20 cm, chiều cao 10 cm. Biết khối lượng riêng của nhôm là 2,7 g/cm3. Giá trị của k bằng bao nhiêu? (kết quả làm tròn nguyên đến hàng đơn vị).",
+        "answer": "96"
+      },
+      {
+        "id": 6,
+        "question": "Chất X (C5H14O4N2) là muối ammonium của carboxylic acid; chất Y (C7H19O4N3, mạch hở) là muối ammonium của Z có tên 2-aminopentane-1,5-dioic acid. Cho hỗn hợp E gồm X và Y tác dụng hết với lượng dư NaOH thu được sản phẩm hữu cơ gồm hai amine no T và Q (đều có cùng số nguyên tử carbon trong phân tử, MT < MQ) và hai muối. Có bao nhiêu phát biểu đúng trong các phát biểu sau? (a) Zdi chuyển về phía cực dương ở pH = 6 khi đặt vào trong một điện đường. (b)1 mol chất X hoặc 1 mol chất Y đều phản ứng vừa đủ với 2 mol NaOH. (c) Ở điều kiện, T là chất khí tan tốt trong nước và làm chuyển màu chất chỉ thị phenolpthalein thành màu hồng. (d) 1 mol chất Q phản ứng cộng với tối đa 2 mol HCl trong dung dịch. (e) Carboxylic tạo nên X có số nguyên tử carbon bằng số nguyên tử oxygen",
+        "answer": "3",
+        "key_note": "Công thức X (C5H14O4N2) và Y (C7H19O4N3) bị vênh 2 nguyên tử H nếu Q là diamine; tính theo ý đề: (a), (b), (c) đúng."
+      }
+    ]
+  }
+}

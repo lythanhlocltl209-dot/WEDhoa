@@ -1,0 +1,1371 @@
+{
+  "lesson_id": "c7_239",
+  "section": "c7",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ KIM LOẠI NHÓM IA VÀ IIA PHẦN 01",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã chuyển 5 câu trắc nghiệm (11, 14, 15, 32, 45) từ part3 về đúng part1; gỡ ảnh trùng trên part1 q20/q24 (2 ảnh thuộc part2 q20, q24); p2 q4b tính theo đề in -882,2 kJ (nghi lỗi đánh máy của -822,2 kJ); kiểm chứng p2 q23/q25 và p3 q7–q10 bằng Python.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Cho dãy các kim loại: Li, Na, Al, Ca, K và Rb. Số kim loại kiềm trong dãy là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Cation M⁺ có cấu hình electron lớp ngoài cùng là 2s22p6. Biết Li (Z = 7); Na (Z = 11); K (Z = 19). Cation M+ là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Rb+.",
+          "B": "Na+.",
+          "C": "Li+.",
+          "D": "K+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Công thức chung của oxide kim loại nguyên tố nhóm IA là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "R2O3.",
+          "B": "RO2.",
+          "C": "R2O.",
+          "D": "RO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Ở điều kiện thường, các tinh thể kim loại nhóm IA đều có kiểu cấu trúc",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "lập phương tâm khối.",
+          "B": "lập phương tâm mặt.",
+          "C": "lục phương.",
+          "D": "lập phương đơn giản."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Kim loại nhóm IA nào sau đây dễ mất electron hoá trị nhất, được dùng sản xuất tế bào quang điện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cs.",
+          "B": "Li.",
+          "C": "Na.",
+          "D": "K."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Trong các kim loại nhóm IA từ Li đến Cs, nhiệt độ nóng chảy và độ cứng biến đổi như thế nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Không đổi.",
+          "B": "Giảm dần.",
+          "C": "Tăng dần.",
+          "D": "Không có quy luật."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Ở điều kiện thường, kim loại có khối lượng riêng nhỏ nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Κ.",
+          "B": "Rb.",
+          "C": "Li.",
+          "D": "Na."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Hợp kim nào sau đây có nhiệt độ nóng chảy thấp (~70 °C), dễ hoá lỏng nên được dùng làm chất dẫn nhiệt trong một số lò phản ứng hạt nhân?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe – C.",
+          "B": "Na – K.",
+          "C": "Al – Mg.",
+          "D": "Au – Ag."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Nhận định nào sau đây về các kim loại nhóm IA không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Độ cứng thấp.",
+          "B": "Dễ nóng chảy.",
+          "C": "Khối lượng riêng lớn.",
+          "D": "Dẫn điện tốt."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Trong dãy kim loại nhóm IA từ Li đến Cs, nhiệt độ nóng chảy giảm dần do nguyên nhân nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Độ bền liên kết kim loại giảm dần.",
+          "B": "Số electron hoá trị tăng dần.",
+          "C": "Khối lượng nguyên tử tăng dần.",
+          "D": "Độ âm điện giảm dần."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Trong dãy kim loại nhóm IA từ Li đến Cs, số electron hoá trị trên một đơn vị thể tích biến đổi như thế nào?",
+        "options": {
+          "A": "Giảm dần.",
+          "B": "Tăng dần.",
+          "C": "Không đổi.",
+          "D": "Không có quy luật."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Nguyên tử của các nguyên tố nhóm IA khác nhau về",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "số electron lớp ngoài cùng của nguyên tử.",
+          "B": "cấu hình electron nguyên tử.",
+          "C": "số oxi hoá của nguyên tử trong hợp chất.",
+          "D": "kiểu mạng tinh thể của đơn chất."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Theo chiều tăng dần của điện tích hạt nhân nguyên tử, sự biến đổi tính chất của các nguyên tố nhóm IA nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Bán kính nguyên tử giảm dần.",
+          "B": "Nhiệt độ nóng chảy tăng dần.",
+          "C": "Độ cứng giảm dần.",
+          "D": "Khối lượng riêng của đơn chất giảm dần."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Trong nhóm IA, nhiệt độ nóng chảy của các kim loại từ lithium đến caesium biến đổi theo xu hướng nào?",
+        "options": {
+          "A": "Tăng.",
+          "B": "Không thay đổi.",
+          "C": "Không theo quy luật.",
+          "D": "Giảm."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Đặc điểm về tính chất vật lí nào sau đây không đúng với kim loại kiềm?",
+        "options": {
+          "A": "Khối lượng riêng nhỏ.",
+          "B": "Nhiệt độ nóng chảy và nhiệt độ sôi thấp.",
+          "C": "Độ cứng thấp.",
+          "D": "Dẫn điện tốt hơn Ag."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Kim loại kiềm thuộc loại kim loại nhẹ và có khối lượng riêng nhỏ là do nguyên nhân nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Liên kết kim loại trong mạng tinh thể kim loại kiềm bền vững.",
+          "B": "Kim loại kiềm có bán kính nguyên tử lớn.",
+          "C": "Kim loại kiềm có thể điện cực chuẩn âm.",
+          "D": "Nguyên tử kim loại kiềm chỉ có một electron hoá trị ở lớp ngoài cùng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Kim loại kiềm có độ cứng thấp, rất mềm (có thể cắt bằng dao, kéo) là do nguyên nhân nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mạng tinh thể kim loại kiềm có liên kết kim loại yếu.",
+          "B": "Kim loại kiềm có giá trị thế điện cực chuẩn âm.",
+          "C": "Kim loại kiềm có cấu trúc tinh thể đặc khít.",
+          "D": "Kim loại kiềm tan tốt trong nước."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Các kim loại kiềm có khối lượng riêng nhỏ và độ cứng thấp hơn nhiều so với các kim loại khác. Nguyên nhân là do: (1) Tinh thể có kiểu mạng lập phương tâm khối. (2) Khối lượng nguyên tử nhỏ hơn các kim loại khác. (3) Có lực liên kết kim loại yếu.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2) và (3).",
+          "B": "(2) và (3).",
+          "C": "(1) và (3).",
+          "D": "(1) và (2)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 19,
+        "question": "Khi tham gia phản ứng hoá học, mỗi nguyên tử kim loại nhóm IA đều thể hiện khuynh hướng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhường 2 electron.",
+          "B": "nhận 2 electron.",
+          "C": "nhận 1 electron.",
+          "D": "nhường 1 electron."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 20,
+        "question": "Tính khử của các kim loại nhóm IA từ Li đến Cs biến đổi như thế nào?",
+        "table_html": null,
+        "options": {
+          "A": "Tăng dần.",
+          "B": "Không đổi.",
+          "C": "Không có quy luật.",
+          "D": "Giảm dần."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 21,
+        "question": "Kim loại nhóm IA có tính khử mạnh nhất trong các nhóm kim loại. Giá trị thế điện cực chuẩn nào sau đây thuộc về một kim loại trong nhóm IA?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "–0,44 V.",
+          "B": "–2,93 V.",
+          "C": "0 V.",
+          "D": "1,52 V."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "Khi so sánh kim loại nhóm IA với các nguyên tố khác trong cùng chu kì, nhận định nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Có tính khử mạnh nhất.",
+          "B": "Có thế điện cực chuẩn âm nhất.",
+          "C": "Có bán kính nguyên tử lớn nhất.",
+          "D": "Có liên kết kim loại mạnh nhất."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 23,
+        "question": "Tính chất hoá học chung của kim loại kiềm là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tính acid.",
+          "B": "tính base.",
+          "C": "tính oxi hoá.",
+          "D": "tính khử."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 24,
+        "question": "Trong các kim loại sau, kim loại nào có tính khử mạnh nhất?",
+        "table_html": null,
+        "options": {
+          "A": "K.",
+          "B": "Al.",
+          "C": "Mg.",
+          "D": "Na."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "question": "Trong các kim loại Li, Na, K, Cs, kim loại có tính khử mạnh nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Li.",
+          "B": "Na.",
+          "C": "K.",
+          "D": "Cs."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 26,
+        "question": "Khi đốt cháy kim loại Na trong bình chứa khí oxygen tạo thành sản phẩm là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaO.",
+          "B": "Na2O2.",
+          "C": "Na2O.",
+          "D": "NaO2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 27,
+        "question": "Dãy nào sau đây sắp xếp các kim loại nhóm IA theo mức độ phản ứng với nước tăng dần?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "K, Na, Li.",
+          "B": "Na, K, Li.",
+          "C": "Li, Na, K.",
+          "D": "K, Li, Na."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 28,
+        "question": "Cho dãy các kim loại sau: Fe, Na, K, Cu và Li. Số kim loại trong dãy tác dụng được với nước ở nhiệt độ thường là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 29,
+        "question": "Trong các phản ứng sau đây, phản ứng nào diễn ra mãnh liệt nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Lithium và bromine.",
+          "B": "Potassium và chlorine.",
+          "C": "Lithium và chlorine.",
+          "D": "Sodium và bromine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "Cho một mẩu Na vào dung dịch MgSO4 dư, thu được kết tủa X và chất khí Y. Hai chất X, Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg, O2.",
+          "B": "Mg, H2.",
+          "C": "Mg(OH)2, H2.",
+          "D": "Mg(OH)2, O2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 31,
+        "question": "Kim loại nhóm IA có tính khử mạnh nên có nhiều tính chất hoá học khác biệt hơn so với các nhóm kim loại khác. Nguyên nhân nào sau đây là không phù hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kim loại kiềm có thể điện cực chuẩn rất nhỏ.",
+          "B": "Kim loại kiềm có bán kính nguyên tử lớn hơn các kim loại khác.",
+          "C": "Tương tác giữa electron hoá trị với hạt nhân nguyên tử là yếu.",
+          "D": "Mạng tinh thể nguyên tử có liên kết kim loại bền vững."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 32,
+        "question": "Kim loại kiềm có khả năng phản ứng hoá học dễ dàng với nhiều chất. Trong phòng thí nghiệm, để bảo quản kim loại kiềm, người ta dùng biện pháp nào sau đây?",
+        "options": {
+          "A": "Ngâm trong dầu hoả khan.",
+          "B": "Ngâm trong nước cất.",
+          "C": "Để trong ống thuỷ tinh chứa khí hiếm.",
+          "D": "Ngâm trong cồn tuyệt đối."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 33,
+        "question": "Các kim loại kiềm đều hoạt động hoá học mạnh. Vì vậy, để bảo quản lâu dài, chúng thường được ngâm trong",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "dầu hoả.",
+          "B": "nước máy.",
+          "C": "ethyl alcohol.",
+          "D": "giấm ăn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 34,
+        "question": "Trong tự nhiên, các nguyên tố nhóm IA chỉ tồn tại ở dạng hợp chất là do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "các nguyên tố nhóm IA chỉ có thể được tìm thấy trong nước ngầm, nước biển.",
+          "B": "các nguyên tố nhóm IA đều là những kim loại hoạt động hoá học mạnh nên không tồn tại dạng đơn chất.",
+          "C": "các nguyên tố nhóm IA thường kết hợp với nhau để tạo thành các hợp kim bền.",
+          "D": "các nguyên tố nhóm IA có độ âm điện lớn nên dễ dàng kết hợp với các nguyên tố khác."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "Quá trình nào sau đây dùng để tách kim loại Na từ hợp chất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch NaOH tác dụng với dung dịch HCl.",
+          "B": "Điện phân NaCl nóng chảy.",
+          "C": "Dung dịch Na2CO3 tác dụng với dung dịch HCl.",
+          "D": "Dung dịch NaCl tác dụng với dung dịch AgNO3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "Khi đốt nóng tinh thể LiCl trong ngọn lửa đèn khí không màu thì tạo ra ngọn lửa có màu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "da cam.",
+          "B": "tím nhạt.",
+          "C": "vàng.",
+          "D": "đỏ tía."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 37,
+        "question": "Khi đốt nóng tinh thể NaCl trong ngọn lửa đèn khí không màu thì tạo ra ngọn lửa có màu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "đỏ cam.",
+          "B": "tím nhạt.",
+          "C": "vàng.",
+          "D": "đỏ tía."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 38,
+        "question": "Diêm tiêu kali được dùng chế tạo thuốc nổ đen (làm mìn phá đá), làm phân bón (cung cấp nguyên tố N và K cho cây trồng) có công thức hoá học là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ΚΝΟ3.",
+          "B": "K2CO3.",
+          "C": "KCl.",
+          "D": "K2SO4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 39,
+        "question": "Nhúng que platinum sạch vào dung dịch chất X, sau đó đưa lên ngọn lửa đèn khí, đèn khí cháy với ngọn lửa màu vàng. Mặt khác, thêm vài giọt dung dịch chất X vào dung dịch silver nitrate thấy xuất hiện kết tủa vàng. X có thể là chất nào sau đây? (1) Potassium iodide. (2) Sodium iodide. (3) Sodium phosphate. (4) Potassium phosphate.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) hoặc (4).",
+          "B": "(2) hoặc (3).",
+          "C": "(2).",
+          "D": "(3) hoặc (4)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 40,
+        "question": "Ở các nước ôn đới, để làm giảm nhiệt độ đóng băng của nước, làm tuyết tan, khoáng chất được rải lên tuyết là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "muối mỏ.",
+          "B": "than đá.",
+          "C": "đá vôi.",
+          "D": "thạch cao."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 41,
+        "question": "Trong quá trình điện phân dung dịch NaCl với điện cực trơ có màng ngăn xốp, phân tử hay ion nào sau đây di chuyển được từ anode sang cathode qua màng ngăn xốp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cl–.",
+          "B": "Na+.",
+          "C": "ОН–.",
+          "D": "Cl2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 42,
+        "question": "Nước Javel là sản phẩm của quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sục khí chlorine vào vôi sữa.",
+          "B": "cho dung dịch NaOH loãng tác dụng với khí chlorine.",
+          "C": "điện phân dung dịch NaOH có màng ngăn giữa hai điện cực.",
+          "D": "điện phân nóng chảy NaOH không có màng ngăn."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 43,
+        "question": "Phương pháp điều chế NaOH trong công nghiệp là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cho kim loại Na tác dụng với nước.",
+          "B": "cho Na2O tác dụng với nước.",
+          "C": "điện phân dung dịch NaCl bão hoà có màng ngăn.",
+          "D": "điện phân dung dịch NaCl 20%, không có màng ngăn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "Nước muối sinh lí là dung dịch của chất X với nồng độ 0,9%, được dùng trong việc ngăn ngừa nguy cơ mất muối do đổ quá nhiều mồ hôi, sau phẫu thuật, mất muối do tiêu chảy hay các nguyên nhân khác. X là muối nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaCl.",
+          "B": "NaClO.",
+          "C": "Na2SO4.",
+          "D": "NaNO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 45,
+        "question": "Điện phân dung dịch NaCl bão hoà, không có màng ngăn để sản xuất hoá chất nào sau đây?",
+        "options": {
+          "A": "Soda.",
+          "B": "Baking soda.",
+          "C": "Xút công nghiệp.",
+          "D": "Nước Javel."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 46,
+        "question": "Ở một số quốc gia, khoáng vật trona là nguyên liệu chính để sản xuất soda. Thành phần hoá học chính của trona là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3NaF.AIF3.",
+          "B": "NaCl.KCl.",
+          "C": "Na2CO3.NaHCO3.2H2O.",
+          "D": "NaNO3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "Soda là hoá chất quan trọng trong sản xuất thuỷ tinh, bột giặt, phẩm nhuộm, giấy, sợi. Công thức hoá học của soda là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaCl.",
+          "B": "Na2SO4.",
+          "C": "NaNO3.",
+          "D": "Na2CO3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 48,
+        "question": "Trong đời sống, người ta dùng baking soda (là một hợp chất của sodium) để giặt, khử mùi hôi và tẩy trắng vết ố trên quần áo, vệ sinh đồ gia dụng,... Baking soda có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaHCO3.",
+          "B": "Na2CO3.",
+          "C": "Na2SO3.",
+          "D": "NaHSO4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 49,
+        "question": "Để tẩy dầu mỡ đóng cặn trong dụng cụ, thiết bị và đường ống nhà bếp,…người ta thường dùng Na2CO3. Tên thường gọi của Na2CO3 là tên nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Soda.",
+          "B": "Baking soda.",
+          "C": "Xút ăn da.",
+          "D": "Muối ăn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 50,
+        "question": "Bột nở baking powder có thành phần gồm baking soda kết hợp với tinh bột ngô và một số muối vô cơ khác, có tác dụng làm cho bánh nở xốp, bông mềm. Phản ứng hoá học nào sau đây của bột nở xảy ra làm cho bánh nở xốp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2NaHCO3 + Ca(OH)2 -> Na2CO3 + CaCO3 + H2O.",
+          "B": "Na2CO3 + Ca(OH)2 -> 2NaHCO3 + CaCO3.",
+          "C": "NaHCO3 + HCl -> NaCl + CO2 + H2O.",
+          "D": "2NaHCO3 -> Na2CO3 + H2O + CO2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 51,
+        "question": "Những phát biểu nào sau đây là đúng về hợp chất sodium hydrogencarbonate? (1) Còn gọi là sodium bicarbonate hay baking soda. (2) Được dùng để điều trị chứng dư acid trong dạ dày, làm mềm thực phẩm. (3) Là chất dạng bột màu trắng, dễ bị oxi hoá bởi oxygen trong không khí.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) và (2).",
+          "B": "(1), (2) và (3).",
+          "C": "(1) và (3).",
+          "D": "(2)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 52,
+        "question": "Trong quá trình Solvay, NH3 được tái chế khi cho dung dịch NH4Cl tác dụng với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CaO.",
+          "B": "NaOH.",
+          "C": "KOH.",
+          "D": "Ba(OH)2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 53,
+        "question": "Quá trình sản xuất soda bằng phương pháp Solvay không sử dụng nguyên liệu nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Carbon dioxide.",
+          "B": "Muối ăn.",
+          "C": "Xút ăn da.",
+          "D": "Ammonia."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 54,
+        "question": "Trong một giai đoạn của quá trình Solvay có tồn tại cân bằng giữa các muối trong dung dịch: NaCl + NH4HCO3 -> NaHCO3 + NH4Cl. Dựa trên tính chất nào của NaHCO3 để kết tinh muối này từ dung dịch hỗn hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Độ tan thấp.",
+          "B": "Tính lưỡng tính.",
+          "C": "Độ bền nhiệt thấp.",
+          "D": "Tính acid Bronsted."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 55,
+        "question": "Dung dịch nào sau đây phản ứng với dung dịch HCl dư tạo ra chất khí?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ba(OH)2.",
+          "B": "Na2CO3.",
+          "C": "K2SO4.",
+          "D": "Ca(NO3)2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 56,
+        "question": "Chất nào sau đây tác dụng với dd NaHCO3 sinh ra khí CO2?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCl.",
+          "B": "Na2SO4.",
+          "C": "K2SO4.",
+          "D": "KNO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 57,
+        "question": "Dung dịch Na2CO3 tác dụng được với dung dịch",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaCl.",
+          "B": "KCl.",
+          "C": "CaCl2.",
+          "D": "NaNO3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 58,
+        "question": "Cho dung dịch NaOH dư vào dung dịch nào sau đây thu được kết tủa trắng khi kết thúc phản ứng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca(HCO3)2.",
+          "B": "NaHCO3.",
+          "C": "HCl.",
+          "D": "(NH4)2SO4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 59,
+        "question": "Hợp chất nào sau đây vừa tác dụng được với dung dịch HCl, vừa tác dụng được với dung dịch NaOH?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaHCO3.",
+          "B": "NaCl.",
+          "C": "Ba(OH)2.",
+          "D": "Na2CO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 60,
+        "question": "Nhỏ vài giọt dung dịch phenolphthalein vào dung dịch Na2CO3 thì dung dịch chuyển sang màu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tím.",
+          "B": "vàng.",
+          "C": "xanh.",
+          "D": "hồng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 61,
+        "question": "Dãy nào sau đây sắp xếp các dung dịch (có cùng nồng độ 0,1 M) theo thứ tự pH tăng dần?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "LiOH, Na2CO3, KCl.",
+          "B": "Na2CO3, KCl, LiOH.",
+          "C": "KCl, Na2CO3, LiOH.",
+          "D": "Na2CO3, LiOH, KCl."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 62,
+        "question": "Một loại muối (X) của kim loại kiềm được dùng làm phân bón, cung cấp cả hai nguyên tố dinh dưỡng đa lượng cho cây trồng. Công thức hoá học của muối X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ΚΝΟ3.",
+          "B": "K2CO3.",
+          "C": "NaNO3.",
+          "D": "Na3PO4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 63,
+        "question": "X và Y là các hợp chất vô cơ của một kim loại kiềm, có nhiều ứng dụng trong thực tế và khi đốt nóng ở nhiệt độ cao trên đèn khí cho ngọn lửa màu vàng. Biết chúng thoả mãn các sơ đồ sau: X + NaOH -> Y + H2O; X ot -> Y. Y là chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaOH.",
+          "B": "K2CO3.",
+          "C": "Na2CO3.",
+          "D": "NaHCO3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 64,
+        "question": "Phân kali đỏ (chứa KCl) là một loại phân bón đa lượng phổ biến trên thị trường vì giá thành rẻ, phù hợp rất nhiều loại đất khác nhau và hàm lượng potassium cao. Phân kali đó thường được sản xuất từ quặng sylvinite (KCl.NaCl) bằng cách tách muối KCl ra khỏi quặng theo sơ đồ sau: Quặng sylvinite -> NghiÒn, ®un nãng Hßa tan, läc t¹p chÊt Dung dịch KCl bão hoà -> §Ó nguéi Lµm l¹nh Tinh thể KCl. Phương pháp nào sau đây dùng để tách KCl ở trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sắc kí.",
+          "B": "Chưng cất.",
+          "C": "Chiết.",
+          "D": "Kết tinh."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 65,
+        "question": "Cho sơ đồ gồm hai phản ứng hóa học xảy ra ở điều kiện thường: X -> NaOH -> Na2CO3 Trong số các chất: Na, Na2SO4, Na2O, NaCl, số chất phù hợp với X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai khi nói về kim loại thuộc nhóm IA.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tố nhóm IA là những nguyên tố p, chỉ có 1 electron hoá trị ở phân lớp np1 và đứng đầu mỗi chu kì tương ứng.",
+          "b": "Các kim loại: lithium (Li), sodium (Na), potassium (K),... đều thuộc nhóm IA.",
+          "c": "Kim loại nhóm IA được gọi là kim loại kiềm thổ.",
+          "d": "Nhiệt độ sôi và nhiệt độ nóng của kim loại kiềm có xu hướng giảm từ lithium đến caesium."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thứ tự tính khử giảm dần của các kim loại kiềm là: Cs, Rb, K, Na, Li.",
+          "b": "Phương pháp chung để điều chế kim loại kiềm là điện phân dung dịch.",
+          "c": "Để bảo quản kim loại Na cần ngâm Na trong cồn tinh khiết.",
+          "d": "Na2O tan trong nước tạo dung dịch trong suốt và thoát ra khí H2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại kiềm có tính khử giảm dần từ Li đến Cs.",
+          "b": "Dung dịch soda có môi trường acid nên được dùng để tẩy rửa dầu, mỡ trên thiết bị nhà bếp.",
+          "c": "Phương pháp Solvay dùng để sản xuất soda.",
+          "d": "Trong công nghiệp, người ta điều chế NaOH bằng cách cho Na tác dụng với nước."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Xét phản ứng xảy ra khi đốt cháy Na trong khí chlorine ở điều kiện chuẩn: 2Na(s) + Cl2(g) -> 2NaCl(s) o r 298H 882, 2 kJ =−",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng có sự tỏa nhiệt vào môi trường.",
+          "b": "Nhiệt tạo thành chuẩn của NaCl(s) là – 411,1 kJ/mol.",
+          "c": "Phản ứng dùng để sản xuất NaCl trong công nghiệp.",
+          "d": "Na là chất oxi hóa, Cl2 là chất khử."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Thực hiện thí nghiệm đốt cháy kim loại kiềm (M) trong khí oxygen: Cho mỗi mẩu kim loại Li, Na và K vào các muôi sắt, hơ nóng trên ngọn lửa đèn cồn, sau đó đưa nhanh vào các bình tam giác chịu nhiệt chứa khí oxygen.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại bốc cháy với mức độ tăng dần: Li, Na và K.",
+          "b": "Trong các thí nghiệm trên, kim loại K phản ứng cháy chậm nhất.",
+          "c": "Các thí nghiệm trên xảy ra theo phương trình hoá học: 4M + O2 -> 2M2O.",
+          "d": "Lấy các chất rắn thu được sau khi đốt, cho vào mỗi cốc nước và khuấy lên, thấy các chất rắn đều không tan trong nước."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Khi mới cắt, miếng sodium có bề mặt sáng trắng của kim loại. Sau khi để một lát trong không khí thì bề mặt đó không còn sáng nữa mà bị xám lại.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Miếng sodium sau khi cắt, bề mặt bị xám do ánh sáng mặt trời phản quang làm biến đổi màu sắc.",
+          "b": "Sodium là kim loại có tính khử mạnh nên dễ bị oxi hoá trong không khí chuyển thành oxide dẫn đến màu sắc dễ bị thay đổi.",
+          "c": "Sản phẩm thu được khi để sodium lâu trong không khí là Na2O và Na2O2.",
+          "d": "Trong không khí ẩm, các oxide dễ tác dụng với nước tạo thành các hydroxide, sau đó kết hợp với khí carbonic trong không khí sẽ thành muối."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Cho một mẩu sodium nhỏ vào cốc nước có chứa vài giọt phenolphthalein. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sodium bị hoà tan nhanh chóng là do hiện tượng ăn mòn điện hoá.",
+          "b": "Cốc nước chuyển từ không màu sang màu hồng.",
+          "c": "Khí thoát ra trong thí nghiệm là một khí dễ cháy.",
+          "d": "Nếu thay mẩu sodium bằng mẩu lithium cùng kích thước thì phản ứng diễn ra chậm hơn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Thực hiện thí nghiệm cho kim loại kiềm tác dụng với nước như sau: Cho mỗi mẩu kim loại Li, Na và K bằng hạt đậu xanh vào các chậu thuỷ tinh tương ứng có chứa nước.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Mẩu kim loại Li chuyển động trên mặt nước chậm nhất, có khí thoát ra.",
+          "b": "Mẩu kim loại Na chuyển động nhanh trên mặt nước, tạo thành khối cầu và có khí thoát ra.",
+          "c": "Mẩu kim loại K chuyển động nhanh trên mặt nước, kèm theo cháy mạnh và có khí thoát ra.",
+          "d": "Cho mảnh giấy quỳ tím vào mỗi dung dịch sau phản ứng, thấy quỳ tím chuyển màu hồng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Dùng panh lấy các mẩu kim loại (Li, Na hoặc K) có kích cỡ xấp xỉ nhau đã thấm khô dầu và cho vào chậu thuỷ tinh đã chứa khoảng 1/3 thể tích nước. Thêm 2 – 3 giọt dung dịch phenolphthalein vào chậu sau khi kim loại tan hết. Mỗi phát biểu sau đây đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các dung dịch thu được sau phản ứng đều có màu hồng.",
+          "b": "Trong nước, potassium tan nhanh hơn so với sodium, sodium tan nhanh hơn so với lithium.",
+          "c": "Các cặp oxi hoá – khử M+/M (M: Li, Na, K) đều có giá trị thế điện cực chuẩn lớn hơn giá trị thế điện cực chuẩn của cặp oxi hoá – khử 2H2O/H2 + 2OH–.",
+          "d": "Kết quả thí nghiệm cho kết luận tính khử của các kim loại tăng dần theo dãy K, Na, Li."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Khi hòa tan hoàn toàn potassium trong dung dịch FeCl2 sau đó để lâu trong không khí.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Potassium là kim loại mạnh nên đẩy Fe ra khỏi dung dịch muối tạo ra lớp chất rắn bám lên potassium.",
+          "b": "Potassium là kim loại háo nước sẽ tác dụng với nước sinh khí hydrogen, dung dịch tạo thành không tác dụng với muối FeCl2.",
+          "c": "Potassium là kim loại háo nước sẽ tác dụng với nước sinh khí hydrogen, dung dịch tạo thành tác dụng với muối FeCl2 tạo kết tủa trắng xanh, kết tủa này bền trong không khí.",
+          "d": "Potassium là kim loại háo nước sẽ tác dụng với nước sinh khí hydrogen, dung dịch tạo thành tác dụng với muối FeCl2 tạo kết tủa trắng xanh, kết tủa không bền trong không khí và một phần tủa chuyển sang nâu đỏ của Fe(OH)3."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Trong phòng thí nghiệm, để phân biệt các ion Li+, Na+ và K+ với nhau, người ta nhúng đầu đũa thuỷ tinh trong dung dịch muối bão hoà của các kim loại trên rồi đốt trên đèn khí.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thí nghiệm trên dựa vào hiện tượng màu ngọn lửa đặc trưng của kim loại kiềm khi đốt.",
+          "b": "Ngọn lửa khi đốt hợp chất của Li cho màu đỏ tía.",
+          "c": "Chỉ các kim loại kiềm mới có hiện tượng tạo màu đặc trưng khi đốt cháy.",
+          "d": "Ngọn lửa khi đốt hợp chất của Na cho màu vàng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Điện phân dung dịch NaCl có màng ngăn xốp thu được NaOH, H2 và O2.",
+          "b": "NaHCO3 là hợp chất lưỡng tính.",
+          "c": "Na2CO3 là nguyên liệu sản xuất thuỷ tinh.",
+          "d": "Phương pháp Solvay sản xuất NaHCO3 từ các nguyên liệu là NH3, NaCl và CO2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Sodium chloride là hợp chất ion.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở trạng thái nóng chảy, sodium chloride có khả năng dẫn điện.",
+          "b": "Sodium chloride có nhiệt độ nóng chảy cao.",
+          "c": "Trong tinh thể sodium chloride, các ion có thể di chuyển tự do.",
+          "d": "Khi dùng búa đập vào hạt muối thì hạt muối bị biến dạng do có tính dẻo."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "NaCl là chất rắn, dễ tan trong nước, là thành phần chính của muối ăn.",
+          "b": "Điện phân dung dịch NaCl không màng ngăn thu được dung dịch NaOH.",
+          "c": "Dung dịch NaHCO3 0,1 M có pH < 7.",
+          "d": "Không thể phân biệt được ion Na+ và K+ dựa vào màu ngọn lửa khi đốt các hợp chất của chúng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Hợp chất của kim loại kiềm có nhiều ứng dụng trong thực tiễn.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sodium carbonate khan (Na2CO3, còn gọi là soda được dùng trong công nghiệp thuỷ tinh, đồ gốm, bột giặt,…",
+          "b": "Sodium hydrocarbonate (NaHCO3) được dùng trong công nghiệp thực phẩm. NaHCO3 còn được dùng làm thuốc giảm triệu chứng đau dạ dày.",
+          "c": "Dung dịch NaCl có nồng độ 0,9% dùng để vệ sinh, sát khuẩn.",
+          "d": "Chất được gọi là xút ăn da là KOH."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Nhiệt tạo thành của một số chất được cho trong bảng sau: Chất Na2CO3(s) NaHCO3(s) Na2O(s) CO2(g) H2O(l) o1 f 298H (kJ.mol )− –1 130,70 –950,81 –414,20 –393,51 –285,83",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quá trình hình thành muối NaHCO3 từ các đơn chất thuận lợi về năng lượng hơn so với quá trình hình thành muối Na2CO3 từ các đơn chất.",
+          "b": "Giá trị biến thiên enthalpy chuẩn của phản ứng: 2NaHCO3(s) -> Na2CO3(s) + H2O(l) + CO2(g) là –91,28 kJ. (1)",
+          "c": "Phản ứng Na2CO3(s) -> Na2O(s) + CO2(g) không diễn ra ở điều kiện thường, phù hợp với giá trị biến thiên enthalpy chuẩn của phản ứng khá dương.",
+          "d": "Na2CO3 bền với nhiệt hơn NaHCO3."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Công đoạn chính của công nghiệp chlorine – kiềm là điện phân dung dịch sodium chloride bão hoà trong bể điện phân có màng ngăn xốp. Phương trình hoá học của quá trình điện phân là: 2NaCl + 2H2O -> 2NaOH + H2 + Cl2. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Anion Cl– bị khử thành khí chlorine tại anode.",
+          "b": "Tại cathode, thu được đồng thời dung dịch bão hoà và tinh thể sodium hydroxide.",
+          "c": "Nếu không có màng ngăn xốp, nước Javel được hình thành trong bể điện phân.",
+          "d": "Hydrogen cũng là một sản phẩm có giá trị của công nghiệp chlorine – kiềm."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Điện phân có màng ngăn dung dịch muối ăn bão hoà trong nước là công đoạn chính của quy trình công nghiệp chlorine – kiềm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sản phẩm cơ bản của công nghiệp chlorine – kiềm là NaOH, Cl2 và H2.",
+          "b": "Dung dịch sau điện phân có thành phần chính là NaOH và có lẫn NaCl dư.",
+          "c": "Kim loại sodium thu được ở cathode và khí chlorine thu được ở anode.",
+          "d": "Nước Javel được tạo thành trong bể điện phân."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 19,
+        "question": "Soda được sản xuất theo phương pháp Solvay theo các phương trình hoá học sau: NaCl(aq) + CO2(g) + H2O(l) + NH3(aq) -> NaHCO3(s) + NH4Cl(aq) (1) 2NaHCO3(s) ot -> Na2CO3(s) + CO2(g) + H2O(g) (2) 2NH4Cl(aq) + CaO(s) -> 2NH3(g) + CaCl2(aq) + H2O(l) (3)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng (1) cho thấy H2CO3 (CO2 + H2O) có tính acid mạnh hơn dung dịch HCl.",
+          "b": "Muối sodium hydrogencarbonate ít tan trong nước và kém bền khi bị nung nóng.",
+          "c": "Phản ứng (3) nhằm thu hồi và tái sử dụng NH3.",
+          "d": "Trong phản ứng (2) khối lượng chất rắn giảm 45% sau khi nung (giả sử hiệu suất nung là 100%)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 20,
+        "question": "Phương pháp Solvay để sản xuất Na2CO3 trong công nghiệp được minh hoạ ở sơ đồ sau:",
+        "image": "quizzes/images/c7_239_p8_q20.png",
+        "table_html": null,
+        "items": {
+          "a": "Ion hydrogencarbonate được tạo thành tại tháp carbonate hoá.",
+          "b": "Ở giai đoạn làm lạnh, NaHCO3 được tách biệt bằng phương pháp kết tủa.",
+          "c": "Phản ứng chuyển hoá NaHCO3 thành Na2CO3 là phản ứng toả nhiệt.",
+          "d": "Ammonia và carbon dioxide được sử dụng quay vòng trong quá trình sản xuất."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Quá trình Solvay đóng vai trò quan trọng trong công nghiệp để sản xuất NaHCO3 và Na2CO3.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên liệu chính của quá trình Solvay là đá vôi, muối ăn, ammonia, nước.",
+          "b": "Dựa trên tính lưỡng tính của NaHCO3 để chuyển hoá chất này thành Na2CO3.",
+          "c": "Quá trình Solvay đã tái sử dụng các sản phẩm trung gian như NH3 và CO2.",
+          "d": "NaHCO3 được tách biệt khỏi hệ phản ứng bằng phương pháp kết tinh."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Soda là hoá chất được sử dụng rộng rãi trong ngành công nghiệp hoá chất, hiện nay ở Việt Nam trung bình cần 5.105 tấn/năm. Phương pháp Solvay với nguyên liệu đầu vào là đá vôi và muối ăn nên giá thành rẻ, phù hợp với sản xuất tại Việt Nam.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Soda được dùng để làm mềm nước cứng, sản xuất thuỷ tinh, giấy, hoá chất,…",
+          "b": "Phương pháp Solvay giảm thiểu tác động tới môi trường do tuần hoàn tái sử dụng các sản phẩm trung gian như NH3, CO2,…",
+          "c": "Trong phương pháp Solvay, NH3 được tái chế qua phương trình hoá học sau: 2NH4Cl + CaO -> 2NH3 + CaCl2 + H2O.",
+          "d": "Phương pháp Solvay chỉ xảy ra theo một giai đoạn sau: 2NaCl + 2NH3 + CO2 + H2O -> 2NH4Cl + Na2CO3."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 23,
+        "question": "Tại nhà máy giấy Bãi Bằng có xưởng sản xuất xút – chlorine với công suất lớn nhất trong cả nước. Xút được dùng cho việc nấu bột giấy, chlorine dùng cho việc tẩy trắng bột giấy. Nước muối đi vào thùng điện phân có hàm lượng 316 g/L. Dung dịch thu được sau điện phân có chứa sodium hidroxide với hàm lượng 100 g/L. Giả sử muối ăn là tinh khiết, thể tích dung dịch điện phân không thay đổi.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hàm lượng muối ăn còn lại sau điện phân là 146,25 g/L.",
+          "b": "Hiệu suất chuyển hoá muối trong thùng điện phân 46,28%.",
+          "c": "Phương trình điện phân dung dịch muối ăn (có màng ngăn xốp), sản phẩm thu được khí H2 sinh ra ở cathode còn Cl2 sinh ra anode.",
+          "d": "Khí Cl2 sinh ra dẫn vào dung dịch KI có chứa sẵn hồ tinh bột. Hiện tượng xảy ra làm xanh hồ tinh bột."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Quặng sylvinite là một khoáng chất phổ biến có thành phần chính là NaCl-KCl. Sự phụ thuộc của độ tan các muối vào nhiệt độ được biểu diễn ở đồ thị sau.",
+        "image": "quizzes/images/c7_239_p9_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Độ tan của KCl giảm chậm khi giảm nhiệt độ từ 100 °C về 0 °C.",
+          "b": "Tách được KCl khỏi dung dịch với NaCl bằng phương pháp kết tinh.",
+          "c": "Độ tan của NaCl tăng nhanh khi tăng nhiệt độ từ 0 °C đến 100 °C.",
+          "d": "Độ tan của KCl giảm nhanh hơn của NaCl khi giảm nhiệt độ từ 100 °C về 0 °C."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Hòa tan hoàn toàn 2,3 gam kim loại Na vào 197,8 gam nước thu được khí dung dịch A và giải phóng khí H2. Trung hòa dung dịch A bằng 200 mL dung dịch HCl x M thu được dung dịch C.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch tạo thành trong C có pH = 7.",
+          "b": "Hiện tượng xảy ra khi nhỏ vài giọt dung dịch AgNO3 vào dung dịch C sẽ xuất hiện kết tủa trắng.",
+          "c": "Giá trị của x = 0,2 M.",
+          "d": "Nồng độ phần trăm của chất trong A là 2%."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các đặc điểm về tính chất vật lí: (a) Là kim loại dễ nóng chảy; (b) Thuộc loại kim loại mềm (dễ cắt bằng dao, kéo); (c) Có nhiệt nóng chảy và nhiệt độ sôi cao; (d) Thuộc loại kim loại nhẹ. Có bao nhiêu đặc điểm đúng với các kim loại kiềm (từ lithium đến caesium)?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Cho dây các hợp chất của kim loại nhóm IA: Na2CO3, NaHCO3, KOH, K2SO4, K2CO3 và KHCO3. Có bao nhiêu chất trong dãy trên thoả mãn cả hai tính chất sau: + Tác dụng với dung dịch HCl tạo ra khí Y làm đục nước vôi trong. + Đốt trên ngọn lửa đèn khí thấy ngọn lửa có màu tím.",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 3,
+        "question": "Những lĩnh vực nào sau đây ứng dụng nhiều kim loại nhóm IA và các hợp chất của chúng? (a) xây dựng, công nghiệp ô tô, luyện kim. (b) sản xuất pháo hoa. (c) sản xuất phân bón. (d) chế biến thực phẩm. (e) pin, đồng hồ nguyên tử.",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Cho các phát biểu nào sau về các nguyên tố nhóm IA: (a) Có cấu hình electron lớp ngoài cùng là ns1 (n > 1). (b) Có số oxi hoá là +1 hoặc +2 trong các hợp chất. (c) Có tính khử mạnh. (d) Có bán kính nguyên tử nhỏ. (e) Còn được gọi là các kim loại kiềm. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phát biểu sau: (a) Kim loại M trong cặp oxi hoá – khử M+/M có thể điện cực chuẩn rất âm. (b) Mềm và dễ nóng chảy. (c) Có nhiều electron hoá trị nên dễ dàng nhường electron. (d) Lực hút của hạt nhân đối với electron hoá trị trong kim loại kiềm yếu hơn so với lực hút tương ứng ở các kim loại nhóm khác. (e) Có cấu trúc tinh thể rỗng. Số đặc điểm chung của các kim loại kiềm (M) có thể giúp dự đoán chúng đều có tính khử mạnh là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Cho các phát biểu sau: (a) Soda là chất bột màu trắng, tan trong nước tạo môi trường trung tính. (b) Soda có thể được dùng để làm mềm nước cứng. (c) Soda bền với nhiệt hơn so với baking soda. (d) Chất béo có thể bị thuỷ phân trong dung dịch soda tạo thành xà phòng. (e) Có thể dùng baking soda thay cho soda trong việc tẩy rửa lớp dầu, mỡ bám vào bồn rửa. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 7,
+        "question": "Giá trị biến thiên enthalpy tạo thành chuẩn (kJ.mol–1) của NaHCO3(s), Na2CO3(s), CO2(g) và H2O(g) lần lượt là –950,81; –1 130,70; –393,51 và –241,80. Tính giá trị biến thiên enthalpy chuẩn của phản ứng sau: (Làm tròn kết quả đến hàng đơn vị). 2NaHCO3(s) -> Na2CO3(s) + H2O(g) + CO2(g)",
+        "image": null,
+        "table_html": null,
+        "answer": "136"
+      },
+      {
+        "id": 8,
+        "question": "Xét phản ứng nhiệt phân NaHCO3 thành Na2CO3 trong quá trình Solvay: 2NaHCO3(s) ot -> Na2CO3(s) + CO2(g) + H2O(g); o r 298H 135,6 kJ =+ Nhiệt lượng cần cung cấp để nhiệt phân 1 kg NaHCO3 theo phản ứng trên là bao nhiêu? (Làm tròn kết quả đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "807"
+      },
+      {
+        "id": 9,
+        "question": "Độ tan của NaHCO3 ở 20 oC và ở 40 oC lần lượt là 9,6 g/100 g nước và 12,7 g/100 g nước. Khi giảm nhiệt độ của 112,7 gam dung dịch NaHCO3 bảo hòa từ 40 oC về 20 oC thì khối lượng muối NaHCO3 kết tinh là bao nhiêu gam?",
+        "image": null,
+        "table_html": null,
+        "answer": "3,1"
+      },
+      {
+        "id": 10,
+        "question": "Độ hoà tan của NaHCO3 ở 20 °C và 60 °C lần lượt là 9,6 và 16,5 g/100 g H2O. Để 1 tấn dung dịch NaHCO3 bão hoà ở 60 °C làm nguội về 20 °C (giả thiết không có sự bay hơi nước, thu được dung dịch X và a kg chất rắn khan. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "59,2"
+      }
+    ]
+  }
+}

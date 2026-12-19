@@ -1,0 +1,1351 @@
+{
+  "lesson_id": "c2_61",
+  "section": "c2",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ CARBOHYDRATE 01",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "complete",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Carbohydrate là hợp chất hữu cơ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chứa đồng thời nhóm amino và nhóm carboxyl.",
+          "B": "chứa đồng thời nhóm hydroxy và nhóm carboxyl.",
+          "C": "tạp chức, thường có công thức chung là Cn(H2O)m.",
+          "D": "đa chức, chứa nhiều nhóm hydroxy liên tiếp."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Chất nào sau đây không thuộc nhóm hợp chất carbohydrate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Glucosamine.",
+          "C": "Fructose.",
+          "D": "Glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Chất nào sau đây thuộc loại monosaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Maltose.",
+          "D": "Cellulose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Chất nào sau đây thuộc loại monosaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Cellulose.",
+          "C": "Fructose.",
+          "D": "Saccharose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Glucose và fructose thuộc loại carbohydrate nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Monosaccharide.",
+          "B": "Disaccharide.",
+          "C": "Polysaccharide.",
+          "D": "Oligosaccharide."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Chất nào sau đây là disaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Tinh bột.",
+          "D": "Cellulose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Chất nào sau đây thuộc loại disaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cellulose.",
+          "B": "Saccharose.",
+          "C": "Glucose.",
+          "D": "Fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Carbohydrate nào sau đây thuộc loại polysaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Fructose.",
+          "D": "Glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Carbohydrate nào sau đây thuộc loại polysaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Tinh bột.",
+          "C": "Fructose.",
+          "D": "Saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Tinh bột là hợp chất thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "disaccharide.",
+          "B": "monosaccharide.",
+          "C": "polysaccharide.",
+          "D": "triglyceride."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Carbohydrate nhất thiết phải chứa nhóm chức của",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "alcohol.",
+          "B": "ketone.",
+          "C": "amine.",
+          "D": "aldehyde."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Glucose là một loại monosaccharide có nhiều trong quả nho chín. Công thức phân tử của glucose là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H4O2.",
+          "B": "(C6H10O5)n.",
+          "C": "C12H22O11.",
+          "D": "C6H12O6."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Fructose là một loại monosaccharide có nhiều trong mật ong, vị ngọt sắc. Công thức phân tử của fructose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H12O6.",
+          "B": "C2H4O2.",
+          "C": "C12H22O11.",
+          "D": "(C6H10O5)n."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Công thức phân tử chung của glucose và fructose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H10O5.",
+          "B": "C6H12O6",
+          "C": "C5H10O5.",
+          "D": "C12H22O11"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Số nguyên tử hydrogen trong phân tử fructose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "10.",
+          "B": "12.",
+          "C": "22.",
+          "D": "6."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Số nguyên tử carbon trong phân tử fructose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "22.",
+          "B": "6.",
+          "C": "12.",
+          "D": "11."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Fructose có bao nhiêu nhóm hydroxy trong cấu tạo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "5.",
+          "D": "6."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Carbohydrate nào sau đây là thành phần chính của mật ong?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Maltose.",
+          "C": "Saccharose.",
+          "D": "Fructose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 19,
+        "question": "Glucose là chất dinh dưỡng và được dùng làm thuốc tăng lực cho người già, trẻ em và người ốm. Số nguyên tử carbon trong phân tử glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6.",
+          "B": "11.",
+          "C": "5.",
+          "D": "12."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "question": "Số nguyên tử oxygen trong phân tử glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "12.",
+          "B": "6.",
+          "C": "5.",
+          "D": "10"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Số nguyên tử hydrogen trong phân tử glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "11.",
+          "B": "22.",
+          "C": "6.",
+          "D": "12."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Số nguyên tử carbon trong phân tử glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "10.",
+          "C": "6.",
+          "D": "12."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "question": "Nhóm chức nào sau đây không có trong cấu tạo của glucose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Aldehyde.",
+          "B": "Hydroxy.",
+          "C": "Ketone.",
+          "D": "Hemiacetal."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 24,
+        "question": "Đồng phân của glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "saccharose.",
+          "B": "cellulose.",
+          "C": "fructose.",
+          "D": "maltose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "Chất nào sau đây là đồng phân của glucose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Fructose.",
+          "C": "Cellulose.",
+          "D": "Saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Ở điều kiện thường, chất nào sau đây dễ tan trong nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tristearin.",
+          "B": "Cellulose.",
+          "C": "Glucose.",
+          "D": "Tinh bột."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 27,
+        "question": "Chất phản ứng được với AgNO3/NH3, đun nóng tạo ra kim loại Ag là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "saccharose.",
+          "C": "cellulose.",
+          "D": "tinh bột."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "Trong điều kiện thích hợp glucose lên men tạo thành khí CO2 và",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH.",
+          "B": "CH3COOH.",
+          "C": "HCOOH.",
+          "D": "CH3CHO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 29,
+        "question": "Khi bị ốm, mất sức, nhiều người bệnh thường được truyền dịch đường để bổ sung nhanh năng lượng. Chất trong dịch truyền có tác dụng trên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Fructose.",
+          "D": "Maltose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 30,
+        "question": "Để tráng một lớp bạc lên ruột phích, người ta cho chất X phản ứng với lượng dư dung dịch AgNO3 trong NH3, đun nóng. Chất X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "glucose.",
+          "C": "tinh bột.",
+          "D": "saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 31,
+        "question": "Chất nào sau đây không phản ứng với AgNO3/NH3?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Formic acid.",
+          "B": "Glucose.",
+          "C": "Tripalmitin.",
+          "D": "Acetic aldehyde."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 32,
+        "question": "Dung dịch chất nào sau đây hòa tan Cu(OH)2, thu được dung dịch có màu xanh lam?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fructose.",
+          "B": "Propyl alcohol.",
+          "C": "Anbumin.",
+          "D": "Propan-1,3-diol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 34,
+        "question": "Glucose quan trọng đối với cơ thể sống vì nó",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "là nguồn cung cấp nước và carbon dioxide.",
+          "B": "cung cấp năng lượng cho quá trình sinh hoá tế bào.",
+          "C": "xúc tác cho các quá trình sinh hoá.",
+          "D": "làm giảm quá trình oxi hoá của gốc tự do."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "Công thức nào dưới đây mô tả đúng cấu tạo của fructose ở dạng mạch hở?",
+        "image": "quizzes/images/c2_61_p2_q35.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "Công thức nào dưới đây phù hợp với công thức cấu tạo của  -glucose?",
+        "image": "quizzes/images/c2_61_p2_q36.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "A"
+      },
+      {
+        "id": 37,
+        "question": "Trong công thức của fructose ở hình dưới Nhóm-OH hemiketal là nhóm OH− được đánh số",
+        "image": "quizzes/images/c2_61_p3_q37.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 38,
+        "question": "Cặp chất nào sau đây không phải là đồng phân của nhau?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethyl alcohol và dimethyl ether",
+          "B": "Glucose và fructose",
+          "C": "Saccharose và cellulose",
+          "D": "2-methylpropan-1-ol và butan-2-ol"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Để chứng minh trong phân tử của glucose có nhiều nhóm hydroxy, người ta cho dung dịch glucose phản ứng với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "kim loại Na.",
+          "B": "AgNO3 trong dung dịch NH3, đun nóng.",
+          "C": "nước bromine.",
+          "D": "Cu(OH)2 ở nhiệt độ thường."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 40,
+        "question": "Glucose và fructose đều",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "có nhóm -CH=O trong phân tử.",
+          "B": "có công thức phân tử C6H10O5.",
+          "C": "thuộc loại disaccharide.",
+          "D": "có phản ứng tráng bạc."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 41,
+        "question": "Dung dịch glucose không có tính chất hoá học nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng với Cu(OH)2.",
+          "B": "Phản ứng với thuốc thử Tollens.",
+          "C": "Phản ứng với nước bromine.",
+          "D": "Phản ứng thuỷ phân."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 42,
+        "question": "Cho các phát biểu sau: (a) Glucose phản ứng với Cu(OH)2 trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch. (b) Trong môi trường acid, glucose và fructose có thể chuyển hóa lẫn nhau. (c) Có thể phân biệt glucose và fructose bằng phản ứng với nước bromine. (d) Trong dung dịch, glucose và fructose đều hòa tan Cu(OH)2 ở nhiệt độ thường cho dung dịch màu xanh lam. (e) Fructose là hợp chất đa chức. (g) Có thể điều chế ethyl alcohol từ glucose bằng phương pháp lên men. Số phát biểu đúng là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "5.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "Có thể phân biệt glucose và fructose bằng cách cho từng chất tác dụng với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu(OH)2 trong môi trường kiềm, đun nóng.",
+          "B": "Thuốc thử Tollens.",
+          "C": "Dung dịch chứa Cu(OH)2.",
+          "D": "Nước bromine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 44,
+        "question": "Monosaccharide X dùng trong công nghiệp để tráng bạc lên bề mặt thuỷ tinh trong sản xuất ruột phích. Cùng với Ag, sản phẩm hữu cơ được tạo thành khi cho X tác dụng với lượng dư dung dịch AgNO3 trong NH3 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ammonium carbonate.",
+          "B": "ammonium gluconate.",
+          "C": "gluconic acid.",
+          "D": "khí carbon dioxide."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 45,
+        "question": "Cho hai chất M1 và M2 có công thức cấu tạo như sau: M1 M2 Sản phẩm tạo thành khi dẫn khí hydrogen chloride vào dung dịch của glucose trong methanol.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "không là M1 hoặc M2.",
+          "B": "chỉ là M1.",
+          "C": "chỉ là M2.",
+          "D": "là hỗn hợp của M1 và M2."
+        },
+        "answer": "D",
+        "key_note": "Thiếu hình công thức M1, M2 (α/β-methyl glucoside); theo SGK GDPT 2018 tạo hỗn hợp 2 đồng phân α và β."
+      },
+      {
+        "id": 46,
+        "question": "Nhận xét nào dưới dây là không đúng khi nói về glucose và frucrose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều tạo được dung dịch màu xanh lam khi tác dụng với Cu(OH)2 trong môi trường kiềm.",
+          "B": "Đều tạo được kết tủa đỏ gạch Cu2O khi tác dụng với Cu(OH)2, đun nóng trong môi trường kiềm.",
+          "C": "Đều làm mất màu nước bromine.",
+          "D": "Đều xảy ra phản ứng tráng bạc khi tác dụng với thuốc thử Tollens."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "Tinh thể chất rắn X vị ngọt, dễ tan trong nước. X có nhiều trong các bộ phận của cây đặc biệt là quả chín. Oxi hóa chất X bằng nước bromine thu được chất hữu cơ Y. Tên gọi của X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "fructose và gluconic acid.",
+          "B": "glucose và gluconic acid.",
+          "C": "glucose và ammonium gluconate.",
+          "D": "saccharose và glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Cho sơ đồ chuyển hoá: Glucose → X → Y → CH3COOH. Hai chất X, Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3CH2OH và CH2=CH2.",
+          "B": "CH3CHO và CH3CH2OH.",
+          "C": "CH3CH2OH và CH3CHO.",
+          "D": "CH3CH(OH)COOH và CH3CHO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 49,
+        "question": "Phát biểu nào sau đây về fructose không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fructose có công thức phân tử C6H12O6.",
+          "B": "Fructose phản ứng được với Cu(OH)2 trong môi trường kiềm ở điều kiện thường.",
+          "C": "Fructose thuộc loại monosaccharide.",
+          "D": "Fructose làm mất màu nước bromine ở điều kiện thường."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 50,
+        "question": "Phát biểu nào sau đây về glucose không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose phản ứng được với thuốc thử Tollens.",
+          "B": "Glucose phản ứng được với nước bromine.",
+          "C": "Glucose có công thức phân tử C6H12O6.",
+          "D": "Glucose thuộc loại disaccharide."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 51,
+        "question": "Phát biểu nào sau đây không đúng về glucose và fructose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Chúng đều có công thức phân tử C6H12O6.",
+          "B": "Chúng đều là các hợp chất carbohydrate.",
+          "C": "Chúng đều là các monoaccharide.",
+          "D": "Chúng có tính chất hóa học tương tự nhau."
+        },
+        "answer": "D",
+        "key_note": "Đề gốc thiếu phân biệt rõ (cả 4 ý gần đúng, C lỗi chính tả 'monoaccharide'); tạm chọn D vì khác nhau về phản ứng với nước Br2."
+      },
+      {
+        "id": 52,
+        "question": "Trong môi trường kiềm, glucose và fructose có thể chuyển hoá lẫn nhau. Điều đó chứng tỏ hai chất này",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "đều phản ứng với thuốc thử Tollens.",
+          "B": "đều là những disaccharide.",
+          "C": "đều làm mất màu nước bromine.",
+          "D": "đều không có nhóm hydroxy."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 53,
+        "question": "Trong các phát biểu sau đây, phát biểu nào không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose và fructose là hai đồng phân cấu tạo.",
+          "B": "Saccharose và maltose là hai đồng phân cấu tạo.",
+          "C": "Tinh bột và cellulose là hai đồng phân cấu tạo.",
+          "D": "Glucose, fructose, saccharose, maltose, tinh bột, cellulose đều là carbohydrate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 54,
+        "question": "Hormone nào sau đây làm giảm lượng glucose trong máu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Adrenaline.",
+          "B": "Thyroxine.",
+          "C": "Insuline.",
+          "D": "Oxytocine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 55,
+        "question": "Tuyến nội tiết nào sau đây giữ cho nồng độ glucose trong máu ổn định?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tuyến yên.",
+          "B": "Tuyến tụy.",
+          "C": "Tuyến thượng thận.",
+          "D": "Tuyến giáp."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 56,
+        "question": "Nồng độ glucose trong máu là 6 mmol/L có nghĩa 1 dL máu chứa bao nhiêu mg glucose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1080,0.",
+          "B": "108,0.",
+          "C": "10800,0.",
+          "D": "10,8."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 57,
+        "question": "Cho các phát biểu sau về glucose và fructose: (1) Glucose và fructose là hai đồng phân lập thể. (2) Fructose còn được gọi là đường trái cây và là carbohydrate tự nhiên có vị ngọt nhất. (3) Glucose là carbohydrate mà có thể sử dụng làm nhiên liệu. (4) Người mắc bệnh đái tháo đường có lượng glucose trong máu cao hơn mức bình thường. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 58,
+        "question": "Cho các phát biểu sau: (1) Glucose và fructose không tham gia phản ứng thủy phân. (2) Có thể phân biệt glucose và fructose bằng nước bromine. (3) Carbohydrate là những hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H2O)m. (4) Chất béo không phải carbohydrate. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 59,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 5 giọt dung dịch CuSO4 0,5% vào ống nghiệm sạch. Bước 2: Thêm 1 mL dung dịch NaOH 10% vào ống nghiệm, lắc đều; gạn phần dung dịch, giữ lại kết tủa. Bước 3: Thêm tiếp 2 mL dung dịch glucose 1% vào ống nghiệm, lắc đều. Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sau bước 3, kết tủa đã bị hòa tan, thu được dung dịch màu xanh lam.",
+          "B": "Nếu thay dung dịch NaOH ở bước 2 bằng dung dịch KOH thì hiện tượng ở bước 3 vẫn tương tự.",
+          "C": "Thí nghiệm trên chứng minh glucose có tính chất của aldehyde.",
+          "D": "Ở bước 3, nếu thay glucose bằng fructose thì hiện tượng xảy ra vẫn tương tự."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 60,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch NH3, lắc đều cho đến khi kết tủa tan hết. Bước 3: Thêm tiếp khoảng 1 mL dung dịch glucose 1% vào ống nghiệm; đun nóng nhẹ. Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sản phẩm hữu cơ thu được sau bước 3 là ammonium gluconate.",
+          "B": "Thí nghiệm trên chứng minh glucose có tính chất của polyalcohol.",
+          "C": "Sau bước 3, có lớp bạc kim loại bám trên thành ống nghiệm.",
+          "D": "Trong phản ứng ở bước 3, glucose đóng vai trò là chất khử."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cùng với chất béo và protein, carbohydrate là một trong ba nguồn cung cấp dinh dưỡng cần thiết cho cơ thể.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Carbohydrate thuộc loại hợp chất hữu cơ đa chức.",
+          "b": "Carbohydrate thuộc loại hợp chất hữu cơ tạp chức.",
+          "c": "Carbohydrate thường có công thức chung là Cn(H2O)m.",
+          "d": "Một số carbohydrate thường gặp như glucose, tripalmitin, saccharose, tinh bột, …"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Carbohydrate được chia thành 3 loại: monosacchride, disaccharide, polysaccharide.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tắc phân loại carbohydrate dựa trên tính chất vật lí của carbohydrate.",
+          "b": "Monosacchride là những carbohydrate không bị thủy phân như glucose, fructose.",
+          "c": "Disaccharid là những carbohydrate bị thủy phân hoàn toàn mỗi phân tử tạo thành ba phân tử monosaccharide như saccharose, maltose.",
+          "d": "Polysaccharide là những carbohydrate bị thủy phân hoàn toàn mỗi phân tử tạo thành nhiều phân tử monosaccharide như tinh bột, cellulose."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Xét các phát biểu về carbohydrate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose là những đường không thể bị thuỷ phân.",
+          "b": "Fructose có cấu tạo hoá học hoàn toàn giống với glucose.",
+          "c": "Saccharose và maltose là những disaccharide.",
+          "d": "Tinh bột và cellulose là những polysaccharide."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cho các phát biểu về carbohydrate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các loại carbohydrate đều tan hoàn toàn trong nước.",
+          "b": "Một số đường đơn (monosaccharide) có vị ngọt.",
+          "c": "Carbohydrate chỉ được tìm thấy trong thực phẩm có nguồn gốc thực vật.",
+          "d": "Glucose và fructose đều là chất rắn, vị ngọt, tan tốt trong nước."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Glucose là một trong những monosaccharide.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose là chất rắn, vị ngọt, dễ tan trong nước.",
+          "b": "Glucose có trong các bộ phận của cây đặc biệt có nhiều ở cánh và nhụy hoa.",
+          "c": "Glucose có trong máu người và động vật.",
+          "d": "Nồng độ glucose trong máu người trưởng thành khoảng 7 – 10 mmol/L."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Glucose có nhiều ứng dụng trong đời sống.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất dinh dưỡng quan trọng đối với con người.",
+          "b": "Làm thực phẩm và đồ uống.",
+          "c": "Tráng gương, tráng ruột phích, sản xuất ethanol.",
+          "d": "Pha chế nước muối, có khả năng sát khuẩn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Ứng dụng của glucose dựa trên những tính chất của glucose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose là chất dinh dưỡng quan trọng của con người do có thể hấp thụ trực tiếp vào máu để đi đến các mô và tế bào của cơ thể.",
+          "b": "Glucose dùng làm thực phẩm và đồ uống do có vị ngọt và không tan trong nước.",
+          "c": "Glucose dùng để tráng gương, tráng ruột phích do glucose có phản ứng với thuốc thử Tollens tạo thành kim loại bạc.",
+          "d": "Glucose dùng để sản xuất ethanol do có phản ứng lên men tạo thành ethanol."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Fructose là một trong những monosaccharide.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở điều kiện thường, fructose là chất rắn, vị ngọt, dễ tan trong nước.",
+          "b": "Fructose có nhiều trong mật ong và các loại quả chín như dứa, xoài, …",
+          "c": "Fructose có vị ngọt hơn glucose.",
+          "d": "Vị ngọt sắc của mật ong là do glucose gây nên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Fructose có nhiều ứng dụng trong đời sống.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cung cấp năng lượng cho tế bào.",
+          "b": "Sản xuất ethanol.",
+          "c": "Sản xuất siro, kẹo, mứt.",
+          "d": "Sản xuất nước trái cây đóng hộp."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Xét các phát biểu về glucose và fructose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose đều có công thức phân tử là C6H12O6.",
+          "b": "Glucose và fructose đều tồn tại dạng mạch hở và mạch vòng.",
+          "c": "Glucose và fructose đều là pentahydroxy aldehyde.",
+          "d": "Dạng vòng của glucose và fructose đều là vòng sáu cạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Glucose có cấu tạo cả dạng mạch hở và mạch vòng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của glucose là C6H12O6.",
+          "b": "Dạng mạch hở glucose có 5 nhóm -OH cạnh nhau và 1 nhóm -CHO.",
+          "c": "Dạng mạch vòng glucose có 2 dạng α và β đều là vòng 6 cạnh.",
+          "d": "Trong dung dịch dạng mạch hở và mạch vòng có thể chuyển hóa qua lại lẫn nhau trong đó dạng tồn tại chủ yếu của glucose là dạng mạch hở."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 12,
+        "question": "Fructose có cấu tạo cả dạng mở hở và mạch vòng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Fructose là đồng phân của glucose.",
+          "b": "Dạng mạch hở fructose có 5 nhóm -OH cạnh nhau và 1 nhóm -CO-.",
+          "c": "Dạng mạch vòng fructose có 2 dạng α và β đều là vòng 6 cạnh.",
+          "d": "Trong dung dịch dạng mạch hở và mạch vòng có thể chuyển hóa qua lại lẫn nhau trong đó dạng tồn tại chủ yếu của fructose là dạng mạch vòng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Phát biểu về tính chất hoá học của glucose và fructose:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đều phản ứng được với thuốc thử Tollens.",
+          "b": "Đều làm mất màu nước bromine.",
+          "c": "Dung dịch mỗi chất đều hoà tan được Cu(OH)2.",
+          "d": "Đều phản ứng được với Cu(OH)2 trong kiềm nóng tạo kết tủa đỏ gạch."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Cho các phát biểu về glucose và fructose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Fructose phản ứng với thuốc thử Tollens sinh ra ammonium gluconate.",
+          "b": "Glucose phản ứng với Cu(OH)2 trong dung dịch NaOH nóng tạo sodium gluconate.",
+          "c": "Glucose phản ứng với nước bromine tạo gluconic acid.",
+          "d": "Lên men rượu glucose sinh ra ethanol và carbon dioxide."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Glucose và fructose là hai monosaccharide có cấu tạo cả dạng mạch hở và mạch vòng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dạng mạch hở glucose và fructose đều có 5 nhóm -OH và 1 nhóm -CHO.",
+          "b": "Dạng mạch vòng glucose và fructose đều có nhóm -OH hemiacetal (hoặc hemiketal).",
+          "c": "Trong dung dịch, glucose và fructose đều tồn tại chủ yếu ở dạng mạch vòng 6 cạnh.",
+          "d": "Trong môi trường acid, glucose và fructose có thể chuyển hóa qua lại lẫn nhau."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Glucose có tính chất hóa học của alcohol đa chức và aldehyde.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose có khả năng hòa tan Cu(OH)2 trong môi trường kiềm tạo thành dung dịch có màu xanh lam ở điều kiện thường.",
+          "b": "Glucose có khả năng phản ứng với AgNO3/NH3 dư khi đun nóng tạo kết tủa bạc trắng sáng.",
+          "c": "Khi đun nóng, glucose có phản ứng với Cu(OH)2 trong môi trường kiềm tạo kết tủa vàng.",
+          "d": "Glucose không làm mất màu nước bromine ở điều kiện thường."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Ngoài các tính chất hóa học của alcohol đa chức và aldehyde, glucose còn có các tính chất khác.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose có khả năng phản ứng với methanol khi có mặt HCl khan tạo thành ethyl glucoside.",
+          "b": "Phản ứng của methanol với glucose khi có mặt HCl khan xảy ra tại nhóm -OH hemiacetal.",
+          "c": "Glucose có khả năng lên men tạo thành ethanol theo phản ứng C6H12O6 enzyme -> 2C2H5OH + 2CO2.",
+          "d": "Glucose có khả năng lên men tạo thành lactic acid có công thức CH2OHCH2COOH."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Fructose là monosaccharide có nhiều tính chất hóa học quan trọng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Fructose có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo thành dung dịch xanh lam.",
+          "b": "Fructose không có nhóm -CHO nhưng vẫn có khả năng tham gia phản ứng tráng bạc.",
+          "c": "Fructose có khả năng làm mất màu nước bromine.",
+          "d": "Fructose có phản ứng với Cu(OH)2 trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Glucose và fructose có những tính chất hóa học giống và khác nhau.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose đều có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam.",
+          "b": "Có thể phân biệt được glucose và fructose bằng thuốc thử Tollens.",
+          "c": "Có thể phân biện glucose và fructose bằng nước bromine.",
+          "d": "Glucose và fructose đều có khả năng phản ứng với Cu(OH)2 trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch chứng tỏ cả glucose và fructose đều có nhóm -CHO trong phân tử."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 20,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 5 giọt dung dịch CuSO4 0,5% vào ống nghiệm sạch. Bước 2: Thêm 1 mL dung dịch NaOH 10% vào ống nghiệm, lắc đều; gạn phần dung dịch, giữ lại kết tủa. Bước 3: Thêm tiếp 2 mL dung dịch glucose 1% vào ống nghiệm, lắc đều.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 3, kết tủa đã bị hòa tan, thu được dung dịch màu xanh lam.",
+          "b": "Ở bước 2, trong ống nghiệm xuất hiện kết tủa màu xanh.",
+          "c": "Ở bước 3, glucose bị oxygen hóa thành gluconic acid.",
+          "d": "Thí nghiệm trên chứng minh glucose có nhiều nhóm OH liền kề nhau."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch NH3, lắc đều cho đến khi kết tủa tan hết. Bước 3: Thêm tiếp khoảng 1 mL dung dịch glucose 1% vào ống nghiệm, đun nóng nhẹ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sản phẩm hữu cơ thu được sau bước 3 là sorbitol (CH2OH – (CHOH)4 – CH2OH).",
+          "b": "Thí nghiệm trên chứng minh glucose có tính chất của aldehyde.",
+          "c": "Sau bước 3, có lớp bạc kim loại bám trên thành ống nghiệm.",
+          "d": "Ở bước 3, có thể thay việc đun nóng nhẹ bằng cách ngâm ống nghiệm trong nước nóng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Xét các phát biểu về glucose và fructose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose là đồng phân cấu tạo của nhau.",
+          "b": "Glucose và fructose là carbohydrate thuộc nhóm monosaccharide.",
+          "c": "Có thể phân biệt glucose và fructose bằng thuốc thử Tollens.",
+          "d": "Glucose và fructose đều thuộc loại hợp chất polyhydroxy carbonyl."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Xét các phát biểu về glucose và fructose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose đều có công thức phân tử là C6H12O6.",
+          "b": "Phân tử glucose và fructose đều chứa nhóm chức hydroxy và nhóm chức carbonyl.",
+          "c": "Ở dạng mạch hở, trong phân tử glucose có nhóm chức aldehyde, còn trong phân tử fructose có nhóm chức ketone.",
+          "d": "Có thể phân biệt glucose và fructose bằng nước bromine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Biểu đồ dưới đây biểu diễn lượng đường huyết trước, trong và sau quá trình tập thể dục của một người khỏe mạnh, không mắc bệnh đái tháo đường.",
+        "image": "quizzes/images/c2_61_p8_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Quá trình tập thế dục diễn ra trong khoảng 70 phút.",
+          "b": "Lượng đường huyết giảm khi bắt đầu tập thể dục và xuống mức thấp nhất sau 20 phút tập.",
+          "c": "Lượng đường huyết tăng lên mức cao nhất sau khi tập thể dục được 55 phút.",
+          "d": "Sau khi tập thể dục xong, lượng đường huyết có xu hướng giảm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Lương khô (bánh lương khô) là một loại thực phẩm được làm sẵn và ép khô thành bánh với thành phần chủ yếu là tinh bột, đường, chất béo, protein. Lương khô thường được dùng khi hành quan, dã ngoại, … do có ưu điểm là dễ dự trữ, bảo quản và sử dụng tiện lợi. Thông tin về thành phần dinh dưỡng của một loại lượng khô như sau: Cho biết: 1 gam carbohydrate, lipid, protein cung cấp năng lượng lần lượt là 4 kcal, 9 kcal và 4 kcal.",
+        "image": "quizzes/images/c2_61_p8_q25.png",
+        "table_html": null,
+        "items": {
+          "a": "Thành phần chính của lương khô là carbohydrate.",
+          "b": "100 gam lượng khô cung cấp năng lượng từ 280 – 320 kcal.",
+          "c": "Hàm lượng chất béo trong mẫu lương khô luôn dưới 10%.",
+          "d": "Trong mẫu lương khô, protein cung cấp năng lượng nhiều hơn chất béo."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 33,
+        "question": "Chất nào sau đây có thể điều chế từ glucose qua quá trình lên men? A. Ethanol. C. Methane. B. Lactic acid. D. Fructose.",
+        "image": null,
+        "table_html": null,
+        "answer": "AB",
+        "key_note": "Câu TN (lẽ ra ở Phần I) bị lọt vào Phần III; lên men glucose có thể tạo ethanol (A) hoặc lactic acid (B)."
+      },
+      {
+        "id": 1,
+        "question": "Glucose là một monosaccharide có nhiều trong các loại hoa quả chín. Phân tử khối của glucose bằng bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "180"
+      },
+      {
+        "id": 2,
+        "question": "Fructose là một monosaccharide tạo nên vị ngọt sắc của mật ong. Phân tử khối của fructose bằng bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "180"
+      },
+      {
+        "id": 3,
+        "question": "Phần trăm khối lượng carbon trong glucose là a%. Giá trị của a bằng bao nhiêu? (Làm tròn kết quả đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "40"
+      },
+      {
+        "id": 4,
+        "question": "Phần trăm khối lượng oxygen trong fructose là a%. Giá trị của a bằng bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "53,3"
+      },
+      {
+        "id": 5,
+        "question": "Cho các chất: (1) methanol, (2) glycerol, (3) glucose, (4) maltose, (5) acetic acid, (6) fructose, (7) cellulose. Sắp xếp các chất thuộc loại carbohydrate theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "3467"
+      },
+      {
+        "id": 6,
+        "question": "Cho dãy các chất: (1) acetaldehyde, (2) acethylene, (3) glucose, (4) acetic acid, (5) methyl acetate. Hãy sắp xếp các chất trong dãy có khả năng tham gia phản ứng tráng bạc theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "13"
+      },
+      {
+        "id": 7,
+        "question": "Cho các chất: (1) methanol, (2) ethylene glycol, (3) formic aldehyde, (4) glucose, (5) acetic acid, (6) triolein, (7) fructose. Hãy sắp xếp các chất tác dụng với Cu(OH)2 trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "347"
+      },
+      {
+        "id": 8,
+        "question": "Cho các chất: (1) ethyl alcohol, (2) glycerol, (3) glucose, (4) dimethyl ether và (5) formic acid. Hãy sắp xếp các chất tác dụng được với Cu(OH)2 theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 9,
+        "question": "Cho các chất: (1) acetylene, (2) ethyl alcohol, (3) phenol, (4) vinyl acetate, (5) glucose, (6) fructose. Có bao nhiêu chất làm mất màu nước bromine ở điều kiện thường?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 10,
+        "question": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ 1 tới 4 dưới đây: (1) ( )6 10 5 nC H O (tinh bột) , 2 6 12 6nH O nC H O + + -> Ht (glucose) (2) 6 12 6C H O (glucose) enzyme 2 5 22C H OH 2CO -> + (3) 6 12 6C H O (glucose) enzyme 32CH CH(OH)COOH -> (4) 6 12 6C H O (glucose) + 2[Ag(NH3)2]OH ot -> CH2OH(CHOH)4COONH4 + 2Ag + 3NH3 + H2O Gán số thứ tự phương trình hoá học của các phản ứng theo tên gọi: lên men rượu, thủy phân, lên men lactic, tráng gương và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234,4321, ….).",
+        "image": null,
+        "table_html": null,
+        "answer": "2134"
+      },
+      {
+        "id": 11,
+        "question": "Cho các phát biểu sau đây: (1) Dung dịch glucose không màu, có vị ngọt. (2) Dung dịch glucose làm mất màu nước Br2 ở ngay nhiệt độ thường. (3) Lên men glucose có thể thu được ethanol hoặc lactic acid tùy enzyme sử dụng. (4) Trong tự nhiên, glucose có nhiều trong quả chín, fructose có nhiều trong mật ong. (5) Độ ngọt của mật ong chủ yếu do glucose gây ra. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 134, ...)",
+        "image": null,
+        "table_html": null,
+        "answer": "1234"
+      },
+      {
+        "id": 12,
+        "question": "Cho các phát biểu sau: (1) Có thể dùng nước bromine để phân biệt glucose và fructose (2) Trong môi trường acid, glucose và fructose có thể chuyển hóa lẫn nhau (3) Có thể phân biệt glucose và fructose bằng phản ứng với dung dịch AgNO3 trong NH3 (4) Trong dung dịch, glucose và fructose đều hòa tan Cu(OH)2 ở nhiệt độ thường cho dung dịch màu xanh lam (5) Trong dung dịch, fructose tồn tại chủ yếu ở dạng mạch hở (6) Trong dung dịch, glucose tồn tại chủ yếu ở dạng mạch vòng 6 cạnh (dạng α và β) Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "146"
+      },
+      {
+        "id": 13,
+        "question": "Cho các tính chất sau: (1) có vị ngọt, (2) khó tan trong nước, (3) có phản ứng tráng bạc, (4) tham gia phản ứng thủy phân, (5) phản ứng với Cu(OH)2 trong môi trường kiềm, đun nóng. Liệt kê các tính chất đúng với glucose theo số thứ tự tăng dần.",
+        "image": null,
+        "table_html": null,
+        "answer": "135"
+      },
+      {
+        "id": 14,
+        "question": "Tiến hành các thí nghiệm sau: (1) Cho glucose tác dụng với dung dịch AgNO3 dư (trong dung dịch NH3, to). (2) Cho dung dịch glucose vào ống nghiệm có chứa kết tủa Cu(OH)2. (3) Cho glucose tác dụng với dung dịch bromine. (4) Cho dung dịch glucose vào ống nghiệm có chứa kết tủa Cu(OH)2, đun nóng. Sau khi các phản ứng kết thúc, có bao nhiêu thí nghiệm xảy ra phản ứng oxi hóa - khử?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 15,
+        "question": "Cho các tác nhân phản ứng và các điều kiện tương ứng: (1) H2 (xúc tác Ni, to), (2) AgNO3 (trong dung dịch NH3, to), (3) Cu(OH)2, (4) Br2 (trong nước). Số tác nhân có phản ứng với dung dịch fructose ở các điều kiện trên là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      }
+    ]
+  },
+  "answer_source": "solved_pass2_python_verified"
+}

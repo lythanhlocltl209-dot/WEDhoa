@@ -24,7 +24,7 @@
       {
         "id": 2,
         "question": "Trong số các ion: Na+, Fe3+, Mg2+, Cu2+, ion nào có tính oxi hoá yếu nhất ở điều kiện chuẩn?",
-        "image": null,
+        "image": "quizzes/images/c5_168_p3_q2.png",
         "table_html": null,
         "options": {
           "A": "Cu2+.",
@@ -265,7 +265,7 @@
       {
         "id": 2,
         "question": "Một pin điện hoá Zn - H2 được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có điện trở rất lớn).",
-        "image": null,
+        "image": "quizzes/images/c5_168_p3_q2.png",
         "table_html": null,
         "items": {
           "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá - khử Zn2+/Zn là 0,762V.",
@@ -328,7 +328,7 @@
       {
         "id": 2,
         "question": "Điện phân dung dịch hỗn hợp gồm: NaCl, Mg(NO3)2, ZnCl2; CuSO4 và Fe2(SO4)3 điện cực graphite. Sau khi điện phân hoàn toàn thu được bao nhiêu kim loại ở cathode?",
-        "image": null,
+        "image": "quizzes/images/c5_168_p3_q2.png",
         "table_html": null,
         "answer": "3"
       },

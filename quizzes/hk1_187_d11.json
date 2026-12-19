@@ -1,0 +1,312 @@
+{
+  "lesson_id": "hk1_187_d11",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO HƯNG YÊN — TRƯỜNG THPT QUỲNH THỌ",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Phản ứng oxi hoá khử xảy ra trong quá trình điện phân không tự xảy ra mà phải nhờ tác dụng của dòng điện. Phản ứng nào sau đây xảy ra trong quá trình điện phân?",
+        "options": {
+          "A": "H2(g) + Cl2(g) → 2HCl(g).",
+          "B": "4Al(s) + 3O2(g) → 2Al2O3(s).",
+          "C": "4AgNO3(aq) + 2H2O(l) → 4Ag(s) +4 HNO3(aq) + O2(g).",
+          "D": "2Na(s) + 2H2O(l) → 2NaOH (aq) + H2(g)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Phản ứng thuỷ phân ester trong môi trường base (phản ứng hoá học đặc trưng của ester) còn gọi là:",
+        "options": {
+          "A": "Phản ứng ester hoá.",
+          "B": "Phản ứng xà phòng hoá.",
+          "C": "Phản ứng thuỷ phân hoá.",
+          "D": "Phản ứng oxi hoá."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Protein nào dưới đây có trong máu?",
+        "options": {
+          "A": "Hemoglobin.",
+          "B": "Keratin.",
+          "C": "Collagen.",
+          "D": "Albumin."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Khi điện phân NaCl nóng chảy (điện cực trơ), ở cực âm xảy ra quá trình nào?",
+        "options": {
+          "A": "H2O + 2e → H2 + 2OH-.",
+          "B": "Na+ + 1e → Na.",
+          "C": "2H2O → 4H+ + O2 + 4e.",
+          "D": "2Cl- → Cl2 + 2e."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Glucose là một trong hai dạng monosaccharide phổ biến trong đời sống. Glucose tồn tại ở dạng mạch vòng và mạch hở như sau: (1) (2) (3) Ở dạng mạch vòng, nhóm -OH hemiacetal của glucose ở vị trí C số.",
+        "options": {
+          "A": "6.",
+          "B": "1.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Cho biết X là một chất rắn , có vị ngọt, có tới 40% trong mật ong. Chất X là.",
+        "options": {
+          "A": "Amylopectin.",
+          "B": "Saccharose.",
+          "C": "Fructose.",
+          "D": "Glucose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Đặt hỗn hợp các amino acid gồm glycine, lysine, glutamic acid, alanine ở pH = 6 vào một điện trường. Khi đó, glycine, alanine hầu như không chuyển dịch, lysine chuyển về phía cực âm, glutamic acid chuyển về phía cực dương. Amino acid tồn tại chủ yếu ở dạng cation là.",
+        "options": {
+          "A": "Lysine.",
+          "B": "Alanine.",
+          "C": "Glycine.",
+          "D": "Glutamic acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Tơ nào sau đây thuộc loại tơ bán tổng hợp.",
+        "options": {
+          "A": "Tơ visco",
+          "B": "Tơ nylon-6,6.",
+          "C": "Tơ tằm.",
+          "D": "Tơ capron."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Chất nào sau đây thuộc loại amine bậc một?",
+        "options": {
+          "A": "CH3CH2–NH–CH3.",
+          "B": "CH3–NH–C6H5.",
+          "C": "C6H5–NH2.",
+          "D": "(CH3)3N."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Polymer nào sau đây dùng làm chất dẻo.",
+        "options": {
+          "A": "Polystyrene.",
+          "B": "Polyisoprene.",
+          "C": "Poly(urea-formaldehyde).",
+          "D": "Polycaproamide."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Cho sơ đồ: Alanine + HCl → X; X + NaOH → Y . (X, Y là chất hữu cơ, NaOH dư). Công thức của Y là.",
+        "options": {
+          "A": "ClH3N-CH(CH3)-COONa.",
+          "B": "ClH3N-CH2-CH2-COOH.",
+          "C": "ClH3N-CH(CH3)-COOH.",
+          "D": "H2N-CH(CH3)-COONa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Nhận xét nào sau đây không đúng?",
+        "options": {
+          "A": "Các polymer bị nóng chảy khi đun nóng được gọi là polymer nhiệt dẻo.",
+          "B": "Cao su tự nhiên không tan trong nước; tan trong xăng benzene.",
+          "C": "Phản ứng thuỷ phân tinh bột (trong môi trường acid hoặc enzyme) thuộc loại phản ứng giữ nguyên mạch polymer.",
+          "D": "Vật liệu composite thường gồm hai thành phần chính là vật liệu nền và vật liệu cốt."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d11_p2_part1_q12.png"
+      },
+      {
+        "id": 13,
+        "question": "Đun nóng methyl propanoate với lượng dư dung dịch NaOH thu được các sản phấm hữu cơ là.",
+        "options": {
+          "A": "CH3COONa và CH3OH.",
+          "B": "CH3COOH và CH3OH.",
+          "C": "CH3CH2COONa và CH3OH.",
+          "D": "CH3CH2COOH và CH3OH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Chọn phát biểu đúng? Trong pin Galvani:",
+        "options": {
+          "A": "Cầu muối cho phép các ion di chuyển qua",
+          "B": "Dòng electron di chuyển từ cathode sang anode",
+          "C": "Anode là cực dương",
+          "D": "Cathode là cực âm"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Để chứng minh trong phân tử glucose có nhiều nhóm hydroxy, người ta cho dung dịch glucose phản ứng với",
+        "options": {
+          "A": "Cu(OH)2 ở nhiệt độ thường.",
+          "B": "NaOH.",
+          "C": "Cu(OH)2 trong NaOH, đun nóng.",
+          "D": "AgNO3/NH3, đun nóng."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Phần không phân cực hay phần kị nước (“đuôi” kị nước) trong xà phòng và chất giặt rửa tổng hợp là",
+        "options": {
+          "A": "gốc hydrocarbon mạch dài.",
+          "B": "nhóm carboxylate –COO–.",
+          "C": "nhóm sulfate (-OSO3–)",
+          "D": "nhóm sulfonate (-SO3–)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Kí hiệu cặp oxi hoá - khử ứng với quá trình khử: Al3+ + 3e → Al là.",
+        "options": {
+          "A": "Al3+/Al.",
+          "B": "Al/Al3+.",
+          "C": "Fe3+/Fe.",
+          "D": "Fe2+/Fe."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Dựa vào bảng thế điện cực chuẩn, cho biết trong các ion Fe2+, Cu2+, Ag+, Zn2+; ion nào có tính oxi hoá mạnh nhất?",
+        "options": {
+          "A": "Ag+.",
+          "B": "Cu2+.",
+          "C": "Zn2+.",
+          "D": "Fe2+."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 5 mL dung dịch H2SO4 70% vào ống nghiệm khô (ống nghiệm 1), thêm tiếp một nhúm bông và dùng đũa thuỷ tinh khuấy đều. Sau đó đặt ống nghiệm vào cốc nước nóng và khuấy nhẹ cho bông tan hết. Bước 2: Thêm tiếp NaHCO3 vào ống nghiệm 1 cho đến khi khí ngừng thoát ra. Bước 3: Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm khô khác (ống nghiệm 2), sau đó thêm từng giọt dung dịch NH3 cho đến khi kết tủa vừa xuất hiện tan hết. Bước 4: Cho dung dịch trong ống nghiệm 1 vào ống nghiệm 2 và đun nóng nhẹ. Các phát biểu sau là đúng hay sai:",
+        "items": {
+          "a": "Tại bước 4 xảy ra quá trình khử glucose thu được gluconic acid và có kết tủa trắng xuất hiện.",
+          "b": "Tại bước 2, dùng NaHCO3 để loại bỏ H2SO4.",
+          "c": "Trong bước 1 xảy ra phản ứng thủy phân cellulose.",
+          "d": "Thay H2SO4 70% bằng H2SO4 98% thì hiện tượng quan sát được cũng tương tự."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Ở 25oC, xét một pin Galvani có cấu tạo như hình vẽ. Nồng độ các dung dịch CuSO4 và ZnSO4 đều bằng 1M; cầu muối chứa KCl",
+        "items": {
+          "a": "Trong cầu muối, ion K+ di chuyển về dung dịch ZnSO4, ion Cl- di chuyển về dung dịch CuSO4.",
+          "b": "Tại anode xảy ra quá trình oxi hoá Zn2+, tại cathode xảy ra quá trình khử Cu.",
+          "c": "Thanh Zn là cực dương (cathode), thanh Cu là cực âm (anode).",
+          "d": "Giá trị đọc được trên vôn kế chính là sức điện động chuẩn của pin."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d11_p3_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Các phát biểu là đúng hay sai?",
+        "items": {
+          "a": "Protein là cơ sở tạo nên sự sống, duy trì, phát triển và bảo vệ cơ thể",
+          "b": "Các phản ứng lên men rượu, men giấm, men lactic có sử dụng enzyme làm xúc tác sinh học.",
+          "c": "Dung dịch methylamine làm quỳ tím chuyển màu xanh.",
+          "d": "Phân tử Gly-Ala-Lys có ba nguyên tử nitrogen."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Poly(methyl methacrylate) (viết tắt là PMMA) là một polymer trong suốt, cứng, nhẹ, bền với thời tiết; được điều chế từ methyl methacrylate. PMMA được sử dụng để sản xuất thuỷ tinh hữu cơ dùng làm kính máy bay, ô tô, kính trong các máy móc nghiên cứu, trong xây dựng, trong y học dùng làm răng giả, xương giả, ...",
+        "items": {
+          "a": "Phản ứng điều chế PMMA từ methyl methacrylate thuộc loại phản ứng trùng ngưng.",
+          "b": "Trong một mắt xích PMMA, phần trăm khối lượng nguyên tố hydrogen là 10%.",
+          "c": "Đun nóng PMMA với dung dịch NaOH xảy ra phản ứng cắt mạch polymer.",
+          "d": "PMMA được dùng làm chất dẻo."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cồn sinh học (Bioethanol) là cồn (ethanol) được sản xuất thông qua quá trình lên men các sản phẩm hữu cơ như tinh bột, cellulose, lignocellulose. Việc sản xuất cồn sinh học từ sinh khối và phế thải nông nghiệp hiện được phát triển và là hướng đi có nhiều triển vọng. Từ 1 tấn mùn cưa có chứa 50% cellulose về khối lượng (còn lại là các chất không tạo ethanol), sản xuất được bao nhiêu lít ethanol (D= 0,8 g/ml) để dùng làm cồn sinh học với hiệu suất cả quá trình đạt 70%. Làm tròn kết quả đến hàng đơn vị.",
+        "answer": "248"
+      },
+      {
+        "id": 2,
+        "question": "Có bao nhiêu chất là chất khí ở điều kiện thường trong các chất sau: methylamine (1), dimethylamine (2), aniline (3), glycine (4), trimethylamine (5), ethylamine (6), lysine (7) và alanine (8)?",
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Tyrosine là một trong 20 amino acid tiêu chuẩn của cơ thể. Tyrosine tham gia vào việc sản xuất ra adrenaline và noradrenaline là các hormon giúp cơ thể chống lại tình huống căng thẳng. Công thức của tyrosine được cho ở hình dưới. Có các phát biểu sau. (1) Tyrosine là một -amino acid. (2) Công thức phân tử của Tyrosine là C9H12NO3. (3) 1 mol tyrosine phản ứng tối đa với dung dịch chứa 1 mol NaOH. (4) Tyrosine có khả năng làm mất màu nước bromine do có liên kết  trong phân tử. (5) Cho tyrosine tác dụng với CH3OH có mặt HCl (dư) thu được sản phẩm có 14 nguyên tử hydrogen. Liệt kê các phát biểu không đúng theo số thứ tự tăng dần.",
+        "answer": "234",
+        "key_note": "Thiếu hình CTCT tyrosine trong đề gốc."
+      },
+      {
+        "id": 4,
+        "question": "Thực hiện các thí nghiệm sau: (1) Glucose + Br2 + H2O (2) Fructose + Cu(OH)2 (3) Dung dịch saccharose + [Ag(NH3)2]OH (to) (4) Glucose + [Ag(NH3)2]OH (to) (5) Amylose + H2O (H+, to) (6) Cellulose + Cu(OH)2 Có bao nhiêu thí nghiệm có phản ứng xảy ra?",
+        "answer": "4"
+      },
+      {
+        "id": 5,
+        "question": "Một pin điện hoá được thiết lập từ hai điện cực tạo bởi hai cặp oxi hoá/khử là M2+/M và Fe2+ /Fe. Dựa vào bảng thế điện cực chuẩn cho biết, nếu M là một trong số các kim loại: Cu, Ni, Sn, Ag thì sức điện động chuẩn lớn nhất của pin bằng bao nhiêu vôn? (Làm tròn kết quả đến hàng phần trăm).",
+        "answer": "1,24",
+        "key_note": "Đề ghi M2+/M nhưng liệt kê cả Ag; với Ag+/Ag = +0,799 V cho 1,24 V (chỉ xét M2+/M thì Cu cho 0,78 V)."
+      },
+      {
+        "id": 6,
+        "question": "Cho các chất: (1) propyl alcohol, (2) methyl formate ; (3) propylamine; (4) acetic acid. Sắp xếp các chất trên theo thứ tự tăng dần nhiệt độ sôi. (viết số thứ tự các chất chất thành dãy 4 số, ví dụ 1234, 1243…)",
+        "answer": "2314"
+      }
+    ]
+  }
+}

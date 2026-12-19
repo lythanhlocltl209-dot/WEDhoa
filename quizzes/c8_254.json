@@ -1,0 +1,366 @@
+{
+  "lesson_id": "c8_254",
+  "section": "c8",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 01",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Đã kiểm tra Python (p3 q3: pH=1,65; p3 q4: a=0,88). Đã gắn đúng ảnh c8_254_p3_q3.png (Heme B) cho PHẦN II Câu 3 và c8_254_p3_q4.png cho PHẦN II Câu 4; xoá ảnh gắn trùng do parser cũ.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Kim loại nào sau đây thuộc dãy kim loại chuyển tiếp thứ nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ti.",
+          "B": "Al.",
+          "C": "Ba.",
+          "D": "Na."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Cấu hình electron của nguyên tử vanadium ở trạng thái cơ bản là [Ar]3d34s2. Trong bảng tuần hoàn, nguyên tố vanadium thuộc nhóm",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "VB.",
+          "B": "IB.",
+          "C": "VIB.",
+          "D": "IIB."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Quá trình nào sau đây là quá trình oxi hoá?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "24CrO CrO .−−→",
+          "B": "4MnO Mn . −+→",
+          "C": "MnO2 → Mn2+.",
+          "D": "4CrO Cr .−+→"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Trong dung dịch, potassium manganate (K2MnO4) màu lục bị phân huỷ tạo thành MnO2 (chất rắn, màu nâu) và dung dịch có màu tím. Chất có màu tím là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "KMnO4.",
+          "B": "K3MnO4.",
+          "C": "Mn2O7.",
+          "D": "HMnO4"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Cho khoảng 2 mL dung dịch NaOH vào ống nghiệm chứa khoảng 1 mL dung dịch Fe2(SO4)3. Hiện tượng quan sát được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "dung dịch chuyển sang màu xanh.",
+          "B": "xuất hiện kết tủa màu vàng.",
+          "C": "xuất hiện kết tủa màu nâu đỏ.",
+          "D": "dung dịch chuyển sang màu nâu đỏ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "M là nguyên tố kim loại chuyển tiếp dãy thứ nhất, có một số đặc điểm sau: - Có nhiều số oxi hoá trong các hợp chất, trong đó có số oxi hoá +2 và +3. - Nguyên tử có 4 electron độc thân. - Ở dạng đơn chất, là kim loại nặng. M là nguyên tố nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cr.",
+          "B": "Ni.",
+          "C": "Fe.",
+          "D": "Cu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Phối tử trong phức chất [PtCl4]2- và [Fe(CO)5] là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cl và C.",
+          "B": "Pt và Fe.",
+          "C": "Cl– và CO.",
+          "D": "Cl và CO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Điện tích của nguyên tử trung tâm trong phức chất [Co(NH3)6]3+ và [FeF6]3- lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "+3 và +3",
+          "B": "+3 và +2.",
+          "C": "+6 và -6.",
+          "D": "+3 và -3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Theo thuyết Liên kết hoá trị, để trở thành phối tử trong phức chất thì phân tử hoặc anion cần có",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "các orbital trống.",
+          "B": "cặp electron hoá trị riêng.",
+          "C": "ít nhất 4 orbital trống.",
+          "D": "ít nhất hai cặp electron hoá trị riêng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Phát biểu nào sau đây không đúng về phức chất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phức chất đơn giản thường có một nguyên tử trung tâm liên kết với các phối tử bao quanh.",
+          "B": "Phức chất có thể mang điện tích hoặc không mang điện tích.",
+          "C": "Liên kết giữa nguyên tử trung tâm và phối tử trong phức chất là liên kết ion.",
+          "D": "K2[PtCl4] hoặc anion [PtCl4]2- đều được xếp vào loại phức chất."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Chọ phát biểu đúng nhất về dạng hình học có thể có của phức chất có dạng tổng quát [ML4]",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tứ diện.",
+          "B": "Bát diện.",
+          "C": "Vuông phẳng.",
+          "D": "Tứ diện hoặc vuông phẳng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Nhận định nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phức chất chỉ có dạng hình học là bát diện.",
+          "B": "Phức chất luôn chứa cầu ngoại.",
+          "C": "Phức chất có các dạng hình học khác nhau.",
+          "D": "Một phức chất có thê tồn tại ở các dạng hình học khác nhau."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Phức chất nào sau đây có dạng hình học không phải là tứ diện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[CuCl4]2-.",
+          "B": "[CoCl4]2-.",
+          "C": "[PdCl4]2-.",
+          "D": "[FeCl4]-."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Dung dịch phức chất aqua không thể có màu xanh là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[Cr(H2O)6]3+.",
+          "B": "[Zn(H2O)6]2+.",
+          "C": "[Ni(H2O)6]2+.",
+          "D": "[Cu(H2O)6]2+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Khi hòa tan hợp chất CoCl2 vào nước thì hình thành phức chất aqua có dạng hình học là bát diện. Công thức của phức chất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[Co(OH2)6]3+.",
+          "B": "[Co(OH2)6]2+.",
+          "C": "[CoCl2(OH2)4].",
+          "D": "[CoCl2(OH2)4]2+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Nhỏ từng giọt dung dịch sodium hydroxide cho đến dư vào dung dịch aluminium chloride, dấu hiệu chứng tỏ đã tạo ra phức chất chứa phối tử OH- là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kết tủa bị hoà tan.",
+          "B": "Dung dịch bị chuyển từ không màu sang có màu.",
+          "C": "Kết tủa keo trắng tạo thành.",
+          "D": "Dung dịch bị mất màu"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Phức chất [Pt(NH3)6]2+ có thể bị thế bởi 1 phối tử Cl−. Phức chất tạo thành có điện tích là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "+1",
+          "B": "+2",
+          "C": "+3",
+          "D": "0"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Dung dịch muối chromium(III) sulfate có lẫn copper(II) sulfate, sử dụng dung dịch nào sau đây có thể loại bỏ nguyên tố copper ra khỏi muối chromium(III) sulfate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch ammonia.",
+          "B": "Dung dịch xút.",
+          "C": "Dung dịch barium chloride.",
+          "D": "Dung dịch soda."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Theo IUPAC, nguyên tố chuyển tiếp là những nguyên tố có phân lớp d chưa được xếp (hoặc điền) đầy electron ở trạng thái nguyên tử hoặc ở trạng thái ion. Mỗi phát biểu dưới đây đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Calcium không phải là nguyên tố chuyển tiếp do không có phân lớp d trong cấu hình electron của nguyên tử.",
+          "b": "Nguyên tố có Z = 30 là nguyên tố chuyển tiếp.",
+          "c": "Nguyên tố có Z = 29 không phải là nguyên tố chuyển tiếp.",
+          "d": "Nguyên tố chuyển tiếp có tính kim loại nên còn được gọi là nguyên tố kim loại chuyển tiếp."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Xác định hàm lượng muối Fe(II) bằng dung dịch thuốc tím Bước 1: Dùng pipette lấy 5,0 mL dung dịch FeSO4 cho vào bình tam giác; thêm tiếp khoảng 5 mL dung dịch H2SO4 10% (lấy bằng ống đong). Bước 2: Cho dung dịch KMnO4 vào burette, điều chỉnh thể tích dung dịch trong burette về mức 0. Mở khoá burette, nhỏ từng giọt dung dịch KMnO4 xuống bình tam giác, lắc đều.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phương pháp được sử dụng trong thí nghiệm trên là phương pháp chuẩn độ.",
+          "b": "Hiện tượng quan sát được khi thí nghiệm kết thúc là dung dịch trong bình tam giác có màu hồng bền.",
+          "c": "Có thể thay dung dịch H2SO4 bằng dung dịch HCl.",
+          "d": "Sản phẩm thu được sau phản ứng có chứa manganese(II) sulfate. Khi tham gia phản ứng hóa học trong thí nghiệm trên, mỗi phân tử KMnO4 đã nhận thêm 2 electron."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Hemoglobin là thành phần cấu tạo nên hồng cầu trong các mạch máu. Mỗi phân tử hemoglobin chứa 4 heme B. Mỗi heme B là phức chất với nguyên tử trung tâm là sắt (iron). Heme B kết hợp thêm một phân tử oxygen thông qua đường hô hấp để vận chuyển dưỡng khí đến mô. Cấu tạo của Heme B như hình sau: Các phát biểu sau đúng hay sai?",
+        "image": "quizzes/images/c8_254_p3_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Heme B là phức chất của kim loại chuyển tiếp.",
+          "b": "Trong heme B, nguyên tử trung tâm có 4 liên kết ion với 4 nguyên tử N.",
+          "c": "Mỗi lần đến mô, một phân tử hemoglobin có thể đem đến cho mô tối đa 1 phân tử oxygen.",
+          "d": "Trên nguyên tử nitrogen của Heme B còn cặp electron hoá trị riêng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Các phức chất [Co(CN)6]3- và [Co(NH3)6]3+ có cấu trúc như sau:",
+        "image": "quizzes/images/c8_254_p3_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "Phức chất [Co(CN)6]3- và [Co(NH3)6]3+ đều có cấu trúc bát diện.",
+          "b": "Nguyên tử trung tâm cobalt trong các phức chất trên có cùng số oxi hóa.",
+          "c": "Hợp chất [Co(CN)6]a[Ni(CO)4] [Co(NH3)6]b có giá trị a và b bằng nhau.",
+          "d": "Các phức tạo từ cùng một nguyên tử trung tâm luôn có màu sắc giống nhau."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Hãy cho biết điện tích của phức chất [PtCl4(NH3) 2]2-.",
+        "image": null,
+        "table_html": null,
+        "answer": "-2"
+      },
+      {
+        "id": 2,
+        "question": "Ở trạng thái cơ bản, cấu hình electron của Mn (Z = 25) là [Ar] 3d54s2. Số oxi hoá cao nhất của Mn trong các hợp chất là +x. Xác định giá trị của x.",
+        "image": null,
+        "table_html": null,
+        "answer": "7"
+      },
+      {
+        "id": 3,
+        "question": "Dung dịch FeCl3 có môi trường acid do sự thủy phân của ion Fe3+ theo phản ứng đơn giản hóa: Fe3+ (aq) + H2O (l) [Fe(OH)]2+ (aq) + H+(aq) Ka = 10-2,19 Tính pH của dung dịch FeCl3 0,1M. (làm tròn kết quả đến hàng phần trăm).",
+        "image": null,
+        "table_html": null,
+        "answer": "1,65"
+      },
+      {
+        "id": 4,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Dùng pipette hút chính xác 5,00 mL dung dịch FeSO4 nồng độ a mol/L cho vào bình định mức loại 50 mL. Thêm tiếp nước cất và định mức đến vạch, thu được 50 mL dung dịch Y. Bước 2: Chuẩn độ 5,00 mL dung dịch Y trong môi trường H2SO4 loãng cần vừa đủ 4,40 mL dung dịch KMnO4 0,02 M. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).",
+        "image": null,
+        "table_html": null,
+        "answer": "0,88"
+      },
+      {
+        "id": 5,
+        "question": "Phức chất [Fe(OH2)6]3+ có cấu tạo như hình dưới đây. Fe H2O H2O H2O H2O OH2 OH2 3+ Có bao nhiêu liên kết cho - nhận mà nguyên tử trung tâm tạo được với các phối tử OH2?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 6,
+        "question": "Cho các phản ứng sau: (1) 2[Au(CN)2]-(aq) + Zn(s) → [Zn(CN)4]2-(aq) + 2Au(s) (2) 2[Fe(CN)6]4- (aq) + Cl2(g)→2[Fe(CN)6]3-(aq) + 2 Cl− (aq) (3) [Ag(NH3)2]+ (aq) + 2H+(aq) + Cl− (aq) → AgCl(s) + 2 4NH+ (aq) (4) [Fe(OH2)6]3+(aq) + 3 F− (aq) → [Fe(OH2)3F3](aq) + 3H2O(l) (5) [Cr(OH2)6]3+(aq) + 6 OH− (aq) → [Cr(OH)6]3-(aq) + 6H2O(l) Liệt kê theo thứ tự tăng dần các phản ứng thuộc vào phản ứng thế phối tử (Câu: 12, 134,…)",
+        "image": null,
+        "table_html": null,
+        "answer": "45"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1415 @@
+{
+  "lesson_id": "c3_115",
+  "section": "c3",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 03",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Loại liên kết được hình thành giữa các amino acid trong peptide gọi là?",
+        "table_html": null,
+        "options": {
+          "A": "Liên kết ion",
+          "B": "Liên kết hydrogen",
+          "C": "Liên kết peptide",
+          "D": "Liên kết cộng hóa trị"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Peptide là các hợp chất hữu cơ được hình thành từ các",
+        "table_html": null,
+        "options": {
+          "A": "đơn vị glucose",
+          "B": "acid béo",
+          "C": "đơn vị α - amino acid",
+          "D": "đơn vị hydrocarbon"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Trong phân tử Gly – Ala, amino acid đầu C chứa nhóm",
+        "table_html": null,
+        "options": {
+          "A": "NO2.",
+          "B": "NH2.",
+          "C": "COOH.",
+          "D": "CHO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Số liên kết peptide trong phân tử peptide Gly-Ala-Gly là",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "1.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Mỗi chuỗi polypeptide gồm các đơn vị...(1)... liên kết với nhau qua...(2)... theo một trật tự nhất định. Các cụm từ phù hợp cho mỗi khoảng trống trong câu trên lần lượt là",
+        "table_html": null,
+        "options": {
+          "A": "α-amino acid và liên kết peptide.",
+          "B": "monosaccharide và liên kết glycoside.",
+          "C": "β-amino acid và liên kết glycoside.",
+          "D": "monosaccharide và liên kết peptide."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Peptide bị thủy phân hoàn toàn nhờ xúc tác enzyme tạo thành các",
+        "table_html": null,
+        "options": {
+          "A": "alcohol.",
+          "B": "α–amino acid.",
+          "C": "amine.",
+          "D": "anđehit."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Cho lòng trắng trứng vào nước, sau đó đun sôi. Hiện tượng xảy ra là",
+        "table_html": null,
+        "options": {
+          "A": "xuất hiện kết tủa màu đỏ gạch.",
+          "B": "xuất hiện dung dịch màu tím.",
+          "C": "lòng trắng trứng sẽ đông tụ lại.",
+          "D": "xuất hiện dung dịch màu xanh lam."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Dung dịch Ala-Gly phản ứng được với dung dịch nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "HCl.",
+          "B": "KNO3.",
+          "C": "NaCl.",
+          "D": "NaNO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Trong môi trường kiềm, tripeptide tác dụng với Cu(OH)2 cho hợp chất màu",
+        "table_html": null,
+        "options": {
+          "A": "vàng.",
+          "B": "tím.",
+          "C": "xanh.",
+          "D": "đỏ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Cho lòng trắng trứng vào Cu(OH)2 thấy xuất hiện màu",
+        "table_html": null,
+        "options": {
+          "A": "vàng.",
+          "B": "đen.",
+          "C": "đỏ.",
+          "D": "tím."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Trong môi trường kiềm, protein có phản ứng màu biuret với",
+        "table_html": null,
+        "options": {
+          "A": "Mg(OH)2.",
+          "B": "KCl.",
+          "C": "NaCl.",
+          "D": "Cu(OH)2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Phản ứng nào sau đây được sử dụng để nhận biết peptide",
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng màu với iodine",
+          "B": "Phản ứng màu biuret",
+          "C": "Phản ứng với thuốc thử Tollen",
+          "D": "Phản ứng với thuốc thử Fehling"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Thuốc thử được dùng để phân biệt Gly-Ala-Gly với Gly-Ala là",
+        "table_html": null,
+        "options": {
+          "A": "dung dịch NaOH.",
+          "B": "dung dịch NaCl.",
+          "C": "Cu(OH)2 trong môi trường kiềm.",
+          "D": "dung dịch HCl."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Hợp chất nào sau đây thuộc loại protein?",
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Triglyceride.",
+          "C": "Albumin.",
+          "D": "Cellulose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Chất cơ sở để hình thành nên các phân tử protein đơn giản là",
+        "table_html": null,
+        "options": {
+          "A": "amino acid.",
+          "B": "acid béo.",
+          "C": "các loại đường.",
+          "D": "tinh bột."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Loại hợp chất nào sau đây chứa các thành phần \"phi protein\" như nucleic acid, lipid, carbohydrate?",
+        "table_html": null,
+        "options": {
+          "A": "Protein đơn giản.",
+          "B": "Protein phức tạp.",
+          "C": "Chất béo.",
+          "D": "Polysaccharide."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Protein nào sau đây không phải là protein dạng sợi?",
+        "table_html": null,
+        "options": {
+          "A": "Amylase.",
+          "B": "Collagen.",
+          "C": "Fibroin.",
+          "D": "Keratin."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Khi nấu món canh từ thịt cua tôm tép có nhiều mảng thịt đóng rắn lại. Hiện tưởng trên gây ra bởi tính chất nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Sự đông tụ protein bởi sự thay đổi pH.",
+          "B": "Sự đông tụ protein bởi nhiệt độ.",
+          "C": "Kết tủa carbonate của các chất khoảng có trong vỏ.",
+          "D": "Sự thủy phân protein bởi nhiệt độ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Chất nào sau đây không phản ứng với NaOH trong dung dịch?",
+        "table_html": null,
+        "options": {
+          "A": "Gly-Ala.",
+          "B": "Glycine.",
+          "C": "Methylamine.",
+          "D": "Methyl formate."
+        },
+        "answer": "C",
+        "extra_images": [
+          "quizzes/images/c3_115_p16_q19.png"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Dung dịch protein hòa tan được chất rắn nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Al(OH)3.",
+          "B": "Cu(OH)2.",
+          "C": "CuO.",
+          "D": "Al2O3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Đốt cháy hoàn toàn chất hữu cơ nào sau đây thu được sản phẩm có chứa N2?",
+        "table_html": null,
+        "options": {
+          "A": "Cellulose.",
+          "B": "Protein.",
+          "C": "Chất béo.",
+          "D": "Tinh bột."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "Protein không tham gia loại phản ứng nào dưới đây?",
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng thuỷ phân.",
+          "B": "Phản ứng màu với Cu(OH)2",
+          "C": "Phản ứng màu với HNO3.",
+          "D": "Phản ứng khử thành alcohol."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 23,
+        "question": "Tính chất hoá học nào không đặc trưng với loai hợp chất peptide?",
+        "table_html": null,
+        "options": {
+          "A": "phản ứng với dung dịch acid.",
+          "B": "phản ứng màu biuret.",
+          "C": "phản ứng ester hóa",
+          "D": "phản ứng với dung dịch base."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 24,
+        "question": "Cho các chất có công thức cấu tạo sau: Trong các hợp chất trên, những hợp chất nào thuộc loại dipeptide?",
+        "image": "quizzes/images/c3_115_p2_q24.png",
+        "table_html": null,
+        "options": {
+          "A": "Hợp chất (1) và (2).",
+          "B": "Hợp chất (1) và (3).",
+          "C": "Hợp chất (2) và (3).",
+          "D": "Hợp chất (2) và (4)."
+        },
+        "answer": "A",
+        "extra_images": [
+          "quizzes/images/c3_115_p11_q24.png"
+        ]
+      },
+      {
+        "id": 25,
+        "question": "Một tripeptide X được cấu thành từ 2 phân tử Ala và 1 phân tử Gly. Công thức cấu tạo của X không thể là",
+        "table_html": null,
+        "options": {
+          "A": "Ala-Ala-Gly.",
+          "B": "Ala-Gly-Ala.",
+          "C": "Gly-Ala-Ala.",
+          "D": "Gly-Ala-Gly."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 26,
+        "question": "Thuỷ phân tripeptide X bằng xúc tác enzyme thu được hỗn hợp gồm alanine, lysine và glutamic acid. Đặt hỗn hợp sản phẩm trong điện trường ở pH = 6,0. Phát biểu nào sau đây về sự di chuyển của các amino acid dưới tác dụng của điện trường là đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Cả ba amino acid đều di chuyển về phía cực âm.",
+          "B": "Cả ba amino acid đều di chuyển về phía cực dương.",
+          "C": "Có hai amino acid di chuyển về phía cực âm.",
+          "D": "Một amino acid không di chuyển; mỗi một điện cực có một amino acid di chuyển về."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 27,
+        "question": "Phát biều nào sau đây đúng vè phản ứng màu biuret?",
+        "table_html": null,
+        "options": {
+          "A": "Các amino acid có thể cho phản ứng màu biuret với Cu(OH)2.",
+          "B": "Dung dịch cùa các polypeptide hoà tan Cu(OH)2, cho dung dich có màu tím.",
+          "C": "Các peptide (trừ dipeptide) cho phản ứng màu biuret với Cu(OH)2, HNO3",
+          "D": "Phản ứng màu biuret dùng dể nhận biết sự có mặt của tinh bột và protein."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 28,
+        "question": "Cho peptide X có công thức cấu tạo sau: Khi thuỷ phân hoàn toàn X trong môi trường NaOH thu được sản phẩm hữu cơ có công thức là",
+        "image": "quizzes/images/c3_115_p2_q28.png",
+        "table_html": null,
+        "options": {
+          "A": "( )23H NCH CH COOH và 22H NCH COOH .",
+          "B": "( )23H NCH CH COONa và 22H NCH COONa .",
+          "C": "( )23H NCH CH COONa và 22H NCH COOH .",
+          "D": "( )23H NCH CH COOH và 22H NCH COONa ."
+        },
+        "answer": "B",
+        "extra_images": [
+          "quizzes/images/c3_115_p12_q28.png"
+        ]
+      },
+      {
+        "id": 29,
+        "question": "Cho các peptide sau: Gly-Val-Ala-Gly (1); Ala-Gly (2); Val-Gly-Ala (3); Gly− Val-Ala (4). Những peptide nào có phản ứng tạo màu biuret với 2Cu(OH) trong môi trường kiềm?",
+        "table_html": null,
+        "options": {
+          "A": "(1), (2).",
+          "B": "(2), (3) và (4).",
+          "C": "(1), (3) và (4).",
+          "D": "(3) và (4)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 30,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Phân tử glutamic acid có hai nguyên tử oxygen.",
+          "B": "Aniline tác dụng với nước bromine tạo kết tủa.",
+          "C": "Ở điều kiện thường, glycine là chất lỏng.",
+          "D": "Phân tử Gly-Ala có một nguyên tử nitrogen."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 31,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Dimethylamine có công thức CH3CH2NH2.",
+          "B": "Glycine là hợp chất có tính lưỡng tính.",
+          "C": "Phân tử Gly-Ala-Val có 6 nguyên tử oxygen.",
+          "D": "Valine tác dụng với dung dịch Br2 tạo kết tủa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 32,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Phân tử lysine có một nguyên tử nitrogen.",
+          "B": "Dung dịch protein có phản ứng màu biuret.",
+          "C": "Phân tử Gly-Al-Al có ba nguyên tử oxygen.",
+          "D": "Aniline là chất lỏng tan nhiều trong nước."
+        },
+        "answer": "B"
+      },
+      {
+        "id": "32b",
+        "question": "Phát biểu nào sau đây là đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Tất cả các peptide đều có phản ứng màu biuret.",
+          "B": "H2N-CH2-CH2-CO-NH-CH2-COOH là một dipeptide.",
+          "C": "Muối phenylammonium chloride không tan trong nước.",
+          "D": "Ở điều kiện thường, methylamine và dimethylamine là những chất khí có mùi khai."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 33,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Trong một phân tử tetrapeptide mạch hở có 4 liên kết peptide.",
+          "B": "Trong môi trường kiềm, dipeptide mạch hở tác dụng được với Cu(OH)2 cho hợp chất màu tím.",
+          "C": "Các hợp chất peptide kém bền trong môi trường base nhưng bền trong môi trường acid.",
+          "D": "Amino acid là hợp chất có tính lưỡng tính."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 34,
+        "question": "Tính đa dạng của phân tử protein được quy định bởi",
+        "table_html": null,
+        "options": {
+          "A": "Số lượng liên kết peptide có trong phân tử",
+          "B": "Số lượng thành phần trật tự các amino acid trong protein",
+          "C": "Số chuỗi polypeptide có trong phân tử",
+          "D": "Số lượng các amino acid trong phân tử"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "Phát biểu nào sau đây sai?",
+        "table_html": null,
+        "options": {
+          "A": "Protein là cơ sở tạo nên sự sống.",
+          "B": "Protein đơn giản là những chất có tối đa 10 liên kết peptide.",
+          "C": "Protein bị thủy phân nhờ xúc tác acid, base hoặc enzyme.",
+          "D": "Protein có phản ứng màu biuret."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "Phát biểu nào sau đây là đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Glutamic acid là thành phần chính của bột ngọt.",
+          "B": "Amino acid thuộc loại hợp chất hữu cơ tạp chức.",
+          "C": "Các amino acid thiên nhiên hầu hết là các β-amino acid.",
+          "D": "Ở nhiệt độ thường, các amino acid đều là những chất lỏng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 37,
+        "question": "Khi nói về protein, phát biểu nào sau đây sai?",
+        "table_html": null,
+        "options": {
+          "A": "Protein có phản ứng màu biuret.",
+          "B": "Tất cả các protein đều tan trong nước tạo thành dung dịch keo.",
+          "C": "Protein là những Polypeptide cao phân tử có phân tử khối từ vài chục nghìn đến vài triệu.",
+          "D": "Thành phần phân tử của protein luôn có nguyên tố nitrogen."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 38,
+        "question": "Phát biểu nào sau đây là sai?",
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch glycine không làm đổi màu quỳ tím.",
+          "B": "Aniline tác dụng với nước bromine tạo thành kết tủa trắng.",
+          "C": "Dung dịch lysine làm xanh quỳ tím.",
+          "D": "Cho Cu(OH)2 vào dung dịch lòng trắng trứng thấy xuất hiện màu vàng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 39,
+        "question": "Khi nói về peptide và protein, phát biểu nào sau đây là sai?",
+        "table_html": null,
+        "options": {
+          "A": "Protein có phản ứng màu biuret với Cu(OH)2.",
+          "B": "Liên kết của nhóm CO với nhóm NH giữa hai đơn vị α-amino acid được gọi là liên kết peptide.",
+          "C": "Thủy phân hoàn toàn protein đơn giản thu được các α- amino acid.",
+          "D": "Tất cả các protein đều tan trong nước tạo thành dung dịch keo."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 40,
+        "question": "Phát biểu nào sau đây là sai?",
+        "table_html": null,
+        "options": {
+          "A": "Protein đơn giản được tạo thành từ các đơn vị α-amino acid.",
+          "B": "Ethylamine tác dụng với nitrous acid ở nhiệt độ thường tạo ra ethanol.",
+          "C": "Trong phân tử dipeptide mạch hở có hai liên kết peptide.",
+          "D": "Tripeptide Gly–Ala–Gly có phản ứng màu biuret với Cu(OH)2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "Phát biểu nào sau đây là sai?",
+        "table_html": null,
+        "options": {
+          "A": "Protein bị thủy phân nhờ xúc tác acid.",
+          "B": "Protein được tạo nên từ các chuỗi peptide kết hợp lại với nhau.",
+          "C": "Amino acid có tính chất lưỡng tính.",
+          "D": "Dipeptide có phản ứng màu biuret."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 42,
+        "question": "Phát biểu nào sau đây sai?",
+        "table_html": null,
+        "options": {
+          "A": "Protein bị thủy phân nhờ xúc tác enzyme.",
+          "B": "Dung dịch valine làm quỳ tím chuyển sang màu xanh.",
+          "C": "Amino acid có tính chất lưỡng tính.",
+          "D": "Dung dịch protein có phản ứng màu biuret."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 43,
+        "question": "Phát biểu nào sau đây sai?",
+        "table_html": null,
+        "options": {
+          "A": "Protein được tạo nên từ các chuỗi peptide kết hợp lại với nhau.",
+          "B": "Protein bị thủy phân nhờ xúc tác acid.",
+          "C": "Amino acid có tính chất lưỡng tính.",
+          "D": "Dipeptide có phản ứng màu biuret."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 44,
+        "question": "Phát biểu nào sau đây sai?",
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch protein có phản ứng màu biuret.",
+          "B": "Amino acid có tính chất lưỡng tính.",
+          "C": "Dung dịch valine làm quỳ tím chuyển sang màu hồng.",
+          "D": "Protein bị thuỷ phân nhờ xúc tác base."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Aniline là chất khí tan nhiều trong nước.",
+          "B": "Gly-Ala-Ala có phản ứng màu biuret.",
+          "C": "Phân tử Gly-Ala có bốn nguyên tử oxygen.",
+          "D": "Dung dịch glycine làm quỳ tím chuyển màu đỏ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 46,
+        "question": "Phát biểu nào sau đây sai?",
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch lysine không làm đổi màu quỳ tím.",
+          "B": "Methylamine là chất tan nhiều trong nước.",
+          "C": "Protein đơn giản chứa các gốc α-amino acid.",
+          "D": "Phân tử Gly-Ala-Val có ba nguyên tử nitrogen."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 47,
+        "question": "Đun nóng chất H2N-CH2-CONH-CH(CH3)-CONH-CH2-COOH trong dung dịch HCl (dư), sau khi các phản ứng kết thúc thu được sản phẩm là:",
+        "table_html": null,
+        "options": {
+          "A": "H2N-CH2-COOH, H2N-CH2-CH2-COOH.",
+          "B": "ClH3N-CH2-COOH, ClH3N-CH2-CH2-COOH.",
+          "C": "ClH3N-CH2-COOH, ClH3N-CH(CH3)-COOH.",
+          "D": "H2N-CH2-COOH, H2N-CH(CH3)-COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 48,
+        "question": "Thủy phân không hoàn toàn tetrapeptide X mạch hở, thu được hỗn hợp sản phẩm có Gly – Ala, Phe – Val và Ala – Phe. Cấu tạo của X là",
+        "table_html": null,
+        "options": {
+          "A": "Gly–Ala–Val–Phe.",
+          "B": "Ala–Val–Phe–Gly.",
+          "C": "Val–Phe–Gly–Ala.",
+          "D": "Gly–Ala–Phe–Val."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 49,
+        "question": "Thủy phân hoàn toàn 1 mol pentapeptide X, thu được 3 mol Gly, 1 mol Ala và 1 mol Val. Nếu thủy phân không hoàn toàn X thì thu được hỗn hợp sản phẩm trong đó có Ala – Gly, Gly – Ala, Gly – Gly – Ala nhưng không có Val – Gly. Amino acid đầu N và amino acid đầu C của peptide X lần lượt là",
+        "table_html": null,
+        "options": {
+          "A": "Ala và Gly.",
+          "B": "Ala và Val.",
+          "C": "Gly và Gly.",
+          "D": "Gly và Val."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 50,
+        "question": "Thủy phân hoàn toàn 1 mol pentapeptide X mạch hở, thu được 3 mol glycine, 1 mol alanine và 1 mol valine. Mặt khác, thủy phân không hoàn toàn X, thu được hỗn hợp sản phẩm trong đó có Ala-Gly, Gly-Ala, Gly-Gly-Val. Cấu tạo của X là",
+        "table_html": null,
+        "options": {
+          "A": "Gly-Ala-Gly-Gly-Val.",
+          "B": "Ala-Gly-Gly-Val-Gly.",
+          "C": "Gly-Gly-Val-Gly-Ala.",
+          "D": "Gly-Gly-Ala-Gly-Val"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 51,
+        "question": "Thủy phân hoàn toàn 1 mol pentapeptide X, thu được 2 mol glycine (Gly), 1 mol alanine (Ala), 1 mol valine (Val) và 1 mol phenylalanine (Phe). Thủy phân không hoàn toàn X thu được dipeptide Val-Phe và tripeptide Gly-Ala-Val nhưng không thu được dipeptide Gly-Gly. Chất X có công thức là",
+        "table_html": null,
+        "options": {
+          "A": "Gly-Phe-Gly-Ala-Val.",
+          "B": "Gly-Ala-Val-Val-Phe.",
+          "C": "Gly-Ala-Val-Phe-Gly.",
+          "D": "Val-Phe-Gly-Ala-Gly."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 52,
+        "question": "Phát biểu nào sau đây là không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Khi bị đun nóng, lòng trắng trứng chuyển từ trạng thái lỏng sang trạng thái rắn.",
+          "B": "Protein là chuỗi polypeptide được tạo thành từ nhiều đơn vị  -amino acid.",
+          "C": "Albumin trong lòng trắng trứng là protein có dạng hình sợi và không tan trong nước.",
+          "D": "Khi nhỏ nitric acid vào lòng trắng trứng, màu trắng của lòng trắng trưng chuyển thành màu vàng"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 53,
+        "question": "Các enzyme đóng vai trò quan trọng đối với cơ thể sinh vật, như xúc tác cho các quá trình sinh hoá và hoá học. Ví dụ, lipase là enzyme xúc tác cho quá trình thuỷ phân các chất béo chuỗi dài; protease là enzyme xúc tác cho quá trình thuẏ phân các liên kết peptide có trong protein và polypeptide. Các enzyme chỉ tồn tại và phát triển ở môi truờng gần trung tính và nhiệt độ tương đối thấp (gần với nhiệt độ của cơ thể sinh vật). Khi đóng vai trò là chất xúc tác trong các quá trình sinh hoá, các enzyme không có đặc điểm nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Có tính chọn lọc cao.",
+          "B": "Làm tăng tốc độ của các quá trình sinh hoá.",
+          "C": "Có tác dụng tốt ở nhiệt độ cao hoặc môi trường acid mạnh.",
+          "D": "Chỉ hoạt động trong điều kiện nhiệt độ phù hợp."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 54,
+        "question": "Kết quả thí nghiệm củacác dung dịch X, Y, Z, T với các thuốc thử được ghi lại dưới bảng sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch I2 Có màu xanh tím Y Cu(OH)2 trong môi trường kiềm Có màu tím Z Dung dịch AgNO3 trong môi trường NH3 đun nóng Kết tủa Ag trắng sáng T Nước Br2 Kết tủa trắng Dung dịch X, Y, Z, T lần lượt là",
+        "table_html": null,
+        "options": {
+          "A": "Lòng trắng trứng, hồ tinh bột, glucose, aniline.",
+          "B": "Hồ tinh bột, aniline, lòng trắng trứng, glucose.",
+          "C": "Hồ tinh bột, lòng trắng trứng, glucose, aniline.",
+          "D": "Hồ tinh bột; lòng trắng trứng; aniline; glucose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 55,
+        "question": "Tiến hành thí nghiệm với các chất X, Y, Z, T. Kết quả được ghi ở bảng sau: Mẫu thử Thí nghiệm Hiện tượng X Tác dụng với Cu(OH)2 trong môi trường kiềm Có màu tím Y Ðun nóng với dung dịch NaOH (loãng, dư), để nguội. Thêm tiếp vài giọt dung dịch CuSO4 Tạo dung dịch màu xanh lam Z Ðun nóng với dung dịch NaOH loãng (vừa đủ). Thêm tiếp dung dịch AgNO3 trong NH3, đun nóng Tạo kết tủa Ag T Tác dụng với dung dịch I2 loãng Có màu xanh tím Các chất X, Y, Z, T lần lượt là:",
+        "table_html": null,
+        "options": {
+          "A": "Lòng trắng trứng, triolein, vinyl acetate, hồ tinh bột.",
+          "B": "Triolein, vinyl acetate, hồ tinh bột, lòng trắng trứng.",
+          "C": "Lòng trắng trứng, triolein, hồ tinh bột, vinyl acetate.",
+          "D": "Vinyl acetate, lòng trắng trứng, triolein, hồ tinh bột."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 56,
+        "question": "Kết quả thí nghiệm của các chất X, Y, Z với các thuốc thử được khi ở bảng sau: Chất Thuốc thử Hiện tượng X Cu(OH)2 Tạo hợp chất màu tím Y Dung dịch AgNO3 trong NH3 Tạo kết tủa Ag Z Nước bromine Tạo kết tủa trắng Các chất X, Y, Z lần lượt là:",
+        "table_html": null,
+        "options": {
+          "A": "Gly-Ala-Gly, ethyl formate, aniline.",
+          "B": "Gly-Ala-Gly, aniline, ethyl formate.",
+          "C": "Ethyl formate, Gly-Ala-Gly, aniline.",
+          "D": "Aniline, ethyl formate, Gly-Ala-Gly."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 57,
+        "question": "Cho các phát biểu sau: (a) Tất cả các peptide đều có phản ứng màu biuret. (b) Muối phenylammonium chloride không tan trong nước. (c) Ở điều kiện thường, methylamine và dimethylamine là những chất khí. (d) Trong phân tử peptide mạch hở Gly-Ala-Gly có 4 nguyên tử oxygen. (e) Ở điều kiện thường, amino acid là những chất lỏng. Số phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "4.",
+          "C": "5.",
+          "D": "3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 58,
+        "question": "Hỗn hợp E gồm muối vô cơ X (CH8N2O3) và dipeptide Y (C4H8N2O3). Cho E tác dụng với dung dịch NaOH đun nóng, thu được khí Z. Cho E tác dụng với dung dịch HCl dư, thu được khí T và chất hữu cơ Q. Nhận định nào sau đây sai?",
+        "table_html": null,
+        "options": {
+          "A": "Chất Y là H2NCH2CONHCH2COOH.",
+          "B": "Chất Q là H2NCH2COOH.",
+          "C": "Chất Z là NH3 và chất T là CO2.",
+          "D": "Chất X là (NH4)2CO3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 59,
+        "question": "Khi phân tích nguyên tố của một dipeptide X thu được phần trăm khối lượng của các nguyên tố như sau: %C 41,10%;%H 6,85%;% N 19,18%= = = ; còn lại là oxygen. Từ phổ khối lượng (MS) xác định được phân tử khối của X bằng 146. Công thức cấu tạo của X có thể là",
+        "table_html": null,
+        "options": {
+          "A": "( )2 2 3H NCH CONHCH CH COOH .",
+          "B": "( )2 2 2 3H NCH CH CONHCH CH COOH .",
+          "C": "2 2 2 2H NCH CONHCH CH COOH .",
+          "D": "2 2 2 2H NCH CH CONHCH COOH ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 60,
+        "question": "Chymotrypsin là enzyme xúc tác cho các phản ứng phân cắt liên kết peptide tạo bởi nhóm carboxyl của amino acid có chứa vòng benzene như phenylalanine (Phe) và tyrosin (Tys). Thực hiện phản ứng thủy phân nonapeptide có cấu trúc cấu tạo là Gly-Arg-Tys-Pro-Phe-Ser-Pro-Phe-Arg sau khi tất cả các liên kết peptide thoả mãn điều kiện trên bị thuỷ phân bởi enzyme chymotrypsin thì thu được bao nhiêu peptide sản phẩm?",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "4.",
+          "C": "5.",
+          "D": "3."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Peptide là những hợp chất hữu cơ được cấu tạo nên từ các đơn vị α – amino acid liên kết với nhau qua liên kết peptide.",
+        "table_html": null,
+        "items": {
+          "a": "Liên kết peptide là liên kết CO – NH giữa các đơn vị amino acid.",
+          "b": "Val – Gly – Glu có amino acid đầu C là Val.",
+          "c": "Gly – Ala – Val là một dipeptide có chứa 2 liên kết peptide.",
+          "d": "Peptide chứa nhiều đơn vị α – amino acid được gọi là polypeptide."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Các phát biểu về cấu tạo của peptide",
+        "table_html": null,
+        "items": {
+          "a": "Peptide được cấu thành từ các đơn vị α và β - amino acid",
+          "b": "Tetrapeptide thường chứa 4 liên kết peptide trong phân tử",
+          "c": "Trong phân tử Gly-Ala-Val thì Gly là amino acid đầu N",
+          "d": "Có thể điều chế 4 dipeptide khác nhau từ Gly và Val"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Cho peptide X có tên gọi như sau: Gly – Ala – Val",
+        "table_html": null,
+        "items": {
+          "a": "Amino acid đầu N của X là Gly.",
+          "b": "X thuộc loại tetrapeptide.",
+          "c": "X chứa 2 liên kết peptide.",
+          "d": "Thủy phân không hoàn toàn X có thể thu được dipeptide Gly – Val."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cho peptide X có tên gọi như sau: Gly – Glu",
+        "table_html": null,
+        "items": {
+          "a": "X thuộc loại dipeptide.",
+          "b": "Khối lượng phân tử của X là 204 amu.",
+          "c": "Thủy phân hoàn toàn X với xúc tác enzyme thu được hai muối của α – amino acid.",
+          "d": "X có phản ứng màu biuret."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Cho peptide X có tên gọi như sau: Gly – Val – Lys – Glu.",
+        "table_html": null,
+        "items": {
+          "a": "X thuộc loại tripeptide.",
+          "b": "Amino acid đầu C của X là Glu.",
+          "c": "X thủy phân không hoàn toàn có thể thu được tối đa 3 dipeptide.",
+          "d": "Có thể phân biệt X với các dipeptide bằng phản ứng màu biuret."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Thí nghiệm về phản ứng màu biuret của peptide. - Bước 1: Cho khoảng 1 mL dung dịch NaOH 30% vào ống nghiệm, nhỏ thêm 2 – 3 giọt dung dịch CuSO4 2%, lắc đều. - Bước 2: Cho khoảng 4 mL dung dịch lòng trắng trứng (polypeptide) vào ống nghiệm, lắc đều.",
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thu được dung dịch xanh lam.",
+          "b": "Sau bước 2 thu được dung dịch màu tím.",
+          "c": "Nếu thay lòng trắng trứng (polypeptide) bằng các dipeptide khác thì hiện tượng sau bước 2 không đổi.",
+          "d": "Phản ứng này có thể dùng để phân biệt lòng trắng trứng với các dipeptide."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Xét các phát biểu về peptide.",
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các peptide đều có thể tạo phức chất màu tím với 2Cu(OH) / NaOH .",
+          "b": "Dung dịch của dipeptide Ala-Gly không làm đổi màu quỳ tím.",
+          "c": "Từ 3α-amino acid khác nhau có thể tạo được tối đa 3 tripeptide chứa đồng thời cả 3α-amino acid.",
+          "d": "Khi thuỷ phân hoàn toàn polypeptide thu được hỗn hợp các  -amino acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Các phát biểu về tính chất của peptide",
+        "table_html": null,
+        "items": {
+          "a": "Thủy phân hoàn toàn Gly-Ala-Val thì thu được Gly, Ala và Val",
+          "b": "Thủy phân không hoàn toàn Gly-Ala-Val có thể thu được Gly-Ala và Ala-Val",
+          "c": "Gly-Ala-Val phản ứng với Cu(OH)2 trong môi trường kiềm tạo thành dung dịch màu tím",
+          "d": "Gly-Gly phản ứng hoàn toàn với NaOH thu được H2NCH2COONa"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Xét khái niệm và cấu tạo của protein.",
+        "table_html": null,
+        "items": {
+          "a": "Protein là hợp chất cao phân tử được hình thành chỉ từ một chuỗi polypeptide.",
+          "b": "Protein đơn giản có thành phần cấu tạo chỉ chứa các đơn vị α – amino acid.",
+          "c": "Protein phức tạp gồm protein đơn giản liên kết với thành phần “phi protein”.",
+          "d": "Khi thủy phân hoàn toàn anbumin (có trong lòng trắng trứng) hoặc fibroin (có trong tơ tằm) chỉ thu được các đơn vị α – amino acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Xét tính chất vật lí của protein.",
+        "table_html": null,
+        "items": {
+          "a": "Protein hình sợi không tan trong nước.",
+          "b": "Protein hình cầu tan trong nước tạo thành dung dịch keo.",
+          "c": "Albumin (có trong lòng trắng trứng) là một protein hình sợi.",
+          "d": "Keratin (có trong tóc, móng) là một protein hình cầu."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Xét tính chất hóa học của protein.",
+        "table_html": null,
+        "items": {
+          "a": "Tương tự peptide, protein bị thủy phân trong môi trường acid, base hoặc nhờ xúc tác enzyme.",
+          "b": "Thủy phân hoàn toàn các protein sẽ thu được α – amino acid.",
+          "c": "Các dung dịch protein đều có phản ứng màu biuret với Cu(OH)2 trong môi trường kiềm tạo hợp chất màu tím đặc trưng.",
+          "d": "Nhiều protein bị đông tụ khi đun nóng hoặc thêm acid, base, ion kim loại nặng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Thí nghiệm về phản ứng màu của protein với nitric acid. - Bước 1: Lấy khoảng 2 mL lòng trắng trứng vào ống nghiệm. - Bước 2: Thêm tiếp 2 mL dung dịch HNO3, lắc đều hỗn hợp sau đó để yên trong 1 – 2 phút.",
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thấy có kết tủa màu trắng.",
+          "b": "Sau bước 2 thấy xuất hiện chất rắn màu vàng.",
+          "c": "Trong phản ứng trên xảy ra đồng thời phản ứng màu của protein với nitric acid và sự đông tụ protein dưới tác dụng của acid.",
+          "d": "Ngoài tham gia phản ứng màu với nitric acid, protein còn tham gia phản ứng màu với Cu(OH)2 tương tự peptide."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Thí nghiệm đông tụ của protein. - Bước 1: Cho 2 mL dung dịch lòng trắng trứng vào ống nghiệm. - Bước 2: Đun nóng ống nghiệm trên ngọn lửa đèn cồn trong 2 – 3 phút.",
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thấy xuất hiện dung dịch màu vàng.",
+          "b": "Sau bước 2 thấy có chất rắn màu trắng.",
+          "c": "Ngoài đông tụ bởi nhiệt, protetin còn có thể đông tụ khi cho thêm acid, base hoặc ion kim loại nặng.",
+          "d": "Sự đông tụ protein xảy ra do cấu trúc ban đầu của protein không đổi."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Các phát biểu về protein:",
+        "table_html": null,
+        "items": {
+          "a": "Protein phản ứng với nitric acid tạo chất rắn màu đỏ.",
+          "b": "Protein phản ứng với copper(II) hydroxide tạo sản phẩm màu tím.",
+          "c": "Phản ứng đông tụ của protein có thể xảy ra dưới tác động của nhiệt độ.",
+          "d": "Quá trình thuỷ phân hoàn toàn protein đơn giản tạo thành các α- amino acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Protein có vai trò rất quan trọng cho sự sống của con người và sinh vật.",
+        "table_html": null,
+        "items": {
+          "a": "Protein tham gia xây dựng tế bào, vận chuyển các chất trong cơ thể.",
+          "b": "Protein điều hòa trao đổi chất, xúc tác cho quá trình sinh hóa.",
+          "c": "Protein giúp thủy phân và tiêu hóa thức ăn.",
+          "d": "Protein còn là nguồn thức ăn chính bổ sung năng lượng và các amino acid thiết yếu."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Xét các phát biểu về protein.",
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các loại protein đều không tan trong nước.",
+          "b": "Có thể sử dụng phản ứng màu biuret để nhận biết sự có mặt của protein.",
+          "c": "Protein có thể tạo hợp chất màu vàng khi tác dụng với nitric acid.",
+          "d": "Khi thuỷ phân hoàn toàn protein thu được hỗn hợp các  -amino acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Các phát biểu về enzyme:",
+        "table_html": null,
+        "items": {
+          "a": "Phần lớn enzyme là những protein xúc tác cho các phản ứng hoá học và sinh hoá.",
+          "b": "Mỗi enzyme chỉ xúc tác cho một hoặc một số phản ứng nhất định.",
+          "c": "Enzyme có hoạt tính xúc tác cao hơn xúc tác hoá học của cùng quá trình.",
+          "d": "Enzyme có nhiều ứng dụng trong công nghệ sinh học."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Phần lớn enzyme là những protein xúc tác cho các phản ứng hóa học và sinh hóa, bên cạnh đó enzyme cũng có nhiều ứng dụng trong công nghệ sinh học.",
+        "table_html": null,
+        "items": {
+          "a": "Xúc tác enzyme thường có tính chọn lọc cao, mỗi enzyme chỉ xúc tác cho một hay một số phản ứng sinh hóa nhất định.",
+          "b": "Tốc độ phản ứng có xúc tác enzyme bằng với tốc độ xúc tác hóa học.",
+          "c": "Trong công nghiệp thực phẩm, enzyme có thể được dùng để sản xuất, bảo quản, chế biến thực phẩm.",
+          "d": "Trong y học, dược phẩm, enzyme có thể được dùng định lượng định tính và chẩn đoán trong các xét nghiệm."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Enzyme amylase là một protein có khả năng xúc tác cho phản ứng thủy phân tinh bột. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân tinh bột diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,… Một nhóm học sinh dự đoán \" pH càng tăng thì hoạt tính xúc tác của enzyme amylase càng cao\". Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra dự đoán trên như sau: Bước 1: Thêm 2,0 mL dung dịch một loại enzyme amylase vào một ống nghiệm chứa 5,0 mL dung dịch có vai trò duy trì ổn định pH bằng 5. Bước 2: Thêm tiếp 2,0 mL dung dịch tinh bột vào ống nghiệm trên, lắc đều. Bước 3: Sau khoảng mỗi 10 giây, dùng ống hút lấy 1-2 giọt hỗn hợp phản ứng trong ống nghiệm và cho vào đĩa sứ chứa sẵn dung dịch iodine, quan sát để từ đó xác định thời gian tinh bột thủy phân hết. Lặp lại thí nghiệm theo ba bước trên, chỉ thay đổi pH dung dịch trong Buớc 1 lần lượt là 6 ; 7 ; 8 ; 9. Nhóm học sinh ghi lại kết quả thời gian t (giây) mà tinh bột thủy phân hết trong môi trường pH = 5; 6; 7; 8; 9 và vẽ đồ thị như hình bên.",
+        "image": "quizzes/images/c3_115_p9_q19.png",
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 3, nếu dung dịch iodine chuyển sang màu xanh tím nghĩa là tinh bột thủy phân hết.",
+          "b": "Theo số liệu thu được, phản ứng thủy phân tinh bột ở pH 9= diễn ra nhanh hơn ở pH 8= .",
+          "c": "Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme amylase cao nhất tại pH 7= .",
+          "d": "Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme amylase tăng khi pH tăng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "extra_images": [
+          "quizzes/images/c3_115_p16_q19.png"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Albumin là một loại protein quan trọng trong huyết tương, giúp duy trì áp suất thẩm thấu, vận chuyển các hormone và vitamine trong máu. Thiếu hụt albumin có thể dẫn đến phù và rối loạn chuyển hóa. Thủy phân không hoàn toàn một đoạn phân tử albumin thu được tripeptide X mạch hở có công thức cấu tạo như sau:",
+        "image": "quizzes/images/c3_115_p9_q20.png",
+        "table_html": null,
+        "items": {
+          "a": "X có amino acid đầu N là lysine, đầu C là valine.",
+          "b": "Trong môi trường kiềm, X có phản ứng màu biuret.",
+          "c": "Amino acid đầu C của X có tên thay thế là 2 – amino – 4 – methylpentanoic acid.",
+          "d": "Có thể tách biệt được 3 amino acid tạo thành X bằng phương pháp điện di."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Một peptide X được tạo thành từ các amino acid có công thức cấu tạo: Cho biết: pI(Gly) ≈ 6,0 ; pI(Glu) ≈ 3,2 ; pI(Lys) ≈ 9,7. Liên kết N–H O–H (acid) C=O (peptide) Số sóng (cm⁻¹) 3500–3300 3300–2500 1700–1630",
+        "image": "quizzes/images/c3_115_p10_q21.png",
+        "table_html": null,
+        "items": {
+          "a": "Thủy phân hoàn toàn peptide X thu được hỗn hợp sản phẩm chứa 3 amino acid, bằng phương pháp điện di có thể tách riêng 3 amino acid thu được ra khỏi hỗn hợp.",
+          "b": "Peptide X có thể hòa tan Cu(OH)2 tạo thành dung dịch màu tím (phản ứng màu biuret).",
+          "c": "Cho 0,1 mol peptide X vào dung dịch KOH dư (đun nóng), số gam KOH phản ứng tối đa là 22,4 gam.",
+          "d": "Trên phổ hồng ngoại của các amino acid tạo ra khi thủy phân hoàn toàn X đều xuất hiện dải hấp thụ rộng trong khoảng 3300–2500 cm⁻¹ đặc trưng cho nhóm O-H của –COOH"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Cho các chất: keratin, ethylamine, hemoglobin, aniline (được kí hiệu ngẫu nhiên là X, Y, Z, T) với kết quả thí nghiệm như sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch phenolphthalein Dung dịch màu hồng Y H2O Vẩn đục Z H2O Không tan T H2O Tan tạo dung dịch keo",
+        "table_html": null,
+        "items": {
+          "a": "Khi cho dung dịch chất T tác dụng với Cu(OH)2 trong môi trường kiềm, xuất hiện hợp chất phức màu tím.",
+          "b": "Chất Z là một loại protein dạng hình cầu nên không tan trong nước",
+          "c": "Chất Y trên phổ MS xuất hiện peak của ion phân tử [M]+ có giá trị m / z 93=",
+          "d": "Chất X tác dụng với nitrous acid ở nhiệt độ thường tạo thành ethanol và giải phóng khí 2N ."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Cho X, Y, Z, M là các chất khác nhau trong số 4 chất sau: phenol, glycine, aniline, glutamic acid và thông tin về các chất được ghi trong bảng sau: Chất Nhiệt độ nóng chảy (°C) Cho quỳ tím vào dung dịch các chất X -6,0 không làm đổi màu quỳ tím. Y 233 không làm đổi màu quỳ tím. Z 247 làm quỳ tím chuyển thành màu hồng. M 43 không làm đổi màu quỳ tím.",
+        "table_html": null,
+        "items": {
+          "a": "Thuỷ phân hoàn toàn 1,0 mol peptide A mạch hở trong dung dịch NaOH thu được 3,0 mol muối của chất Y và 2,0 mol muối của chất Z thì lượng NaOH phản ứng tối đa là 7,0 mol.",
+          "b": "Từ phản ứng trùng ngưng của X với formaldehyde có acid làm xúc tác có thể điều chế nhựa poly(phenol formaldehyde).",
+          "c": "Cho Z tác dụng với dung dịch NaOH tỉ lệ mol 1: 1, thu được chất hữu cơ T. Khi đặt trong điện trường, chất T di chuyển về cực dương.",
+          "d": "Các chất Y, Z, M là chất rắn ở điều kiện thường."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Aspartame là một chất tạo ngọt nhân tạo dành cho người cần kiểm soát lượng đường. Aspartame được tổng hợp từ sự kết hợp của hai amino acid: aspartic acid và phenylalanine, sau đó chuyển đổi nhóm carboxyl thành methyl ester để tạo nên cấu trúc ester đặc trưng. Về mặt hóa học, aspartame mang tính chất của peptide, amino acid, ester hữu cơ. Nhờ cấu trúc này, aspartame tạo cảm giác ngọt gấp hàng trăm lần so với đường mía (saccharose) nhưng lại cung cấp rất ít năng lượng. Tuy nhiên, điểm yếu của aspartame là tính không bền nhiệt, khiến nó bị phân hủy ở nhiệt độ cao tạo các amino acid tự do, lúc đó aspartame không còn vị ngọt. Điểm đẳng điện (pI) là giá trị pH mà tại đó amino acid tồn tại chủ yếu dưới dạng ion lưỡng cực có tổng điện tích bằng 0. Khi giá trị pH của môi trường khác với pI, amino acid sẽ tồn tại dưới dạng ion dương (cation) hoặc ion âm (anion), từ đó có thể di chuyển về các cực khác nhau trong điện trường. Giá trị pH của dung dịch so với giá trị nhỏ hơn bằng lớn hơn Dạng tồn tại của amino acid pI cation ion lưỡng cực anion Điểm đẳng điện (pI) của aspartic acid là 2,82.",
+        "table_html": null,
+        "items": {
+          "a": "Phenylalanine thuộc loại  -amino acid.",
+          "b": "Tại pH=7, khi đặt vào một điện trường, aspatic acid di chuyển về phía cực âm.",
+          "c": "Aspartame là một dipeptide có gắn nhóm ester trong cấu tạo phân tử.",
+          "d": "Có thể sử dụng chất tạo ngọt aspartame để thay thế đường saccharose trong làm các loại bánh nướng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "extra_images": [
+          "quizzes/images/c3_115_p11_q24.png"
+        ]
+      },
+      {
+        "id": 25,
+        "question": "Enzyme catalase là một protein có khả năng xúc tác cho phản ứng phân hủy hydrogen peroxide (H₂O₂). Hoạt tính xúc tác của enzyme càng cao thì phản ứng phân hủy H₂O₂ diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,… Một nhóm học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để xác định pH tối ưu của enzyme catalase. Kết quả thí nghiệm được ghi lại trong bảng sau: pH 5 5.5 6 7 8 9 Thời gian phân hủy (giây) 150 120 120 60 90 120",
+        "table_html": null,
+        "items": {
+          "a": "Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme catalase cao nhất tại pH = 7.",
+          "b": "Theo số liệu thu được, phản ứng phân hủy H₂O₂ ở pH = 7 diễn ra nhanh hơn ở pH = 6.",
+          "c": "Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme catalase tăng khi pH tăng.",
+          "d": "pH tối ưu của enzyme catalase là pH trung tính."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 26,
+        "question": "Cho peptide X có công thức cấu tạo như sau:",
+        "image": "quizzes/images/c3_115_p11_q26.png",
+        "table_html": null,
+        "items": {
+          "a": "Phân tử X chứa 5 liên kết peptide.",
+          "b": "Thủy phân hoàn toàn X bằng dung dịch NaOH thu được tối đa 4 muối.",
+          "c": "Phần trăm khối lượng của nguyên tố nitrogen trong X là 18,45% (làm tròn đến hàng phần trăm).",
+          "d": "Thủy phân không hoàn toàn X có thể thu được dipeptide Ala-Glu."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "X = Lys-Ala-Gly-Ala-Gly-Glu (M=531), %N = 98/531 = 18,46%."
+      },
+      {
+        "id": 27,
+        "question": "Thực hiện thí nghiệm một số phản ứng tạo màu đặc trưng của protein. Thí nghiệm 1: Cho vào ống nghiệm khoảng 1 mL dung dịch lòng trắng trứng và khoảng 1 mL dung dịch HNO3 đặc. Lắc đều hỗn hợp, sau đó để yên ống nghiệm trong khoảng 1 – 2 phút thì thu được chất rắn màu vàng. Thí nghiệm 2: Cho vào ống nghiệm khoảng 1 mL dung dịch NaOH 30%, thêm tiếp vài giọt dung dịch CuSO4 2%, lắc đều. Thêm vào ống nghiệm khoảng 3 mL dung dịch lòng trắng trứng, lắc đều hỗn hợp.",
+        "table_html": null,
+        "items": {
+          "a": "Chất rắn màu vàng được tạo ra ở thí nghiệm 1 là do phản ứng nitro hóa vòng benzene có trong protein.",
+          "b": "Ở thí nghiệm 2, sau phản ứng thu được dung dịch có màu xanh đặc trưng.",
+          "c": "Ở thí nghiệm 1 cũng có xảy ra sự đông tụ protein.",
+          "d": "Ở hai thí nghiệm trên nếu thay lòng trắng trứng bằng peptide Gly-Ala-Gly-Ala thì hiện tượng xảy ra vẫn tương tự."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Năm 1965, trong quá trình tổng hợp thuốc chống loét dạ dày, nhà hóa học James M. Schlatter đã vô tình phát hiện một chất làm ngọt nhân tạo với tên thường gọi là “Aspartame” bằng cách kết hợp giữa aspartic acid và phenylalanine tạo thành peptide, peptide này có thể được chuyển đổi thành methyl ester gọi là aspartame. Aspartame ngọt hơn khoảng 200 lần so với đường ăn thông thường. Aspartame thường được sử dụng trong đồ uống và thực phẩm dành cho người ăn kiêng vì có ít calo hơn đường thông thường. Tổ chức y tế thế giới (WHO) thông báo xếp chất làm ngọt nhân tạo aspartame vào danh sách các chất “có thể gây ung thư cho con người” nhưng lưu ý chất này vẫn an toàn nếu được tiêu thụ trong giới hạn khuyến nghị hằng ngày.",
+        "table_html": null,
+        "items": {
+          "a": "Tổng số cặp electron hóa trị chưa tham gia liên kết của nguyên tử N trong một phân tử aspartame là 2.",
+          "b": "Với một lon nước ngọt dành cho người ăn kiêng có chứa 300 mg aspartame. Muốn sản xuất 1 triệu lon nước ngọt trên cần 169,6 kg aspartic acid với hiệu suất quá trình 80%.((Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm)",
+          "c": "Không nên sử dụng quá nhiều đồ uống có chất làm ngọt nhân tạo aspartame liên tục trong thời gian dài.",
+          "d": "Aspartame là ester của methanol với dipeptide (tạo bởi amino acid HOOCCH(NH2)CH2COOH và C6H5CH(NH2)COOH)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "extra_images": [
+          "quizzes/images/c3_115_p12_q28.png"
+        ]
+      },
+      {
+        "id": 29,
+        "question": "Phenylalanine (Phe) và Tyrosine (Tyr) là 2 𝛼-amino acid phổ biến có chứa vòng thơm trong phân tử. Cấu tạo và khối lượng mol (M) của Phe và Tyr như sau:",
+        "image": "quizzes/images/c3_115_p13_q29.png",
+        "table_html": null,
+        "items": {
+          "a": "Cho dung dịch tyrosine phản ứng với nước bromine thì màu nước bromine nhạt dần và xuất hiện kết tủa.",
+          "b": "Phe và Tyr có khả năng tạo thành dipeptide Phe – Tyr có cấu tạo như hình sau:",
+          "c": "Dipeptide Phe – Tyr có khả năng phản ứng tối đa với NaOH theo tỉ lệ 1 : 3.",
+          "d": "Hỗn hợp của Phe và Tyr được tiến hành điện di trong dung dịch đệm có pH = 12, thu được kết quả như hình dưới đây. Chấm P ứng với Phe."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "key_note": "Đề gốc bị mất hình chấm P khi trích xuất PDF; ở pH=12 Tyr mang điện -2 di chuyển nhanh hơn Phe (-1)."
+      },
+      {
+        "id": 30,
+        "question": "Khi thuỷ phân hoàn toàn 500 mg một protein, chỉ thu được các amino acid với khối lượng như sau: Công thức cấu tạo Kí hiệu Khối lượng CH3CH(NH2)COOH Ala 178 mg HOOC-CH2CH2CH(NH2)COOH Glu 88,2 mg (CH3)2CH-CH(NH2)-COOH Val 93,6 mg H2N-[CH2]4-CH(NH2)-COOH Lys 88,2 mg HOOC-CH2CH(NH2)COOH Asp 66,5 mg HOC6H4CH2CH(NH2)COOH Tyr 72,4 mg",
+        "table_html": null,
+        "items": {
+          "a": "Trong thực tiễn, dựa vào tính chất điện di để tách riêng từng amino acid trong bảng kết quả trên.",
+          "b": "Trong các amino acid ở trên, lysine (Lys) là một trong những amino acid đóng vai trò gián tiếp cho quá trình xây dựng và tạo ra các mạch máu mới trong cơ thể; ở pH = 6, lysine tồn tại dạng cation.",
+          "c": "Nếu phân tử khối của protein này là 50 000 thì số mắt xích trong 1 phân tử protein ở trên là 200 Ala; 60 Glu; 50 Asp; 80 Val; 60 Lys và 40 Tyr (kết quả làm tròn đến hàng đơn vị).",
+          "d": "Nếu thủy phân 500 gam protein trên (lấy phân tử khối là 50 000 amu) trong dung dịch HCl (dư) đến phản ứng hoàn toàn, thì thu được tổng khối lượng các muối chloride là 789,5 gam (kết quả làm tròn đến hàng phần mười)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho peptide X: Gly – Ala – Val. Số liên kết peptide trong peptide X bằng bao nhiêu?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 2,
+        "question": "Trong phân tử peptide cho dưới đây có bao nhiêu liên kết peptide?",
+        "image": "quizzes/images/c3_115_p13_q2.png",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Peptide X có cấu trúc phân tử dưới đây : Nếu cho a mol X phản ứng với dung dịch NaOH dư, kết thúc phản ứng có 0,18 mol NaOH phản ứng. Tính giá trị của a.",
+        "image": "quizzes/images/c3_115_p13_q3.png",
+        "table_html": null,
+        "answer": "0,03"
+      },
+      {
+        "id": 4,
+        "question": "Có bao nhiêu dipeptide tối đa có thể tạo ra từ một hỗn hợp gồm alanine và glycine?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 5,
+        "question": "Nếu thuỷ phân không hoàn toàn pentapeptide Gly-Ala-Gly-Ala-Gly thì thu được tối đa bao nhiêu dipeptide khác nhau?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 6,
+        "question": "Có bao nhiêu tripeptide (mạch hở) khác loại mà khi thủy phân hoàn toàn đều thu được 3 aminoacid: glycine, alanine và phenylalanine?",
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 7,
+        "question": "Cho các phát biểu sau: (1) Glutamic acid có tính chất lưỡng tính. (2) Ala–Gly có phản ứng màu biuret. (3) Xúc tác enzyme có tính chọn lọc thấp, mỗi enzyme có thể xúc tác cho nhiều phản ứng. (4) Tất cả protein khi thủy phân hoàn toàn chỉ thu được các α – amino acid (5) 6 – aminohexanoic acid là nguyên liệu để sản xuất tơ nylon–7. Hãy sắp xếp các phát biểu sai trong số các phát biểu trên theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "2345"
+      },
+      {
+        "id": 8,
+        "question": "Thủy phân không hoàn toàn peptide Y mạch hở, thu được hỗn hợp sản phẩm trong đó có chứa các dipeptide Gly – Gly và Ala – Ala. Để thủy phân hoàn toàn 1 mol Y cần 4 mol NaOH, thu được muối và nước. Có bao nhiêu công thức cấu tạo phù hợp của Y?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 9,
+        "question": "Thủy phân hoàn toàn 1 mol peptide mạch hở X, thu được 2 mol Gly; 2 mol Ala và 1 mol Val. Mặt khác, thủy phân không hoàn toàn X, thu được hỗn hợp các amino acid và các peptide (trong đó có Gly- Ala-Val). Có bao nhiêu công thức cấu tạo phù hợp với tính chất của X?",
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 10,
+        "question": "Hợp chất hữu cơ (X) có công thức cấu tạo dưới đây. Khi thủy phân không hoàn toàn (X) sẽ thu được tối đa bao nhiêu tripeptide?",
+        "image": "quizzes/images/c3_115_p14_q10.png",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 11,
+        "question": "Cho các dung dịch: (1) glycerol; (2) anbumin; (3) saccharose; (4) glucose. Hãy sắp xếp các dung dịch phản ứng với Cu(OH)2 trong môi trường kiềm theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "1234"
+      },
+      {
+        "id": 12,
+        "question": "Cho các protein sau: (1) keratin (có ở tóc, móng); (2) collagen (có ở da, sụn); (3) myosin (có ở cơ bắp); (4) hemoglobin (có ở máu) và (5) albumin (có ở lòng trắng trứng). Hãy sắp xếp các protein có thể tan được trong nước tạo dung dịch keo theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "45"
+      },
+      {
+        "id": 13,
+        "question": "Cho các điều kiện sau: (1) môi trường acid; (2) môi trường base; (3) đun nóng và (4) sự có mặt của ion kim loại nặng. Hãy sắp xếp các điều kiện gây ra sự đông tụ của protein theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "1234"
+      },
+      {
+        "id": 14,
+        "question": "Cho các vai trò với sự sống của chất như: (1) tham gia xây dựng tế bào; (2) vận chuyển các chất trong cơ thể; (3) điều hoà quá trình trao đổi chất; (4) xúc tác cho các phản ứng hoá sinh; (5) giúp cơ thể chống lại tác nhân có hại. Protein có thể đảm nhận bao nhiêu vai trò?",
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 15,
+        "question": "Cho các nhận định sau: (1) Protein dạng hình cầu và dạng hình sợi tan tốt trong nước. (2) Một trong những tính chất hoá học đặc trưng của protein là phản ứng thuỷ phân. (3) Phản ứng của protein với nitric acid cho sản phẩm có màu tím. (4) Khi đun nóng lòng trắng trứng sẽ xảy ra hiện tượng đông tụ. (5) Trong cơ thể, enzyme đóng vai trò là chất xúc tác sinh học. Hãy sắp xếp các nhận định sai trong số các nhận định trên theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "13"
+      },
+      {
+        "id": 16,
+        "question": "Cho các phát biểu sau: (1) Ala – Gly – Gly có phản ứng màu biuret. (2) 6 – aminohexanoic acid là nguyên liệu để sản xuất tơ nylon – 6,6. (3) Lysine có số nhóm -NH2 và -COOH bằng nhau. (4) Trong phân tử protein luôn chứa liên kết peptide. (5) Glutamic acid có tính chất lưỡng tính. Hãy sắp xếp các phát biểu sai trong số các phát biểu trên theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "23"
+      },
+      {
+        "id": 17,
+        "question": "Enzyme pepsin có khả năng xúc tác cho phản ứng thủy phân protein. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân protein diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,…Một nhóm học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để khảo sát thời gian thủy phân hết anbumin bằng enzyme pepsin. Khoảng pH nhóm học sinh khảo sát là từ 1 đến 7. Nhóm học sinh vẽ được đồ thị như hình bên. Cho các phát biểu sau: (1) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme pepsin cao nhất tại pH = 2. (2) Từ kết quả thí nghiệm nhóm học sinh khác nhận định anbumin sẽ bị thủy phân hoàn toàn bởi enzyme pepsin trong dung dịch NaHCO3. (3) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme pepsin giảm liên tục khi pH tăng. (4) Theo số liệu thu được, phản ứng thủy phân anbumin ở pH = 1 diễn ra nhanh hơn ở pH = 5. Liệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ : 12 , 123, 234, …)",
+        "image": "quizzes/images/c3_115_p15_q17.png",
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": "18",
+        "question": "Hãy ghép các thí nghiệm ở cột bên trái với các hiện tượng và mô tả sản phẩm ở cột bên phải để có mô tả đúng kết quả của các thí nghiệm đó. Thí nghiệm Hiện tượng/Mô tả sản phẩm Nhỏ dung dịch HNO3 đặc vào lòng trắng trứng. 1. Tạo kết tủa màu trắng.",
+        "answer": "3512"
+      },
+      {
+        "id": 19,
+        "question": "Enzyme là các protein xúc tác sinh học, giúp tăng tốc độ các phản ứng sinh hoá trong cơ thể như quá trình tiêu hoá, chuyển hoá năng lượng,. Trong cơ thể, trypsin là enzyme được tiết vào ruột non giúp thuỷ phân các peptide thành amino acid và hoạt động thuận lợi ở pH khoảng 7,5 - 8,5; arginase là enzyme xúc tác quá trình thuỷ phân arginine (chủ yếu diễn ra ở gan) thành ornithine và hoạt động tối ưu ở pH khoảng 9,5; pepsin là enzyme có trong dạ dày, xúc tác quá trình phân giải protein thành các peptide ngắn, hoạt động tối ưu ở môi trường acid với pH khoảng 1,5 - 2,0. Hiệu suất xúc tác của các enzyme trypsin, arginase, pepsin (được đánh số ngẫu nhiên từ 1 đến 3) theo ảnh hưởng pH của môi trường được minh hoạ ở đồ thị. Xác định bộ gồm ba số, lần lượt ứng với pepsin, arginase, trypsin.",
+        "table_html": null,
+        "answer": "132",
+        "extra_images": [
+          "quizzes/images/c3_115_p16_q19.png"
+        ],
+        "key_note": "Đề gốc bị mất đồ thị đánh số đường 1/2/3; giữ thứ tự chuẩn pepsin (pH 1,5-2,0), arginase (pH 9,5), trypsin (pH 7,5-8,5)."
+      },
+      {
+        "id": 20,
+        "question": "Peptide P được tách từ mô mỡ của tế bào động vật. Biết rằng: (1) Bằng phương pháp sắc kí, người ta xác định được P có 20 mắt xích với tỉ lệ các amino acid như sau: Gly : Ala : Leu : Met : Lys : Trp : Phe : Arg : Ser = 2 : 4 : 4 : 2 : 2 : 1 : 3 : 1 : 1 (2) Bằng phương pháp Sanger cho thấy đơn vị amino acid đầu N là alanine. (3) Thuỷ phân P nhờ enzyme carboxipeptidaza cho amino acid đuôi C là phenylalanine. (4) Thủy phân P nhờ enzyme tripsin thu được 4 peptide có mạch ngắn hơn: (I) Trp-Phe-Arg (II) Leu-Gly-Leu-Leu-Phe (III) Ala-Leu-Gly-Met-Lys (IV) Ala-Ala-Ser-Met-Ala-Phe-Lys (5) Phân cắt mạch P nhờ tác nhân BrCN, thu được 3 peptide: (V) Ala-Phe-Lys-Leu-Gly-Leu-Leu-Phe (VI) Ala-Leu-Gly-Met (VII) Lys-Trp-Phe-Arg-Ala-Ala-Ser-Met Khi xét peptide P, nếu tính từ amino acid đầu N ở vị trí thứ nhất thì amino acid Ser ở vị trí thứ mấy?",
+        "table_html": null,
+        "answer": "11"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

@@ -1,0 +1,315 @@
+{
+  "lesson_id": "hk1_187_d05",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO CÀ MAU — TRƯỜNG THPT CHUYÊN BẠC LIÊU",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Chất nào sau đây là amine bậc III?",
+        "options": {
+          "A": "CH3NH2.",
+          "B": "C6H5NH2.",
+          "C": "(CH3)3N.",
+          "D": "(CH3)2NH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Số nguyên tử C có trong một phân tử alanine là bao nhiêu?",
+        "options": {
+          "A": "3.",
+          "B": "6.",
+          "C": "2.",
+          "D": "5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Khi ngâm trứng gà vào dung dịch NaCl bão hòa để làm trứng muối, sau một thời gian ở phần lòng trắng bị đông cứng do xảy ra hiện tượng",
+        "options": {
+          "A": "đốt cháy protein.",
+          "B": "thủy phân protein.",
+          "C": "oxi hóa protein.",
+          "D": "đông tụ protein."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Học sinh A muốn lắp ráp pin chanh với hai thanh kim loại là Cu và Zn, bạn đã tiến hành các bước như sau: Bước 1 Chuẩn bị nguyên liệu gồm 1 quả chanh tươi, 2 dây dẫn, thanh Cu, Zn, đèn LED mini. Bước 2: Bóp nhẹ để làm mềm quả chanh. Bước 3: Cắm thanh Zn và Cu vào hai bên quả chanh, khoảng cách gần nhau nhưng tránh để chúng chạm vào nhau. Bước 4: Kết nối mạch điện, dùng dây dẫn nối thanh Cu vào cực âm và thanh Zn vào cực dương của đèn LED. Kết quả quan sát là đèn LED vẫn không sáng. Thao tác ở bước nào của bạn A chưa chính xác dẫn đến kết quả trên?",
+        "options": {
+          "A": "Bước 1.",
+          "B": "Bước 4.",
+          "C": "Bước 3.",
+          "D": "Bước 2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Ethyl amine tác dụng với nitrous acid không sinh ra chất nào sau đây?",
+        "options": {
+          "A": "N2.",
+          "B": "C2H5OH.",
+          "C": "C2H5NH3NO3.",
+          "D": "H2O."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Cho sơ đồ lưu hóa cao su: Quá trình lưu hoá cao su thuộc loại phản ứng",
+        "options": {
+          "A": "giữ nguyên mạch polymer.",
+          "B": "cắt mạch polymer.",
+          "C": "tăng mạch polymer.",
+          "D": "phân huỷ polymer."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d05_p1_part1_q6.png"
+      },
+      {
+        "id": 7,
+        "question": "Đặc điểm nào về saccharose là đúng?",
+        "options": {
+          "A": "là một polysaccharide.",
+          "B": "gồm một vòng α-glucose liên kết với một vòng β-fructose thông qua liên kết glycoside.",
+          "C": "Có công thức phân tử là C6H12O6.",
+          "D": "chỉ có cấu tạo dạng mạch hở."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Polymer nào sau đây là chất nhiệt rắn?",
+        "options": {
+          "A": "PE.",
+          "B": "PVC.",
+          "C": "PS.",
+          "D": "PPF."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Kí hiệu nào sau đây biểu diễn đúng với cặp oxi hoá – khử?",
+        "options": {
+          "A": "Fe/Fe2+.",
+          "B": "Cu/Cu2+.",
+          "C": "2I–/I2.",
+          "D": "Na+/Na."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Một học sinh tiến hành hai thí nghiệm sau để nghiên cứu tính chất của peptide và protein: Thí nghiệm 1: Cho vào ống nghiệm (1) 1 ml dung dịch NaOH 30% và vài giọt dung dịch CuSO4 2%, lắc nhẹ. Sau đó thêm khoảng 1 ml dung dịch peptide X (Gly-Ala-Val). Thí nghiệm 2: Cho vào ống nghiệm (2) khoảng 2 ml dung dịch lòng trắng trứng (albumin), sau đó nhỏ từ từ vài giọt dung dịch HNO3 đặc vào. Cho các phát biểu sau về hai thí nghiệm trên, phát biểu nào là đúng?",
+        "options": {
+          "A": "Trong thí nghiệm 1, màu tím xuất hiện là do Cu(OH)2 phản ứng với các nhóm carboxyl (-COOH) ở đầu C của peptide.",
+          "B": "Ở thí nghiệm 2, xuất hiện kết tủa màu vàng do phản ứng nitro hóa các gốc amino acid chứa vòng thơm trong protein.",
+          "C": "Sản phẩm cuối cùng của cả hai thí nghiệm đều thu được hợp chất có màu tím đặc trưng của phức chất đồng.",
+          "D": "Ở thí nghiệm 1, nếu thay peptide X bằng dipeptide Gly-Ala thì hiện tượng quan sát được vẫn không thay đổi."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Cho các cặp oxi hoá − khử của các kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá − khử Li+/Li Mg2+/Mg Zn2+/Zn Ag+/Ag Thế điện cực chuẩn, V –3,040 –2,356 –0,762 +0,799 Trong số các kim loại trên, kim loại có tính khử yếu nhất là",
+        "options": {
+          "A": "Ag",
+          "B": "Mg.",
+          "C": "Zn.",
+          "D": "Li."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Tính chất riêng của nhóm -OH hemiacetal của glucose được thể hiện khi phản ứng với chất nào sau đây?",
+        "options": {
+          "A": "[Ag(NH3)2]OH (to).",
+          "B": "Cu(OH)2.",
+          "C": "CH3OH/HCl khan.",
+          "D": "Cu(OH)2/NaOH (to)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Vinyl acetate là tên của ester có công thức là",
+        "options": {
+          "A": "CH2=CHCOOCH3.",
+          "B": "CH3COOC2H5.",
+          "C": "CH3COOC6H5.",
+          "D": "CH3COOCH=CH2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Một trong những nhược điểm của acquy chì là",
+        "options": {
+          "A": "giá thành cao.",
+          "B": "gây ô nhiễm môi trường và ngộ độc chì.",
+          "C": "không thể tái sử dụng.",
+          "D": "phụ thuộc vào thời tiết."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Chất nào sau đây là xà phòng?",
+        "options": {
+          "A": "CH3[CH2]14COONa.",
+          "B": "(C15H31COO)3C3H5.",
+          "C": "CH3[CH2]10CH2OSO3Na.",
+          "D": "CH3COOK."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Carbohydrate chiếm thành phần chủ yếu trong quả nho chín là",
+        "options": {
+          "A": "tinh bột.",
+          "B": "glucose.",
+          "C": "saccharose.",
+          "D": "fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Thủy phân tristearin bằng dung dịch KOH, đun nóng có thể thu được sản phẩm nào sau đây?",
+        "options": {
+          "A": "C17H35COONa.",
+          "B": "C17H31COOK.",
+          "C": "C17H35COOH.",
+          "D": "C17H35COOK."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Phản ứng hoá học xảy ra trong pin điện hoá: 2Cr + 3Ni2+ -> 2Cr3+ + 3Ni Biết: oo Cr /Cr Ni /NiE 0,74 V; E 0, 26 V++= − = − . Eº của pin điện hoá ở trên là",
+        "options": {
+          "A": "0,78 V.",
+          "B": "0,96 V.",
+          "C": "0,48 V.",
+          "D": "1,0 V."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "X là một ester có mùi hoa nhài, được ứng dụng rộng rãi như chất tạo mùi trong sản xuất nước hoa và mỹ phẩm; Y là một acid béo có công thức cấu tạo là .",
+        "items": {
+          "a": "X là benzyl acetate, có công thức cấu tạo là CH3COOC6H5.",
+          "b": "Y thuộc acid béo omega-3.",
+          "c": "Cả X và Y đều có phản ứng thủy phân với NaOH.",
+          "d": "Y có vai trò quan trọng đối với cơ thể như ngăn ngừa mỡ máu bảo vệ tim mạch, kháng viêm…"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "Thiếu hình cấu tạo acid béo Y trong JSON (các ý chuẩn: benzyl acetate là CH3COOCH2C6H5, acid béo không bị thủy phân bởi NaOH)."
+      },
+      {
+        "id": 2,
+        "question": "Lysine đóng vai trò chính trong quá trình tổng hợp protein, sản xuất hormone, enzyme và hấp thụ calcium. Ngoài ra, lysine còn giúp sản xuất năng lượng, hệ miễn dịch, collagen và elastin. Cho công thức khung của lysine như sau: 9. • • Acid béo omega-3 và omega-6 Để bảo quản các thực phẩm chế biến có chứa chất béo, người ta thường thêm các chất chống oxi hoá như vitamin C, vitamin E,… Một số acid béo omega-3 và omega-6 thường gặp: COOH Z COOHZ Z COOH Z COOH",
+        "items": {
+          "a": "Lysine là chất có tính lưỡng tính.",
+          "b": "Lysine là một α-amino acid và có phân tử khối bằng 147.",
+          "c": "Dung dịch lysine không làm đổi màu quỳ tím.",
+          "d": "Dưới tác dụng của điện trường ở pH = 6, lysine tồn tại dạng cation và di chuyển về cực âm."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "M(Lysine) = 146 (không phải 147); câu dẫn bị lẫn text thừa từ bài khác."
+      },
+      {
+        "id": 3,
+        "question": "PMMA thường được biết đến với tên gọi thương mại là Plexiglass hoặc thủy tinh hữu cơ. Đây là một loại polymer có độ bền cơ học cao, đặc biệt là tính xuyên sáng cực tốt (cho khoảng 92% ánh sáng truyền qua). Nhờ những đặc tính ưu việt này, PMMA được ứng dụng rộng rãi trong việc chế tạo kính máy bay, kính bảo hộ, răng giả trong y tế và đèn hậu ô tô. Cấu tạo của PMMA như sau:",
+        "items": {
+          "a": "Xét về mặt tính chất và ứng dụng, PMMA được phân loại vào nhóm vật liệu chất dẻo.",
+          "b": "Trong công nghiệp, PMMA được sản xuất từ monomer tương ứng thông qua phản ứng trùng hợp.",
+          "c": "Tên gọi của monomer tương ứng dùng để điều chế PMMA là methyl acrylate.",
+          "d": "Để sản xuất được 1,2 tấn PMMA với hiệu suất phản ứng đạt 80% thì khối lượng monomer cần dùng là 1,5 tấn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d05_p3_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Một pin điện hoá Zn - H2 được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có điện trở rất lớn).",
+        "items": {
+          "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá/khử Zn2+/Zn là 0,762 V.",
+          "b": "KCl đóng vai trò là cầu muối giúp khép kín mạch và trung hòa điện tích trong dung dịch.",
+          "c": "Phản ứng hoá học xảy ra trong pin là: Zn(s) + 2H+(aq) → Zn2+(aq) + H2(g).",
+          "d": "Quá trình khử xảy ra ở anode là 2H+ + 2e→H2 ."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d05_p3_part2_q4.png",
+        "key_note": "a) E°(Zn2+/Zn) = -0,762 V (không phải +0,762 V); d) 2H+ + 2e -> H2 xảy ra ở cathode (không phải anode)."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các đặc điểm về pin nhiên liệu như sau: - Hoạt động dựa trên phản ứng oxi hóa – khử giữa nhiên liệu và chất oxi hóa. - Pin nhiên liệu hydrogen không tạo ra các sản phẩm gây ô nhiễm môi trường khi hoạt động. - Hoạt động liên tục khi nhiên liệu được bổ sung. - Giá thành thấp vì có cấu tạo đơn giản. Số nhận định chưa đúng là",
+        "answer": "1"
+      },
+      {
+        "id": 2,
+        "question": "Cho các tơ sau: tơ nitron, tơ capron, tơ nylon-6,6, tơ cellulose acetate, tơ tằm. Số tơ có thể sản xuất bằng phương pháp trùng hợp là bao nhiêu?",
+        "answer": "1"
+      },
+      {
+        "id": 3,
+        "question": "Cho thứ tự sắp xếp các cặp oxi hoá – khử trong dãy điện hoá: Mg2+/Mg; Zn2+/Zn; Fe2+/Fe; Ni2+/Ni; Cu2+/Cu; Fe3+/Fe2+; Ag+/Ag. Cho dãy các kim loại: Cu, Ni, Zn, Mg, Fe, Ag. Số kim loại trong dãy phản ứng được với dung dịch FeCl3 là bao nhiêu?",
+        "answer": "5"
+      },
+      {
+        "id": 4,
+        "question": "Một pin điện hoá được thiết lập từ hai điện cực tạo bởi hai cặp oxi hoá − khử là M2+/M và Ag+/Ag. Cho biết: Cặp oxi hoá – khử Fe2+/Fe Ni2+/Ni Sn2+/Sn Cu2+/Cu Ag+/Ag Thế điện cực chuẩn (V) –0,44 –0,257 –0,137 +0,340 +0,799 Nếu M là một trong số các kim loại: Fe, Ni, Sn, Cu thì sức điện động chuẩn lớn nhất của pin bằng bao nhiêu volt (V)? (Kết quả làm tròn kết quả đến phần trăm).",
+        "answer": "1,24"
+      },
+      {
+        "id": 5,
+        "question": "Cho bảng dữ liệu sau: STT Chất Đặc điểm tính chất 1 Glu Làm quỳ tím hóa đỏ 2 Gly-Val Có phản ứng màu biuret 3 Ala-Gly-Lys Amino acid đầu C là Lysin 4 Glu-Ala-Val-Gly-Lys Là 1 pentapeptide và có chứa 4 liên kết peptide Hãy sắp xếp theo thứ tự tăng dần các phát biểu đúng giữa chất và đặc điểm tính chất tương ứng. VD: 234.",
+        "answer": "134",
+        "image": "quizzes/images/hk1_187_d05_p4_part3_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Cho các chất: dextrin, saccharose, maltose, glucose, fructose. Số chất có thể có trong quá trình chuyển hóa tinh bột trong cơ thể tạo ra là bao nhiêu?",
+        "answer": "3"
+      }
+    ]
+  }
+}

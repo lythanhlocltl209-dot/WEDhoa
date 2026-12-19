@@ -1,0 +1,313 @@
+{
+  "lesson_id": "hk1_2526_195_d04",
+  "title": "ĐỀ 04-ĐỀ THI HỌC KỲ I-THPT CHUYÊN BẾN TRE — PHẦN I. Câu trắc nghiệm nhiều phương án lựa ch",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Cho từ từ dung dịch ethylamine vào ống nghiệm đựng dung dịch nitrous acid (hoặc dung dịch hỗn hợp acid HCl + NaNO2) ở nhiệt độ thường. Khi đó thấy trong ống nghiệm",
+        "options": {
+          "A": "Có khí màu nâu thoát ra.",
+          "B": "Có kết tủa màu vàng.",
+          "C": "Có bọt khí không màu thoát ra.",
+          "D": "Có kết tủa màu trắng."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d04_p1_part1_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Protein phản ứng với Cu(OH)2/OH- tạo sản phẩm có màu đặc trưng là",
+        "options": {
+          "A": "màu da cam.",
+          "B": "màu vàng.",
+          "C": "màu tím.",
+          "D": "màu đỏ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Công thức của glycine là",
+        "options": {
+          "A": "H2NCH(CH3)COOH",
+          "B": "H2NCH2COOH",
+          "C": "CH3NH2",
+          "D": "C2H5NH2"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Cho o Pin(Ni Cu)E 0,59 V− = và o Cu /CuE 0,34 V+ =+ . Thế điện cực chuẩn của cặp oxi hoá – khử Ni2+/Ni ( o Ni /NiE + ) là",
+        "options": {
+          "A": "0,34 V.",
+          "B": "–0,34 V.",
+          "C": "–0,25 V.",
+          "D": "0,25 V."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Poly(methyl methacrylate) là chất rắn trong suốt, có khả năng cho ánh sáng truyền qua tốt nên được dùng để chế tạo thuỷ tinh hữu cơ. Poly(methyl methacrylate) được điều chế từ monomer nào sau đây?",
+        "options": {
+          "A": "CH3COOCH=CH2.",
+          "B": "CH2=CHCOOCH3.",
+          "C": "CH3COOC(CH3)=CH2.",
+          "D": "CH2=C(CH3)COOCH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Thuốc thử nào dưới đây dùng để phân biệt các dung dịch: ethylene glycol, albumin, glucose?",
+        "options": {
+          "A": "Dung dịch HNO3.",
+          "B": "Thuốc thử Tollens.",
+          "C": "Cu(OH)2/OH–.",
+          "D": "Dung dịch I2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Propan-2-amine là chất nào sau đây?",
+        "options": {
+          "A": "CH3CH2NH2.",
+          "B": "CH3CH2CH2NH2.",
+          "C": "CH3CH2CH(NH2)CH3.",
+          "D": "(CH3)2CHNH2"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Cho các polymer: ( 22CH CH )− n ; ( 22CH CH CH CH )−=− n và (HN[ 2CH ] 5CO ) n . Công thức các monomer tạo nên các polymer trên lần lượt là",
+        "options": {
+          "A": "CH2=CH2; CH3-CH=CH-CH3; H2N-CH2-CH2-COOH.",
+          "B": "CH2=CH2; CH2=CH-CH=CH2; H2N-[CH2]5-COOH.",
+          "C": "CH2=CH2; CH3-CH=C=CH2; H2N-[CH2]5-COOH.",
+          "D": "CH2=CHCl; CH3-CH=CH-CH3; H2N-CH(NH2)-COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Đặc điểm của phản ứng thuỷ phân ester trong môi trường acid là",
+        "options": {
+          "A": "một chiều.",
+          "B": "thuận nghịch.",
+          "C": "xảy ra nhanh ở nhiệt độ thường.",
+          "D": "luôn sinh ra acid carboxylic và alcohol."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Trong các ion sau: Ag+, Ni2+, Fe2+, Au3+, ion kim loại nào có tính oxi hóa mạnh nhất ở điều kiện chuẩn?",
+        "options": {
+          "A": "Ag+.",
+          "B": "Au3+.",
+          "C": "Ni2+.",
+          "D": "Fe2+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Cho pin điện hoá Zn – Cu. Quá trình xảy ra ở cực dương của pin là",
+        "options": {
+          "A": "Zn -> Zn2+ + 2e.",
+          "B": "Zn2+ + 2e -> Zn.",
+          "C": "Cu -> Cu2+ + 2e.",
+          "D": "Cu2+ + 2e -> Cu."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Khi xà phòng hóa triolein bằng NaOH ta thu được sản phẩm là",
+        "options": {
+          "A": "C15H31COONa và ethanol.",
+          "B": "C17H33COONa và glycerol",
+          "C": "C17H35COOH và glycerol.",
+          "D": "C15H31COONa và glycerol."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Ester X được tạo bởi methyl alcohol và acetic acid. Công thức của X là",
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "HCOOCH3",
+          "C": "CH3COOCH3.",
+          "D": "HCOOC2H5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Kí hiệu của một polymer nhiệt dẻo phổ biến được mô tả qua hình dưới đây: PET là kí hiệu của polymer nào sau đây?",
+        "options": {
+          "A": "Poly(methyl methacrylate).",
+          "B": "Poly(ethylene terphthalate).",
+          "C": "Polypropylene.",
+          "D": "Polyethylene."
+        },
+        "answer": "B",
+        "key_note": "Lỗi chính tả PDF: 'terphthalate' -> 'terephthalate'."
+      },
+      {
+        "id": 15,
+        "question": "Số nguyên tử N trong phân tử Gly-Ala-Val-Gly-Ala là",
+        "options": {
+          "A": "5",
+          "B": "4",
+          "C": "3",
+          "D": "6."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d04_p2_part1_q15.png"
+      },
+      {
+        "id": 16,
+        "question": "Chất T có các đặc điểm: (1) thuộc loại monosaccharide; (2) có nhiều trong quả nho chín; (3) tác dụng với nước bromine; (4) có phản ứng tráng gương. Chất T là",
+        "options": {
+          "A": "glucose.",
+          "B": "fructose.",
+          "C": "saccharose.",
+          "D": "cellulose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Phản ứng nào sau đây có dùng xúc tác enzyme?",
+        "options": {
+          "A": "Thủy phân ethyl acetate trong môi trường acid.",
+          "B": "Lên men glucose tạo ethanol.",
+          "C": "Phản ứng tạo màu của protein với nitric acid.",
+          "D": "Phản ứng tạo màu của tinh bột và iodine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Chất nào sau đây là amine bậc hai?",
+        "options": {
+          "A": "(C2H5)2NH.",
+          "B": "(C2H5)3N.",
+          "C": "CH3CH(NH2)CH3.",
+          "D": "C2H5NH2."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Glutamic acid có vai trò quan trọng trong quá trình xây dựng cấu trúc tế bào của con người. Ngoài quá trình trên, monosodium glutamate còn được dùng chế biến gia vị thức ăn (bột ngọt hay mì chính). Glutamic acid có cấu trúc như hình bên và có điểm đẳng điện pI = 3,2 (pI là giá trị pH mà khi đó amino acid có nồng độ ion lưỡng cực là cực đại). Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, còn khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion.",
+        "items": {
+          "a": "Trong dung dịch pH = 6, có thể tách hỗn hợp gồm glutamic acid và lysine (pI = 9,7) bằng phương pháp điện di.",
+          "b": "Tên thay thế của glutamic acid là 2-aminopentane-1,5-dioic acid.",
+          "c": "Glutamic acid thuộc loại hợp chất hữu cơ tạp chức, trong phân tử chứa hai loại nhóm chức.",
+          "d": "Trong dung dịch pH = 3,2, glutamic acid tồn tại chủ yếu ở dạng: HOOCCH2CH2CH(NH2)COO–."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_2526_195_d04_p2_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Xét quá trình hoạt động của pin Galvani thiết lập từ hai điện cực tạo bởi các cặp oxi hoá – khử Ag+/Ag và Zn2+/Zn. với thế điện cực chuẩn tương ứng là 0,799 (V) và -0,763 (V).",
+        "items": {
+          "a": "Phản ứng hoá học xảy ra trong pin: Zn(s) + 2Ag+(aq) -> 2Ag(s) + Zn2+(aq).",
+          "b": "Anode là thanh Zn, cathode là thanh Ag.",
+          "c": "Quá trình khử xảy ra ở anode là: Zn -> Zn2+ + 2e.",
+          "d": "Sức điện động chuẩn của pin là 0,036 V."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Thế điện cực chuẩn của các cặp oxi hoá – khử của kim loại M+/M và R2+/R lần lượt là +0,799 V và +0,34 V.",
+        "items": {
+          "a": "Kim loại M có tính khử yếu hơn kim loại R.",
+          "b": "Ion M+ có tính oxi hoá yếu hơn ion R2+.",
+          "c": "Kim loại M và R đều khử được ion H+(aq) thành khí H2.",
+          "d": "Kim loại R khử được ion M+(aq) thành kim loại M."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Vật liệu polymer đã và đang được sử dụng rộng rãi trong rất nhiều lĩnh vực. Với những ưu điểm vượt trội về tính chất, độ bền, ..., vật liệu polymer được ứng dụng rộng rãi trong đời sống làm vật liệu cách điện và đặc biệt là vật liệu xây dựng mới như: sơn chống thấm, bê tông siêu nhẹ, gỗ công nghiệp,... Các polymer được điều chế bằng phản ứng trùng hợp hoặc trùng ngưng.",
+        "items": {
+          "a": "Cao su tự nhiên có thành phần chính là polyisoprene.",
+          "b": "Sự khác biệt cơ bản giữa hai loại phản ứng điều chế polymer là: phản ứng trùng ngưng có tạo ra các phân tử nhỏ, còn trùng hợp thì không tạo ra phân tử nhỏ.",
+          "c": "Trùng hợp buta-1,3-diene với acrylonitrile thu được polymer dùng để sản xuất cao su buna-N.",
+          "d": "Poly(methyl methacrylate) (PMMA) được dùng làm thủy tinh hữu cơ. Monomer dùng để trùng hợp tạo PMMA là 23CH HCOC OCH= ."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_2526_195_d04_p3_part2_q4.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Xét các cặp oxi hoá - khử sau: Cặp oxi hoá - khử Ag / Ag+ Zn2+/Zn Thế điện cực chuẩn -0,763 Số kim loại khử được ion H+ thành khí H2 ở điều kiện chuẩn là?",
+        "answer": "4"
+      },
+      {
+        "id": 2,
+        "question": "Bradykinin có tác dụng làm giảm huyết áp, đó là một nonapeptit có công thức là: Arg–Pro–Pro–Gly–Phe–Ser–Pro–Phe–Arg. Khi thủy phân không hoàn toàn peptide này có thể thu được bao nhiêu tripeptide mà trong thành phần có Phenyl alanine (Phe)?",
+        "answer": "5"
+      },
+      {
+        "id": 3,
+        "question": "Sức điện động chuẩn của pin Cu2+/ Cu và Ag+/ Ag là Eopin = 0,46V; Biết 2+ Cu /CuE = 0,34V . Xác định thế điện cực chuẩn của cặp oxi hóa – khử Ag+/ Ag.",
+        "answer": "0,8"
+      },
+      {
+        "id": 4,
+        "question": "Cho các chất: methane, propylene, vinyl chloride, methanol, styrene, methyl methacrylate, buta-1,3- diene. Có bao nhiêu chất có thể tham gia phản ứng trùng hợp tạo polymer?",
+        "answer": "5"
+      },
+      {
+        "id": 5,
+        "question": "Trong công nghiệp, người ta điều chế PVC từ ethylene (thu được từ dầu mỏ) theo sơ đồ sau: Ethylene 2Cl (1) -> 1,2-dichloroethane o500 C (2) -> vinyl chloride oxt, p, t (3) -> PVC Giả sử hiệu suất mỗi quá trình (1), (2) và (3) tương ứng là 80%, 75% và 60%, hãy tính số kg PVC thu được khi dùng 1000 m3 khí ethylene (ở 25 °C và l bar). (Kết quả làm tròn đến hàng đơn vị). (C=12,H=1, Cl=35,5)",
+        "answer": "908"
+      },
+      {
+        "id": 6,
+        "question": "Cho các polymer sau: poly(vinyl chloride); polystyrene; polyethylene; polyisoprene; poly(methyl methacrylate) và poly(phenol formaldehyde); poly(urea-formaldehyde). Có nhiêu polymer trong dãy trên được dùng để sản xuất chất dẻo? 3Al / Al+ 2Mg / Mg+ 2Fe / Fe+ ( )V 1,676− 0,799+ 2,356− 0, 44−",
+        "answer": "6"
+      }
+    ]
+  }
+}

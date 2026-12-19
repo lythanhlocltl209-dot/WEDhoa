@@ -1,0 +1,229 @@
+{
+  "lesson_id": "c2_85",
+  "section": "c2",
+  "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 6",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "complete",
+  "key_note": "",
+  "parts": {
+    "part3": [
+      {
+        "id": 1,
+        "question": "Có 4 lọ mất nhãn (1), (2), (3), (4) chứa các dung dịch: ethanal, glucose, ethanol, saccharose. Biết rằng + dung dịch (1), (2) tác dụng Cu(OH)2 ở điều kiện thường tạo dung dịch xanh thẫm + dung dịch (2), (4) tác dụng với Cu(OH)2 đun nóng tạo kết tủa đỏ gạch. Xác định thứ tự các chất ethanal, glucose, ethanol, saccharose. (học sinh ghi các số (1), (2), (3), (4) tương ứng với thứ tự các chất trong câu hỏi) ",
+        "image": null,
+        "table_html": null,
+        "answer": "4231"
+      },
+      {
+        "id": 2,
+        "question": "Bioethanol (cồn sinh học) là thành phần chính để pha chế xăng sinh học, được sản xuất bằng cách lên men các sản phẩm hữu cơ giàu tinh bột hoặc cellulose. Sơ đồ sản xuất bioethanol từ tinh bột gồm hai giai đoạn với hiệu suất lần lượt là 80% và 70% như sau: (C6H10O5)n enzyme (1) -> C6H12O6 enzyme (2) -> C2H5OH Từ m kg sắn khô chứa 72% tinh bột, sản xuất 400 lít xăng E10 (chứa 10% ethanol về thể tích). Biết ethanol có khối lượng riêng bằng 10,79 g.mL− .Giá trị của m là bao nhiêu? (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "138",
+        "key_note": "PDF gõ nhầm '10,79 g.mL-' thực chất là D = 0,79 g/mL."
+      },
+      {
+        "id": 3,
+        "question": "Cho các đặc điểm và tính chất sau: (1) Có công thức chung là (C6H10O5)n. (2) Có nhiều trong lúa, ngô, khoai, sắn, … (3) Có nhiều trong sợi bông, gỗ, tre, nứa, … (4) Chất rắn, màu trắng. (5) Không tan trong nước lạnh nhưng trong nước nóng bị trương lên. (6) Có phản ứng thủy phân. (7) Có phản ứng màu với iodine. (8) Tạo thành trong cây xanh bắt đầu nhờ quá trình quang hợp. (9) Là lương thực quan trọng của con người. (10) Dùng để sản xuất vải sợi, giấy, … Gọi số đặc điểm, ứng dụng và tính chất của tinh bột là a. Gọi số đặc điểm, ứng dụng và tính chất của cellulose là b. Tổng a+ b là? ",
+        "image": null,
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 4,
+        "question": "Một nhóm học sinh nghiên cứu thí nghiệm lên men giấm và đưa ra giả thuyết “Nồng độ C2H5OH càng lớn thì hiệu suất lên men giấm càng cao”. Để kiểm chứng giả thuyết, học sinh tiến hành thí nghiệm theo các bước sau: - Bước 1: Chuẩn bị 5 cốc giống nhau, mỗi cốc đựng 100 mL dung dịch có nồng độ C2H5OH khác nhau (dung dịch nghiên cứu) được pha từ nước cất, C2H5OH với 10 mL dung dịch men giấm tươi. Các miệng cốc đều được che bằng tấm vải màn giống nhau nhằm ngăn bụi rồi để cả 5 cốc trong phòng thí nghiệm. - Bước 2: Tiến hành xác định nồng độ CH3COOH trong dung dịch các cốc ở cùng thời điểm bằng phương pháp chuẩn độ với dung dịch chuẩn là NaOH 0,1M và chỉ thị phenolphthalein. Kết quả các lần chuẩn độ xác định được nồng độ phần trăm của CH3COOH ghi trong bảng sau. Cho các phát biểu sau: (1) Khi tiến hành chuẩn độ, chỉ thị phenolphthalein phải được cho vào dung dịch chuẩn NaOH ở trên burette. (2) Kết quả thí nghiệm không phù hợp với giả thuyết của nhóm học sinh đưa ra ở trên. (3) Nếu coi trong quá trình lên men các chất bay hơi không đáng kể thì hiệu suất lên men giấm đến ngày thứ 15 ở cốc 2 là 54,69% (chỉ làm tròn số ở phép tính cuối cùng và kết quả làm tròn số đến hàng phần trăm). (4) Từ kết quả thí nghiệm cho thấy với mọi nồng độ C2H5OH, thời gian lên men càng lâu thì tốc độ phản ứng lên men giấm càng lớn. (5) Nên sử dụng rượu có độ cồn cao để làm giấm sẽ cho hiệu quả tốt nhất. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": "quizzes/images/c2_85_p2_q4.png",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phát biểu sau : (1) Glucose tác dụng với CH3OH khi có mặt HCl khan tạo thành methyl glucose. (2) Saccharose chỉ tồn tại ở dạng mạch vòng, trong khi maltose tồn tại cả ở dạng mở vòng và dạng mạch vòng. (3) Maltose được sử dụng làm nguyên liệu sản xuất bia và chất tạo ngọt cho một số loại bánh kẹo. (4) Phân tử amylose có cấu tạo phân nhánh, còn phân tử cellulose có cấu tạo không nhánh. (5) Fructose, glucose và saccharose đều có khả năng tham gia phản ứng với thuốc thử Tollens. Số phát biểu đúng là : ",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 6,
+        "question": "Cho các chất sau: saccharose, glucose, triolein, styrene, glycerol, ethylene glycol, methanol, cellulose, acetic acid, ethyl acetate, ammonia. Số lượng chất có thể hoà tan Cu(OH)2 là: ",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 7,
+        "question": "Cho các phát biểu sau về chất béo: (1) Dầu mỡ bôi trơn máy có chứa thành phần là chất béo. (2) Chất béo đều không tan trong nước nhưng tan trong dung môi hữu cơ không phân cực. (3️) Thủy phân hoàn toàn 1 chất béo bất kì đều thu được sản phẩm có glycerol. (4) Dầu, mỡ động thực vật chứa thành phần chính là chất béo. (5) Việc sử dụng chất béo no làm thực phẩm cho con người tốt hơn chất béo không no. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": null,
+        "table_html": null,
+        "answer": "234"
+      },
+      {
+        "id": 8,
+        "question": "Cho các chất (1), (2), (3) có cấu tạo như sau: Cho phát biểu về các chất trên: (1) Cả ba chất (1), (2), (3) đều có tính chất giặt rửa nên chúng được dùng làm xà phòng. (2) Khi dùng để giặt rửa, chất (2) có thể bị phân hủy sinh học nên ít gây ô nhiễm môi trường. (3) Khi dùng để giặt rửa, chất (1) và (3) khó bị phân hủy sinh học nên gây ô nhiễm môi trường. (4) Tác dụng giặt rửa của các chất (1), (2), (3) đều không bị ảnh hưởng khi sử dụng chúng để giặt rửa trong nước cứng. (5) Trong công nghiệp, cả ba chất trên đều có thể được sản xuất từ nguyên liệu là dầu mỏ. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": "quizzes/images/c2_85_p3_q8.png",
+        "table_html": null,
+        "answer": "25"
+      },
+      {
+        "id": 9,
+        "question": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,08125 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H2SO4 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na2S2O3) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau: Lần chuẩn độ Lần 1 Lần 2 Lần 3 Thể tích dung dịch Na2S2O3 0,1 M (mL) 17,9 18,1 18,0 Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau: I2 + 2OH– → I– + IO– + H2O CH2OH[CHOH]4–CHO + IO– → CH2OH[CHOH]4–COOH + I– I2 + 2Na2S2O3 → 2NaI + Na2S4O6. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "96"
+      },
+      {
+        "id": 10,
+        "question": "Docosapentaenoic acid (DPA) có nguồn gốc từ các nguồn thực phẩm như cá, tảo biển và gan cá. DPA có khả năng hỗ trợ sức khỏe tim mạch, giảm viêm, cải thiện tuần hoàn máu và hỗ trợ sự phát triển và duy trì sức khỏe của mạch máu. Một số nghiên cứu cho thấy DPA có thể giúp giảm nguy cơ các bệnh tim mạch, như huyết áp cao và bệnh mạch vành. DPA có công thức cấu tạo như sau: Hãy cho biết những phát biểu sau là đúng hay sai? Cho các phát biểu sau: (1) DPA thuộc loại acid béo -3. (2) Cho 1 mol DPA có thể phản ứng vừa đủ với 1 mol NaOH. (3) DPA có thể làm mất màu nước bromine. (4) Trong một phân tử DPA có 11 gốc methylene (-CH2-). (5) Triglyceride tạo từ DPA có 15 liên kết pi (6) Triglyceride tạo từ DPA có 104 nguyên tử H (7) Các liên kết đôi C=C đều ở dạng cis- Số phát biểu đúng là? ",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 11,
+        "question": "Cho sơ đồ phản ứng (X, Y, Z, T là các chất hữu cơ khác nhau): Cho các phát biểu sau (1) X có nhiều nhất trong nước ép quả nho chín. (2) Để phân biệt X và Y nên dùng dung dịch thuốc thử Tollens (3️) Độ ngọt: X > Saccharose> Y (4) Chất hữu cơ T có 15 nguyên tử H trong phân tử. (5) Z là hợp chất hữu cơ đa chức (6) Phổ IR của X, Y ở dạng mạch hở đều có peak hấp thụ đặc trưng ở vùng có số sóng khoảng 1700 ± 50 cm–1 (7) Từ T có thể tạo ra Z bằng một phản ứng. (8) Trong máu người trưởng thành, khỏe mạnh lúc đói có hàm lượng chất Y là 4,4 – 7,2 mmol/L (9) Trong dung dịch X chủ yếu tồn tại ở dạng vòng 6 cạnh, Y chủ yếu tồn tại ở dạng vòng 5 cạnh (10) Nếu thủy phân 129,76 gam saccharose thu được dung dịch sản phẩm A, sau đó cho A tác dụng với AgNO3 trong NH3 dư. Toàn bộ lượng bạc thu được đem tráng một loại gương soi có diện tích bề mặt là 1 m2 với độ dày lớp bạc được tráng lên là 0,1 m . Biết hiệu suất phản ứng thủy phân và tráng bạc đều là 80% và khối lượng riêng của silver là 10,49 g/cm3. Số gương soi tối đa được tráng bạc là 100 chiếc. Số phát biểu đúng là? ",
+        "image": "quizzes/images/c2_85_p4_q11.png",
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 12,
+        "question": "Khi nghiên cứu phản ứng ester hóa giữa ethanoic acid và ethanol người ta sử dụng kỹ thuật \"đánh dấu đồng vị\" bằng cách thay cả hai nguyên tử oxygen trong ethanoic acid bằng đồng vị 18O, trong khi nguyên tử oxygen của ethanol vẫn là 16O (các nguyên tử khác 12C, 1H). Khi phân tích sản phẩm ester bằng phổ khối (MS), xuất hiện tín hiệu m/z cực đại là : ",
+        "image": null,
+        "table_html": null,
+        "answer": "90"
+      },
+      {
+        "id": 13,
+        "question": "Lactose là một loại đường disaccharide (còn gọi là đường sữa) được tạo thành từ một đơn vị glucose và một đơn vị galactose liên kết với nhau. Lactose chủ yếu được tìm thấy trong sữa và các sản phẩm từ sữa, như phô mai và sữa chua. Đây là nguồn cung cấp năng lượng quan trọng, đặc biệt là cho trẻ sơ sinh và trẻ nhỏ. Tuy nhiên, một số người gặp khó khăn trong việc tiêu hóa lactose do thiếu enzyme lactase, dẫn đến tình trạng không dung nạp lactose, gây ra các triệu chứng như đầy bụng và tiêu chảy khi tiêu thụ các sản phẩm chứa lactose. Trong công nghiệp thực phẩm, lactose được sử dụng như một chất làm ngọt nhẹ và cũng đóng vai trò quan trọng trong việc lên men các sản phẩm từ sữa. Lactose có cấu tạo như sau: Cho các phát biểu sau : (1) Lactose có phản ứng với thuốc thử Tollens khi đun nóng. (2) Thủy phân 1 phân tử lactose trong môi trường acid thu được 2 phân tử glucose. (3️) Trong phân tử lactose có chứa liên kết β-1,2-glycoside. (4) Độ tan trong nước của lactose ở 60°C là a gam/100 gam H2O; ở 25°C là 18,9 gam/100 gam H2O. Khi làm nguội 274,4 gam dung dịch lactose bão hoà ở 60°C xuống 25°C có tách ra 36,6 gam lactose. Giá trị của a là 37,2. (5) Công thức phân tử của lactose là C12H22O11. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": "quizzes/images/c2_85_p5_q13.png",
+        "table_html": null,
+        "answer": "145"
+      },
+      {
+        "id": 14,
+        "question": "Raffinose là trisaccharide xuất hiện trong nhiều loại thực vật, đặc biệt trong củ cải đường. Nó được cấu thành từ ba đơn vị monosaccharide theo đúng thứ tự là α -galactose (vòng 6 cạnh); α -glucose (vòng 6 cạnh) và β -fructose (vòng 5 cạnh) bởi các liên kết 1,6− -glycoside và 1, 2− -glycoside. Cho biết cấu tạo mạch hở của galactose như sau: Có các phát biểu sau: (1) Dạng vòng α - Galactose có công thức là (2) Raffinose có công thức cấu tạo là (3️) Raffinose không có tính khử như glucose. (4) Có thể dùng thuốc thử Tollens hoặc dung dịch Br2 để phân biệt dung dịch raffinose với dung dịch maltose. (5) Thủy phân Raffinose trong môi trường base tạo ra ba monosaccharide khác nhau. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": "quizzes/images/c2_85_p5_q14.png",
+        "table_html": null,
+        "answer": "1234",
+        "extra_images": [
+          "quizzes/images/c2_85_p6_q14.png"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Cho sơ đồ phản ứng sau: Cho biết X1, X2 và X5 là các hợp chất hữu cơ chỉ chứa một loại nhóm chức. Trong chuyển hóa (b), X phản ứng với khí hydrogen (xúc tác Ni, đun nóng) thu được hỗn hợp sản phẩm trong đó có X3️. Ở phản ứng (c), enzyme β-lipase chỉ xúc tác cho sự thủy phân nhóm ester liên kết với nguyên tử carbon số 2 của gốc glycerol. Cho các nhận xét sau đây: (1) X1 là glycerol. (2) Phân tử X2 có 17 nguyên tử carbon. (3️) Để tạo thành X3️, 1 phân tử X cần phản ứng với 2 phân tử H2. (4) X4 là hợp chất tạp chức. (5) Thủy phân hoàn toàn 1 mol X4 bằng dung dịch NaOH dư thu được 1 mol X5. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": "quizzes/images/c2_85_p6_q15.png",
+        "table_html": null,
+        "answer": "34"
+      },
+      {
+        "id": 16,
+        "question": "Mẫu hợp chất hữu cơ T đơn chức, mạch hở, có công thức thực nghiệm là CH2O. Bằng phổ MS, người ta xác định được phân tử khối của T là 60. Phổ hồng ngoại (IR) của T được ghi lại như sau: Cho các nhận xét sau đây: (1) Giữa các phân tử T có liên kết hydrogen. (2) Ở điều kiện thường, T là một chất khí. (3️) Hợp chất T tan vô hạn trong nước. (4) Dung dịch muối sodium của T ở trong nước có môi trường trung tính. (5) Phân tử T chỉ chứa liên kết cộng hoá trị. (6) Nhiệt độ sôi của T thấp hơn nhiệt độ sôi của propan-1-ol. Các phát biểu không đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": "quizzes/images/c2_85_p7_q16.png",
+        "table_html": null,
+        "answer": "246"
+      },
+      {
+        "id": 17,
+        "question": "Trong phân tử triolein có x liên kết π và 1 mol triolein phản ứng tối đa với y mol H2 (Ni, t°). Giá trị x + y bằng bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "9"
+      },
+      {
+        "id": 18,
+        "question": "Cho sơ đồ chuyển hóa các chất hữu cơ từ acetylene như sau CH≡CH 2+H O, xt, t -> X 2+H , xt: Ni, t -> Y 2+ O , enzyme -> Z 24+ T, xt: H SO dac, t -> G Biết rằng các chất trong sơ đồ trên đều là sản phẩm chính, chất T là đồng đẳng của chất Y (MT < MY). Cho các phát biểu sau: (a) Chất X có phản ứng với thuốc thử Tollens. (b) Chất Z thuộc dãy đồng đẳng carboxylic acid no, đơn chức, mạch hở. (c) Các chất X, Y hoặc T đều điều chế trực tiếp được chất Z. (d) Chất G có độ tan trong nước nhỏ hơn các chất Y, Z, T. (e) Đun nóng T với H2SO4 đặc ở 1700C thu được anken tương ứng. (g) G có nhiệt độ sôi cao hơn Y Có bao nhiêu phát biểu đúng? ",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 19,
+        "question": "Một học sinh tiến hành điều chế xà phòng từ dầu dừa như sau: • Bước 1: Cân m gam NaOH cho vào cốc đã chứa sẵn khoảng 100 mL nước và khuấy đều. Để nguội đến khoảng 38°C. • Bước 2: Cho 300 gam dầu dừa vào cốc thuỷ tinh chịu nhiệt, đun nhẹ và khuấy đều để đưa nhiệt độ của dầu dừa lên khoảng 48°C. • Bước 3️: Rót dung dịch NaOH đã chuẩn bị (phía trên) vào cốc chứa dầu dừa và khuấy nhanh, liên tục trong 30 phút. Khi hỗn hợp chuyển màu sáng kem, sệt, mịn thì ngừng. Thêm ít tinh dầu chanh và khuấy đều. • Bước 4: Đổ hỗn hợp thu được ở bước 3 vào khuôn, vỗ nhẹ thành khuôn để đuổi không khí ra ngoài. Để khuôn nơi khô ráo. Sau khoảng 24 giờ, lấy xà phòng đã đóng rắn ra khỏi khuôn. Sau 4 – 5 ngày, xà phòng có thể sử dụng được. Cho các phát biểu sau: (1) Biết chỉ số xà phòng hóa là số miligam KOH cần để xà phòng hóa triglyceride và trung hòa acid béo tự do trong 1g chất béo; chỉ số xà phòng hóa của dầu dừa là 257. Học sinh trên đã lấy m gam NaOH ứng với lượng KOH cần dùng. Giá trị của m là 55 (làm tròn đến hàng đơn vị). (2) Trong xà phòng thu được có chứa glycerol. (3️) Bước 3 xảy ra phản ứng xà phòng hóa của dầu dừa. (4) Tinh dầu chanh là chất xúc tác cho phản ứng xà phòng hóa. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": null,
+        "table_html": null,
+        "answer": "123"
+      },
+      {
+        "id": 20,
+        "question": "Tiến hành thí nghiệm theo các bước sau: • Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 5 gam mỡ lợn và 10 mL dung dịch NaOH 40%. • Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 30 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi rồi để nguội hỗn hợp. • Bước 3: Rót thêm vào hỗn hợp 15 – 20 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ rồi để yên hỗn hợp. Cho các phát biểu sau: (1) Sau bước 3, có lớp chất rắn màu trắng chứa muối sodium của acid béo nổi lên. (2) Vai trò của dung dịch NaCl bão hòa ở bước 3 là để tách muối sodium của acid béo ra khỏi hỗn hợp. (3) Ở bước 2, nếu không thêm nước cất, hỗn hợp bị cạn khô thì phản ứng thủy phân không xảy ra. (4) Ở bước 1, nếu thay mỡ lợn bằng dầu nhớt thì hiện tượng sau bước 3 vẫn xảy ra tương tự. (5) Trong công nghiệp, phản ứng ở thí nghiệm trên được ứng dụng để sản xuất xà phòng và glycerol. (6) Sau bước 2, dung dịch trong cốc thủy tinh là đồng nhất. (7) Có thể thay dung dịch NaCl bão hòa bằng dung dịch CaCl2 bão hòa. Số phát biểu sai là? ",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 21,
+        "question": "Salicin là một thuốc chống viêm được sản xuất từ vỏ cây liễu. Công thức cấu tạo của salicin cho dưới đây: Về mặt hóa học, salicin có quan hệ gần gũi với aspirin và cũng có tác dụng tương tự trên cơ thể người. Khi dùng, nó được chuyển hóa thành salicylic acid theo phản ứng sau: Cho hiệu suất chuyển hóa của cả quá trình là 80%. Cho các phát biểu sau: (1) Công thức phân tử của salicin là C13H18O7. (2) Salicin phản ứng được với CH3OH khi có mặt HCl khan. (3) Nếu dùng 71,5 gam salicin thì sẽ chuyến hóa thành 27,6 gam salicylic acid. (4) Cấu tạo glucose trong salicin là dạng α-glucose. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": "quizzes/images/c2_85_p8_q21.png",
+        "table_html": null,
+        "answer": "13"
+      },
+      {
+        "id": 22,
+        "question": "Cho các ester X, Y chứa vòng benzene có cùng công thức phân tử C8H8O2. X là ester phản ứng với NaOH theo tỉ lệ 1:1; Y là ester phản ứng với NaOH theo tỉ lệ 1:2. Số cặp chất (X, Y) có thể thỏa mãn là? ",
+        "image": null,
+        "table_html": null,
+        "answer": "8"
+      },
+      {
+        "id": 23,
+        "question": "Xăng sinh học E10 chứa 10% ethanol (d = 0,789 g∙cm-3) theo thể tích, còn lại là 90% xăng truyền thống (d = 0,703 g∙cm-3, xem thành phần chỉ gồm các đồng phân octane). Cho biết: + Khi đốt cháy, ethanol và octane đều cháy hoàn toàn tạo CO2 và H2O. + Chỉ 40% lượng CO2 sinh ra từ quá trình đốt cháy ethanol được tính vào lượng CO2 phát thải, do bù trừ việc CO2 được cây hấp thụ trong quá trình quang hợp để sản xuất ethanol. + Khi đốt cháy hoàn toàn, 1 mol ethanol và 1 mol octane tỏa ra lượng nhiệt lần lượt là 1365 kJ và 5072 kJ. Nếu nhu cầu năng lượng tương đương, hiệu suất chuyển hóa năng lượng của hai loại xăng là như nhau, việc dùng xăng E10 thay thế xăng truyền thống giúp giảm a% lượng CO2 phát thải ra môi trường. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm). ",
+        "image": null,
+        "table_html": null,
+        "answer": "4,83"
+      },
+      {
+        "id": 24,
+        "question": "Hợp chất ester X có mùi thơm của dứa và được sử dụng trong tổng hợp dược phẩm. Kết quả phân tích cho thấy X có %C = 62,07%, %H = 10,35% (về khối lượng), còn lại là oxygen. Trên phổ MS của X thấy xuất hiện peak của ion phân tử (M+) lớn nhất có giá trị m/z = 116. Thực hiện phản ứng xà phòng hóa X thu được C2H5OH và muối có mạch carbon không phân nhánh. Cho các phát biểu sau: (1) X là ester no, hai chức. (2) X có công thức phân tử là C5H10O2. (3) Tên của X là ethyl propionate. (4) Thủy phân X trong môi trường acid, hỗn hợp sau phản ứng có 3 chất hữu cơ no, đơn chức, mạch hở. (5) X ít tan trong nước và có nhiệt sôi cao hơn ethyl acetate. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 25,
+        "question": "Để sản xuất một lô nước giặt, người ta cần tổng hợp chất hoạt động bề mặt cốt lõi là muối LAS (C12H25- C6H4-SO3Na) từ các hydrocarbon ban đầu là dodecene (C12H24) và benzene (C6H6). Quá trình tổng hợp trải qua hai sản phẩm trung gian lần lượt là LAB (C12H25-C6H5) và LABSA (C12H25-C6H4-SO3H) theo sơ đồ sau: Alkyl hoaù Sulfon hoaù Trung hoaø 85% 90% 95%Dodecene Benzene LAB LABSA LAS+ -> -> -> Một nhà máy sử dụng quy trình trên để phối trộn một lô nước giặt thành phẩm có tổng khối lượng là 2998,2 kg. Biết rằng hàm lượng muối LAS nguyên chất chiếm đúng 12% tổng khối lượng lô hàng. Giả sử toàn bộ hao hụt nguyên liệu chỉ xảy ra ở 3 giai đoạn trên sơ đồ với hiệu suất tương ứng ghi trên mũi tên. Hãy tính tổng khối lượng (theo kg) của hai hydrocarbon ban đầu tối thiểu cần dùng (làm tròn kết quả đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "350"
+      },
+      {
+        "id": 26,
+        "question": "Biodiesel B10 là hỗn hợp gồm 10% biodiesel và 90% dầu diesel truyền thống về thể tích. Biodiesel được sản xuất từ các nguồn tài nguyên sinh học như dầu thực vật hoặc mỡ động vật đã qua sử dụng thông qua phản ứng giữa chất béo với các alcohol mạch ngắn (thường là methyl alcohol) với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol: (RCOO)3C3H5 + 3CH3OH → 3RCOOCH3 + C3H5(OH)3. Một nhà máy sử dụng 1 tấn dầu ăn đã qua sử dụng chứa 91% chất béo (phân tử khối trung bình của chất béo là 860, các tạp chất không có khả năng chuyển hóa thành biodiesel) với hiệu suất của quá trình sản xuất là 85% thì sản xuất được bao nhiêu L biodiesel B10 (biết D biodiesel = 890 g/L)?(Chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "8731"
+      },
+      {
+        "id": 27,
+        "question": "Biodiesel (diesel sinh học) là một loại nhiên liệu lỏng, thân thiện với môi trường hơn so với diesel truyền thống. Biodiesel được sản xuất thông qua phản ứng giữa chất béo với các alcohol mạch ngắn (thường là methyl alcohol) với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol. Một nhà máy sản xuất biodiesel từ dầu ăn đã qua sử dụng, phản ứng tạo thành biodiesel (dạng methyl ester) xảy ra như sau: (RCOO)3C3H5 + 3CH3OH NaOH -> 3RCOOCH3 + C3H5(OH)3 (1) Cho các phát biểu sau: (1) Biodiesel có thành phần nguyên tố giống với diesel truyền thống. (2) Biodiesel thân thiện với môi trường vì khi cháy hoàn toàn không tạo ra khí gây hiệu ứng nhà kính. (3) Phương pháp sản xuất biodiesel trên giúp tận dụng dầu ăn đã qua sử dụng, góp phần giảm ô nhiễm môi trường do dầu ăn thải gây ra. (4) Bằng phương pháp trên, nếu dùng 500 kg một loại dầu ăn đã qua sử dụng chứa 85% chất béo (phân tử khối trung bình của chất béo là 860, các tạp chất không có khả năng chuyển hóa thành biodiesel) với hiệu suất của quá trình sản xuất là 90% thì thu được 427 kg biodiesel. (Kết quả làm tròn đến hàng đơn vị) (5) -Xét thành phần của 100 gam biodiesel được phân tích và cho kết quả sau: C15H31COOCH3 C17H33COOCH3 C17H31COOCH3 C17H29COOCH3 14 gam 23 gam 51 gam 12 gam – Xăng E5 có chứa 5% ethanol (d = 0,789 g/mL) về thể tích, còn lại là hỗn hợp 2 alkane C8H18 và C9H20 (tỉ lệ mol tương ứng 4 : 3, d = 0,7 g/mL) Đốt cháy hoàn toàn cùng 1 thể tích dầu biodiesel (khối lượng riêng 0,88 kg/L, có thành phần như trên) hoặc xăng E5, thì lượng khí CO2 thoát ra của dầu biodiesel nhiều hơn so với xăng E5. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": null,
+        "table_html": null,
+        "answer": "35"
+      },
+      {
+        "id": 28,
+        "question": "PLA (polylactic acid) là loại nhựa được làm từ tinh bột ngô hoặc mía. Việc sản xuất PLA từ tinh bột ngô là một quy trình chuyển hóa sinh học (biotransformation) kết hợp với các phản ứng hóa học công nghiệp tiến hành theo sơ đồ sau: Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau: Cho các phát biểu sau: (1) Trong công nghiệp, để tổng hợp PLA có phân tử khối lớn, phương pháp trùng hợp mở vòng lactide được ưu tiên sử dụng thay vì trùng ngưng trực tiếp lactic acid. (2) Nhựa PLA dễ bị phân hủy sinh học trong môi trường tự nhiên hơn so với nhựa PE (polyethene) do phân tử PLA có chứa các liên kết ester . (3️) Trên phổ hồng ngoại của lactic acid, tín hiệu (peak) ở 11733 cm− đặc trưng cho liên kết OH− . (4) Từ 500 kg ngô (hàm lượng tinh bột 80% ), nhà máy có thể sản xuất tối đa 7877 chiếc cốc nhựa PLA dạng hình trụ rỗng. Biết: mỗi chiếc cốc có bán kính ngoài 3 cm , chiều cao 10 cm , độ dày thành cốc và đáy cốc đều bằng 0,1 cm ; khối lượng riêng của nhựa PLA là 31, 25 g / cm ; hiệu suất của toàn bộ quy trình đạt 60% (lấy 3,14= , kết quả các phép tính trung gian không được làm tròn, chi kết quả cuối cùng được làm tròn đến hàng đơn vị). (5) Phản ứng số (3) là phản ứng ester hóa, phản ứng số (4) là phản ứng trùng ngưng. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234;...) ",
+        "image": "quizzes/images/c2_85_p11_q28.png",
+        "table_html": null,
+        "answer": "12"
+      },
+      {
+        "id": 29,
+        "question": "Phản ứng lên men lactic là quá trình chuyển hóa đường glucose thành lactic acid nhờ vi khuẩn lactic trong điều kiện kỵ khí, thường gặp trong thực phẩm lên men và cơ bắp khi thiếu oxygen. Lên men lactic gồm hai dạng chính: đồng hình, chỉ tạo lactic acid (X), và dị hình, tạo lactic acid cùng một số sản phẩm khác, được mô tả trong hai sơ đồ sau với đúng tỉ lệ mol: • Lên men lactic đồng hình: men 6 12 6 2 -> C H O X H0 = -115kJ. • Lên men lactic dị hình: men 6 12 6 2 -> + +C H O X Y CO H0 = -91,5kJ. (Biết rằng lactic acid (X) chứa hai nhóm chức liên kết với cùng một nguyên tử carbon. Cả X và Y đều tác dụng được với Na sinh ra sản phẩm khí) Đun nóng lactic acid với dung dịch H2SO4 đạ̌ c thu được hổn hợp các chất hữu cơ, trong đó có Z1 và Z2 có cùng số nguyên tử carbon, với phần trǎm khối lượng oxygen trong hai phân tử lần lượt là 49,383% và 44,444%. Cả hai hợp chất này đểu phản ứng với NaOH theo tỉ lệ mol 1: 2. Biết rằng Z1 tác dụng với Na thấy xuất hiện bọt khí, còn Z2 không có tính chất này. Cho các phát biểu sau: (1) Lactic acid có tên thay thế là 2-hydroxypropanoic acid. (2) Y có nhóm chức carboxyl. (3️) Z1 có khả năng phản ứng với CaCO3 giải phóng khí. (4) Z2 chỉ chứa một loại nhóm chức. (5) Khi vận động mạnh cơ thể không đủ cung cấp oxygen, thì cơ thể sẽ chuyển hoá glucose thành lactic acid từ các tế bào để cung cấp năng lượng cho cơ thể. Biết rằng cơ thể chỉ cung cấp 98% năng lượng nhờ oxygen, năng lượng còn lại nhờ vào sự chuyển hoá glucose thành lactic acid. Giả sử một người chạy bộ trong một thời gian tiêu tốn 400 kcal (biết 1 cal = 4,184 J) và glucose lên men đồng hình và dị hình theo tỷ lệ mol 1 : 1. Khối lượng glucose tham gia vào quá trình chuyển hóa đó là 58,4 gam (kết quả làm tròn đến hàng phần mười) (6) Oxi hoá Y trong điều kiện thích hợp thu được T1. Phản ứng cộng của T1 với hydrogen cyanide ()HCN thu được T2, thủy phân T2 trong môi trường acid thu được X. Tỉ khối của T2 so với Y là 1,54. (kết quả làm tròn đến hàng phần trăm) Tổng số thứ tự phát biểu đúng là? (Ví dụ: Phát biểu đúng là 1 và 2 thì học sinh ghi vào đáp án là 3 vì 1+2=3) ",
+        "image": null,
+        "table_html": null,
+        "answer": "19"
+      },
+      {
+        "id": 30,
+        "question": "Carbohydrate là nguồn cung cấp năng lượng quan trọng nhất cho các tế bào sống. Monosaccharide glucose là nguồn năng lượng cho các tế bào sống, nhưng với những người bị bệnh tiểu đường thì glucose có thể gây ra nguy hiểm. Mức glucose cao có thể gây ra các bệnh tim mạch, thậm chí dẫn tới tử vong. Đây là lý do vì sao con người nên tránh sử dụng quá nhiều carbohydrate, cụ thể là glucose. Để xác định hàm lượng mỗi monosaccharide trong nước hoa quả người ta làm hai thí nghiệm sau: Thí nghiệm 1: Một trong những kỹ thuật để xác định các đường khử trong những mẫu khác nhau là sử dụng thuốc thử Fehling. Cho 10,00 mL mẫu nước trái cây (giả sử rằng mẫu ban đầu chỉ chứa glucose và fructose) vào một bình chuẩn độ rồi thêm thuốc thử Fehling vào, [thuốc thử được điều chế bằng cách trộn 50,00 mL copper sulfate 0,04000 M (dung dịch A) với potassium-sodium tartrate và sodium hydroxide (dung dịch B)] thu được dung dịch C. Dung dịch C tạo thành được đun nóng, thu được kết tủa màu đỏ. Sau đó, thêm 10 mL dung dịch potassium iodide 10% và sulfuric acid 1 M vào bình phản ứng. Hỗn hợp này được đậy lại bằng kính đồng hồ rồi đưa vào trong tối. Sau đó, chuẩn độ lượng iodine dư bởi dung dịch sodium thiosulfate 0,05078M. Để đạt tới điểm cuối cần 11,87 mL chất chuẩn. Giả sử toàn bộ fructose đã bị chuyển hóa thành lượng đường glucose trong điều kiện tiến hành thí nghiệm. Cho các phương trình ion quan trọng nhất xảy ra trong quy trình này: C6H12O6 + Cu2+ + OH- → C6H11O7- + Cu2O + H2O Cu2+ + I- → CuI + I2 I2 + S2O32- → I- + S4O62- Thí nghiệm 2: Xử lý 10,00 mL mẫu nước trái cây như trên với 10,00 mL dung dịch potassium iodate (V) được acid hóa (0,01502 M) và 10,00 mL dung dịch potassium iodide 10%. Sau khi hỗn hợp chuyển thành màu nâu, thêm một lượng dư dung dịch sodium hydroxide vào. Sau đó đậy bình bằng kính đồng hồ rồi đặt trong bóng tối. Acid hóa dung dịch nhận được và chuẩn độ với dung dịch sodium thiosulfate 0,01089 M. Thể tích trung bình của chất chuẩn được dùng là 23,43 mL. Chú ý rằng fructose không bị chuyển thành glucose trong điều kiện này. Cho các phương trình ion quan trọng nhất xảy ra trong quy trình này: IO3- + I- + H+→ I2 + H2O C6H12O6 + I2 + OH- → C6H11O7- + I- + H2O I2 + S2O32- → I- + S4O62- Cho biết Mglucose = Mfructose = 180,16 gam/mol Tính hàm lượng fructose (theo gam/L) trong mẫu nước trái cây trên. (Làm tròn tới hàng phần chục) ",
+        "image": null,
+        "table_html": null,
+        "answer": "6,8"
+      }
+    ]
+  },
+  "answer_source": "solved_pass2_python_verified"
+}

@@ -1,0 +1,311 @@
+{
+  "lesson_id": "hk1_187_d10",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO TPHCM — TRƯỜNG THPT NGUYỄN TRÃI",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Đun nóng acid acetic với isoamyl alcohol (CH3)2CHCH2CH2OH có H2SO4 đặc xúc tác thu được isoamyl acetate (dầu chuối). Lượng dầu chuối thu được từ 90 gam acid acetic đun nóng với 132 gam isoamyl alcohol là bao nhiêu gam? (Biết hiệu suất phản ứng đạt 75%)",
+        "options": {
+          "A": "97,50.",
+          "B": "195,0.",
+          "C": "159,0.",
+          "D": "146,3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Chất X được tạo thành trong cây xanh nhờ quá trình quang hợp, điều kiện thường, X là chất rắn vô định hình. Thủy phân X nhờ xúc tác acid hoặc enzyme, thu được chất Y có ứng dụng làm thuốc tăng lực trong y học. Chất X và Y lần lượt có tên là gì?",
+        "options": {
+          "A": "tinh bột và glucose.",
+          "B": "saccharose và glucose.",
+          "C": "cellulose và saccharose.",
+          "D": "tinh bột và saccharose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Sản phẩm hữu cơ của phản ứng nào sau đây không dùng để chế tạo tơ tổng hợp?",
+        "options": {
+          "A": "Trùng ngưng hexamethylenediamine với adipic acid.",
+          "B": "Trùng ngưng -aminocaproic acid.",
+          "C": "Trùng hợp methyl methacrylate.",
+          "D": "Trùng hợp vinyl cyanide."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Polymer nào sau đây trong thành phần chứa nguyên tố nitrogen?",
+        "options": {
+          "A": "Nylon-6,6.",
+          "B": "Polybutadiene.",
+          "C": "Polyethylene.",
+          "D": "Poly(vinyl chloride)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Saccharose không tham gia phản ứng tráng bạc (với thuốc thử Tollens) vì nguyên nhân trực tiếp nào dưới đây?",
+        "options": {
+          "A": "Không có nhóm -CHO (aldehyde).",
+          "B": "Không có nhóm -OH hemiacetal (hoặc hemiketal).",
+          "C": "Không có các nhóm -OH kề nhau.",
+          "D": "Không có nhóm >C=O (ketone)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Polyacrylonitrile được điều chế bằng phản ứng trùng ngưng.",
+          "B": "Sau khi lưu hóa, tính đàn hồi của cao su giảm đi.",
+          "C": "Các polymer có tính dẻo đều được điều chế bằng phản ứng trùng hợp.",
+          "D": "Vật liệu composite được tổng hợp từ hai hay nhiều vật liệu khác nhau tạo nên vật liệu mới có tính vượt trội so với các vật liệu thành phần."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Người ta có thể điều chế cao su buna từ gỗ theo sơ đồ sau: Khối lượng cellulose cần để sản xuất 1 tấn cao su buna là bao nhiêu? (làm tròn kết quả tới hàng phần nghìn)",
+        "options": {
+          "A": "25,625 tấn.",
+          "B": "29,762 tấn.",
+          "C": "37,875 tấn.",
+          "D": "5,806 tấn."
+        },
+        "answer": "B",
+        "key_note": "Thiếu hình sơ đồ điều chế chứa hiệu suất từng giai đoạn."
+      },
+      {
+        "id": 8,
+        "question": "Khi thủy phân chất béo trong môi trường acid, thu được glycerol và X. X có tên gọi là gì?",
+        "options": {
+          "A": "alcohol đơn chức.",
+          "B": "xà phòng.",
+          "C": "muối chloride.",
+          "D": "acid béo."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Ở điều kiện thường, chất nào sau đây là chất lỏng?",
+        "options": {
+          "A": "Aniline.",
+          "B": "Ethylamine.",
+          "C": "Methylamine.",
+          "D": "Dimethylamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Cho các cặp oxi hoá - khử của các kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử Al3+/Al Ag+/Ag Mg2+/Mg Fe2+/Fe Thế điện cực chuẩn (V) -1,676 +0,799 -2,356 -0,44 Trong dãy trên, kim loại nào có tính khử yếu nhất?",
+        "options": {
+          "A": "Al.",
+          "B": "Mg.",
+          "C": "Ag.",
+          "D": "Fe."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Tên bán hệ thống của amino acid H2N-CH2-COOH là gì?",
+        "options": {
+          "A": "2-aminoethanoic acid.",
+          "B": "glycine.",
+          "C": "-aminoacetic acid.",
+          "D": "2-aminoethanoic acid."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d10_p2_part1_q11.png"
+      },
+      {
+        "id": 12,
+        "question": "Kết quả phân tích nguyên tố trong phân tử chất X như sau: %C = 46,60%; %H = 8,74%; %N = 13,59% (về khối lượng), còn lại là oxygen. Từ phổ khối lượng (MS), xác định được phân tử khối của X bằng 103. Thủy phân X thu được một -amino acid Y và chất Z có công thức phân tử CH4O. Phát biểu nào sai?",
+        "options": {
+          "A": "Có thể điều chế chất X bằng phản ứng ester hóa từ -amino acid với alcohol.",
+          "B": "Chất X vừa phản ứng với acid mạnh vừa phản ứng với base mạnh.",
+          "C": "Trong phân tử chất X có số nhóm carboxyl bằng số nhóm amino.",
+          "D": "Tên bán hệ thống của chất Y là 2-aminopropanoic acid."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Thiết lập pin điện hóa ở điều kiện chuẩn gồm hai điện cực tạo bởi các cặp oxi hóa – khử Ni2+/Ni (E0 = -0,257V) và Cd2+/Cd (E0 = -0,403V). Sức điện động chuẩn của pin điện hoá trên là bao nhiêu?",
+        "options": {
+          "A": "-0,146 V.",
+          "B": "+0,146 V.",
+          "C": "+0,660 V.",
+          "D": "0,000 V."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Ion kim loại nào sau đây bị điện phân trong dung dịch (với điện cực graphite)?",
+        "options": {
+          "A": "Al3+",
+          "B": "Ca2+",
+          "C": "Na+",
+          "D": "Cu2+"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Muối potassium của các acid béo không no là thành phần chính của nước xả vải.",
+          "B": "Nước bồ hòn, bồ kết thuộc nhóm chất giặt rửa tự nhiên, không phải chất giặt rửa tổng hợp, cũng không phải là xà phòng.",
+          "C": "Nước rửa chén là xà phòng dạng lỏng.",
+          "D": "Xà phòng thuộc nhóm chất giặt rửa tự nhiên vì được điều chế từ các acid béo sẵn có trong tự nhiên."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Các enzyme đóng vai trò quan trọng đối với cơ thể sinh vật, như xúc tác cho các quá trình sinh hoá và hoá học. Ví dụ, lipase là enzyme xúc tác cho quá trình thuỷ phân các chất béo chuỗi dài; protease là enzyme xúc tác cho quá trình thuẏ phân các liên kết peptide có trong protein và polypeptide. Các enzyme chỉ tồn tại và phát triển ở môi truờng gần trung tính và nhiệt độ tương đối thấp (gần với nhiệt độ của cơ thể sinh vật). Khi đóng vai trò là chất xúc tác trong các quá trình sinh hoá, các enzyme không có đặc điểm nào sau đây?",
+        "options": {
+          "A": "Chỉ hoạt động trong điều kiện nhiệt độ phù hợp.",
+          "B": "Có tác dụng tốt ở nhiệt độ cao hoặc môi trường acid mạnh.",
+          "C": "Có tính chọn lọc cao.",
+          "D": "Làm tăng tốc độ của các quá trình sinh hoá."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Cho dãy sắp xếp các kim loại theo chiều giảm dần tính khử: Na, Mg, Al, Fe. Trong số các cặp oxi hoá - khử sau, cặp nào có giá trị thế điện cực chuẩn nhỏ nhất?",
+        "options": {
+          "A": "Mg2+/Mg.",
+          "B": "Fe2+/Fe.",
+          "C": "Na+/Na.",
+          "D": "A13+/A1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Điện phân dung dịch M(NO3)n (điện cực trơ, cường độ dòng điện không đổi), ở cathode chỉ thu được 6,5 g kim loại M và ở anode thu được khoảng 2,158 L khí (đkc). M có thể là kim loại nào?",
+        "options": {
+          "A": "Cu.",
+          "B": "Fe.",
+          "C": "Zn.",
+          "D": "Ag."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Tơ capron là loại tơ có tính dai, độ đàn hồi và độ bóng cao, ít thấm nước và được sử dụng để dệt vải may mặc. Tơ capron được tổng hợp từ caprolactam theo phương trình hoá học (1) sau:",
+        "items": {
+          "a": "Do tơ capron có các nhóm -CO-NH- nên tơ capron là loại polypeptide.",
+          "b": "Trong phản ứng (1), các phân tử monomer bị mở vòng.",
+          "c": "Tơ capron là tơ bán tổng hợp.",
+          "d": "Do tơ capron và tơ nylon-6,6 đều có các nhóm -CO-NH- nên hai loại tơ này đều bền với dung dịch kiềm mạnh."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Trong công nghiệp để điều chế NaOH ta dùng phương pháp điện phân dung dịch muối ăn (NaCl) cực âm bằng sắt, cực dương bằng than chì, có màng ngăn",
+        "items": {
+          "a": "Ở cực âm xảy ra quá trình khử H2O và ở cực dương xảy ra quá trình oxi hóa ion Cl−.",
+          "b": "Sản phẩm thu được ở cathode là khí hydrogen.",
+          "c": "Sản phẩm thu được ở anode là khí chlorine.",
+          "d": "Ở cực dương xảy ra quá trình oxi hóa ion Na+ và ở cực âm xảy ra quá trình khử ion Cl−."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành các thí nghiệm sau: Thí nghiệm 1: Cho vào ống nghiệm (1) khoảng 1 mL dung dịch methylamine 5%. Lấy đũa thủy tinh nhúng vào dung dịch rồi chấm vào giấy quỳ tím. Thí nghiệm 2: Nhúng đũa thủy tinh vào dung dịch HCl đặc rồi đưa đầu đũa vào miệng ống nghiệm (1). Thí nghiệm 3: Cho vào ống nghiệm (2) vài giọt dung dịch CuSO4, thêm từ từ đến dư dung dịch methylamine 5% vào và lắc đều.",
+        "items": {
+          "a": "Thí nghiệm 2, quan sát thấy xuất hiện khói trắng.",
+          "b": "Thí nghiệm 3, xuất hiện kết tủa màu xanh lam và không tan.",
+          "c": "Ở thí nghiệm 1, giấy quỳ tím chuyển sang màu xanh.",
+          "d": "Ở thí nghiệm 1, nếu thay methylamine bởi aniline thì giấy quỳ tím chuyển sang màu xanh."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Để chế tạo gương soi, ruột phích, người ta phủ lên thủy tinh một lớp bạc mỏng. Lớp bạc này thường được tạo thành từ phản ứng tráng bạc của glucose theo các bước sau: Bước 1: Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch NH3 5%, lắc đều cho đến khi kết tủa vừa tan hết. Bước 3: Thêm tiếp vào ống nghiệm khoảng 1 mL dung dịch glucozơ 2%; lắc đều rồi để ống nghiệm cố định trong cốc nước nóng.",
+        "items": {
+          "a": "Nếu thay thế dung dịch glucose bằng dung dịch nước mía thì phản ứng tráng bạc vẫn xảy ra.",
+          "b": "Sau bước 3, sản phẩm hữu cơ thu được là ammonium gluconate.",
+          "c": "Sau bước 2, trong dung dịch có chứa phức chất [Ag(NH3)2]OH, đây là phương pháp điều chế thuốc thử Tollens.",
+          "d": "Thí nghiệm trên chứng minh glucose có tính chất của polyalcohol, sản phẩm thu được là sorbitol."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Chất béo là nguồn cung cấp năng lượng quan trọng cho cơ thể. Trung bình 1 gam chất béo cung cấp 38 kJ. Mỗi ngày, một vận động viên trẻ cần cung cấp 12000 kJ, trong đó năng lượng từ chất béo chiếm 25% tổng năng lượng cần thiết. Hỏi vận động viên đó cần tiêu thụ bao nhiêu gam chất béo mỗi ngày? (Kết quả làm tròn đến hàng đơn vị).",
+        "answer": "79"
+      },
+      {
+        "id": 2,
+        "question": "Cho peptide X có tên gọi như sau: Gly − Val − Lys – Glu. a) X thủy phân không hoàn toàn có thể thu được tối đa 3 dipeptide. b) Amino acid đầu C của X là Glu. c) 1 mol X phản ứng với tối đa 5 mol NaOH. d) X thuộc loại tripeptide. Có bao nhiêu phát biểu đúng?",
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Thuốc Methyldopa là một loại thuốc hạ huyết áp. Sau khi uống, Methyldopa được chuyển hóa ở gan và thần kinh trung ương để tạo thành α-Methylnorepinephrine có tác dụng hạ huyết áp. Methyldopa α-Methylnorepinephrine Một bệnh nhân uống 3 viên thuốc Methyldopa, mỗi viên thuốc chứa 250 mg Methyldopa. Sau một khoảng thời gian thì lượng Methyldopa trên đã chuyển hóa thành a (mg) α-Methylnorepinephrine. Biết hiệu suất quá trình chuyển hóa trên là 20%. Hãy cho biết giá trị của a là bao nhiêu (kết quả làm tròn đến hàng phần mười)?",
+        "answer": "130,1",
+        "key_note": "Thiếu hình CTCT; tính theo C10H13NO4 (211) → C9H13NO3 (183)."
+      },
+      {
+        "id": 4,
+        "question": "Cho một pin Galvani với điện cực Zn và Cu. Sử dụng pin này để thắp sáng một bóng đèn nhỏ với cường độ dòng điện chạy qua là I = 0,02A. Nếu điện cực kẽm hao mòn 0,05 mol do pin phóng điện thì thời gian tối đa mà pin thắp sáng được bóng đèn là bao nhiêu giờ? Cho biết các công thức: Q = n.F = I.t, trong đó: Q là điện lượng (C), n là số mol electron đi qua dây dẫn, I là cường độ dòng điện (A), t là thời gian (giây), F là hằng số Faraday (96500 C.mol−1). (Làm tròn kết quả đến hàng đơn vị).",
+        "answer": "134"
+      },
+      {
+        "id": 5,
+        "question": "Cho các polymer sau: poly(vinyl chloride), poly(methyl methacrylate), polyethylene, nylon-6,6. Có bao nhiêu polymer được dùng làm chất dẻo?",
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Cho các cặp oxi hoá-khử của kim loại và thế điện cực chuẩn tương ứng: Cặp oxi hoá - khử: Na+/Na; Ca2+/Ca; Ni2+/Ni; Au3+/Au Thế điện cực chuẩn (V) lần lượt là: -2,713; -2,84; -0,257; +1,52 Trong các kim loại trên, có bao nhiêu kim loại tác dụng được với dung dịch HCl ở điều kiện chuẩn, giải phóng khí H2?",
+        "answer": "3"
+      }
+    ]
+  }
+}

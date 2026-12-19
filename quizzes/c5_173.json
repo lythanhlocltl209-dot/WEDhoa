@@ -694,7 +694,7 @@
       {
         "id": 53,
         "question": "[KNTT - SBT] Xét pin Galvani tạo bởi hai điện cực kim loại:",
-        "image": null,
+        "image": "quizzes/images/c5_173_p7_q53.png",
         "table_html": null,
         "items": {
           "a": "A là anode, E là cathode, C là cầu muối.",
@@ -730,7 +730,7 @@
       {
         "id": 55,
         "question": "[KNTT - SBT] Một pin điện hoá Zn - H2 được thiết lập ở điều kiện chuẩn như hình vẽ sau (vôn kế có điện trở rất lớn).",
-        "image": null,
+        "image": "quizzes/images/c5_173_p7_q55.png",
         "table_html": null,
         "items": {
           "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá - khử Zn2+/Zn là 0,762V.",
@@ -748,7 +748,7 @@
       {
         "id": 56,
         "question": "[KNTT - SBT] Xét quá trình hoạt động của một pin điện hoá Cu – Ag được thiết lập ở các điều kiện như hình vẽ bên. Cho thế điện cực chuẩn của các cặp Cu2+/Cu và Ag+/Ag lần lượt là +0,340 V vả +0,799 V.",
-        "image": null,
+        "image": "quizzes/images/c5_173_p8_q56.png",
         "table_html": null,
         "items": {
           "a": "Giá trị sức điện động chuẩn của pin điện hoá trên là 0,459 V.",

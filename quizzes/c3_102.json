@@ -1,0 +1,367 @@
+{
+  "lesson_id": "c3_102",
+  "section": "c3",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 02",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Công thức chung của amine no, đơn chức, mạch hở là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CnH2n-5N (n ≥ 6).",
+          "B": "CnH2n+1N (n ≥ 2).",
+          "C": "CnH2n-1N (n ≥ 2).",
+          "D": "CnH2n+3N (n ≥1)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Công thức phân tử của ethylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C4H11N.",
+          "B": "CH5N.",
+          "C": "C3H9N.",
+          "D": "C2H7N."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Chất phản ứng với dung dịch FeCl3 cho kết tủa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3NH2.",
+          "B": "CH3COOCH3.",
+          "C": "CH3OH.",
+          "D": "CH3COOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Aniline tác dụng với nitrous acid (HNO2) khi đun nóng, thu được muối diazonium.",
+          "B": "Benzene làm mất màu nước bromine ở nhiệt độ thường.",
+          "C": "Ethylamine phản ứng với nitrous acid (HNO2) ở nhiệt độ thường, sinh ra bọt khí.",
+          "D": "Các alcohol đa chức đều phản ứng với Cu(OH)2 tạo dung dịch màu xanh lam."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Số nhóm carboxyl (COOH) trong phân tử glycine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Trong phân tử chất nào sau đây có 1 nhóm amino (NH2) và 2 nhóm carboxyl (COOH)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Formic acid.",
+          "B": "Glutamic acid.",
+          "C": "Alanine.",
+          "D": "Lysine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Dung dịch nào sau đây làm quỳ tính chuyển màu xanh?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3NH2.",
+          "B": "H2NCH2COOH.",
+          "C": "CH3COOH.",
+          "D": "HCl."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Dung dịch nào sau đây làm quỳ tím chuyển màu xanh?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phenylammonium chloride.",
+          "B": "Aniline.",
+          "C": "Glycine.",
+          "D": "Ethylamine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Trong phân tử Gly-Ala, amino acid đầu C chứa nhóm",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NO2.",
+          "B": "NH2.",
+          "C": "COOH.",
+          "D": "CHO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Số liên kết peptide trong phân tử Ala-Gly-Ala-Gly là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Chất X có công thức phân tử C4H9O2N. Biết: X + NaOH -> Y + CH4O; Y + HCl(dư) -> Z + NaCl Công thức cấu tạo của X và Z lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2NCH2CH2COOCH3 và CH3CH(NH3Cl)COOH.",
+          "B": "CH3CH(NH2)COOCH3 và CH3CH(NH2)COOH.",
+          "C": "CH3CH(NH2)COOCH3 và CH3CH(NH3Cl)COOH.",
+          "D": "H2NCH2COOC2H5 và ClH3NCH2COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Cho các chất sau: H2NCH2COOH (X), CH3COOH3NCH3 (Y), C2H5NH2 (Z), H2NCH2COOC2H5 (T). Dãy gồm các chất đều tác dụng được với dung dịch NaOH và dung dịch HCl là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "X, Y, Z, T.",
+          "B": "X, Y, T.",
+          "C": "X, Y, Z.",
+          "D": "Y, Z, T."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Cho hai hợp chất hữu cơ X, Y có cùng công thức phân tử là C3H7NO2. Khi phản ứng với dung dịch NaOH, X tạo ra H2NCH2COONa và chất hữu cơ Z; còn Y tạo ra CH2=CHCOONa và khí T. Các chất Z và T lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3OH và NH3.",
+          "B": "CH3OH và CH3NH2.",
+          "C": "CH3NH2 và NH3.",
+          "D": "C2H5OH và N2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Hợp chất hữu cơ X có thành phần nguyên tố gồm: 61,02% C; 15,25% H và 23,73% N. Xác định công thức phân tử của X dựa vào phổ khối lượng sau đây. Công thức phân tử của X là",
+        "image": "quizzes/images/c3_102_p2_q14.png",
+        "table_html": null,
+        "options": {
+          "A": "C4H11N.",
+          "B": "C6H7N.",
+          "C": "C3H9N.",
+          "D": "C2H7N."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Amino acid X trong phân tử có một nhóm -NH2 và một nhóm -COOH. Cho 26,7 gam X phản ứng với lượng dư dung dịch HCl, thu được dung dịch chứa 37,65 gam muối. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2N-[CH2]4-COOH.",
+          "B": "H2N-[CH2]2-COOH.",
+          "C": "H2N-[CH2]3-COOH.",
+          "D": "H2N-CH2-COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Kết quả thí nghiệm của các dung dịch X, Y, Z, T với thuốc thử được ghi ở bảng sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch AgNO3 trong NH3 Kết tủa Ag Y Quỳ tím Chuyển màu xanh Z Cu(OH)2 Màu xanh lam T Nước bromine Kết tủa trắng Các dung dịch X, Y, Z, T lần lượt là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Aniline, glucose, lysine, ethyl formate.",
+          "B": "Glucose, lysine, ethyl formate, aniline.",
+          "C": "Ethyl formate, aniline, glucose, lysine.",
+          "D": "Ethyl formate, lysine, glucose, aniline."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Gly-Ala có phản ứng màu biuret.",
+          "B": "Alanine là hợp chất có tính lưỡng tính.",
+          "C": "Dimethylamine là amine bậc ba.",
+          "D": "Tripeptide mạch hở có ba liên kết peptide."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho các phát biểu sau: (a) Trong một phân tử triolein có 3 liên kết π. (b) Hydrogen hóa hoàn toàn chất béo lỏng (xúc tác Ni, to), thu được chất béo rắn. (c) Cellulose trinitrate được dùng làm thuốc súng không khói. (d) Poly(methyl methacrylate) được dùng chế tạo thủy tinh hữu cơ. (e) Ở điều kiện thường, ethylamine là chất khí, tan nhiều trong nước. (f) Thủy phân saccharose chỉ thu được glucose. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "4.",
+          "C": "5.",
+          "D": "3."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Thủy phân một tripeptide X thu được 3 amino acid là Ala, Gly và Val.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Số liên kết peptide trong X là 3.",
+          "b": "Công thức phân tử của X là C10H19N3O4.",
+          "c": "Có 6 công thức cấu tạo phù hợp với X.",
+          "d": "Thủy phân hoàn toàn 1 mol X cần 3 mol HCl."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Protein là hợp chất cao phân tử được cấu tạo từ một hay nhiều chuỗi polypeptide. Mỗi chuỗi polypeptide gồm các đơn vị α-amino acid liên kết với nhau bằng các liên kết peptide theo trật tự nhất định.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Protein bị thủy phân trong môi trường acid, base hoặc dưới tác dụng của enzyme.",
+          "b": "Thủy phân hoàn toàn protein thu được các α-amino acid.",
+          "c": "Khi cho protein tác dụng với Cu(OH)2/OH– thu được dung dịch màu vàng.",
+          "d": "Đốt cháy hoàn toàn protein thu được sản phẩm cháy chỉ có CO2 và H2O."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Glutamic acid được sử dụng bởi hầu hết các sinh vật sống trong quá trình sinh tổng hợp ra protein, được xác định trong DNA bằng mã di truyền GAA hay GAG. Nó không phải là hoạt chất thiết yếu trong cơ thể người, có nghĩa là cơ thể có thể tự tổng hợp nó. Glutamic acid có công thức cấu tạo như sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glutamic acid là một α-amino acid.",
+          "b": "Glutamic acid là một hợp chất hữu cơ đa chức có công thức phân tử là C4H9O4N.",
+          "c": "Một trong những ứng dụng của glutamic acid là được dùng để làm bột ngọt (mì chính).",
+          "d": "Đặt glutamic acid ở pH = 6,0 vào một điện trường, glutamic acid dịch chuyển về phía điện cực dương."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào ống nghiệm khoảng 1 mL dung dịch ethylamine 5%. Bước 2: Lấy đũa thủy tinh nhúng vào dung dịch rồi chấm vào quỳ tím. Bước 3: Nhúng đũa thủy tinh sạch vào dung dịch HCl đặc rồi đưa đầu thủy tinh vào miệng ống nghiệm chứa ethylamine 5%.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 2, quỳ tím chuyển sang màu xanh.",
+          "b": "Ở bước 3, xuất hiện khói trắng (ethylammonium chloride).",
+          "c": "Ở bước 1, nếu thay ethylamine bằng aniline thì hiện tượng ở bước 2 và 3 tương tự.",
+          "d": "Tính base của aniline yếu hơn ethylamine (do ảnh hưởng của vòng benzene) và dung dịch aniline không làm đổi màu quỳ tím."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho dãy chất sau: isoprene, aniline, aldehyde acetic, toluene, pentane, methacrylic acid và styrene. Số chất phản ứng được với nước bromine là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 2,
+        "question": "Hợp chất hữu cơ X (C5H11O2N) tác dụng với dung dịch NaOH dư, đun nóng thu được muối sodium của α-amino acid và alcohol. Số công thức cấu tạo của X là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 3,
+        "question": "Hợp chất A là một amino acid. Phổ MS của ester B (được điều chế từ A và methanol) xuất hiện peak của ion phân tử [M]+ có giá trị m/z = 89. Phân tử khối của A là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "75"
+      },
+      {
+        "id": 4,
+        "question": "Có bao nhiêu tripeptide (mạch hở) khác loại mà khi thủy phân hoàn toàn đều thu được 3 amino acid: glycine, alanine và phenylalanine?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 5,
+        "question": "Cho các chất: aniline, phenylammonium chloride, alanine, Gly-Ala. Số chất phản ứng được với NaOH trong dung dịch là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Cho một amino acid (no, mạch hở, phân tử chứa một nhóm amino và một nhóm carboxyl) có thành phần khối lượng mN: mH = 2: 1. Phân tử khối của X là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "89"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

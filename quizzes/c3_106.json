@@ -1,0 +1,555 @@
+{
+  "lesson_id": "c3_106",
+  "section": "c3",
+  "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 03",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Amphetamine (còn được gọi là hồng phiến) là một dạng chất ma túy có tác dụng gây kích thích thần kinh, tăng cường sức chịu đựng, tăng cảm giác hưng phấn, nếu sử dụng quá liều sẽ gây nghiện, ảnh hưởng xấu tới đến hệ thần kinh;... Amphetamine có cấu tạo như sau:",
+        "image": "quizzes/images/c3_106_p1_q1.png",
+        "table_html": null,
+        "items": {
+          "a": "Amphetamine là amine bậc 1.",
+          "b": "Công thức phân tử của amphetamine là C9H13N.",
+          "c": "Đốt cháy hoàn toàn 0,1 mol amphetamine thu được 1,0 mol CO2.",
+          "d": "Ở điều kiện thích hợp, amphetamine có thể tham gia phản ứng cộng H2 theo tỉ lệ mol 1: 3."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Cho dãy chuyển hóa:",
+        "image": "quizzes/images/c3_106_p1_q2.png",
+        "table_html": null,
+        "items": {
+          "a": "Chất Y trong dãy chuyển hóa là amine.",
+          "b": "Phản ứng chuyển hóa X thành Y thuộc loại phản ứng oxi hóa dẫn xuất nitro để điều chế aniline.",
+          "c": "Phản ứng chuyển hóa Y thành Z thuộc loại phản ứng thế nguyên tử hydrogen của vòng benzene.",
+          "d": "Tên gọi của hợp chất Z là 2,4,6-tribromoaniline."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Albumin trong lòng trắng trứng là một loại protein có chức năng chính là cung cấp dinh dưỡng cho phôi chim phát triển. Đây là một thành phần quan trọng của lòng trắng trứng, thường chiếm khoảng 60-65% khối lượng protein của lòng trắng. Ngoài vai trò dinh dưỡng, albumin trong lòng trắng trứng cũng có thể được sử dụng trong một số ứng dụng khác như trong công nghiệp thực phẩm để làm kem, đánh bông, hay trong nghiên cứu khoa học về các loại protein và ứng dụng.",
+        "image": "quizzes/images/c3_106_p1_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Khi chiên trứng, ta thấy lòng trắng trứng đông lại và chuyển từ trong suốt sang màu trắng là do hiện tượng đông tụ albumin do nhiệt độ.",
+          "b": "Albumin là protein hình cầu.",
+          "c": "Lòng trắng trứng không tan trong nước.",
+          "d": "Khi cho hỗn hợp CuSO4 và NaOH vào lòng trắng trứng thì xuất hiện kết tủa, sau đó kết tủa tan, dung dịch chuyển sang màu tím đặc trưng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm amino (-NH2) và nhóm carboxyl (-COOH).",
+        "image": "quizzes/images/c3_106_p2_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "Các amino acid chủ yếu tồn tại ở dạng ion lưỡng cực theo cân bằng:",
+          "b": "Các amino acid thường là chất rắn ở điều kiện thường.",
+          "c": "Các amino acid thường tan kém trong nước do tồn tại ở trạng thái ion lưỡng cực.",
+          "d": "Khi gốc R là nhóm -CH3, amino acid có tên thay thế là alanine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "X là amino acid có công thức cấu tạo như hình bên",
+        "image": "quizzes/images/c3_106_p2_q5.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của X là C5H13O2N.",
+          "b": "X có tên thay thế là 3-amino-4-methylbutanoic acid.",
+          "c": "Ở điều kiện thường, X là chất rắn, tan tốt trong nước.",
+          "d": "X có 3 đồng phân cấu tạo α-amino acid khác có cùng công thức phân tử."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "X là amino acid có công thức cấu tạo như hình bên",
+        "image": "quizzes/images/c3_106_p2_q6.png",
+        "table_html": null,
+        "items": {
+          "a": "Tên gọi thông thường của X là lysine.",
+          "b": "Trong phân tử chất X có chứa 5 nhóm methylene. b) Tên gọi thông thường của X là lysine.",
+          "c": "Phần trăm khối lượng của nguyên tố nitrogen trong X là 19,18%.",
+          "d": "Chất X có khả năng thể hiện tính base khi tham gia phản ứng với NaOH."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Tyrosine là một trong 20 amino acid thiết yếu được sử dụng sản xuất một số chất chất dẫn truyền thần kinh. Công thức của tyrosine được cho ở hình bên. CH2OH CH COOH NH2",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tyrosine thuộc loại α-amino acid.",
+          "b": "Tyrosine có chứa các nhóm chức: amino, carboxyl và alcohol.",
+          "c": "Tyrosine có khối lượng phân tử là 182.",
+          "d": "Tyrosine tham gia phản ứng với dung dịch NaOH theo tỉ lệ mol 1:1."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Tiến hành thí nghiệm theo hai bước sau: Bước 1: Cho khoảng 1 mL nước bromine vào ống nghiệm. Bước 2: Thêm từ từ vài giọt dung dịch aniline loãng vào ống nghiệm, lắc đều ống nghiệm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau phản ứng thu được kết tủa có màu vàng.",
+          "b": "Thí nghiệm trên chứng minh ảnh hưởng của nhóm -NH2 đến vòng benzene trong phân tử aniline.",
+          "c": "Nếu thay dung dịch aniline bằng dung dịch phenol thì hiện tượng quan sát được là tương tự.",
+          "d": "Sản phẩm thu được có chứa 72,07%Br về khối lượng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Kết quả phân tích nguyên tố trong phân tử chất X như sau: %C = 65,75%; %H = 15,07% (về khối lượng); còn lại là nitrogen. Từ phổ khối lượng (MS), xác định được phân tử khối của X bằng 73. X phản ứng với HNO2 thu được khí nitrogen và hợp chất hữu cơ Y.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng của nitrogen trong X là 19,18%.",
+          "b": "Số nguyên tử carbon trong một phân tử X là 4.",
+          "c": "Có 8 đồng phân amine thoả mãn tính chất của X.",
+          "d": "Chất Y là một alcohol cùng bậc amine với X."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm chức amino (–NH2) và nhóm carboxyl (–COOH).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong dung dịch, glyxine tồn tại chủ yếu ở dạng ion lưỡng cực.",
+          "b": "Amino acid là những chất rắn, kết tinh, tan tốt trong nước và có vị ngọt.",
+          "c": "Amino acid có tính chất hóa học của nhóm carboxyl, nhóm amine và phản ứng trùng ngưng.",
+          "d": "Phân tử amino acid chỉ chứa 2 loại nhóm chức là nhóm amino (–NH2) và nhóm carboxyl (–COOH)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Alanine là một chất bổ sung có hiệu quả cho việc tăng hiệu suất trong tập luyện thể hình, thể thao, giúp tăng sức mạnh, sức bền, giảm cảm giác mệt mỏi… Công thức của alanine là CH3 CH C NH2 O OH",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Alanine là hợp chất lưỡng tính",
+          "b": "Tên thay thế của alanine là 2-aminopropionic acid.",
+          "c": "Alanine là chất rắn ở điều kiện thường",
+          "d": "Trong môi trường pH = 2, alanine tồn tại dưới dạng ion lưỡng cực."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 12,
+        "question": "Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm chức amino (–NH2) và nhóm carboxyl (–COOH).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Amino acid có đồng thời tính chất của nhóm amino và nhóm carboxyl.",
+          "b": "Amino acid có thể tham gia phản ứng ester hoá trong điều kiện thích hợp.",
+          "c": "Các ε-amino acid hoặc ω-amino acid có thể tham gia phản ứng trùng ngưng tạo thành polymer.",
+          "d": "Amino acid có nhiệt độ nóng chảy cao do liên kết hydrogen giữa nhóm amino và nhóm carboxyl."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Glycine (H2NCH2COOH) là một trong số 20 amino acid được sử dụng để tạo ra protein trong cơ thể con người, cấu tạo nên mô, tạo thành các khớp, cơ quan và cơ bắp, do đó có vai trò khá quan trọng với hầu hết các cơ quan.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glycine không làm đổi màu quỳ tím.",
+          "b": "Trong dung dịch tồn tại cân bằng H2NCH2COOH 32H N CH COO + −",
+          "c": "Trong môi trường base có pH = 9, glycine tồn tại ở dạng ion lưỡng cực.",
+          "d": "Khi đặt trong điện trường, ở pH = 2, gly nhận proton, trở thành cation và di chuyển về điện cực âm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Arginine là hợp chất có tác dụng giãn mạch nên được sử dụng để điều trị cho những người bị suy tim mãn tính, người có nồng độ cholesterol cao,… Công thức của arginine được cho ở hình bên. N H NH2 OH NH NH2 O",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Arginine là amino acid.",
+          "b": "Arginine tham gia phản ứng với dung dịch KOH theo tỉ lệ mol 1:1.",
+          "c": "Khối lượng phân tử của arginine là 172.",
+          "d": "Dung dịch arginine làm quỳ tím chuyển sang màu đỏ."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Đặt hỗn hợp các amino acid gồm lysine, glycine và glutamic acid ở pH = 6,0 vào trong một điện trường.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các amino acid có khả năng di chuyển về các hướng khác nhau dưới tác dụng của điện trường ở giá trị pH nhất định.",
+          "b": "Tại pH = 6 , glycine gần như không dịch chuyển do phân tử glycine chủ yếu tồn tại dạng ion lưỡng cực, tổng điện tích bằng 0.",
+          "c": "Tại pH = 6 lysine có tổng điện tích là 0.",
+          "d": "Tại pH = 6, glutamic acid chủ yếu tồn tại ở dạng anion."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Hợp chất A là một amino acid. Phổ MS của ester B (được điều chế từ A và methanol) xuất hiện peak của ion phân tử [M]+ có giá trị m/z = 89.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của A là C3H7O2N.",
+          "b": "Công thức phân tử của chất B là H2NCH2COOCH3.",
+          "c": "Chất A phản ứng với HCl và NaOH đều theo tỉ lệ 1:1.",
+          "d": "Trong môi trường có pH = 1, tổng điện tích trong phân tử chất A bằng 0."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Cho các dung dịch sau: hồ tinh bột, methylamine, glucose và glycine được kí hiệu ngẫu nhiên là X1, X2, X3 và X4. Một học sinh tiến hành các thí nghiệm để phân biệt từng chất trong số các chất trên và có kết quả thí nghiệm sau: Dung dịch Thuốc thử Hiện tượng X1 Phenolphthalein Chuyển màu hồng X2 Dung dịch I2/KI Xuất hiện màu xanh tím X3 Cu(OH)2 Tạo dung dịch có màu xanh lam",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X1 là dung dịch glycine.",
+          "b": "X4 không làm đổi màu chỉ thị phenolphthalein.",
+          "c": "X1, X3 đều tham gia phản ứng với dung dịch HCl.",
+          "d": "X3 tham gia phản ứng với thuốc thử Tollens."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Cho sơ đồ phản ứng: (1) Alanine NaOH X HCl Y; (2) Alanine HCl A NaOH B.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X có công thức phân tử C3H5NO2Na.",
+          "b": "Y có công thức phân tử C3H8ClNO2.",
+          "c": "Khối lượng phân tử của A là 124,5.",
+          "d": "X và B là đồng phân của nhau."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Kết quả phân tích nguyên tố của chất X như sau: %C = 46,06%; %H = 8,74%; %N = 13,59% (về khối lượng); còn lại là oxygen. Bằng phổ khối lượng MS, xác định được phân tử khối của X bằng 103. Thuỷ phân X thấy thu được một α-amino acid Y và chất Z có công thức phân tử CH4O.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của X là C4H9O2N.",
+          "b": "Có thể điều chế chất X bằng phản ứng của α-amino acid với alcohol tương ứng trong điều kiện thích hợp.",
+          "c": "Công thức cấu tạo phân tử của chất X là H2NCH(CH2CH3)COOH.",
+          "d": "Công thức cấu tạo phân tử của Y là H2NCH2CH2COOH."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 20,
+        "question": "Kết quả phân tích nguyên tố của một amino acid X như sau: %C = 46,06%; %H = 8,74%; %N = 13,59% (về khối lượng); còn lại là oxygen. Phổ khối lượng MS của X được cho dưới đây.",
+        "image": "quizzes/images/c3_106_p4_q20.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của X là C4H9O2N.",
+          "b": "Có 2 α-amino acid đồng phân cấu tạo ứng với công thức phân tử của X.",
+          "c": "Có 3 chất đồng phân cấu tạo có cùng công thức phân tử với X tạo được dung dịch có môi trường base.",
+          "d": "Khi đặt X được điều chỉnh đến pH = 6,0 trong điện trường thì X sẽ di chuyển về cực âm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Một peptide A có cấu trúc như sau: NH2 CH CH3 C N O CH CH2 C H CH2 COOH O N CH2 COOH H",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "A là tripeptide.",
+          "b": "Tên gọi của peptide A là Gly-Glu-Ala.",
+          "c": "Thủy phân không hoàn toàn peptide A có thể thu được dipeptide Gly-Ala.",
+          "d": "Thủy phân hoàn toàn 1 mol A cần 3 mol NaOH."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Cho công thức cấu tạo của 2 peptide A, B dưới đây. (A) (B)",
+        "image": "quizzes/images/c3_106_p5_q22.png",
+        "table_html": null,
+        "items": {
+          "a": "(A) và (B) có cùng amino acid đầu C.",
+          "b": "Thủy phân hoàn toàn peptide (B) trong điều kiện thích hợp có thể thu được peptide (A).",
+          "c": "Có thể phân biệt được (A) và (B) bằng phản ứng màu biuret.",
+          "d": "Thủy phân hoàn toàn 36,75 (g) peptide (B) cần vừa đủ 0,3 mol NaOH."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 23,
+        "question": "Thủy phân hoàn toàn 1 mol peptide X, thu được 3 mol Gly, 1 mol Ala và 1 mol Val. Nếu thủy phân không hoàn toàn X thì thu được hỗn hợp sản phẩm trong đó có Ala-Gly, Gly-Ala, Gly-Gly-Ala nhưng không có Val-Gly.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong phân tử X có chứa 5 liên kết peptide.",
+          "b": "Amino acid đầu N trong peptide X là Gly.",
+          "c": "Peptide X có tổng các nguyên tử trong phân tử là 55.",
+          "d": "Thủy phân hoàn toàn 71,8 gam peptide X trong NaOH dư thu được 108,2 gam muối sodium của glycine, alanine và valine."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Insulin là một loại hormone được sản sinh bởi tuyến tuỵ, có chức năng điều hoà quá trình chuyển hoá glucose trong cơ thể. Insulin thúc đẩy sự hấp thu glucose của các tế bào và dự trữ glucose dư thừa trong gan và cơ.",
+        "image": "quizzes/images/c3_106_p5_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Insulin là một hormone thuộc loại protein.",
+          "b": "Insulin là một chuỗi polypeptide gồm các đơn vị 𝛽-amino acid liên kết với nhau qua liên kết peptide theo một trật tự nhất định.",
+          "c": "Insulin bị thuỷ phân trong môi trường acid, base hoặc enzyme.",
+          "d": "Insulin là hợp chất cao phân tử được cấu tạo từ 51 đơn vị amino acid."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Phần lớn enzyme là những protein xúc tác cho các phản ứng hóa học và sinh hóa, bên cạnh đó enzyme cũng có nhiều ứng dụng trong công nghệ sinh học.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Xúc tác enzyme thường có tính chọn lọc cao, mỗi enzyme chỉ xúc tác cho một hay một số phản ứng sinh hóa nhất định.",
+          "b": "Tốc độ phản ứng có xúc tác enzyme bằng với tốc độ xúc tác hóa học.",
+          "c": "Trong công nghiệp thực phẩm, enzyme có thể được dùng để sản xuất, bảo quản, chế biến thực phẩm.",
+          "d": "Trong y học, dược phẩm, enzyme có thể được dùng định lượng định tính và chẩn đoán trong các xét nghiệm."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 26,
+        "question": "Protein có vai trò rất quan trọng cho sự sống của con người và sinh vật.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Protein tham gia xây dựng tế bào, vận chuyển các chất trong cơ thể.",
+          "b": "Protein điều hòa trao đổi chất, xúc tác cho quá trình sinh hóa.",
+          "c": "Protein giúp thủy phân và tiêu hóa thức ăn.",
+          "d": "Protein còn là nguồn thức ăn chính bổ sung năng lượng và các amino acid thiết yếu."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 27,
+        "question": "Amine là dẫn xuất của ammonia, trong đó nguyên tử hydrogen trong phân tử ammonia được thay thế bằng gốc hydrocarbon. Chất (A) Chất (B)",
+        "image": "quizzes/images/c3_106_p6_q27.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong chất A, một nguyên tử hydrogen của ammonia đã được thay thế bằng gốc ethyl.",
+          "b": "Chất (A) và chất (B) là hai amine có cùng bậc.",
+          "c": "Chất (B) thuộc vào arylamine.",
+          "d": "Tên gọi theo danh pháp gốc chức của chất (A) là propylamine, chất (B) là aniline."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 28,
+        "question": "Nicotine là một hợp chất gây nghiện và có độc tính cao. Với liều lượng nhỏ, nó hoạt động như một chất kích thích, nhưng với liều lượng lớn, nó gây trầm cảm, buồn nôn và thậm chí tử vong.",
+        "image": "quizzes/images/c3_106_p6_q28.png",
+        "table_html": null,
+        "items": {
+          "a": "Nicotine là amine bậc 3.",
+          "b": "Khối lượng phân tử của nicotine là 160.",
+          "c": "Nicotine được phân lập từ cây thuốc lá.",
+          "d": "Nicotine là chất có khả năng gây nghiện."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Dopamine, là một chất dẫn truyền thần kinh, một chất truyền tin hóa học được giải phóng bởi một tế bào thần kinh. Dopamine ảnh hưởng đến các quá trình não kiểm soát chuyển động và cảm xúc.",
+        "image": "quizzes/images/c3_106_p6_q29.png",
+        "table_html": null,
+        "items": {
+          "a": "Dopamine có khả năng tham gia phản ứng với dung dịch HCl.",
+          "b": "Trong phân tử dopamine có chứa nhóm chức của amine và alcohol.",
+          "c": "1 mol dopamine tham gia phản ứng được với 2 mol dung dịch NaOH.",
+          "d": "Dopamine có chứa 65,75% carbon về khối lượng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Enzym amylase có nhiều trong nước bọt và dịch tụy, có tác dụng phân giải tinh bột thành đường maltose. Khi ta nhai kỹ thức ăn có chứa tinh bột, thức ăn sẽ được trộn lẫn với nước bọt, giúp cho quá trình tiêu hóa tinh bột diễn ra hiệu quả hơn.",
+        "image": "quizzes/images/c3_106_p7_q30.png",
+        "table_html": null,
+        "items": {
+          "a": "Nước bọt chứa enzym amylase, có khả năng phân cắt liên kết glycosidic trong phân tử tinh bột, biến đổi tinh bột thành đường maltose.",
+          "b": "Khi ta nhai kỹ thức ăn, thức ăn được trộn lẫn với nước bọt, enzym amylase tiếp xúc với tinh bột, xúc tác cho quá trình phân giải tinh bột thành maltose diễn ra nhanh hơn.",
+          "c": "Việc nhai kỹ thức ăn còn giúp tăng diện tích tiếp xúc giữa thức ăn và enzym, từ đó thúc đẩy hiệu quả của quá trình tiêu hóa tinh bột.",
+          "d": "Sự thiếu hụt amylase có thể dẫn đến các vấn đề về tiêu hóa, chẳng hạn như khó tiêu, đầy hơi và tiêu chảy."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

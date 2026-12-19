@@ -1,0 +1,899 @@
+{
+  "lesson_id": "c3_108",
+  "section": "c3",
+  "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 01",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Trong các chất dưới đây, chất nào là amine bậc hai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3)2CHNH2.",
+          "B": "C6H5NH2.",
+          "C": "CH3NHCH3.",
+          "D": "H2N[CH2]6NH2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Hợp chất nào sau đây chứa nhóm chức amino (-NH2)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Aniline.",
+          "B": "Benzen.",
+          "C": "Glucose.",
+          "D": "Acetic acid"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Công thức phân tử của ethylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C4H11N.",
+          "B": "CH5N.",
+          "C": "C3H9N.",
+          "D": "C2H7N."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Nhỏ vài giọt nước bromine vào ống nghiệm chứa aniline, hiện tượng quan sát được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "xuất hiện màu tím.",
+          "B": "có kết tủa màu trắng.",
+          "C": "có bọt khí thoát ra.",
+          "D": "xuất hiện màu xanh."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Alanine có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H5-NH2.",
+          "B": "CH3-CH(NH2)-COOH.",
+          "C": "H2N-CH2-COOH.",
+          "D": "H2N-CH2-CH2-COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Aniline là nguyên liệu tổng hợp một số hợp chất quan trọng trong các lĩnh vực khác nhau như công nghiệp phẩm nhuộm, dược phẩm... Aniline có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3NHCH3.",
+          "B": "C6H5NH2",
+          "C": "C6H5OH.",
+          "D": "CH3NH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Hợp chất H2NCH2COOH có tên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "alanine.",
+          "B": "lysine.",
+          "C": "glycine.",
+          "D": "valine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Nicotine là một hợp chất tự nhiên được tìm thấy trong cây thuốc lá, có công thức tổng quát là CxHyN2, trong đó nitrogen chiếm 17,28% về khối lượng. Công thức phân tử của nicotine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C10H14N2",
+          "B": "C12H20N2",
+          "C": "C10H16N2",
+          "D": "C9H12N3"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Chất nào sau đây là amine bậc hai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3-NH-CH3.",
+          "B": "C2H5-NH2.",
+          "C": "(CH3)3N.",
+          "D": "(CH3)2CH-NH2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Mỗi chuỗi polypeptide gồm các đơn vị ...(1)... liên kết với nhau qua ...(2)... theo một trật tự nhất định. Các cụm từ phù hợp cho mỗi khoảng trống trong câu trên lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "monosaccharide và liên kết peptide.",
+          "B": "monosaccharide và liên kết glycoside.",
+          "C": "α-amino acid và liên kết peptide.",
+          "D": "α-amino acid và liên kết glycoside."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Adrenaline là hormone dẫn truyền thần kinh chủ yếu được tiết ra bởi tuyến thượng thận. Cấu tạo của adrenaline được cho ở hình bên. Bậc của nhóm chức amine trong adrenaline là",
+        "image": "quizzes/images/c3_108_p1_q11.png",
+        "table_html": null,
+        "options": {
+          "A": "không.",
+          "B": "ba.",
+          "C": "một.",
+          "D": "hai."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Cho peptide X có công thức cấu tạo: H2N H N O N H O H N O OH O Số liên kết peptide trong X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Methadone là một loại thuốc dùng trong cai nghiện ma túy, thực chất nó cũng là một loại chất gây nghiện nhưng “nhẹ” hơn các loại ma túy thông thường và dễ kiểm soát hơn. Công thức cấu tạo methadone như hình dưới. Công thức phân tử của methadone là",
+        "image": "quizzes/images/c3_108_p2_q13.png",
+        "table_html": null,
+        "options": {
+          "A": "C21H29NO.",
+          "B": "C21H27NO.",
+          "C": "C17H22NO.",
+          "D": "C17H27NO."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Tên viết tắt của peptide có công thức cấu tạo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Val-Gly-Gly-Ala.",
+          "B": "Gly-Gly-Ala-Val.",
+          "C": "Val-Ala-Gly-Gly.",
+          "D": "Val-Gly-Ala-Gly."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Hợp chất H2N-CH2-CH2-CH2-CH2-CH(NH2)-COOH có tên bán hệ thống là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "α,ω-diaminocaproic acid.",
+          "B": "α,ε-diaminocaproic acid.",
+          "C": "lysine.",
+          "D": "α,ε-diaminoenanthic acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Mùi tanh của cá chủ yếu gây nên bởi một số amin, nhiều nhất là amin có công thức cấu tạo",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3NH2.",
+          "B": "C2H5NH2.",
+          "C": "(CH3)3N.",
+          "D": "(CH3)2NH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Lysine có công thức phân tử là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C5H11O2N.",
+          "B": "C5H9O4N.",
+          "C": "C6H14O2N2.",
+          "D": "C2H5O2N."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Công thức cấu tạo của peptide sau có tên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Val-Gly-Ala-Gly.",
+          "B": "Val-Gly-Gly-Ala.",
+          "C": "Val-Ala-Gly-Gly.",
+          "D": "Gly-Gly-Ala-Val."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "question": "Amine nào dưới đây là chất lỏng ở điều kiện thường ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methylamine.",
+          "B": "ethylamine.",
+          "C": "aniline.",
+          "D": "dimethylamine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "Tại pH ~ 6, amino acid nào sau đây chủ yếu tồn tại ở dạng cation?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glycine.",
+          "B": "Alanine.",
+          "C": "Lysine.",
+          "D": "Glutamic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 21,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glycine là một  -amino acid.",
+          "B": "Hexamethylendiamine có 2 nguyên tử nitrogen.",
+          "C": "Công thức phân tử của methylamine là CH5N.",
+          "D": "Hợp chất Ala-Gly-Ala có 3 nguyên tử oxygen."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Dung dịch nào sau đây đổi màu quỳ tím sang xanh?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Valine.",
+          "B": "Lysine.",
+          "C": "Alanine.",
+          "D": "Glycine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "question": "Aniline tác dụng với hỗn hợp HNO2 và HCl ở 0 – 5 oC phương trình sau đây: C6H5NH2 + HONO + HCl -> o0 - 5 C X + 2H2O Chất X có công thức cấu tạo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[C6H5N2H]+Cl-.",
+          "B": "[C6H5NH2]+Cl-.",
+          "C": "[C6H5NH3]+Cl-.",
+          "D": "[C6H5N2]+Cl-."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 24,
+        "question": "Nhỏ dung dịch X vào ống nghiệm chứa Cu(OH)2, lắc đều thấy xuất hiện dung dịch màu tím. X có thể là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "lòng trắng trứng.",
+          "B": "methylamine.",
+          "C": "Gly - Ala.",
+          "D": "glutamic acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ở nhiệt độ thường, các protein đều ở thể lỏng.",
+          "B": "Các protein đơn giản thủy phân đến cùng thu được các α-amino acid.",
+          "C": "Tripeptide có phản ứng màu biuret.",
+          "D": "Trong phân tử Ala – Gly – Ala – Gly có 3 liên kết peptide."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 26,
+        "question": "Amine là dẫn xuất của ammonia, trong đó nguyên tử hydrogen trong phân tử ammonia được thay thế bằng gốc hydrocarbon. Cho các amine có công thức cấu tạo dưới đây: Trong các amine trên, amine nào là amine bậc ba?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethanamine.",
+          "B": "Dimethylamine.",
+          "C": "Aniline.",
+          "D": "Triphenylamine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 27,
+        "question": "Một peptide có công thức cấu tạo như sau: H2NCH2CONHCH(CH3)CONHCH2COOH. Khi thủy phân hoàn toàn X thu được bao nhiêu loại amino acid khác nhau?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 28,
+        "question": "Cho các chất và tên gọi tương ứng dưới đây: Chất Công thức hóa học Tên gọi (1) CH3N(CH3)2 trimethylamine (2) CH3CH2NHCH3 N-methylethanamine (3) CH3CH2NHCH2CH3 diethylamine (4) CH3N(CH2CH3)2 N,N-diethylmethanamine Có bao nhiêu chất có tên gọi đúng với công thức hóa học?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 29,
+        "question": "Kết quả thí nghiệm của các dung dịch X, Y, Z, T với thuốc thử được ghi ở bảng sau: Chất Thuốc thử Hiện tượng X, Y Cu(OH)2 Dung dịch xanh lam Y Thuốc thử Tollens Kết tủa Ag trắng sáng Z Nước bromine Kết tủa trắng T Quỳ tím Quỳ tím chuyển màu xanh X, Y, Z, T lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "saccharose, glucose, aniline, ethylamine.",
+          "B": "aniline, ethylamine, saccharose, glucose.",
+          "C": "saccharose, aniline, glucose, ethylamine.",
+          "D": "glucose, saccharose, aniline, ethylamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 30,
+        "question": "Glutamic acid có các dạng tồn tại và giá trị pH mà dạng tồn tại đó là chủ yếu (≈ 100%) như sau: Giá trị pH của dung dịch bằng bao nhiêu thì glutamic acid không bị điện di?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1,50.",
+          "B": "11,50.",
+          "C": "3,22.",
+          "D": "6,96."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 31,
+        "question": "Cho hình vẽ sau của amino acid X trong môi trường pH 6= dưới tác dụng của điện trường: Cực âm Cực dương Amino acid X Chất X không thể là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glycine.",
+          "B": "lysine.",
+          "C": "alanine.",
+          "D": "valine. HOOC COOH NH3 + pH = 1,50 pH = 3,22 pH = 6,96 pH = 11,50 HOOC COO NH3 + − OOC COO NH3 + − − OOC COO NH2 − −"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 32,
+        "question": "Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phân tử Gly-Ala có bốn nguyên tử oxygen.",
+          "B": "Dung dịch glycine làm quỳ tím chuyển màu đỏ.",
+          "C": "Ở điều kiện thường, aniline là chất khí tan nhiều trong nước.",
+          "D": "Gly-Ala-Ala có phản ứng màu biuret."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 33,
+        "question": "Cho lượng dư ethylamine vào dung dịch CuSO4 thì thu được",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "kết tủa màu đen.",
+          "B": "kết tủa màu xanh lam.",
+          "C": "dung dịch màu xanh lam.",
+          "D": "dung dịch không màu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "Cho các chất có công thức cấu tạo sau: Trong các hợp chất trên, những hợp chất nào thuộc loại dipeptide?",
+        "image": "quizzes/images/c3_108_p4_q34.png",
+        "table_html": null,
+        "options": {
+          "A": "Hợp chất (1) và (2).",
+          "B": "Hợp chất (1) và (3).",
+          "C": "Hợp chất (2) và (3).",
+          "D": "Hợp chất (2) và (4)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "Cho biểu đồ nhiệt độ sôi (°C) của một số chất như sau: Số chất là chất khí ở điều kiện chuẩn (25 °C, 1 bar) là:",
+        "image": "quizzes/images/c3_108_p4_q35.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "Các enzyme đóng vai trò quan trọng đối với cơ thể sinh vật, như xúc tác cho các quá trình sinh hoá và hoá học. Ví dụ, lipase là enzyme xúc tác cho quá trình thuỷ phân các chất béo chuỗi dài; protease là enzyme xúc tác cho quá trình thuẏ phân các liên kết peptide có trong protein và polypeptide. Các enzyme chỉ tồn tại và phát triển ở môi truờng gần trung tính và nhiệt độ tương đối thấp (gần với nhiệt độ của cơ thể sinh vật). Khi đóng vai trò là chất xúc tác trong các quá trình sinh hoá, các enzyme không có đặc điểm nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Có tính chọn lọc cao.",
+          "B": "Làm tăng tốc độ của các quá trình sinh hoá.",
+          "C": "Có tác dụng tốt ở nhiệt độ cao hoặc môi trường acid mạnh.",
+          "D": "Chỉ hoạt động trong điều kiện nhiệt độ phù hợp."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "Enzyme là thành phần thiết yếu trong các chất giặt rửa hiện đại, mang lại những lợi ích rõ rệt cho người tiêu dùng. Các enzyme giúp giặt sạch hiệu quả ở nhiệt độ thấp, tiết kiệm nước, đồng thời giảm thiểu nhu cầu sử dụng các hoá chất khắc nghiệt, vốn có thể gây tác động tiêu cực đến môi trường. Ngoài ra, enzyme có khả năng phân huỷ sinh học, vì vậy chúng không để lại dư lượng độc hại. Protease là một loại enzyme quan trọng, không thể thiếu trong tất cả các sản phẩm giặt rửa, đặc biệt là trong bột giặt. Protease có khả năng phân huỷ các vết bẩn khó sạch như thức ăn, máu và các dịch cơ thể, giúp làm sạch hiệu quả hơn. Để khảo sát độ hoạt động của protease theo nhiệt độ, người ta tiến hành thí nghiệm nghiên cứu tốc độ phân huỷ chất bẩn bởi protease. Kết quả cho bởi biểu đồ sau: Cho các nhận định sau: (1) Protease hoạt động tốt nhất ở nhiệt độ 20°C. (2) Nhiệt độ càng cao, khả năng hoạt động của protease càng tốt. (3) Protease còn dư trong chất giặt rửa không gây ô nhiễm môi trường. (4) Cơ chế hoạt động của protease giống với cơ chế giặt rửa của xà phòng và chất giặt rửa tổng hợp. (5) Do có tính chọn lọc cao, phải sử dụng ở một nhiệt độ nghiêm ngặt nên người ta đang dần thay thế chất giặt rửa chứa enzyme bằng chất giặt rửa có chứa các chất tẩy rửa mạnh. Số nhận định đúng là",
+        "image": "quizzes/images/c3_108_p5_q37.png",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 38,
+        "question": "Glutamic acid được sử dụng bởi hầu hết các sinh vật sống trong quá trình sinh tổng hợp ra protein, được xác định trong DNA bằng mã di truyền GAA hay GAG. Nó không phải là hoạt chất thiết yếu trong cơ thể người, có nghĩa là cơ thể có thể tự tổng hợp nó. Điểm đẳng điện (pI) của glutamic acid bằng 3,2. Cho các nhận xét sau đây: (1) Glutamic acid là một α-amino acid. (2) Glutamic acid tác dụng với NaOH theo tỉ lệ mol 1:2. (3) Glutamic acid là nguyên liệu được dùng để sản xuất bột ngọt (mì chính). (4) Đặt glutamic acid ở pH = 6,0 vào một điện trường, glutamic acid dịch chuyển về phía điện cực dương. Số nhận xét đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Cho ba dung dịch có cùng nồng độ mol/L: (1) H2NCH2COOH, (2) CH3COOH, (3) CH3CH2NH2. Dãy xếp theo thứ tự pH tăng dần là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(2), (1), (3).",
+          "B": "(3), (1), (2).",
+          "C": "(1), (2), (3).",
+          "D": "(2), (3), (1)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "Isoleucine là amino acid rất thiết yếu dành cho những vận động viên và những người thường luyện tập thể dục. Isoleucine có công thức cấu tạo như sau: Công thức phân tử của isoleucine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H13O2N.",
+          "B": "C5H11O2N.",
+          "C": "C6H15O2N.",
+          "D": "C5H13O2N."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 41,
+        "question": "Thủy phân tripeptide X thu được hỗn hợp gồm Ala và Gly có tỉ lệ số mol là 2:1. Công thức cấu tạo của X không thể là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Gly-Ala-Gly.",
+          "B": "Ala-Ala-Gly.",
+          "C": "Gly-Ala-Ala.",
+          "D": "Ala-Gly-Ala."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 42,
+        "question": "Phương trình hóa học của phản ứng nào sau đây không thể hiện tính base của amine?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH₃NH₂ + HNO₂ → CH₃OH + N₂ + H₂O.",
+          "B": "CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻.",
+          "C": "C₆H₅NH₂ + HCl → C₆H₅NH₃Cl.",
+          "D": "Fe³⁺ + 3CH₃NH₂ + 3H₂O → Fe(OH)₃ + 3CH₃NH₃⁺."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "Công thức của Tyrosine (Tyr) như hình sau Phát biểu nào sau đây đúng?",
+        "image": "quizzes/images/c3_108_p6_q43.png",
+        "table_html": null,
+        "options": {
+          "A": "Số nguyên tử carbon trong phân tử Tyr là 10.",
+          "B": "Tyr không tác dụng với dung dịch nước bromine.",
+          "C": "Tyr có 1 nhóm chức -OH phenol.",
+          "D": "Tyr tác dụng được với dung dịch NaOH nhưng không tác dụng với dung dịch HCl."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "Cho các phát biểu sau về amino acid: (a) Amino acid có tính lưỡng tính, vừa có thể phản ứng với acid mạnh vừa có thể phản ứng với base mạnh. (b) Ở pH thấp, amino acid tồn tại chủ yếu dưới dạng anion. (c) Amino acid có thể di chuyển trong điện trường tùy thuộc vào pH của môi trường. (d) Ở pH = 3, glycine nhận proton, trở thành cation và có khả năng di chuyển về phía cực âm. Các phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(a), (c), (d).",
+          "B": "(b), (c), (d).",
+          "C": "(a), (b), (d).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 45,
+        "question": "Papain là một loại enzyme có nguồn gốc từ thực vật có tác dụng thủy phân protein, được chiết xuất từ quả đu đủ xanh. Enzyme papain rất tốt cho hệ tiêu hóa, giúp tiêu hóa thức ăn giàu protein một cách dễ dàng hơn. Vì vậy, papain cũng là một thành phần chính trong một số loại thuốc điê̂ u trị các bệnh tiêu hóa. Cấu tạo của papain như hình bên: Các phát biểu sau: (a) Thịt được nấu với đu đủ xanh thì sẽ nhanh mềm hơn. (b) Thủy phân hoàn toàn papain, thu được hai α-amino acid. (c) Trong phân tử papain có chứa nhóm amino và nhóm carboxyl. (d) Thủy phân hoàn toàn a mol papain trong dung dịch NaOH thì số mol NaOH phản ứng tối đa là a. (e) Những người bị dị ứng với nhựa đu đủ được khuyến cáo không nên sử dụng thuốc chứa papain. Các phát biểu đúng là",
+        "image": "quizzes/images/c3_108_p6_q45.png",
+        "table_html": null,
+        "options": {
+          "A": "(a), (c), (d).",
+          "B": "(a), (c), (e).",
+          "C": "(a), (b), (e).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 46,
+        "question": "Lysine là một trong những amino acid thiết yếu đối với cơ thể con người. Với mỗi môi trường có giá trị pH bằng 4,0; 7,6; 12,0, coi lysine chỉ tồn tại ở dạng cho dưới đây: pH 5,6 9,7 12,0 Dạng tồn tại Dạng (I) Dạng (II) Dạng (III) Trong quá trình điện di, ion sẽ di chuyển về phía điện cực trái dấu với ion. Cho các nhận định sau về quá trình điện di của lysine: (a) Với môi trường pH=9,7 thì dạng (II) hầu như không dịch chuyển về các điện cực. (b) Với môi trường pH=5,6 thì dạng (I) di chuyển về phía cực âm. (c) Với môi trường pH=12 thì dạng (III) di chuyển về phía cực dương. (d) Với môi trường pH=9,7 thì dạng (II) di chuyển về phía cực âm. Các nhận định đúng là",
+        "image": "quizzes/images/c3_108_p6_q46.png",
+        "table_html": null,
+        "options": {
+          "A": "(a), (b), (d).",
+          "B": "(a), (c), (d).",
+          "C": "(a), (b), (c).",
+          "D": "(b), (c), (d)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "Insulin là hoocmon của cơ thể có tác dụng điều tiết lượng đường trong máu. Thủy phân một phần insulin thu được heptapeptide (X). Khi thủy phân không hoàn toàn X thu được hỗn hợp các peptide trong đó có các peptide sau: Ser-His-Leu; Val-Glu-Ala; His-Leu-Val; Gly-Ser-His. Nếu đánh số amino acid đầu N trong X là số 1 thì amino acid Val sẽ ở vị trí số",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "5.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 48,
+        "question": "Dopamine (3,4-dihydroxyphenethylamine) là một chất có chức năng vừa là hormone vừa là chất dẫn truyền thần kinh, đồng thời đóng vai trò quan trọng trong việc điều khiển hệ thần kinh trung ương, đặc biệt ảnh hưởng đến việc tạo cảm giác hứng thú, động lực trong học tập, kiểm soát hành vi tư duy, trí nhớ và ngôn ngữ,… Trong y học, dopamine là một loại thuốc để tiêm tĩnh mạch, tác dụng ngoại biên của nó giúp ích trong điều trị suy tim hoặc sốc, đặc biệt là ở trẻ sơ sinh. Dopamine có công thức cấu tạo như hình dưới đây: Cho các phát biểu sau: (1) Dopamine thuộc loại arylamine. (2) Trong phân tử dopamine có chứa các nhóm chức phenol và amine. (3) Khi tác dụng với dung dịch HCl, dopamine tạo ra hợp chất có công thức phân tử C8H11O2NCl. (4) Mỗi phân tử dopamine tác dụng tối đa với 2 phân tử KOH. Có bao nhiêu phát biểu đúng trong số các phát biểu trên?",
+        "image": "quizzes/images/c3_108_p7_q48.png",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 49,
+        "question": "Một học sinh tiến hành thí nghiệm để so sánh tính base trong dung dịch nước của một số amine và ammonia với dự đoán: “khi số nguyên tử carbon trong phân tử amine tăng thì tính base của amine tăng, pH của dung dịch amin trong nước tăng”. Học sinh tiến hành như sau: Chuẩn bị các cốc chứa dung dịch nồng độ 0,1M của các chất ở 25oC: NH3; CH3NH2; CH3CH2NH2; (CH3)2NH; CH3CH2CH2NH2. Dùng máy đo pH để do giá trị pH của các dung dịch. Đồ thị thể hiện kết quả thu được như sau: So sánh pH của dung dịch 0.1 M các amine Cho các phát biểu sau: (a) Biết +− = 2 5 3 b 2 5 2 [C H NH ].[OH ]K C H NH là hằng số cân bằng của quá trình: +−++ 2 5 2 2 2 5 3C H NH H O C H NH OH . Thì giá trị Kb ở 25oC tính được từ kết quả là 6,5.10-5. (b) (CH3)2NH có tên thường là ethylamine. (c) Từ kết quả thí nghiệm kết luận được giả thuyết ban đầu của học sinh là hoàn toàn đúng. (d) NH3 có tính base yếu hơn các amine được khảo sát. Số phát biểu đúng là",
+        "image": "quizzes/images/c3_108_p7_q49.png",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "1.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 50,
+        "question": "Một nhóm học sinh nghiên cứu khoa học, khảo sát sự ảnh hưởng của pH môi trường đến khả năng hoạt động của enzyme trong quá trình tiêu hoá ở người. Một trong số thí nghiệm, nhóm học sinh đã khảo sát sự thuỷ phân albumin (protein có trong lòng trắng trứng) bằng enzyme pepsin được trình bày dưới bảng sau: Ống nghiệm Thành phần Thời điểm t = 0 (Phút) Thời điểm t = 20 (Phút) 1 Albumin + Pepsin + HCl 0,01M Đục Trong 2 Albumin + Pepsin + H2O Đục Đục 3 Albumin + Pepsin + NaHCO3 0,01M Đục Đục Tiến hành thí nghiệm tương tự đối với chymotrypsin ( một loại enzyme), thu được đồ thị sau: Cho các phát biểu sau: a. Albumin là protein dạng sợi, không tan trong nước nên ban đầu dung dịch bị đục. b. Pepsin hoạt động tốt nhất ở pH=2. c. Từ kết quả thí nghiệm thì enzyme pepsin và chymotrypsin đều hoạt động tốt trong môi trường acid. d. Ở ống nghiệm 3, nếu thay Pepsin bằng Chymotrypsin thì hiện tượng quan sát được là “ từ đục thành trong” sau thí nghiệm. Số phát biểu đúng là",
+        "image": "quizzes/images/c3_108_p8_q50.png",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "1.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 51,
+        "question": "Naftifine (thương hiệu tên Exoderil) là một loại dược phẩm có ba tác dụng: kháng nấm, kháng khuẩn và chống viêm.",
+        "image": "quizzes/images/c3_108_p8_q51.png",
+        "table_html": null,
+        "items": {
+          "a": "Naftifine thuộc loại arylamine.",
+          "b": "Công thức phân tử của naftifine là C21H21N.",
+          "c": "Naftifine tác dụng với HCl theo tỉ lệ mol là 1:1.",
+          "d": "Naftifine dễ dàng làm mất màu dung dịch bromine."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 52,
+        "question": "Enzyme amylase là một protein có khả năng xúc tác cho phản ứng thủy phân tinh bột. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân tinh bột diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,… Một nhóm học sinh dự đoán \" pH càng tăng thì hoạt tính xúc tác của enzyme amylase càng cao\". Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra dự đoán trên như sau: Bước 1: Thêm 2,0 mL dung dịch một loại enzyme amylase vào một ống nghiệm chứa 5,0 mL dung dịch có vai trò duy trì ổn định pH bằng 5. Bước 2: Thêm tiếp 2,0 mL dung dịch tinh bột vào ống nghiệm trên, lắc đều. Bước 3: Sau khoảng mỗi 10 giây, dùng ống hút lấy 1-2 giọt hỗn hợp phản ứng trong ống nghiệm và cho vào đĩa sứ chứa sẵn dung dịch iodine, quan sát để từ đó xác định thời gian tinh bột thủy phân hết. Lặp lại thí nghiệm theo ba bước trên, chỉ thay đổi pH dung dịch trong Buớc 1 lần lượt là 6 ; 7 ; 8 ; 9. Nhóm học sinh ghi lại kết quả thời gian t (giây) mà tinh bột thủy phân hết tro ng môi trường pH 5;6;7;8;9= và vẽ đồ thị như hình bên.",
+        "image": "quizzes/images/c3_108_p9_q52.png",
+        "table_html": null,
+        "items": {
+          "a": "Ở Bước 3, nếu dung dịch iodine chuyển sang màu xanh tím nghĩa là tinh bột thủy phân hết.",
+          "b": "Theo số liệu thu được, phản ứng thủy phân tinh bột ở pH 9= diễn ra nhanh hơn ở pH 8= .",
+          "c": "Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme amylase cao nhất tại pH 7= .",
+          "d": "Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme amylase tăng khi pH tăng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 53,
+        "question": "Glutamic acid có vai trò quan trọng trong quá trình xây dựng cấu trúc tế bào của con người. Glutamic acid có cấu trúc như sau: và có điểm đẳng điện pI = 3,2 (pI là giá trị pH mà khi đó amino acid có nồng độ ion lưỡng cực là cực đại. Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, còn khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion).",
+        "image": "quizzes/images/c3_108_p9_q53.png",
+        "table_html": null,
+        "items": {
+          "a": "Glutamic acid thuộc loại hợp chất hữu cơ tạp chức, trong phân tử chứa hai loại nhóm chức.",
+          "b": "Dạng ion lưỡng cực của glutamic acid có tổng điện tích bằng 0 vì số nhóm tích điện dương và âm bằng nhau.",
+          "c": "Trong dung dịch pH = 3,2, glutamic acid tồn tại chủ yếu ở dạng HOOC-CH₂-CH₂(NH₃⁺)-COO⁻.",
+          "d": "Trong dung dịch pH = 6, có thể tách hỗn hợp gồm glutamic acid và lysine (pI = 9,7) bằng phương pháp điện di."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 54,
+        "question": "Cá là nguồn thực phẩm giàu dinh dưỡng, nhưng lại thường có mùi tanh khó chịu. Mùi tanh của cá là do sự có mặt của các hợp chất amine, đặc biệt là trimethylamine. Trimethylamine có tính base yếu, có thể phản ứng với acid để tạo thành muối ammonium. Trong dân gian, người ta thường dùng nước vo gạo để khử mùi tanh của cá.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trimethylamine là amine bậc 1.",
+          "b": "Nước vo gạo có chứa lactic acid (CH₃-CH(OH)-COOH) là acid yếu được sinh ra trong quá trình lên men tinh bột.",
+          "c": "Ngoài nước muối, nước vo gạo có thể dùng giấm, chanh để khử mùi tanh của cá.",
+          "d": "Nếu nồng độ mol của lactic acid trong nước vo gạo là 0,05M, thì thể tích nước vo gạo cần dùng để trung hòa hoàn toàn 1,15 gam trimethylamine là 389,83 mL."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 55,
+        "question": "Nhiều amino acid là những hợp chất quan trọng đối với cơ thể sinh vật.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các amino acid đều có công thức chung là CxHyO2N.",
+          "b": "Có khoảng 20 amino acid có vai trò quan trọng trong quá trình tổng hợp protein trong cơ thể.",
+          "c": "Nếu cơ thể bị thiếu một loại amino acid nhất định, có thể bổ sung nó thông qua chế độ ăn uống hoặc sử dụng dược phẩm.",
+          "d": "Amino acid có tính điện di. Ở pH thấp, amino acid chủ yếu tồn tại dưới dạng anion, trong quá trình điện di sẽ di chuyển về phía điện cực dương."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 56,
+        "question": "Thủy phân hoàn toàn 1 mol peptide X thu được 2 mol Gly, 1 mol Val, 1 mol Glu và 1 mol Ala. Bằng các phương pháp riêng biệt, người ta xác định được amino acid đầu C là Gly và amino acid đầu N là Glu. Thủy phân từng phần X thu được các dipeptide là Glu-Ala, Gly-Val và Ala-Gly. Amino acid Công thức cấu tạo Kí hiệu Glycine H2N-CH2-COOH Gly Alanine CH3-CH(NH2)-COOH Ala Valine (CH3)2CHCH(NH2)-COOH Val Glutamic acid HOOC-CH2CH2CH(NH2)-COOH Glu",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có hai đồng phân cấu tạo của peptide X thỏa mãn tính chất trên.",
+          "b": "Sau khi thủy phân hoàn toàn, các amino acid tách được riêng rẽ bằng phương pháp điện di.",
+          "c": "Khi thủy phân không hoàn toàn X có thể thu được dipeptide Val-Gly.",
+          "d": "Hàm lượng nitrogen trong X là 16,24% theo khối lượng (làm tròn đến hàng phần trăm)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 57,
+        "question": "Aspartame là một chất tạo ngọt nhân tạo dành cho người cần kiểm soát lượng đường. Aspartame được tổng hợp từ sự kết hợp của hai amino acid: aspartic acid và phenylalanine, sau đó chuyển đổi nhóm carboxyl thành methyl ester để tạo nên cấu trúc ester đặc trưng. Về mặt hóa học, aspartame mang tính chất của peptide, amino acid, ester hữu cơ. Nhờ cấu trúc này, aspartame tạo cảm giác ngọt gấp hàng trăm lần so với đường mía (saccharose) nhưng lại cung cấp rất ít năng lượng. Tuy nhiên, điểm yếu của aspartame là tính không bền nhiệt, khiến nó bị phân hủy ở nhiệt độ cao tạo các amino acid tự do, lúc đó aspartame không còn vị ngọt. Điểm đẳng điện (pI) là giá trị pH mà tại đó amino acid tồn tại chủ yếu dưới dạng ion lưỡng cực có tổng điện tích bằng 0. Khi giá trị pH của môi trường khác với pI, amino acid sẽ tồn tại dưới dạng ion dương (cation) hoặc ion âm (anion), từ đó có thể di chuyển về các cực khác nhau trong điện trường. Giá trị pH của dung dịch so với giá trị pI nhỏ hơn bằng lớn hơn Dạng tồn tại của amino acid cation ion lưỡng cực anion Điểm đẳng điện (pI) của aspartic acid là 2,82.",
+        "image": "quizzes/images/c3_108_p10_q57.png",
+        "table_html": null,
+        "items": {
+          "a": "Phenylalanine thuộc loại α - amino acid.",
+          "b": "Tại pH = 7, khi đặt vào một điện trường, aspatic acid di chuyển về phía cực âm.",
+          "c": "Aspartame là một dipeptide có gắn nhóm ester trong cấu tạo phân tử.",
+          "d": "Có thể sử dụng chất tạo ngọt aspartame để thay thế đường saccharose trong làm các loại bánh nướng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 58,
+        "question": "Uốc tóc là công việc sử dụng hoá chất và các dụng cụ kĩ thuật cần thiết nhằm giúp mái tóc có dạng xoăn hoặc gợn sóng, ... tuỳ theo nhu cầu thẩm mĩ cá nhân. Khi uốn tóc, đầu tiên phải phá vỡ các liên kết disulfide giữa các đơn vị α -amino acid trong chuỗi polypeptide của tóc, giúp tóc trở nên dễ tạo hình với kiểu dáng mới, sau đó định hình kiểu dáng mới này bằng việc tái tạo các liên kết disulfide. Trong cấu trúc của tóc, liên kết disulfide được tạo giữa các đơn vị cysteine.",
+        "image": "quizzes/images/c3_108_p10_q58.png",
+        "table_html": null,
+        "items": {
+          "a": "Tóc có thành phần chính là keratin, một protein dạng sợi, không tan trong nước.",
+          "b": "Cysteine là α-amino acid có công thức phân tử C3H7NO2S.",
+          "c": "Uốn tóc làm phá vỡ trật tự sắp xếp các đơn vị a-amino acid trong chuỗi polypeptide của tóc.",
+          "d": "1 mol cysteine có khả năng tác dụng được tối đa với 2 mol NaOH."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "extra_images": [
+          "quizzes/images/c3_108_p11_q58.png"
+        ]
+      },
+      {
+        "id": 61,
+        "question": "Thực hiện các thí nghiệm được đánh số thứ tự như sau: (1) Thêm vài giọt HNO3 đặc vào ống nghiệm chứa 2 mL dung dịch lòng trắng trứng. (2) Cho vài giọt dung dịch aniline loãng vào ống nghiệm chứa nước bromine. (3) Nhỏ vào giọt dung dịch iodine trong KI vào ống nghiệm chứa 2 mL dung dịch hồ tinh bột. (4) Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, thêm 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ. Thêm tiếp 3 mL dung dịch glucose 2% vào và lắc đều. (5) Cho 1 mL dung dịch NaOH 30% vào ống nghiệm, thêm vài giọt dung dịch CuSO4 5% vào, lắc nhẹ. Thêm tiếp 3 mL dung dịch lòng trắng trứng vào và lắc đều. (6) Đưa bình chứa hỗn hợp chlorine và benzene ra ngoài ánh nắng. Gán số thứ tự của thí nghiệm trên lần lượt theo các hiện tượng của phản ứng:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "dung dịch màu xanh lam;",
+          "b": "chất rắn màu vàng;",
+          "c": "khói trắng và chất bột trắng;",
+          "d": "dung dịch màu tím."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "Câu ghép nối: a-4, b-1, c-6, d-5."
+      }
+    ],
+    "part3": [
+      {
+        "id": 59,
+        "question": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ (1) đến (4) dưới đây: (3) Gly – Ala + 2NaOH → H2NCH2COONa + H2NCH(CH3)COONa + H2O (4) Lòng trắng trứng + CuSO4 2% + NaOH 30% → Tạo thành phức chất màu tím đặc trưng Gán số thứ tự phương trình hoá học của các phản ứng theo tên gọi: thủy phân, trùng ngưng, ester hóa, màu biuret và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321, …. ).",
+        "image": "quizzes/images/c3_108_p11_q59.png",
+        "table_html": null,
+        "answer": "3214"
+      },
+      {
+        "id": 60,
+        "question": "Ứng với công thức phân tử C3H9N có bao nhiêu amine đồng phân cấu tạo khi tác dụng với nitrous acid ở nhiệt độ thường tạo thành alcohol và giải phóng nitrogen?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 62,
+        "question": "Hợp chất hữu cơ X (C8H15O4N) tác dụng với dung dịch NaOH dư, đun nóng, thu được sản phẩm hữu cơ gồm muối disodium glutamate và alcohol. X có bao nhiêu công thức cấu tạo thỏa mãn?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 63,
+        "question": "Aniline dễ tham gia phản ứng với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline. Phân tử khối của 2,4,6-tribromoaniline là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "330"
+      },
+      {
+        "id": 64,
+        "question": "Có bao nhiêu đồng phân cấu tạo amino acid ứng với công thức phân tử C4H9O2N?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 65,
+        "question": "Để làm đậu phụ từ đậu tương, ban đầu người ta xay đậu tương với nước sạch và đun sôi. Sau đó, thêm nước chua vào dung dịch nước đậu tương đã được nấu chín, khi đó \"óc đậu\" sẽ bị kết tủa. Sau khi trải qua quá trình lọc, ép, chế biến, sẽ thu được thành phẩm đậu phụ. Nước chua có thể làm từ nước đậu phụ lên men hoặc giấm ăn. Để thu hồi đậu phụ nhanh và mịn, thay vì dùng nước chua để làm óc đậu, người ta có thể sử dụng thạch cao với hàm lượng an toàn với sức khỏe là không quá 1 gam/kg đậu phụ. Cho các phát biểu sau: (1) Bản chất sự tạo thành \"óc đậu\" từ dung dịch nước đậu tương xảy ra sự đông tụ protein. (2) Nước chua có tính acid làm protein trong dung dịch nước đậu tương bị đông tụ. (3) Thành phần chính của thạch cao là calcium carbonate. (4) Nếu hàm lượng thạch cao vượt ngưỡng 1 gam / kg đậu phụ thì ảnh hưởng không tốt đến sức khỏe người dùng. Các nhận định đúng gồm những nhận định nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 234 ; ….",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 66,
+        "question": "Khi thuỷ phân hoàn toàn 10 mg một protein, chỉ thu được các amino acid với khối lượng như sau: Công thức cấu tạo Kí hiệu Khối lượng CH3CH(NH2)COOH Ala 2,79 mg HOOC-CH2CH2CH(NH2)COOH Glu 3,07 mg HOOC-CH2CH(NH2)COOH Asp 1,04 mg (CH3)2CH-CH(NH2)-COOH Val 1,38 mg H2N-[CH2]4-CH(NH2)-COOH Lys 1,72 mg Nếu một phân tử protein trên gồm 320 mắt xích amino acid, thì trong đó có bao nhiêu mắt xích Ala? (làm tròn đến hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "120"
+      },
+      {
+        "id": 67,
+        "question": "Ephedrine điều trị chứng sưng huyết mũi (thường đi kèm với các triệu chứng của bệnh cảm lạnh, viêm mũi dị ứng…). Ephedrine có mùi tanh và dễ bị oxi hoá trong không khí, do đó người ta thường hạn chế sử dụng trực tiếp. Ephedrine hydrochloride khó bị oxi hoá, không mùi và vẫn giữ được hoạt tính của hợp chất được tạo thành khi cho ephedrine tác dụng với acid tương ứng. Công thức cấu tạo của Ephedrine là: Cho các phát biểu sau, (1) Ephedrine là một amine bậc hai. (2) Ephedrine có công thức phân tử là C10H15ON. (3) Ephedrine tác dụng được với dung dịch NaOH. (4) Ephedrine hydrochloride được tạo thành khi cho ephedrine tác dụng với dung dịch HCl. (5) Phổ hồng ngoại của ephedrine có số sóng hấp thụ mạnh ở vùng 3600-3200 cm-1 Có bao nhiêu phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 68,
+        "question": "Nhiều loại enzyme, được gọi là peptidases, thủy phân chọn lọc các liên kết peptide cụ thể. Ví dụ, trypsin là một enzyme tiêu hóa xúc tác quá trình thủy phân liên kết peptide ở phía carboxyl của các amino acid chứa nhiều nhóm base bao gồm arginine và lysine. Chymotrypsin, một loại enzyme tiêu hóa khác, thủy phân có chọn lọc đầu carboxyl của amino acid chứa chuỗi bên thơm, bao gồm phenylalanine, tyrosine và tryptophan. Nhiều loại enzyme tiêu hóa khác đã được biết đến và khả năng cắt liên kết peptide một cách chọn lọc của chúng đã được khai thác. Các đoạn thu được sau đó được giải trình tự riêng lẻ và so sánh. Theo cách này, ngay cả các peptide lớn cũng có thể được giải trình tự đầy đủ. Một peptide có 16 gốc amino axit được xử lý bằng trypsin để tạo ra ba đoạn (hiển thị bên dưới), trong khi xử lý peptide đó bằng chymotrypsin tạo ra bốn đoạn (hiển thị bên dưới). Sau khi xác định được trình tự của 16 gốc amino acid trong peptide ban đầu. Nếu đánh số 1 vào amino acid đầu N, số 16 vào aminoacid đầu C. Hỏi Gly ở số bao nhiêu?",
+        "image": "quizzes/images/c3_108_p13_q68.png",
+        "table_html": null,
+        "answer": "7",
+        "key_note": "Cần kiểm tra ảnh trình tự trypsin/chymotrypsin để xác nhận vị trí Gly."
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

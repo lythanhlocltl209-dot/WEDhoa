@@ -1,0 +1,314 @@
+{
+  "lesson_id": "hk1_187_d17",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO ĐỒNG THÁP — TRƯỜNG THPT VĨNH KIM",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Giá trị thế điện cực chuẩn của một cặp oxi hóa-khử được dùng để",
+        "options": {
+          "A": "tính tốc độ phản ứng oxi hóa-khử.",
+          "B": "đánh giá khả năng tan của kim loại trong nước.",
+          "C": "xác định nồng độ các chất trong dung dịch.",
+          "D": "đánh giá khả năng oxi hóa của dạng oxi hóa và khả năng khử của dạng khử."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Trong tự nhiên, maltose có nhiều nhất trong loại thực phẩm nào sau đây?",
+        "options": {
+          "A": "Cây mía và củ cải đường.",
+          "B": "Ngũ cốc nảy mầm.",
+          "C": "Sữa động vật.",
+          "D": "Quả nho chín."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Protein là hợp chất cao phân tử được hình từ một hay nhiều chuỗi nào sau đây?",
+        "options": {
+          "A": "Polyalcohol.",
+          "B": "Polyamide.",
+          "C": "Polypeptide.",
+          "D": "Polyester."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Enzyme (men) là các protein sinh học quan trọng. Phát biểu nào sau đây đúng về vai trò và ứng dụng của enzyme?",
+        "options": {
+          "A": "Hầu hết enzyme là protein đóng vai trò là chất xúc tác sinh học cho các phản ứng sinh hoá trong cơ thể.",
+          "B": "Các phản ứng lên men rượu, men giấm, men lactic và thủy phân peptide, protein không thể sử dụng enzyme làm xúc tác sinh học.",
+          "C": "Enzyme là carbohydrate có khả năng làm tăng tốc độ phản ứng sinh hoá.",
+          "D": "Enzyme được ứng dụng trong nhiều lĩnh vực như y học, dược phẩm nhưng ít được ứng dụng trong công nghiệp thực phẩm, nông nghiệp, hoá học…"
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_187_d17_p1_part1_q4.png"
+      },
+      {
+        "id": 5,
+        "question": "Thực hiện thí nghiệm tính chất điện di của alanine ở pH = 6, pH = 2 và pH = 10. Kết quả thí nghiệm được vẽ như hình sau: Vị trí của alanine trong hình vẽ ở pH = 6, pH = 2 và pH = 10 lần lượt là",
+        "options": {
+          "A": "(2), (3), (1).",
+          "B": "(2), (1), (3).",
+          "C": "(1), (2), (3).",
+          "D": "(1), (3), (2)."
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_187_d17_p1_part1_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Tiến hành thí nghiệm về sự đông tụ protein: Bước 1: Cho vào ống nghiệm 2 - 3 mL dung dịch protein (lòng trắng trứng). Bước 2: Đun nóng ống nghiệm đến khi sôi trong khoảng 1 đến 2 phút. Cho các nhận định sau: (1) Sau bước 2 thấy có chất rắn màu trắng. (2) Protein chỉ bị đông tụ khi đun nóng. (3) Sự đông tụ protein xảy ra nhưng cấu trúc ban đầu của protein không bị biến đổi. (4) Nếu bước 2 không thực hiện đun nóng ống nghiệm mà nhỏ dung dịch HNO3 đặc vào thì tạo chất rắn có màu vàng. Nhận định đúng là",
+        "options": {
+          "A": "(2), (4).",
+          "B": "(1), (2), (4).",
+          "C": "(1), (3), (4).",
+          "D": "(1), (4)."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_187_d17_p2_part1_q6.png"
+      },
+      {
+        "id": 7,
+        "question": "Để tẩy vết dầu, mỡ bám trên quần áo, sử dụng chất nào sau đây là phù hợp nhất?",
+        "options": {
+          "A": "Dung dịch xà phòng.",
+          "B": "Dung dịch sodium hydroxide.",
+          "C": "Dung dịch nước Javel.",
+          "D": "Nước cất."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Phát biểu nào sau đây về tính chất vật lý của ester là không đúng?",
+        "options": {
+          "A": "Là chất lỏng hoặc rắn ở điều kiện thường.",
+          "B": "Ethyl butyrate có mùi chuối chín.",
+          "C": "Có mùi thơm của hoa, quả chín.",
+          "D": "Thường ít tan trong nước."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Ở người trưởng thành, khỏe mạnh lượng glucose trong máu trước khi ăn khoảng",
+        "options": {
+          "A": "5,4 – 8,2 mmol/L (hay 98 – 149 mg/dL).",
+          "B": "5,4 – 7,2 mmol/L (hay 98 – 130 mg/dL).",
+          "C": "4,4 – 7,2 mmol/L (hay 80 – 130 mg/dL).",
+          "D": "4,4 – 8,2 mmol/L (hay 80 – 149 mg/dL)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Polymer nào sau đây không được điều chế bằng phản ứng trùng hợp?",
+        "options": {
+          "A": "Poly(vinyl chloride).",
+          "B": "Poly(phenol formaldehyde).",
+          "C": "Polypropylene.",
+          "D": "Poly(methyl methacrylate)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Cho các cặp oxi hoá - khử và thế điện cực chuẩn tương ứng: Cặp oxi hoá-khử Cu2+/Cu Al3+/Al Zn2+/Zn Fe2+/Fe Thế điện cực chuẩn (V) 0,34 -1,66 -0,76 -0,44 Pin Galvani tạo thành từ hai trong số các cặp oxi hoá – khử trên có sức điện động chuẩn nhỏ nhất là",
+        "options": {
+          "A": "pin Fe-Cu.",
+          "B": "pin Al-Zn.",
+          "C": "pin Zn-Fe.",
+          "D": "pin Zn-Cu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho khoảng 10 mL dung dịch CuSO4 5% vào cốc thuỷ tinh 100 mL. Sau đó, thêm 5 mL dung dịch NaOH 10%, khuấy đều. Bước 2: Thêm tiếp dung dịch NH3 đặc, khuấy đều cho đến khi kết tủa tan hết. Bước 3: Lấy một lượng nhỏ bông cho vào cốc chứa dung dịch vừa thu được ở trên, nhấn chìm lớp bông và khuấy đều trong khoảng 3 - 5 phút. Hãy cho biết phát biểu nào sau đây sai?",
+        "options": {
+          "A": "Ở bước 2, kết tủa màu xanh lam tan tạo thành dung dịch màu xanh đặc trưng.",
+          "B": "Ở bước 1, kết tủa thu được có màu xanh lam là Na2SO4.",
+          "C": "Ở bước 3, thấy sợi bông tan dần thu được dung dịch đồng nhất, chứng tỏ cellulose tan tốt trong nước Schweizer.",
+          "D": "Ở bước 1, nếu thay dung dịch NaOH bằng dung dịch KOH thì hiện tượng thu được không thay đổi."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Cặp oxi hoá – khử nào sau đây được viết không đúng?",
+        "options": {
+          "A": "Fe3+/Fe2+.",
+          "B": "Fe2+/Fe3+.",
+          "C": "Fe3+/Fe.",
+          "D": "2H+/H2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Phát biểu nào sau đây về lipid, chất béo, acid béo là không đúng?",
+        "options": {
+          "A": "Chất béo là trieste của glycerol và các acid béo.",
+          "B": "Chất béo là hợp chất hữu cơ đa chức.",
+          "C": "Acid béo là các carboxylic acid đa chức.",
+          "D": "Lipid là những hợp chất hữu cơ có trong tế bào sống."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d17_p3_part1_q14.png"
+      },
+      {
+        "id": 15,
+        "question": "Chất X là một loại carbohydrate. Chất X là chất rắn, màu trắng, hầu như không tan trong nước lạnh, tan một phần trong nước nóng tạo thành dung dịch keo. Tên gọi của chất X là",
+        "options": {
+          "A": "tinh bột.",
+          "B": "chất béo.",
+          "C": "protein.",
+          "D": "cellulose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Cho một pin điện hóa được tạo bởi các cặp oxi hóa – khử Zn2+/Zn và Cu2+/Cu ở điều kiện chuẩn, biết / 0,76Zn ZnE + =− V và / 0,34Cu CuE + = V. Quá trình xảy ra ở cực dương (cathode) khi pin hoạt động:",
+        "options": {
+          "A": "Zn2+ + 2e ⟶ Zn.",
+          "B": "Cu2+ + 2e ⟶ Cu.",
+          "C": "Zn ⟶ Zn2+ + 2e.",
+          "D": "Cu ⟶ Cu2+ + 2e."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Phát biểu nào sau đây là đúng khi nói về carbohydrate?",
+        "options": {
+          "A": "Polysaccharide là nhóm carbohydrate mà khi bị thuỷ phân hoàn toàn thì mỗi phân tử tạo thành nhiều phân tử monosaccharide.",
+          "B": "Carbohydrate là những hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H2O)n.",
+          "C": "Disaccharide là nhóm carbohydrate mà khi bị thuỷ phân hoàn toàn thì mỗi phân tử tạo thành hai phân tử monosaccharide giống nhau.",
+          "D": "Monosaccharide là nhóm carbohydrate đơn giản nhất, có thể tham gia phản ứng thuỷ phân."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Tiến hành thí nghiệm điều chế xà phòng theo các bước sau: Bước 1: Cho vào bát sứ khoảng 2 mL dầu ăn và 5 mL dung dịch NaOH. Bước 2: Đun hỗn hợp sôi nhẹ, liên tục khuấy đều và thỉnh thoảng thêm vài giọt nước cất. Bước 3: Sau 8 – 10 phút, ngừng đun, để nguội. Thêm 5 mL dung dịch NaCl bão hòa vào, khuấy nhẹ rồi để yên. Cho các phát biểu sau: (1) Ở bước 1, nếu thay dầu ăn bằng mỡ lợn hoặc dầu nhớt thì hiện tượng thí nghiệm vẫn không đổi. (2) Sau bước 3, thấy có lớp chất rắn màu trắng nổi lên là xà phòng. (3) Ở bước 3, thêm dung dịch NaCl bão hòa là để trung hoà lượng NaOH còn dư. (4) Sau bước 3, tách hết chất rắn không tan, phần chất lỏng còn lại hòa tan được Cu(OH)2 tạo thành dung dịch màu xanh lam. Có bao nhiêu phát biểu đúng?",
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Polymer là những hợp chất có khối lượng phân tử rất lớn, được cấu tạo từ nhiều đơn vị nhỏ (mắt xích) liên kết với nhau.",
+        "items": {
+          "a": "Quá trình lưu hoá cao su là phản ứng tăng mạch polymer.",
+          "b": "Polymer nhiệt rắn không bị nóng chảy mà bị phân huỷ bởi nhiệt.",
+          "c": "Polymer nhiệt dẻo khi bị đun nóng đến nóng chảy thì trở nên mềm.",
+          "d": "Polyethylene là polymer được điều chế từ phản ứng trùng hợp ethylene và có công thức cấu tạo là (-CH=CH-)n."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Thế điện cực chuẩn (E0) là đại lượng đặc trưng cho khả năng oxi hóa hoặc khử của một cặp chất, dùng để dự đoán chiều của phản ứng oxi hóa-khử. Pin Galvani (Pin điện hóa) là nguồn điện hoạt động dựa trên phản ứng oxi hóa-khử tự diễn biến, chuyển hóa năng lượng hóa học thành điện năng. Ví dụ lắp một pin Galvani từ hai cặp oxi hoá – khử Ni2+/Ni và Ag+/Ag. Cặp oxi hoá-khử Ni2+/Ni Ag+/Ag Thế điện cực chuẩn (V) -0,25 0,80",
+        "items": {
+          "a": "Phản ứng xảy ra trong pin diễn ra tự phát theo chiều: 2Ag+ + Ni → Ni2+ + 2Ag.",
+          "b": "Trong pin Galvani, điện cực âm xảy ra sự oxi hoá và electron chuyển từ cực dương sang cực âm.",
+          "c": "Dựa vào giá trị E0, có thể kết luận tính oxi hóa của Ni2+ mạnh hơn Ag+.",
+          "d": "Khi lắp pin đơn giản gồm thanh Ni và thanh Ag cắm vào quả chanh thì thanh Ni là cực âm và sức điện động của pin đo được là 1,05 V."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d17_p4_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Chất dẻo là các vật liệu polymer có khả năng bị biến dạng dưới tác dụng của nhiệt hoặc áp suất, đóng vai trò quan trọng trong đời sống nhưng cũng là vấn đề môi trường lớn. Vật liệu composite là vật liệu nhằm mục đích tạo ra một vật liệu mới có tính chất vượt trội hơn các thành phần riêng lẻ.",
+        "items": {
+          "a": "Vật liệu composite là vật liệu gồm 3 thành phần cơ bản: vật liệu nền, vật liệu cốt và polymer.",
+          "b": "Một trong những biện pháp hạn chế sử dụng chất dẻo để giảm thiểu ô nhiễm môi trường là tái chế và tái sử dụng sản phẩm làm từ nhựa.",
+          "c": "Việc lạm dụng chất dẻo khó phân hủy gây ô nhiễm môi trường nhưng không làm ảnh hưởng đến sức khỏe con người.",
+          "d": "Chất dẻo là vật liệu polymer có tính dẻo."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Polymer là những hợp chất có hữu cơ được ứng dụng rộng rãi để tạo nên các vật liệu thiết yếu như chất dẻo, tơ, cao su và keo dán.",
+        "items": {
+          "a": "Tơ là những vật liệu polymer dạng sợi dài, mảnh với độ bền nhất định và có tính đàn hồi.",
+          "b": "Tơ được phân loại gồm: tơ tự nhiên (tơ tằm, bông,…), tơ tổng hợp (tơ capron, tơ nitron,…) và tơ bán tổng hợp (tơ cellulose acetate, tơ visco,…).",
+          "c": "Keo dán urea-formaldehyde kém bền với dầu mỡ và thường dùng để dán các vật liệu bằng gỗ, chất dẻo.",
+          "d": "Cao su buna được điều chế bằng phản ứng trùng ngưng buta-1,3-diene."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Khi tiến hành trùng hợp 1 mol vinyl chloride, thu được 57,8 gam polymer. Hiệu suất phản ứng trùng hợp là a%. Tính giá trị của a. (Kết quả làm tròn đến hàng phần mười)",
+        "answer": "92,5"
+      },
+      {
+        "id": 2,
+        "question": "Cho biết sức điện động chuẩn của các pin sau: Pin điện hoá X-Y T-Z Y-Z Sức điện động chuẩn (V) 0,32 0,59 0,78 Tính sức điện động chuẩn của pin X-T, lấy đơn vị là Volt (V). (Kết quả làm tròn đến hàng phần trăm)",
+        "answer": "0,51"
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành thí nghiệm sau: Bước 1: Nhỏ vài giọt dung dịch CuSO4 0,2 M vào ống nghiệm. Bước 2: Thêm tiếp từ từ 3 mL dung dịch methylamine 0,2 M, lắc đều ống nghiệm. Hiện tượng quan sát được: - Methylamine phản ứng với dung dịch CuSO4 tạo thành kết tủa xanh lam là Cu(OH)2. CuSO4 + 2CH3NH2 + 2H2O → Cu(OH)2↓ + (CH3NH3)2SO4 - Sau đó, methylamine tiếp tục tác dụng với Cu(OH)2 tạo dung dịch phức chất có màu xanh đặc trưng. Cu(OH)2 + 4CH3NH2 → [Cu(CH3NH2)4](OH)2 Để kết tủa hoà tan hoàn toàn, khi tiến hành thí nghiệm cần lấy nhiều nhất a mL dung dịch CuSO4 0,2 M. Giá trị của a là bao nhiêu? (Kết quả làm tròn đến hàng phần mười)",
+        "answer": "0,5"
+      },
+      {
+        "id": 4,
+        "question": "Thực hiện thí nghiệm phản ứng màu biuret với lòng trắng trứng (protein): Bước 1: Lấy khoảng 2 – 3 giọt dung dịch CuSO4 ống nghiệm và 1 mL dung dịch NaOH cho vào cùng ống nghiệm. Bước 2: Thêm tiếp khoảng 2 mL dung dịch lòng trắng trứng và lắc đều ống nghiệm. Cho các nhận định sau: (1) Tripeptide có thể tham gia phản ứng màu biuret. (2) Thí nghiệm trên không thể thay thế lòng trắng trứng bằng saccharose. (3) Phản ứng màu biuret là phản ứng đặc trưng để nhận biết dipeptide trở lên. (4) Kết quả thí nghiệm xuất hiện màu xanh đặc trưng. Liệt kê nhận định sai theo số thứ tự tăng dần. (Ví dụ: 12, 24, …)",
+        "answer": "34",
+        "image": "quizzes/images/hk1_187_d17_p5_part3_q4.png"
+      },
+      {
+        "id": 5,
+        "question": "Thế giới đang chuyển dịch mạnh mẽ từ nhiên liệu hóa thạch sang các nguồn năng lượng sạch. Pin nhiên liệu (fuel cell) là nguồn năng lượng sạch cực kỳ hứa hẹn và đang được đầu tư phát triển. Cho các nhận định sau về pin nhiên liệu: (1) Thời gian hoạt động của pin không bị hạn chế do nhiên liệu được bổ sung liên tục. (2) Hoạt động dựa trên các phản ứng oxi hóa - khử giữa nhiên liệu và chất oxi hoá. (3) Giá thành cao. (4) Pin hydrogen là pin nhiên liệu phổ biến hiện nay do hydrogen là nhiên liệu an toàn vì nó nhẹ hơn không khí và hoàn toàn không có khả năng gây cháy nổ. (5) Công nghệ chưa được phổ biến đại trà. Liệt kê nhận định đúng theo số thứ tự tăng dần. (Ví dụ: 12, 34, …)",
+        "answer": "1235"
+      },
+      {
+        "id": 6,
+        "question": "Cho các phát biểu sau về protein: (1) Protein bị đông tụ khi đun nóng hoặc khi cho thêm các acid, kiềm mạnh. (2) Thủy phân hoàn toàn protein đơn giản thu được các α-amino acid. (3) Khi nhỏ dung dịch HNO3 đặc vào lòng trắng trứng sẽ xuất hiện kết tủa màu vàng. (4) Protein hoà tan kết tủa Cu(OH)2 trong môi trường kiềm tạo dung dịch có màu tím đặc trưng. Số phát biểu đúng là bao nhiêu?",
+        "answer": "4"
+      }
+    ]
+  }
+}

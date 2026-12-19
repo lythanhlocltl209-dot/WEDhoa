@@ -284,7 +284,7 @@
       {
         "id": 22,
         "question": "Điện phân dung dịch CuSO4 với anode bằng đồng (anode tan) và điện phân dung dịch CuSO4 với anode bằng graphite (điện cực trơ) đều có đặc điểm chung là",
-        "image": null,
+        "image": "quizzes/images/c5_177_p8_q22.png",
         "table_html": null,
         "options": {
           "A": "ở cathode xảy ra sự oxi hoá: 2H2O + 2e -> 2OH– + H2.",
@@ -1002,7 +1002,7 @@
       {
         "id": 22,
         "question": "Để mạ kẽm lên chiếc chìa khóa làm bằng sắt để chìa khóa không bị gỉ, học sinh A thực hiện thí nghiệm điện phân như hình vẽ:",
-        "image": null,
+        "image": "quizzes/images/c5_177_p8_q22.png",
         "table_html": null,
         "items": {
           "a": "Để mạ 1,3 gam Zn lên chiếc chìa khóa bằng cách điện phân dung dịch muối Zn2+ với cường độ dòng điện không đổi 1,5A cần thời gian là 45 phút. Giả sử hiệu suất điện phân là 100% và điện lượng: q = I.t = ne.F; F = 96 500 C/mol.",
@@ -1038,7 +1038,7 @@
       {
         "id": 24,
         "question": "Một nhóm học sinh tiến hành thí nghiệm mạ đồng (copper) lên chiếc chìa khoá. Giả thuyết được nhóm học sinh này đưa ra là: “Nồng độ của dung dịch CuSO4 trước và sau quá trình mạ là không đổi”. Để kiểm chứng giả thuyết, nhóm học sinh tiến hành các bước như sau: - Bước 1: Cân để xác định khối lượng ban đầu của chiếc chìa khoá là 10 gam và của thanh đồng nguyên chất là 15 gam. - Bước 2: Nối chiếc chìa khoá với 1 điện cực và thanh đồng với điện cực còn lại của nguồn điện một chiều rồi nhúng vào cốc chứa dung dịch CuSO4 để tiến hành mạ với hiệu điện thế thích hợp: - Bước 3: Sau thời gian 15 phút điện phân, lấy chiếc chìa khoá và thanh đồng ra khỏi cốc, làm khô cẩn thận, đem cân thì thấy khối lượng của chiếc chìa khoá là 10,32 gam, của thanh đồng là 14,68 gam. Biết hiệu suất của quá trình đạt 100%.",
-        "image": null,
+        "image": "quizzes/images/c5_177_p9_q24.png",
         "table_html": null,
         "items": {
           "a": "Thanh đồng được nối với cực âm, chiếc chìa khoá được nối với cực dương của nguồn điện.",
@@ -1056,7 +1056,7 @@
       {
         "id": 25,
         "question": "Xét hai sơ đồ điện phân: - Sơ đồ (1): Biểu diễn quá trình điện phân dung dịch CuSO4(aq) sử dụng điện cực trơ. - Sơ đồ (2): Biểu diễn quá trình tinh luyện đồng (Cu) bằng phương pháp điện phân. Các khối đồng có độ tinh khiết thấp (lẫn tạp chất trơ) được gắn với một điện cực của nguồn điện, các thanh đồng mỏng có độ tinh khiết cao được gắn với một điện cực của nguồn điện. Dung dịch điện phân trong cả hai sơ đồ là dung dịch CuSO4. Cho biết Q = n.F = I.t, trong đó: Q là điện lượng, n là số mol electron đi qua dây dẫn, I là cường độ dòng điện (A), t là thời gian (giây), F là hằng số Faraday (F = 96 500 C.mol–1).",
-        "image": null,
+        "image": "quizzes/images/c5_177_p9_q25.png",
         "table_html": null,
         "items": {
           "a": "Khi điện phân xảy ra ở sơ đồ (1), thì ban đầu ở cực dương xảy ra quá trình khử ion Cu2+ và ở cực âm xảy ra quá trình oxi hóa H2O.",
@@ -1277,7 +1277,7 @@
       {
         "id": 22,
         "question": "Để mạ 5,0 gam bạc lên một đĩa sắt khi điện phân dung dịch chứa ion [Ag(NH3)2]+ với dòng điện có cường độ 1,5 A không đổi cần thời gian t phút. Cho biết quá trình khử tại cathode: [Ag(NH3)2]+ + le -> Ag + 2NH3. Giá trị của t là bao nhiêu? (Làm tròn kết quả đến phần mười).",
-        "image": null,
+        "image": "quizzes/images/c5_177_p8_q22.png",
         "table_html": null,
         "answer": "49,6"
       }

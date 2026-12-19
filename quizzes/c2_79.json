@@ -1,0 +1,906 @@
+{
+  "lesson_id": "c2_79",
+  "section": "c2",
+  "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ CARBOHYDRATE-PHẦN 1",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "complete",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Tinh bột và cellulose là các polymer tự nhiên tạo bởi các mắt xích tương ứng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "α-fructose và β-glucose.",
+          "B": "β-fructose và β-glucose.",
+          "C": "α-glucose và β-fructose.",
+          "D": "α-glucose và β-glucose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Cho glucose (C6H12O6) vào ống nghiệm chứa Cu(OH)2 và dung dịch NaOH, đun nóng xảy ra phản ứng sau: 0t 2 4 2 2 4 2 2HOCH [CHOH] CHO+2Cu(OH) +NaOH HOCH [CHOH] COONa+Cu O+3H O -> . Chất khử (bị oxi hóa) trong phản ứng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H12O6.",
+          "B": "H2O.",
+          "C": "Cu(OH)2.",
+          "D": "NaOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Glucose dùng trong công nghiệp để tráng bạc lên bề mặt thuỷ tinh trong sản xuất ruột phích. Glucose phản ứng với thuốc thử Tollens theo phương trình phản ứng sau: CH2OH[CHOH]4CHO + 2[Ag(NH3)2]OH ot -> X + 2Ag + 3NH3 + H2O Chất X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "khí carbon dioxide.",
+          "B": "ammonium gluconate.",
+          "C": "ammonium carbonate.",
+          "D": "gluconic acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Carbohydrate E có các đặc điểm: (1) là chất rắn, tan tốt trong nước và có vị ngọt; (2) phân tử có nhiều nhóm -OH alcohol; (3) phân tử có liên kết glycoside nối hai gốc monosaccharide khác nhau; (4) dung dịch carbohydrate E hoà tan Cu(OH)2 tạo dung dịch màu xanh lam. Carbohydrate E là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "saccharose.",
+          "C": "glycerol.",
+          "D": "fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Tinh bột không chỉ là chất dinh dưỡng quan trọng trong đời sống mà còn là nguyên liệu chủ yếu để sản xuất bánh, rượu, bia,... Nhận định nào sau đây về tính chất của tinh bột là không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột không phản ứng với Cu(OH)2 trong dung dịch NaOH.",
+          "B": "Tinh bột có khả năng tham gia phản ứng tráng bạc.",
+          "C": "Dung dịch hồ tinh bột tạo với iodine hợp chất màu xanh tím.",
+          "D": "Tinh bột bị thuỷ phân trong môi trường acid cho sản phẩm cuối cùng là glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Các động vật ăn cỏ như trâu, bò, dê, cừu,... có thể chuyển hoá cellulose trong thức ăn thành glucose bằng enzyme cellulase để cung cấp năng lượng cho cơ thể. Phản ứng chuyển hoá cellulose thành glucose thuộc loại phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tăng mạch polymer.",
+          "B": "Trùng ngưng.",
+          "C": "Giữ nguyên mạch polymer.",
+          "D": "Cắt mạch polymer."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Cấu tạo của đoạn mạch sau mô tả chất nào sau đây?",
+        "image": "quizzes/images/c2_79_p1_q7.png",
+        "table_html": null,
+        "options": {
+          "A": "Amylopectin.",
+          "B": "Saccharose.",
+          "C": "Glucose.",
+          "D": "Amylose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Chất nào sau đây thuộc loai disaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Maltose.",
+          "D": "Cellulose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Glucose là carbohydrate đơn giản, tồn tại ở nhiều cấu tạo khác nhau (dạng mạch hở và mạch vòng). Một trong các cấu tạo của glucose là dạng mạch vòng 6 cạnh và được biểu diễn như hình dưới: Khi mở vòng trên thu được glucose dạng mạch hở. Hãy cho biết liên kết nào trong vòng sẽ bị phá vỡ khi mở vòng?",
+        "image": "quizzes/images/c2_79_p2_q9.png",
+        "table_html": null,
+        "options": {
+          "A": "liên kết (1).",
+          "B": "liên kết (2).",
+          "C": "liên kết (3).",
+          "D": "liên kết (4)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Phản ứng của glucose với thuốc thử Tollens còn được gọi là phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ester hóa.",
+          "B": "thủy phân.",
+          "C": "trùng ngưng.",
+          "D": "tráng gương."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Cellulose không tan trong dung dịch nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2SO4 70%.",
+          "B": "HCl 36,5%.",
+          "C": "NaOH 20%.",
+          "D": "[Cu(NH3)4](OH)2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Chế biến đường từ mía được thực hiện qua các giai đoạn sau: (1) Ép mía cùng với nước để thu được nước mía. (2) Loại bỏ các chất cặn có trong nước mía. (3) Đun nóng nước mía để giảm lượng nước trong nước mía. (4) Hạ nhiệt độ nước mía để thu được đường. Giai đoạn nào xảy ra quá trình kết tinh đường mía?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1).",
+          "B": "(2).",
+          "C": "(3).",
+          "D": "(4)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Sắn là một loại thực phẩm có thành phần chủ yếu là tinh bột. Mặc dù vậy, một số loại sắn có chứa lượng chất độc cũng rất cao. Chất độc có trong sắn là cyanhydric acid (HCN), đây là một chất có thể gây độc chết người. Cách đơn giản để chuyển hóa HCN là cho HCN kết hợp nhóm carbonyl (C=O) để chuyển thành hợp chất chứa nhóm -C(OH)CN. Loại thực phẩm nào sau đây có thể cung cấp nhóm carbonyl để giải độc nhanh nhất cho người bị ngộ độc?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "đường glucose.",
+          "B": "giấm ăn.",
+          "C": "gạo trắng.",
+          "D": "dầu ăn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Cho cấu trúc phân tử của một carbohydrate như sau: Liên kết glycoside là liên kết nào?",
+        "image": "quizzes/images/c2_79_p2_q14.png",
+        "table_html": null,
+        "options": {
+          "A": "Liên kết (z).",
+          "B": "Liên kết (x).",
+          "C": "Liên kết (y).",
+          "D": "Liên kết (t)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây là không đúng khi nói về carbohydrate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cellulose không tan trong nước, nhưng tan tốt trong dung dịch Schweizer.",
+          "B": "Tinh bột và cellulose là đồng phân cấu tạo của nhau.",
+          "C": "Công thức phân tử glucose là C6H12O6.",
+          "D": "Sợi bông là cellulose gần như tinh khiết."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Để nghiên cứu cấu tạo phân tử cellulose, tiến hành thí nghiệm với 5 bước như sau : Bước 1: Cho lượng nhỏ bông vào cốc thủy tinh (cốc A), cho tiếp 5 mL dung dịch H2SO4 70%. Dùng đũa thủy tinh khuấy đều, sau đó đặt cốc thủy tinh vào chậu nước nóng và khuấy đều cho tới khi tạo thành dung dịch đồng nhất. Bước 2: Để nguội, lấy khoảng 1 mL dung dịch trong cốc A cho vào ống nghiệm (ống nghiệm X). Thêm từ từ NaHCO3 vào ống nghiệm X cho đến khi dừng sủi bọt khí. Bước 3: Cho vào ống nghiệm sạch (ống nghiệm Y) khoảng 3 mL dung dịch AgNO3. Cho tiếp dung dịch NH3 và lắc đều cho đến hòa tan hết kết tủa. Bước 4: Cho dung dịch trong ống nghiệm X vào ống nghiệm Y, lắc đều. Bước 5: Đặt ống nghiệm Y vào cốc nước nóng khoảng 60°C. Sau khoảng 5 phút, lấy ống nghiệm Y ra khỏi cốc. Nhận định nào sau đây đúng ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sau bước 1, trong cốc A thu được hai loại monosaccharide.",
+          "B": "Sau bước 2, nhỏ dung dịch I2 vào ống nghiệm X được dung dịch có màu xanh tím.",
+          "C": "Thí nghiệm trên dùng để chứng minh cellulose có chứa nhiều nhóm -OH.",
+          "D": "Sau bước 5, trên thành ống nghiệm Y xuất hiện lớp kim loại màu trắng bạc."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "X là chất rắn, vị ngọt, dễ tan trong nước. X có nhiều trong cây mía, củ cải đường …. Trong môi trường acid hoặc có enzyme làm xúc tác, X bị thủy phân thành chất Y và Z. Ở người trưởng thành, khỏe mạnh, lượng Y trong máu trước khi ăn khoảng 4,4 – 7,2 mmol/L (hay 80 – 130 mg/dL). Tên gọi của X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose và fructose.",
+          "B": "saccharose và glucose.",
+          "C": "glucose và saccharose.",
+          "D": "saccharose và sorbitol."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vài giọt dung dịch iodine (màu vàng nhạt) vào ống nghiệm đựng sẵn 2 ml dung dịch hồ tinh bột (không màu) và để trong thời gian 2 phút ở nhiệt độ thường. Bước 2: Đun nóng ống nghiệm trên ngọn lửa đèn cồn (không để sôi) khoảng 1-2 phút. Bước 3: Để nguội ống nghiệm về nhiệt độ phòng. Cho các phát biểu sau: (a) Sau bước 1, dung dịch có màu xanh tím. (b) Sau bước 2, dung dịch có màu không thay đổi. (c) Sau bước 3, dung dịch có màu xanh tím. (d) Thí nghiệm trên có thể được dùng để nhận biết hồ tinh bột. (e) Nếu nhỏ vài giọt dung dịch iodine lên mặt cắt của quả chuối xanh thì màu xanh tím cũng xuất hiện. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Cho các phát biểu sau : (1) Glucose tác dụng với CH3OH khi có mặt HCl khan tạo thành methyl glucose. (2) Saccharose chỉ tồn tại ở dạng mạch vòng, trong khi maltose tồn tại cả ở dạng mở vòng và dạng mạch vòng. (3) Maltose được sử dụng làm nguyên liệu sản xuất bia và chất tạo ngọt cho một số loại bánh kẹo. (4) Phân tử amylose có cấu tạo phân nhánh, còn phân tử cellulose có cấu tạo không nhánh. (5) Fructose, glucose và saccharose đều có khả năng tham gia phản ứng với thuốc thử Tollens. Số phát biểu đúng là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 20,
+        "question": "Carbohydrate nào sau đây có trong hoa quả, rau, củ, đặc biệt có nhiều trong thân cây mía, củ cải đường và hoa thốt nốt?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cellulose.",
+          "B": "Saccharose.",
+          "C": "Glucose.",
+          "D": "Fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Saccharose có bao nhiêu tính chất trong số các tính chất sau: tác dụng với Cu(OH)/OH‑, tác dụng với thuốc thử Tollens, tác dụng với nước bromine, thủy phân khi có xúc tác acid hoặc có mặt của enzyme?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Nhận xét nào dưới đây không đúng khi nói về glucose và fructose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều xảy ra phản ứng tráng bạc khi tác dụng với thuốc thử Tollens.",
+          "B": "Đều làm mất màu nước bromine.",
+          "C": "Đều tạo được kết tủa đỏ gạch Cu2O khi tác dụng với Cu(OH)2, đun nóng trong môi trường kiềm.",
+          "D": "Đều tạo được dung dịch màu xanh lam khi tác dụng với Cu(OH)2 trong môi trường kiềm."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "question": "Các nghiên cứu về cấu tạo cho biết glucose có một dạng mạch hở và hai dạng mạch vòng (α-glucose và β-glucose) chuyển hóa qua lại lẫn nhau như hình dưới: Phát biểu nào sau đây không đúng?",
+        "image": "quizzes/images/c2_79_p4_q23.png",
+        "table_html": null,
+        "options": {
+          "A": "Ở dạng mạch hở, phân tử glucose có 5 nhóm hydroxy và 1 nhóm chức aldehyde.",
+          "B": "Nhóm –OH ở vị trí carbon số 1 trong glucose dạng mạch vòng gọi là -OH hemiacetal.",
+          "C": "Glucose làm mất màu dung dịch nước bromine.",
+          "D": "Glucose có phản ứng hòa tan Cu(OH)2 ở điều kiện thường tạo dung dịch phức màu tím."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 24,
+        "question": "Carbohydrate có nhiều trong mật ong và các quả ngọt như dứa, xoài là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "saccharose.",
+          "B": "tinh bột.",
+          "C": "fructose.",
+          "D": "cellulose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "Cellulose triacetate là polymer được sử dụng để sản xuất tơ sợi chống nhăn, màng cho màn hình tinh thể lỏng... Một đoạn mạch cellulose triacetate có phân tử khối 432000 thì chứa số mắt xích là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3456.",
+          "B": "1500.",
+          "C": "2133.",
+          "D": "1920."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Carbohydrate nào dưới đây thuộc loại monosaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Saccharose.",
+          "C": "Glucose.",
+          "D": "Cellulose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 27,
+        "question": "Saccharose có nhiều trong cây mía, hoa thốt nốt, củ cải đường. Phân tử saccharose được cấu tạo bởi",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "một đơn vị α-fructose và một đơn vị β-glucose.",
+          "B": "một đơn vị α-glucose và một đơn vị β-fructose.",
+          "C": "nhiều đơn vị α-glucose, nối với nhau qua liên kết α-1,4-glycoside.",
+          "D": "nhiều đơn vị β-glucose, nối với nhau qua liên kết β-1,4-glycoside."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 28,
+        "question": "Người ta nhận thấy khi đun nước đường (dung dịch saccharose) có thêm một ít nước chanh thì dung dịch thu được sẽ ngọt hơn. Nguyên nhân của hiện tượng trên là vì nước chanh có thành phần chủ yếu là citric acid, đóng vai trò xúc tác cho quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "thủy phân saccharose thành glucose và fructose, trong đó glucose là một carbohydrate có vị ngọt hơn saccharose.",
+          "B": "lên men saccharose thành alcohol có vị ngọt hơn saccharose.",
+          "C": "chuyển hóa saccharose thành maltose là một carbohydrate có vị ngọt hơn saccharose.",
+          "D": "thủy phân saccharose thành fructose và glucose, trong đó fructose là một carbohydrate có vị ngọt hơn saccharose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "Thuỷ phân saccharose, thu được hai monosaccharide X và Y. Chất X có nhiều trong quả nho chín. Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Y có phân tử khối bằng 342 amu.",
+          "B": "X không có phản ứng tráng bạc.",
+          "C": "Y không tan trong nước.",
+          "D": "X có tính chất của alcohol đa chức."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 30,
+        "question": "Carbohydrate X là một disacchride có nhiều trong cây mía, củ cải đường, hoa thốt nốt. Thủy phân hoàn toàn X trong môi trường acid thu được Y có khả năng làm mất màu nước bromine. Tên gọi của X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose, glucose.",
+          "B": "Saccharose, fructose.",
+          "C": "Maltose, fructose.",
+          "D": "Saccharose, glucose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "Con ong làm mật, yêu hoa. Ong sử dụng những chiếc vòi của mình hút mật từ hoa và lưu trữ nó trong túi dạ dày đặc biệt. Mỗi túi mật có thể lưu trữ đến gần 70mg. Để đầy đủ túi dạ dày, mỗi con ong cần từ 100 đến 1500 bông hoa, tùy thuộc vào loại hoa và năng lượng cần thiết. Sau khi túi dạ dày đầy, chúng trở về tổ và chuyển mật hoa cho những con ong thợ khác, ong thợ nhận mật hoa và lưu giữ trong miệng của mình. Sau đó, trong khoảng nửa tiếng, chúng “nhai” mật hoa, cho phép enzim trong miệng phân hủy các loại đường phức tạp trong mật hoa thành các loại đường đơn giản. Trong các nhận định sau đây, nhận định nào không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong quá trình lưu trữ mật ong, vẫn 1 lượng nhỏ đường lên men C6H12O6 → 2C2H5OH + 2CO2, nên mật ong để lâu có hiện tượng sủi bọt khí.",
+          "B": "Không nên đựng mật ong trong những chai bằng kim loại, do dưới tác dụng của enzyme, một phần đường trong mật ong sẽ biến thành acid. Chất này ăn mòn lớp kim loại làm tăng hàm lượng kim loại trong mật ong, làm mật biến chất không tốt cho sức khỏe.",
+          "C": "Trong thành phần mật ong có khoảng 40% đường fructose, 30% đường glucose, 30% nước, vi tamin, khoáng chất….",
+          "D": "Glucose và fructose trong mật ong đều tác dụng được với CH3OH (xt HCl; t°), nước bromine, thuốc thử tollens."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 32,
+        "question": "Chất nào sau đây không tan trong nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fructose.",
+          "B": "Saccharose.",
+          "C": "Glucose.",
+          "D": "Cellulose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 33,
+        "question": "Thực hiện thí nghiệm theo hình vẽ sau:",
+        "image": "quizzes/images/c2_79_p5_q33.png",
+        "table_html": null,
+        "options": {
+          "A": "Sau bước 2, thu được kết tủa có màu xanh lam.",
+          "B": "Phản ứng xảy ra ở bước 1 là phản ứng oxi hóa khử.",
+          "C": "Sau khi kết thúc bước 5, thu được kết tủa có màu đỏ gạch.",
+          "D": "Thí nghiệm chứng minh tính chất của nhóm aldehyde có trong glucose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 34,
+        "question": "Cấu trúc mạch vòng của carbohydrate nào sau đây không có nhóm -OH hemiacetal hoặc hemiketal?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Fructose.",
+          "C": "Glucose.",
+          "D": "Maltose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "question": "Carbohydrate nào sau đây kém tan trong nước lạnh nhưng tan được trong nước nóng tạo dung dịch keo, nhớt?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Saccharose.",
+          "C": "Cellulose.",
+          "D": "Glucose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 36,
+        "question": "Hằng ngày, cơ thể chúng ta cần cung cấp nhiều thực phẩm có nguồn gốc là carbohydrate như tinh bột, saccharose, glucose, fructose, cellulose….Cho các phát biểu về các carbohydrate như sau: (a) Glucose phản ứng với methanol khi có mặt HCl khan tạo thành methyl gluconate. (b) Cellulose và tinh bột đều là các polysaccharide có phân tử khối rất lớn, nhưng phân tử khối của cellulose lớn hơn nhiều so với tinh bột. (c) Amylopectin được cấu tạo từ nhiều đơn vị α -glucose liên kết với nhau qua liên kết α-1,4 -glycoside và α-1,6 -glycoside hình thành cấu tạo mạch phân nhánh. (d) Phân tử maltose tồn tại dạng mở vòng và dạng vòng, phân tử saccharose chỉ tồn tại ở dạng vòng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 37,
+        "question": "Trong quá trình sản xuất bia bằng phương pháp lên men sinh học, dưới tác dụng của enzyme sẽ xảy ra quá trình chuyển hoá: X -> maltose -> Y. Các chất X,Y tương ứng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh bột và fructose.",
+          "B": "cellulose và glucose.",
+          "C": "cellulose và fructose.",
+          "D": "tinh bột và glucose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 38,
+        "question": "Saccharose được sử dụng như một chất làm ngọt phổ biến trong sản xuất thực phẩm, có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt. Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho khoảng 2 mL dung dịch NaOH 10% vào ống nghiệm. Sau đó, thêm khoảng 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ. Bước 2: Cho khoảng 3 mL dung dịch saccharose 5% vào ống nghiệm, lắc đều, thu được dung dịch X. Bước 3: Đun nóng dung dịch X. Cho các phát biểu sau: (a) Công thức cấu tạo của saccharose là (b) Bước 1 xuất hiện kết tủa màu xanh, bước 2 thu được dung dịch X có màu vàng. (c) Do trong phân tử saccharose không còn nhóm –OH hemiacetal và nhóm –OH hemiketal nên ở bước 3 không thấy xuất hiện kết tủa màu đỏ gạch. (d) Nếu bước 1 thay dung dịch CuSO4 bằng dung dịch FeSO4 thì hiện tượng ở bước 2 vẫn tương tự. Số phát biểu đúng là",
+        "image": "quizzes/images/c2_79_p6_q38.png",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 39,
+        "question": "Chế độ ăn uống của Việt Nam chú trọng đến sự cân bằng dinh dưỡng và chú ý đến \"màu sắc, hương vị và hình dạng\". Các tuyên bố sau đây không chính xác?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nấu sườn heo chua ngọt với sacharose xào màu caramel, sacharose thuộc loại disaccharides.",
+          "B": "Dầu đậu phộng mới ép có mùi thơm đặc trưng. Dầu đậu phộng thuộc loại hydrocarbon thơm.",
+          "C": "Củ hành, củ kiệu kết hợp với đường, giấm tạo vị chua ngọt. Giấm ăn có thể tạo ra từ rượu bằng phản ứng lên men.",
+          "D": "Trong ngày Tết, gạo nếp nguyên liệu chính để nấu bánh chưng. Tinh bột trong gạo nếp có thể được thủy phân."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 40,
+        "question": "Cho các phát biểu sau: (a) Fructose và glucose đều có khả năng tham gia phản ứng tráng bạc với thuốc thử Tollens. (b) Saccharose và tinh bột đều bị thủy phân khi đun nóng (có xúc tác acid). (c) Tinh bột được tạo thành trong cây xanh nhờ quá trình quang hợp. (d) Thủy phân cellulose và tinh bột trong môi trường acid sản phẩm cuối cùng thu được là fructose. (e) Quá trình lên men các sản phẩm hữu cơ như tinh bột, cellulose dùng để sản xuất xăng sinh học. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "5.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 41,
+        "question": "Glucosamine (công thức như hình dưới đây) là một hợp chất tự nhiên thường được sử dụng trong các sản phẩm bổ sung để hỗ trợ sức khỏe khớp và điều trị viêm xương khớp. Tuy nhiên, để tăng độ hòa tan giúp cơ thể dễ dàng hấp thu hơn qua đường tiêu hóa, tăng tính ổn định giúp sản phẩm có thời gian sử dụng lâu dài hơn mà không bị phân hủy hoặc mất hiệu quả, cũng như giúp dễ dàng bào chế thành các dụng thuốc như viên nén, bột hoặc dung dịch,... thì nên thực hiện cách nào sau đây?",
+        "image": "quizzes/images/c2_79_p7_q41.png",
+        "table_html": null,
+        "options": {
+          "A": "Cho phản ứng với CH3OH (có xúc tác) để tạo thành hợp chất có liên kết glycoside.",
+          "B": "Cho tác dụng với Cu(OH)2 tạo thành phức tan dễ trong nước.",
+          "C": "Chuyển thành dạng muối bằng cách cho tác dụng với các acid như HCl, H2SO4.",
+          "D": "Chuyển thành dạng muối bằng cách cho tác dụng với các dung dịch base như NaOH, Ca(OH)2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 42,
+        "question": "Carbohydrate X có công thức cấu tạo dưới đây: Nhận định nào đúng khi nói về X?",
+        "image": "quizzes/images/c2_79_p7_q42.png",
+        "table_html": null,
+        "options": {
+          "A": "X là saccharose.",
+          "B": "X không có tính khử.",
+          "C": "X còn được gọi là đường mạch nha được sản xuất từ ngũ cốc.",
+          "D": "X được cấu tạo từ 1 đơn vị -glucose và 1 đơn vị β-fructose qua liên kết -1,4-glycoside."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 43,
+        "question": "Cho sơ đồ chuyển hoá: 2 3 3 oo H O, H AgNO /NH HCl (dd) ttCellulose X Y Z + -> -> -> . Các chất X, Y, Z là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose, ammonium gluconate, gluconic acid.",
+          "B": "glucose, sodium gluconate, gluconic acid.",
+          "C": "fructose, ammonium gluconate, gluconic acid.",
+          "D": "fructose, sodium gluconate, gluconic acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 44,
+        "question": "Phát biểu nào sau đây là đúng khi nói về saccharose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Chất rắn, có vị ngọt và tan ít trong nước.",
+          "B": "Được tạo ra trong quá trình thủy phân tinh bột.",
+          "C": "Có nhiều trong cây mạch nha nên còn gọi là đường mạch nha.",
+          "D": "Được sử dụng như một chất làm ngọt trong sản xuất thực phẩm."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 45,
+        "question": "Chất rắn X hình sợi, màu trắng, không tan trong nước và các dung môi thông thường. Cho X tác dụng với hỗn hợp 3HNO đặc có 24H SO đặc làm xúc tác, đun nóng thu được chất Y cháy nhanh không khói, không tàn, được dùng làm thuốc súng. Chất X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh bột và cellulose triacetate.",
+          "B": "cellulose và cellulose triacetate.",
+          "C": "tinh bột và cellulose trinitrate.",
+          "D": "cellulose và cellulose trinitrate."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 46,
+        "question": "Tinh bột (C6H10O5)n cũng bị thủy phân nhờ các enzyme trong nước bọt (amylase) thành dextrin (C6H10O5)x (x < n), maltose. Ở ruột, dextrin, maltose tiếp tục bị thủy phân tạo thành glucose nhờ enzyme trong dịch ruột. Cho hai loại gạo sau đây: Loại gạo Gạo trắng Gạo lứt Chỉ số đường huyết trung bình GI (Glycemic Index) 73 68 Hãy cho biết phát biểu nào đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong máu người trưởng thành, khỏe mạnh vào lúc đói có hàm lượng glucose cao hơn sau khi ăn cơm.",
+          "B": "Khi ăn cơm, nhai kĩ cơm không có vị.",
+          "C": "Người bị bệnh tiểu đường, thừa cân, béo phì nên sử dụng gạo lứt tốt hơn gạo trắng.",
+          "D": "Các enzyme xúc tác cho các quá trình thủy phân có bản chất là lipid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "Cho hì nh vẽ cấ u tấ o phấ n tử glucosẽ nhử sấu: Cho các nhận định sau (ấ) Ở dấ ng mấ ch hở co nấ m nho m hydroxy vấ mo t nho m kẽtonẽ. (b) Có công thức cấu tạo là CH2OH[CHOH]4CH=O. (c) Có một dạng mạch hở và hấi dạng mạch vòng là (α và ꞵ) chuyển hoá quấ lại lẫn nhấu. (d) Hình (i) là α-glucose và hình (ii) là ꞵ-glucose. Các nhận định đúng là",
+        "image": "quizzes/images/c2_79_p8_q47.png",
+        "table_html": null,
+        "options": {
+          "A": "(a), (b), (d).",
+          "B": "(a), (c), (d).",
+          "C": "(b), (c), (d).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 48,
+        "question": "Tiến hành thí nghiệm phản ứng giữa cellulose và nitric acid như sau: - Bước 1: Cho 5 mL dung dịch HNO3 vào cốc thủy tinh ngâm trong chậu nước đá. Thêm từ từ 10 mL dung dịch H2SO4 đặc vào cốc và khuấy đều. Sau đó, lấy cốc ra khỏi chậu nước đá, thêm một nhúm bông vào cốc và dùng đũa thủy tinh ấn bông ngập trong dung dịch. - Bước 2: Ngâm cốc trong chậu nước nóng khoảng 10 phút. Để nguội, lấy sản phẩm thu được ra khỏi cốc, rửa nhiều lần với nước lạnh (đến khi nước rửa không làm đổi màu quỳ tím), sau đó rửa lại bằng dung dịch NaHCO3 loãng. - Bước 3: Cho sản phẩm vào giữa 2 miếng giấy lọc và ép để hút nước, làm khô tự nhiên. Một học sinh đưa ra các nhận định về thí nghiệm trên (a) Dung dịch NaHCO3 có vai trò trung hòa hoàn toàn acid còn lại trong sản phẩm. (b) H2SO4 đặc đóng vài trò là chất xúc tác. (c) Ở bước 3, có thể thay việc làm khô tự nhiên bằng cách sấy sản phẩm ở nhiệt độ cao. (d) Phần còn lại trong cốc sau khi tách sản phẩm ở bước 2 được trung hòa và tách ion sulfate thì thu được dung dịch có phản ứng với thuốc thử Tollens. Số nhận định đúng là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "1.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 49,
+        "question": "Cho các phát biểu sau: (a) Phân tử methyl α-glucoside chỉ tồn tại dưới dạng mạch vòng. (b) Cellulose tan được trong nước Schweizer. (c) Phân tử celulose có cấu trúc mạch phân nhánh. (i) (ii) (d) Saccharose được tạo bởi từ một đơn vị α-glucose và một đơn vị β-fructose. Các phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(a),(b),(c).",
+          "B": "(b),(c),(d).",
+          "C": "(a),(c),(d).",
+          "D": "(a),(b),(d)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 50,
+        "question": "Cho các phát biểu sau về glucose và fructose: (1) Glucose và fructose là hai đồng phân lập thể. (2) Fructose còn được gọi là đường trái cây và là carbohydrate tự nhiên có vị ngọt nhất. (3) Glucose là carbohydrate mà cơ thể sử dụng làm nhiên liệu. (4) Người mắc bệnh đái tháo đường có lượng glucose trong máu cao hơn mức bình thường. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 51,
+        "question": "Một nhóm học sinh muốn tìm hiểu quá trình thủy phân saccharose sẽ thu được hỗn hợp glucose và fructose. Các em tiến hành làm thí nghiệm như sau: Bước 1: Cho 5 mL dung dịch saccharose 2% vào ống nghiệm 1, thêm tiếp 1 mL dung dịch H2SO4 10%, đun nóng. Bước 2: Thêm từ từ bột NaHCO3 vào ống nghiệm 1 đến khi ngừng thoát khí. Bước 3: Cho dung dịch thu được trong ống nghiệm 1 vào ống nghiệm 2 có sẵn lượng nhỏ Cu(OH)2/NaOH, đun nóng. Kết quả thí nghiệm thu được kết tủa màu đỏ gạch ở bước 3.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 1, xảy ra phản ứng thủy phân saccharose.",
+          "b": "Ở bước 2, vai trò của NaHCO3 là trung hòa dung dịch H2SO4.",
+          "c": "Kết quả thí nghiệm chứng minh được sản phẩm thủy phân saccharose có glucose và fructose.",
+          "d": "Nếu thay saccharose bằng maltose thì hiện tượng thí nghiệm không đổi."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 52,
+        "question": "Chất X là thành phần chính tạo nên màng tế bào thực vật, tạo nên bộ khung của cây cối. Thủy phân hoàn toàn X thu được chất Y. Trong mật ong, Y chiếm khoảng 30%. Trong máu người trưởng thành, khỏe mạnh vào lúc đói có một lượng nhỏ Y với nồng độ khoảng 4,4 – 7,2 mmol/L.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X được sử dụng làm vật liệu xây dựng, sản xuất giấy, sợi tự nhiên và sợi nhân tạo.",
+          "b": "Chất Y có phản ứng lên men, tạo thành ethanol hoặc lactic acid.",
+          "c": "1 mol Y bị khử bởi lượng dư dung dịch [Ag(NH3)2]OH tạo ra 2 mol Ag.",
+          "d": "Để sản xuất được 500 mL ethanol (có khối lượng riêng là 0,8 g/mL) dùng để pha chế xăng E5 từ quá trình lên men chất X (hiệu suất của cả quá trình lên men là 60%) thì cần 2,0 kg chất X."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 53,
+        "question": "Saccharose có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt. Công thức cấu tạo của saccharose được cho ở hình dưới đây.",
+        "image": "quizzes/images/c2_79_p9_q53.png",
+        "table_html": null,
+        "items": {
+          "a": "Saccharose cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose.",
+          "b": "Trong phân tử saccharose có chứa liên kết α-1,4-glycoside.",
+          "c": "Phân tử saccharose thuộc vào disaccharide.",
+          "d": "Phân tử saccharose thể hiện tính chất của polyalcohol."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 54,
+        "question": "Để tạo ra mật ong, mỗi con ong thợ phải sử dụng những chiếc vòi của mình hút mật từ hoa và lưu trữ nó trong túi dạ dày đặc biệt. Mỗi túi mật có thể lưu trữ đến gần 70mg mật hoa. Để đầy túi dạ dày, mỗi con ong cần từ 100 đến 1500 bông hoa, tùy thuộc vào loại hoa và năng lượng cần thiết. Sau khi túi dạ dày đầy, chúng trở về tổ và chuyển mật hoa cho những con ong thợ khác, ong thợ nhận mật hoa và lưu giữ trong miệng của mình. Sau đó, trong khoảng nửa tiếng, chúng “nhai” mật hoa, cho phép enzim trong miệng phân hủy các loại đường phức tạp trong mật hoa thành các loại đường đơn giản.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong quá trình lưu trữ mật ong, vẫn 1 lượng nhỏ đường lên men C6H12O6 → 2C2H5OH + 2CO2, nên mật ong để lâu có hiện tượng sủi bọt khí",
+          "b": "Không nên đựng mật ong trong những chai bằng kim loại, do dưới tác dụng của enzyme, một phần đường trong mật ong sẽ biến thành acid. Chất này ăn mòn lớp kim loại làm tăng hàm lượng kim loại trong mật ong, làm mật biến chất không tốt cho sức khỏe.",
+          "c": "Trong thành phần mật ong có khoảng 40% đường fructose, 30% đường glucose, 30% nước, vi tamin, khoáng chất…",
+          "d": "Glucose và fructose trong mật ong đều tác dụng được với CH3OH (xt HCl; t°), nước bromine, thuốc thử tollens."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 55,
+        "question": "Lactose là một đường được chủ yếu tìm thấy trong sữa, có cấu tạo gồm một đơn vị galactase và một đơn vị glucose liên kết với nhau qua liên kết β-1,4 glycoside. Cấu trúc của đường lactose cho ở hình bên dưới. Cho biết mỗi phát biểu sau đây về phân tử lactose là đúng hay sai?",
+        "image": "quizzes/images/c2_79_p10_q55.png",
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch lactose có phản ứng với copper (II) hydroxyde ở nhiệt độ thường.",
+          "b": "Lactose làm mất màu nước bromine.",
+          "c": "Lactose không bị thủy phân khi có xúc tác acid hoặc có mặt của enzyme.",
+          "d": "Lactose có phản ứng với thuốc thử Tollens."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 56,
+        "question": "Khi con người tiêu thụ thực phẩm chứa tinh bột, enzyme α-amylase có trong nước bọt thúc đẩy quá trình thuỷ phân tinh bột thành các phân tử nhỏ hơn gồm dextrin và maltose. Quá trình này tiếp tục ở ruột non, nơi phần lớn tinh bột bị thuỷ phân thành glucose. Glucose được hấp thụ vào máu và di chuyển đến các tế bào trong khắp cơ thể. Glucose có thể được sử dụng cho nhu cầu năng lượng hoặc có thể được chuyển đổi thành glycogen lưu trữ trong gan và cơ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose chủ yếu đóng vai trò cung cấp năng lượng cho tế bào.",
+          "b": "Glycogen lưu trữ trong gan và cơ, khi cần thiết có thể chuyển hoá thành glucose để cung cấp năng lượng cho cơ thể.",
+          "c": "Tinh bột bị thủy phân bởi enzyme α-amylase hoặc môi trường base.",
+          "d": "Khi ăn cơm, nếu nhai kĩ sẽ thấy vị ngọt vì tinh bột bị thuỷ phân thành glucose."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 57,
+        "question": "Trong quá trình lên men tinh bột thành ethanol, nấm men là chất xúc tác giúp chuyển hóa glucose thành ethanol và khí CO₂ trong điều kiện yếm khí (không có oxygen), quá trình lên men tỏa nhiệt. Từ 300 gam glucose, thực hiện quá trình lên men rượu trong phòng thí nghiệm, kết quả biểu diễn theo đồ thị sau: 0.5 1.5 0 2 4 6 8 10 12 14 số mol ethyl alcohol Ngày Kết quả nghiên cứu nhận thấy: - Tốc độ phản ứng tăng lên và dung dịch trở nên đặc và nhiệt độ dung dịch tăng dần. - Sau ngày thứ 10, phản ứng hầu như dừng lại mặc dù trong dung dịch vẫn còn glucose chưa bị chuyển hóa hết.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ngoài ethanol (C₂H₅OH), trong quá trình lên men, có thể sinh ra các sản phẩm phụ như acetaldehyde (CH₃CHO), acetic acid (CH₃COOH) hoặc ethyl acetate (CH₃COOC₂H₅) tùy theo các điều kiện của quá trình lên men.",
+          "b": "Từ 300gam glucose, sau 12 ngày thực hiện quá trình lên men rượu trong phòng thí nghiệm thì thu được 2mol ethyl alcohol.",
+          "c": "Hiệu suất của quá trình lên men tại ngày thứ 10 là 85%.",
+          "d": "Phương trình lên men tinh bột là: C6H12O6 men ruou -> 2C2H5OH + 2CO2"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "Thiếu ảnh đồ thị số mol ethanol theo ngày trong JSON; dựa trên mốc 300 g glucose (n_max = 3,33 mol ethanol) để đánh giá b, c sai."
+      },
+      {
+        "id": 58,
+        "question": "Isosorbide được sử dụng làm chất giữ ẩm và thuốc lợi tiểu thẩm thấu (để điều trị não úng thủy), đồng thời có vai trò trong điều trị cắt cơn glocom cấp tính. Ở nhiệt độ 150°C, quá trình điều chế và sự thay đổi nồng độ của isosorbide cùng các chất liên quan theo thời gian được thể hiện ở sơ đồ dưới đây. Sau 15 giờ, nồng độ isosorbide gần như không đổi.",
+        "image": "quizzes/images/c2_79_p11_q58.png",
+        "table_html": null,
+        "items": {
+          "a": "Tại thời điểm 3h, tốc độ phản ứng (1) và tốc độ phản ứng (2) bằng nhau.",
+          "b": "Tốc độ trung bình của quá trình điều chế isosorbide trong 3 giờ đầu là 0,014 mol/kg.h (tính theo isosorbide).",
+          "c": "Sau 15 giờ, việc thêm chất xúc tác vào phản ứng (2) sẽ làm thay đổi trạng thái cân bằng phản ứng, do đó phản ứng dừng lại.",
+          "d": "Theo thời gian, nồng độ của sobitol giảm, trong khi nồng độ 1,4-anhydrosorbitol ban đầu tăng lên do được sinh ra từ sorbitol, sau đó lại giảm xuống do tiếp tục bị chuyển hóa thành isosorbide."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 59,
+        "question": "X là một hợp chất quan trọng được hình thành trong quá trình quang hợp ở cây xanh. Quá trình quang hợp được chia thành hai pha: pha sáng và pha tối. Trong pha sáng, năng lượng ánh sáng mặt trời được hấp thụ bởi các sắc tố trong lục lạp của cây. Các sắc tố này, chủ yếu là chlorophyll, chuyển đổi năng lượng ánh sáng thành năng lượng hóa học tích lũy trong ATP và NADPH. Trong pha tối, khí CO2 được hấp thụ và chuyển hóa thành glucose nhờ năng lượng ATP và NADPH ở pha sáng. Sau đó, glucose sẽ được tổng hợp thành amylose và amylopectin. Đây là hai thành phần chính của X. Một học sinh tiến hành thí nghiệm như sau : - Bước 1: Dùng băng giấy đen che phủ một phần lá cây ở cả hai mặt, đặt cây vào chỗ tối ít nhất hai ngày. - Bước 2: Đem chậu cây ra để chỗ có nắng trực tiếp (hoặc để dưới ánh sáng của bóng đèn điện 500 W) từ 4 – 8 giờ. - Bước 3: Sau 4 – 8 giờ, ngắt chiếc lá thí nghiệm, tháo băng giấy đen, cho lá vào cốc thủy tinh đựng nước cất, sau đó đun lá trong nước sôi khoảng 60 giây. - Bước 4: Tắt bếp, dùng panh gắp lá và cho vào ống nghiệm có chứa cồn 90o đun cách thủy trong vài phút (hoặc cho đến khi thấy lá mất màu xanh lục). - Bước 5: Rửa sạch lá cây trong cốc nước ấm. - Bước 6: Bỏ lá cây vào cốc thủy tinh hoặc đĩa petri, nhỏ vào vài giọt dung dịch iodine pha loãng. Quan sát màu sắc của lá cây thấy phần lá không bị che chuyển màu xanh tím, phần lá bịt băng giấy đen không chuyển màu xanh tím.",
+        "image": "quizzes/images/c2_79_p12_q59.png",
+        "table_html": null,
+        "items": {
+          "a": "X là tinh bột có nhiều trong hạt lúa, ngô, khoai tây, chuối xanh.",
+          "b": "Hình ảnh sau mô tả cấu tạo đoạn mạch amylose.",
+          "c": "Dựa vào kết quả thí nghiệm, học sinh đó kết luận chất tạo thành trong quá trình quang hợp của cây xanh có tinh bột.",
+          "d": "Học sinh trên đã dùng phản ứng tạo màu giữa tinh bột và iodine để nhận biết tinh bột vì các phân tử amylose ở dạng vòng xoắn, khi tương tác với iodine thì vòng này đã bọc (hay hấp phụ) các phân tử iodine tạo thành hợp chất bọc có màu xanh tím."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 60,
+        "question": "Mẻ là một loại gia vị truyền thống tạo nên hương vị đặc trưng cho nhiều món ăn của ẩm thực Việt Nam. Người ta thường làm mẻ bằng cách lên men cơm nát để nguội. Quá trình lên men diễn ra nhờ vi khuẩn kỵ khí, biến tinh bột và đường thành lactic acid. Chính acid này đã tạo nên vị chua của mẻ, sữa chua,... Một học sinh tiến hành thí nghiệm làm mẻ theo các cách sau: - Lọ 1: Cho 100 gam cơm nát để nguội vào lọ thủy tinh sạch có sẵn nước cơm (là phần nước được chắt ra khi cơm đã sôi), rồi đậy kín. - Lọ 2: Cho 100 gam cơm nát để nguội vào lọ thủy tinh sạch có sẵn một ít nước đường glucose, rồi đậy kín. - Lọ 3: Cho 100 gam cơm nát để nguội vào lọ thủy tinh sạch có sẵn một ít mẻ, rồi đậy kín. Giả sử các điều kiện thực hiện phản ứng lên men đều giống nhau.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thứ tự bắt đầu thu được mẻ lần lượt là lọ 3, lọ 1, lọ 2.",
+          "b": "Vai trò của nước cơm, nước đường, mẻ có sẵn trong ba lò đều là xúc tác.",
+          "c": "Nếu không có sẵn mẻ thì ở lò 3 có thể thay thế mẻ bằng sữa chua không đường.",
+          "d": "Trong ba lò đều xảy ra các phản ứng hóa học sau: (C6H10O5)n + nH2O -> enzyme nC6H12O6 nC6H12O6 -> enzyme 2CH3CH(OH)COOH"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 61,
+        "question": "Cho các phát biểu sau đây: (1) Thủy phân hoàn toàn tinh bột thu được fructose. (2) Dung dịch glucose làm mất màu nước bromine. (3) Cellulose là chất rắn vô định hình, dễ tan trong nước nóng. (4) Amylopectin có cấu trúc mạch không phân nhánh. (5) Maltose thuộc loại disacharide. Liệt kê các phát biểu đúng theo thứ tự tăng dần. Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "25"
+      },
+      {
+        "id": 62,
+        "question": "Cho sơ đồ phản ứng sau, các chất phản ứng theo đúng tỉ lệ mol: (a) X + nH2O (enzyme) → nY (b) 2Y + Cu(OH)2 → Z + 2H2O (c) X + 2nHNO3 (H2SO4 đặc) → T + 2nH2O (d) X + 3nHNO3 (H2SO4 đặc) → G + 3nH2O (e) Y (enzyme) → 2Q Biết rằng các chất X, Y, Z, T, Q đều chứa nhóm –OH trong phân tử, chất G dùng chế tạo thuốc súng không khói. Cho các phát biểu sau: (1) Ở phản ứng (a) có thể thay enzyme bằng dung dịch H2SO4 70%, đun nóng. (2) Phản ứng (b) chứng tỏ chất Y có tính chất của nhóm chức aldehyde. (3) Chất Q là một hợp chất hữu cơ đơn chức. (4) Chất X là polymer thiên nhiên. (5) Chất X không tan trong nước nhưng tan trong nước Schweizer. Hãy sắp xếp thứ tự các phát biểu đúng theo chiều tăng dần (giả sử các phát biểu đúng là (3), (5), (1) thì kết quả là 135). Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "1345"
+      },
+      {
+        "id": 63,
+        "question": "Cho các chất mạch vòng sau: α-glucose (1), β-fructose (2), methyl α-glucoside (3), β-glucose (4), saccharose (5). Chọn số thứ tự các chất có khả năng mở vòng trong dung môi nước và sắp xếp chúng từ nhỏ đến lớn để được dãy số (ví dụ: 1234; 234; 34;…) Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 64,
+        "question": "Cho dãy các chất: glucose, cellulose, saccharose, tinh bột. Số chất trong dãy tham gia phản ứng với thuốc thử Tollens là bao nhiêu? Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 65,
+        "question": "Cho các phương trình hóa học của glucose dưới đây: (a) CH2OH-[CHOH]4-CHO + H2 o Ni t -> CH2OH-[CHOH]4-CH2OH (b) C6H12O6 enzyme -> 2C2H5OH + 2CO2 (c) CH2OH-[CHOH]4-CHO + 2[Ag(NH3)2]OH ot -> CH2OH-[CHOH]4-COONH4 + 2Ag + 3NH3 + H2O (d) CH2OH-[CHOH]4-CHO + Br2 + H2O → CH2OH-[CHOH]4-COOH + 2HBr Có bao nhiêu phản ứng glucose chỉ đóng vai trò là chất khử? Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 66,
+        "question": "Cho các chất: (1) (C6H10O5)n (tinh bột), (2) C6H12O6 (glucose), (3) C12H22O11 (saccharose), (4) C12H22O11 (maltose). Hãy gán số thứ tự các chất bị thuỷ phân trong môi trường acid hoặc có enzyme theo số thứ tự tăng dần (ví dụ: 13, 12, 1234, ...). Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 67,
+        "question": "Carbohydrate gồm nhiều hợp chất thiên nhiên có vai trò quan trọng đối với sinh vật như tinh bột và glucose là nguồn dự trữ trà cung cấp năng lượng quan trọng cho các quá trình sinh hóa tế bào; cellulose giúp xây dựng cấu trúc cho màng tế bào thực vật và thân cây. Hãy cho biết, có bao nhiêu thí nghiệm về tính chất hóa học của các chất dưới đây có xảy ra? (1). Glucose + nước Br2; (2). Fructose + dung dịch AgNO3 1% + dung dịch NH3 5%; (3). Glucose + CH3OH (có sự tham gia của HCl khan); (4). Amylose + H2O (enzyme hoặc H+, to); (5). Dung dịch saccharose + CuSO4 5% + NaOH 10%; (6). Cellulose (Bông) + dung dịch CuSO4 + dung dịch NaOH + dung dịch NH3 đặc; Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 68,
+        "question": "Enzyme là các cấu trúc protein phức tạp có chức năng như chất xúc tác sinh học. Invertase là một enzyme xúc tác cho quá trình chuyển đổi sucrose thành glucose và fructose. Invertase có nhiệt độ hoạt động tối đa khác với nhiều enzyme khác. Đồ thị dưới đây cho thấy kết quả của một nghiên cứu về ảnh hưởng của cả pH và nhiệt độ đến hoạt động (hoạt độ) của invertase trong dung dịch sucrose. (1) Do cấu trúc không gian đặc thù của enzyme, đặc biệt là trung tâm hoạt động, chỉ phù hợp để liên kết với cơ chất (chất phản ứng) tương ứng của nó. (2) Enzyme trong nghiên cứu có hoạt độ tối đa ở nhiệt độ 65oC và pH = 5 (3) Quá trình chuyển hóa sucrose thành glucose và fructose diễn ra thuận lợi trong môi trường acid, base hoặc có eyme xúc tác. (4) Ở pH quá cao hoặc quá thấp so với giá trị pH tối ưu, enzyme có thể bị biến tính và mất hoạt tính. (5) Giả sử lượng sucrose dư, có 5,4 gam glucose (M = 180) được tạo ra trong 30 phút từ dung dịch sucrose chứa 1,00 x 10-4 gam invertase nếu hoạt độ đo được là 300 mmol glucose/mg invertase. Liệt kê các phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 124...) Đáp án:…………….",
+        "image": "quizzes/images/c2_79_p14_q68.png",
+        "table_html": null,
+        "answer": "145"
+      }
+    ]
+  },
+  "answer_source": "solved_pass2_python_verified"
+}

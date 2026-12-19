@@ -528,6 +528,25 @@ export function hasDigitizedQuiz(lessonId) {
   return Boolean(lessonId && quizState.registry.has(lessonId));
 }
 
+/**
+ * Lấy danh sách các đề số hóa thuộc một chuyên đề (VD: hk1, hk1_2526)
+ * nhưng không trùng 1-1 với một dòng bài học lẻ (VD: hk1_187_d01..d18).
+ */
+export function getExtraQuizzesForSection(sectionId, sectionLessonIds = []) {
+  if (!sectionId) return [];
+  const lessonSet = new Set(sectionLessonIds);
+  const results = [];
+  for (const [id, meta] of quizState.registry.entries()) {
+    if (id.startsWith("_demo") || lessonSet.has(id)) continue;
+    // Khớp theo lessonId cha (VD: hk1_187_d01 -> cha là hk1_187 thuộc section hk1)
+    const belongsToSection = sectionLessonIds.some((lid) => id.startsWith(`${lid}_`));
+    if (belongsToSection) {
+      results.push({ id, ...meta });
+    }
+  }
+  return results.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+}
+
 async function fetchQuizFile(lessonId) {
   const meta = quizState.registry.get(lessonId);
   // Khớp 1-1 giữa lesson_id (VD: c1_8, c2_67, c5_174, _demo) và ./quizzes/<lesson_id>.json
@@ -551,15 +570,15 @@ function renderQuestionMedia(q, labelText) {
   }
   if (typeof q.image === "string" && q.image.trim() !== "") {
     const rawImg = q.image.trim();
-    const isSafeUrl =
-      rawImg.startsWith("https://") ||
-      rawImg.startsWith("http://") ||
-      rawImg.startsWith("./") ||
-      rawImg.startsWith("quizzes/");
-    if (isSafeUrl) {
+    const isExternal = rawImg.startsWith("https://") || rawImg.startsWith("http://");
+    const isRelativeLocal = rawImg.startsWith("./") || rawImg.startsWith("quizzes/");
+    if (isExternal || isRelativeLocal) {
+      const resolvedSrc = isRelativeLocal
+        ? new URL(rawImg.startsWith("./") ? rawImg : `./${rawImg}`, import.meta.url).href
+        : rawImg;
       html += `
         <figure class="q-figure">
-          <img src="${escHtml(rawImg)}" alt="Hình minh họa ${escHtml(labelText)}" loading="lazy">
+          <img src="${escHtml(resolvedSrc)}" alt="Hình minh họa ${escHtml(labelText)}" loading="lazy">
         </figure>
       `;
     }

@@ -11,7 +11,7 @@
       {
         "id": 1,
         "question": "Để tinh chế đồng từ một mẫu đồng không tinh khiết (chứa đồng và phần tạp chất còn lại không tham gia vào quá trình điện phân), một nhóm học sinh đã thực hiện thí nghiệm sau : - Nối mẫu đồng không tinh khiết với một điện cực và miếng đồng tinh khiết với điện cực còn lại của nguồn điện một chiều, rồi nhúng vào bình điện phân chứa dung dịch copper(II) sulfate. - Tiến hành điện phân với cường độ dòng điện 24A. Sau t giờ, các điện cực được lấy ra, làm khô và đem cân. - Khối lượng các điện cực trước và sau điện phân được ghi lại trong bảng dưới đây : Thời điểm Khối lượng mẫu đồng Khối lượng miếng đồng tinh khiết Trước điện phân 1030 155 Sau t giờ 85,6 980 Giả sử hiệu suất quá trình điện phân là 100%. Biết q = ne.F = I.t, trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, I là cường độ dòng điện (A), t là thời gian (giây), F là hằng số Faraday (96500 C/mol).",
-        "image": null,
+        "image": "quizzes/images/c5_178_p7_q1.png",
         "table_html": null,
         "items": {
           "a": "Trong thí nghiệm, mẫu đồng không tinh khiết được nối với cực âm, miếng đồng tinh khiết được nối với cực dương của nguồn điện.",
@@ -29,7 +29,7 @@
       {
         "id": 2,
         "question": "Điện phân dung dịch NaCl có màng bán thấm ngăn giữa anode với cathode (các điện cực đều là các điện cực trơ). Màng bán thấm chỉ cho ion Na+ đi qua. Sơ đồ bình điện phân như hình sau :",
-        "image": null,
+        "image": "quizzes/images/c5_178_p7_q2.png",
         "table_html": null,
         "items": {
           "a": "Tại cực âm (anode) xảy ra quá trình khử H2O thành khí H2 và OH-.",
@@ -47,7 +47,7 @@
       {
         "id": 3,
         "question": "Cho sơ đồ (1) biểu diễn sự điện phân dung dịch CuSO4(aq) với điện cực trơ, sơ đồ (2) biểu diễn quá trình tinh luyện đồng (Cu) bằng phương pháp điện phân. Trong sơ đồ (2), các khối đồng có độ tinh khiết thấp được gắn với một điện cực của nguồn điện, các thanh đồng mỏng có độ tinh khiết cao được gắn với một điện cực của nguồn điện. Dung dịch điện phân là dung dịch CuSO4.",
-        "image": null,
+        "image": "quizzes/images/c5_178_p8_q3.png",
         "table_html": null,
         "items": {
           "a": "Trong sơ đồ (1), điện cực âm được gọi là cathode và điện cực dương gọi là anode.",
@@ -83,7 +83,7 @@
       {
         "id": 5,
         "question": "Trong công nghiệp chlorine-kiềm, công nghệ sử dụng phổ biến để điều chế khí Cl2 và NaOH là điện phân dung dịch NaCl bão hòa có màng ngăn. Mô hình thiết bị điện phân được thể hiện trong hình vẽ sau:",
-        "image": null,
+        "image": "quizzes/images/c5_178_p9_q5.png",
         "table_html": null,
         "items": {
           "a": "Khí X là hydrogen và khí Y là chlorine.",
@@ -101,7 +101,7 @@
       {
         "id": 6,
         "question": "Một pin Galvani Zn – Cu có cấu tạo như sau: Trong đó, màng bán thấm chỉ cho nước và các anion đi qua. Biết rằng thể tích của các dung dịch đều là 0,50 L và nồng độ chất tan trong dung dịch là 1,00 M. Cho biết / 0,340Cu CuEV+ =+ ; / 0,763Zn ZnEV+ =−",
-        "image": null,
+        "image": "quizzes/images/c5_178_p2_q6.png",
         "table_html": null,
         "items": {
           "a": "Sức điện động chuẩn của pin là 1,103V.",
@@ -137,7 +137,7 @@
       {
         "id": 8,
         "question": "Người ta điều chế H2 và O2 bằng cách điện phân m gam dung dịch NaOH C% với điện cực trơ, cường độ dòng điện 0,67A trong thời gian 40 giờ. Dung dịch thu được sau điện phân có khối lượng 100 gam và nồng độ NaOH là 6%.",
-        "image": null,
+        "image": "quizzes/images/c5_178_p2_q8.png",
         "table_html": null,
         "items": {
           "a": "Tại anode khử H2O thu được O2.",
@@ -209,7 +209,7 @@
       {
         "id": 12,
         "question": "Al2O3 có nhiệt độ nóng chảy rất cao (2050°C) nên việc điện phân nóng chảy Al2O3 nguyên chất sẽ khó thực hiện. Hiện nay, theo công nghệ Hall-Héroult, người ta hoà tan Al2O3 trong cryolite (Na3AlF6) nóng chảy được hỗn hợp chất điện phân có nhiệt độ nóng chảy thấp hơn (khoảng gần 1000°C). Giải pháp này giúp tiết kiệm năng lượng, đồng thời tạo ra chất lỏng có tính dẫn điện tốt, nhẹ hơn Al và nổi lên phía trên lớp Al lỏng, bảo vệ Al không bị oxi hoá bởi không khí. Sơ đồ thùng điện phân được biểu diễn như hình dưới: Quá trình điện phân được tiến hành với dòng điện có hiệu điện thế thấp (U = 5 V) và cường độ dòng điện 100 – 300 kA. Cho biết: Năng lượng điện tiêu thụ theo lí thuyết: . Trong đó mAl là khối lượng Al được điều chế (gam); F là hằng số Faraday (F = 96485 C/mol); U (V) là hiệu điện thế áp đặt vào hai cực của bình điện phân.",
-        "image": null,
+        "image": "quizzes/images/c5_178_p11_q12.png",
         "table_html": null,
         "items": {
           "a": "Tại anode xảy ra quá trình oxi hoá Al3+.",
@@ -227,7 +227,7 @@
       {
         "id": 13,
         "question": "Quá trình điện phân để mạ đồng (Cu) lên một chiếc chìa khoá được làm từ thép không gỉ, được mô tả ở hình vẽ (cathode là chìa khóa, anode là đồng thô, dung dịch điện phân là CuSO4). Biết cường độ dòng điện không đổi là 10A, thời gian điện phân là 16 phút 5 giây, Cu có khối lượng riêng là 8,9 gam/cm³, nguyên tử khối của Cu là 64; F = 96500 C/mol; hiệu suất điện phân 100%. Sơ đồ điện phân mạ đồng lên chìa khoá:",
-        "image": null,
+        "image": "quizzes/images/c5_178_p12_q13.png",
         "table_html": null,
         "items": {
           "a": "Anode xảy ra quá trình khử ion Cu2+.",
@@ -281,7 +281,7 @@
       {
         "id": 16,
         "question": "Hai nhóm học sinh tiến hành thí nghiệm điện phân dung dịch CuSO4 với một điện cực than chì và một điện cực bằng đồng (bỏ qua sự thay đổi thể tích của dung dịch khi điện phân). Nhóm 1: Nối điện cực than chì với cực dương và điện cực đồng với cực âm của nguồn điện. Nhóm 2: Nối điện cực than chì với cực âm và điện cực đồng với cực dương của nguồn điện. Hai nhóm đều đưa ra giả thuyết sau: trong quá trình điện phân, nồng độ ion Cu2+ giảm dần ứng với màu xanh của dung dịch nhạt dần.",
-        "image": null,
+        "image": "quizzes/images/c5_178_p13_q16.png",
         "table_html": null,
         "items": {
           "a": "Ở nhóm thứ hai, tại anode xảy ra quá trình oxi hoá đồng.",
@@ -335,7 +335,7 @@
       {
         "id": 19,
         "question": "Trong công nghiệp, một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al2O3 như mô hình sau:",
-        "image": null,
+        "image": "quizzes/images/c5_178_p5_q19.png",
         "table_html": null,
         "items": {
           "a": "Nguyên liệu quan trọng trong quá trình sản xuất nhôm là quặng bauxite.",
@@ -389,7 +389,7 @@
       {
         "id": 22,
         "question": "Quá trình điện phân để mạ đồng lên tấm huy chương hình trụ, đáy tròn với bán kính 2,5 cm, chiều cao hình trụ 0,3 cm với lớp mạ dày 0,1 cm được mô tả như hình sau: Tiến hành điện phân dung dịch CuSO4 0,5M với cường độ dòng điện không đổi 2 ampe, khi kết thúc điện phân (quá trình mạ hoàn thành) thì thời gian là t giây. Biết khối lượng riêng của đồng là 8,95 gam/cm³ và hiệu suất điện phân là 100%, giả thiết lớp mạ huy chương dày như nhau, toàn bộ lượng đồng tạo ra đều bám hết vào tấm huy chương. Cho biết: Số mol electron mà nguyên tử hoặc ion đã cho hoặc nhận tính bằng công thức I.tn = ;F I là cường độ dòng điện (ampe), t là thời gian (giây), F = 96500, π = 3,14.",
-        "image": null,
+        "image": "quizzes/images/c5_178_p16_q22.png",
         "table_html": null,
         "items": {
           "a": "Trong quá trình mạ điện tại điện cực anode không có khí thoát ra.",
@@ -425,7 +425,7 @@
       {
         "id": 24,
         "question": "Một pin Galvani được thiết lập ở điều kiện chuẩn theo sơ đồ như hình sau : Cho biết : - Thế điện cực chuẩn: E°Zn2+/Zn = -0,762V; E°Ag+/Ag = +0,799V. - Điện lượng mà pin đã cung cấp: q = ne.F - Điện năng cực đại (công cực đại) mà pin đã cung cấp cho bóng đèn ở điều kiện chuẩn: A max pin cung cấp = q.E°pin = P.t Trong đó: Amax là điện năng cực đại (J hay Ws), q là điện lượng (C hay As), ne là số mol electron đi qua dây dẫn, E°pin là sức điện động chuẩn của pin (V), P là công suất của bóng đèn (W), t là thời gian bóng đèn được thắp sáng liên tục (s).",
-        "image": null,
+        "image": "quizzes/images/c5_178_p17_q24.png",
         "table_html": null,
         "items": {
           "a": "Khối lượng Zn cần sử dụng trong pin để pin cung cấp một điện lượng bằng 17370 mAh là 21,06 gam (giả thiết hiệu suất các quá trình đều bằng 100%).",
@@ -515,7 +515,7 @@
       {
         "id": 29,
         "question": "Điện phân dung dịch là một trong các phương pháp điều chế kim loại có tính khử trung bình, yếu. Tiến hành điện phân 1,0L dung dịch CuSO4 1,0M bằng dòng điện có hiệu điện thế và cường độ thích hợp thu được kim loại và khí theo thí nghiệm như hình vẽ bên. Số mol electron trao đổi ở mỗi điện cực được tính theo công thức: e I.tn=96500 (mol) với I là cường độ dòng điện (đơn vị Ampe); t là thời gian điện phân (đơn vị giây). Xem trong quá trình điện phân nước bay hơi không đáng kể.",
-        "image": null,
+        "image": "quizzes/images/c5_178_p19_q29.png",
         "table_html": null,
         "items": {
           "a": "Ở bề mặt điện cực X ưu tiên xảy ra quá trình khử H2O.",
@@ -569,7 +569,7 @@
       {
         "id": 32,
         "question": "Pin nhiên liệu là một loại pin điện hóa, sử dụng năng lượng của phản ứng hóa học chuyển hóa thành điện năng. Cấu tạo của một pin nhiên liệu hydrogen được mô tả như sau: - Anode (cực âm) là nơi cung cấp dòng electron để sinh ra dòng điện. Khi nhiên liệu (khí H2) được đưa từ bên ngoài vào, khi gặp điện cực sẽ bị oxi hóa thành ion H+. - Dòng electron di chuyển theo dây dẫn qua cathode (cực dương). Tại đây, O2 trong không khí sẽ phản ứng với H+ ở điện cực tạo thành H2O. Dòng electron di chuyển từ anode qua cathode tạo ra dòng điện trong pin. - Sau phản ứng, pin nhiên liệu không sinh ra khí thải mà sinh ra nước, nước có thể được tái sử dụng hoặc sử dụng cho những mục đích khác. Cho giá trị thế điện cực tiêu chuẩn của một số điện cực ở 25 oC trong bảng sau: Phản ứng của điện cực Eo (Volt) Phản ứng của điện cực Eo (Volt) 2H2O + 2e H2 + 2OH- –0,414 O2 + H2O + 4e 4OH- +0,40 2H+ + 2e H2 0,00 O2 + 4H+ + 4e 2H2O +1,23 (Cho biết: điện tích của 1 mol electron là 96500 C/mol; công thức: q = I.t, trong đó q là điện tích (C), I là cường độ dòng điện (A), t là thời gian (s)), công suất đầu ra P = U.I (W))",
-        "image": null,
+        "image": "quizzes/images/c5_178_p21_q32.png",
         "table_html": null,
         "items": {
           "a": "Phản ứng xảy ra tại cathode là 4H+ + O2 + 4e → 2H2O",
@@ -589,21 +589,21 @@
       {
         "id": 1,
         "question": "Trong công nghiệp, aluminium được sản xuất bằng phương pháp điện phân aluminium oxide nóng chảy với hai điện cực bằng than chì, hiệu suất điện phân 100%. Quá trình điện phân được tiến hành với dòng điện có hiệu điện thế 5 V không đổi. Cho biết: 1 kWh = 3,6.106 J. - Điện lượng: q = ne.F. - Điện năng tiêu thụ: A tiêu thụ = q.U, trong đó: q là điện lượng (C), A tiêu thụ là điện năng tiêu thụ (J), U là hiệu điện thế (V), ne là số mol electron đi qua dây dẫn. Tính điện năng tiêu thụ để sản xuất được 27 kg aluminium (theo kWh, làm tròn đến hàng đơn vị).",
-        "image": null,
+        "image": "quizzes/images/c5_178_p7_q1.png",
         "table_html": null,
         "answer": "402"
       },
       {
         "id": 2,
         "question": "Trong công nghiệp, calcium (Ca) là chất khử để sản xuất các kim loại phóng xạ Thorium (Th), uranium (U)… và tạo hợp kim cùng với aluminium, beryllium, magnesium, …Sản xuất calcium bằng phương pháp điện phân CaCl2 với cực dương làm bằng iron và cực âm là than chì. Dòng điện một chiều sử dụng trong điện phân có cường độ 3000A và điện áp là 25V. Điện năng đã tiêu thụ để sản xuất được 1 kg Ca là bao nhiêu (theo kWh, làm tròn đến hàng đơn vị).? Biết hiệu suất điện phân đạt 80%. Cho biết: Điện năng, A = U.q (q là điện lượng, U là điện áp); 1 mol điện lượng = 96485 C; 1kWh = 3,6.106 J.",
-        "image": null,
+        "image": "quizzes/images/c5_178_p7_q2.png",
         "table_html": null,
         "answer": "42"
       },
       {
         "id": 3,
         "question": "Dùng phương pháp mạ zinc để bảo vệ các tấm thép có tổng diện tích bề mặt là 2m². Khi đó, các tấm thép cần mạ là cathode; dung dịch mạ chứa phức chất [Zn(OH)4]2- và các tấm zinc nguyên chất là anode. Tiến hành mạ với mật độ dòng điện là 200 A/m² và lớp mạ có độ dày 6,5 μm. Tính thời gian (theo giờ) hoàn thành lớp mạ đó? (Làm tròn đến hàng phần trăm). Cho biết khối lượng riêng DZn = 7,14 g/cm³ và 1 mol điện lượng = 1F (F: hằng số faraday) = 96485C.",
-        "image": null,
+        "image": "quizzes/images/c5_178_p8_q3.png",
         "table_html": null,
         "answer": "0,19"
       },
@@ -617,14 +617,14 @@
       {
         "id": 5,
         "question": "Nhôm, titanium và một vài kim loại khác được tạo màu hoặc tăng độ dày của lớp oxide bên ngoài bề mặt bởi phương pháp anodizing (anode hóa), khi đó phần kim loại được xử lý sẽ là điện cực anode của thiết bị điện phân, bị oxi hóa tạo thành lớp màng oxide và kết hợp các phân tử thuốc nhuộm để tạo màu sắc rực rỡ. Để tạo lớp màng aluminium oxide dày 0,015 mm trên bề mặt vật liệu nhôm có tổng diện tích bề mặt là 200 cm2 cần thực hiện quá trình điện phân ở trên với dòng điện có cường độ là 0,8A trong thời gian t (phút). Biết điện lượng q = I.t = ne.F; hằng số F = 96485C/mol, hiệu suất điện phân đạt 96%; khối lượng riêng của Al2O3 là 3,97 g/cm3. Xác định giá trị của t. (Chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng đơn vị)",
-        "image": null,
+        "image": "quizzes/images/c5_178_p9_q5.png",
         "table_html": null,
         "answer": "147"
       },
       {
         "id": 6,
         "question": "Điện phân khí carbon dioxide, trong nước là một cách để tạo ra ethanol. Sơ đồ dưới đây cho thấy một bình điện phân CO2 – H2O. Chất điện li được sử dụng trong bình điện phân là dung dịch sodium bicarbonate, NaHCO3 (aq). Phương trình phản ứng điện phân xảy ra như sau: 2CO2(g) + 3H2O(l) → C2H5OH(l) + 3O2(g) Một dòng điện 2,70 A được cho đi qua bình điện phân CO2 – H2O. Bình điện phân có hiệu suất 58%. Tính thời gian cần thiết (theo phút) để bình này tiêu thụ 6,05.10-3 mol CO2(g). (Làm tròn kết quả đến hàng phần mười)",
-        "image": null,
+        "image": "quizzes/images/c5_178_p2_q6.png",
         "table_html": null,
         "answer": "37,3"
       },
@@ -638,7 +638,7 @@
       {
         "id": 8,
         "question": "Trong công nghiệp người ta điều chế Al bằng phương pháp điện phân nóng chảy quặng bauxite (thành phần chính là Al2O3.2H2O) như mô hình sau: Để sản suất 54 tấn nhôm thì khối lượng anode bị tiêu hao m tấn. Biết rằng hỗn hợp khí thu được ở anode có 10% O2; 10% CO và 80% CO2 về thể tích. Giả sử hiệu suất của quá trình điện phân là 100%. Giá trị của m là (Kết quả làm tròn đến hàng đơn vị)",
-        "image": null,
+        "image": "quizzes/images/c5_178_p2_q8.png",
         "table_html": null,
         "answer": "17"
       },
@@ -666,14 +666,14 @@
       {
         "id": 12,
         "question": "Trong công nghiệp, nhôm (aluminium) được sản xuất bằng phương pháp điện phân nóng chảy aluminium oxide (có mặt cryolite) với các điện cực đều làm bằng than chì (carbon graphite). Trong quá trình này, kim loại Al được tạo thành ở cathode, khí oxygen sinh ra tại anode phản ứng với than chì tạo CO, CO2 và làm giảm khối lượng anode. Trong một quá trình sản xuất nhôm, tại cathode thu được 5,4 kg Al, tại anode thu được hỗn hợp X gồm CO2 và CO (trong đó CO chiếm 70% về thể tích) và khối lượng anode giảm m kg. Biết rằng các tạp chất đều trơ (không tham gia quá trình điện cực và phản ứng), toàn bộ oxygen sinh ra đều phản ứng với than chì. Giá trị của m bằng bao nhiêu (làm tròn kết quả đến hàng phần trăm)?",
-        "image": null,
+        "image": "quizzes/images/c5_178_p11_q12.png",
         "table_html": null,
         "answer": "2,77"
       },
       {
         "id": 13,
         "question": "Muốn mạ đồng một tấm sắt có tổng diện tích bề mặt là x cm² với bề dày lớp mạ là 0,18 mm, người ta dùng tấm sắt đó làm cathode của một bình điện phân chứa dung dịch CuSO4 và anode là một thanh đồng nguyên chất, rồi cho dòng điện có cường độ I = 10 A chạy qua trong thời gian 2 giờ 40 phút 50 giây. Cho biết đồng có khối lượng riêng D = 8,9 g/cm³; Điện lượng Q (coulomb) được xác định theo công thức: Q = n.F = I.t. Trong đó: n là số mol electron đi qua dây dẫn, I là cường độ dòng điện (ampe), t là thời gian (giây), hằng số Faraday F = 96500 C/mol. Giả thiết Cu được sinh ra bám đồng đều trên bề mặt tấm sắt với bề dày lớp Cu như nhau ở mọi vị trí. Tính giá trị của x (kết quả cuối cùng làm tròn đến hàng đơn vị).",
-        "image": null,
+        "image": "quizzes/images/c5_178_p12_q13.png",
         "table_html": null,
         "answer": "200"
       },
@@ -694,7 +694,7 @@
       {
         "id": 16,
         "question": "Hòa tan m gam tinh thể CuSO4.5H2O vào nước thu được dung dịch X. Điện phân dung dịch X với điện cực trơ và cường độ dòng điện không đổi. Nếu thời gian điện phân là t (s) thì thu được kim loại Cu ở cathode và 208,236 mL khí tại anode. Nếu thời gian điện phân là 2t (s) thì thu được 713,952 mL khí. Biết thể tích các khí đo ở đkc. Tính giá trị của m (làm tròn đáp án đến hàng phần mười).",
-        "image": null,
+        "image": "quizzes/images/c5_178_p13_q16.png",
         "table_html": null,
         "answer": "5,4"
       },
@@ -715,7 +715,7 @@
       {
         "id": 19,
         "question": "Các pin nhiên liệu chuyển hóa năng lượng hóa học thành năng lượng điện, được quan tâm phát triển vì là nguồn năng lượng không phát thải. Một nhóm các nhà nghiên cứu đã thiết kế ra pin nhiên liệu sử dụng đường mía (sucrose C12H22O11) theo mô hình bên dưới: Ban đầu, ion vanadyl VO2+ ở hai khoang A và B tồn tại trong môi trường acid mạnh. Trong khoang A1,VO2+ bị khử thành V3+; sucrose bị oxi hóa thành CO2 và H2O. Trong khoang B1, không khí được bơm vào để ion vanadyl bị oxi hóa bởi oxygen thành ion pervanadyl VO2+. Tiếp theo, dung dịch với cation V3+ được bơm vào khoang A2 và dung dịch với ion pervanadyl được bơm vào khoang B2. Hệ thống pin ở trung tâm chịu trách nhiệm sản sinh dòng điện gồm các điện cực trơ và màng ngăn xốp kết nối hai khoang A2 và B2. - Cho các phản ứng xảy ra ở khoang: + A1: C12H22O11 + VO2+ + H+ → CO2 + H2O + V3+. (1) + B1: VO2+ + O2 + H2O → VO2+ + H+ (2) + A2: V3+ + H2O →VO2+ + 2H+ + e (3) + B2: VO2+ + 2H+ + e → VO2+ + H2O (4) Nếu 20,0 gam sucrose được tiêu thụ ở khoang A1. Thể tích không khí (chứa 20% O2 về thể tích) cần sử dụng ở khoang B1 bằng bao nhiêu lit (làm tròn tới hàng phần mười) ?",
-        "image": null,
+        "image": "quizzes/images/c5_178_p5_q19.png",
         "table_html": null,
         "answer": "87"
       },

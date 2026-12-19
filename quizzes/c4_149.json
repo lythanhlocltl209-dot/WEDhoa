@@ -1,0 +1,680 @@
+{
+  "lesson_id": "c4_149",
+  "section": "c4",
+  "title": "BÀI TẬP ĐÚNG SAI POLYMER",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Giữ nguyên 5 ảnh minh họa (q8 Kevlar, q22 PET, q26 PP, q27 PVC, q29 PS); đã kiểm chứng 345600/288 = 1200.",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Polymer là những hợp chất có phân tử khối lớn do nhiều đơn vị nhỏ (gọi là mắt xích) liên kết với nhau tạo nên. Ví dụ: polyethylene: ( 22CH CH )− n ; polybuta-1,3-diene: ( 22CH CH CH CH )−=− n ; nylon-6: (NH[ 2CH ] 5CO ) n ;…",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Monomer là những phân tử nhỏ, phản ứng với nhau để tạo nên polymer.",
+          "b": "Các polymer đơn giản có tên gọi chung là: Poly + tên monomer (thêm ngoặc đơn nếu tên monomer gồm hai cụm từ).",
+          "c": "Polyethylene được tạo nên từ các mắt xích –CH2–.",
+          "d": "Monomer tạo nên poly(vinyl chloride) có công thức là: CH2=CHCl."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Tính chất vật lí của polymer thường phụ thuộc vào cấu tạo. Hầu hết polymer là những chất rắn, không bay hơi, không nóng chảy hoặc nóng chảy ở một khoảng nhiệt độ khá rộng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các polymer khi nóng chảy tạo thành chất lỏng nhớt, khi để nguội sẽ rắn lại được gọi là chất nhiệt dẻo (PE, PVC, PP,…).",
+          "b": "Một số polymer khi đun nóng không nóng chảy mà bị phân hủy được gọi là chất nhiệt rắn (PPF,…)",
+          "c": "Polymer thường tan được trong nước, alcohol,… và các dung môi thích hợp.",
+          "d": "Cao su tan được trong các dung môi hữu cơ như xăng, toluene, xylene,... thu được dung dịch dạng keo (nhựa vá săm)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Polymer có thể tham gia các phản ứng giữ nguyên mạch, phân cắt mạch hoặc tăng mạch.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Poly(vinyl acetate) bị thủy phân trong môi trường kiềm thu được poly(vinyl alcohol) thuộc lọai phản ứng cắt mạch polymer.",
+          "b": "Các polymer có nhóm chức trong mạch dễ bị thủy phân, chẳng hạn tinh bột, cellulose, capron, nylon- 6,6,... Phản ứng này thuộc loại phản ứng cắt mạch polymer.",
+          "c": "Polystyrene bị nhiệt phân thu được styrene thuộc loại phản ứng cắt mạch polymer.",
+          "d": "Quá trình lưu hóa cao su xảy ra khi đun nóng cao su với sulfur thu được polymer có cấu trúc mạng không gian thuộc loại phản ứng tăng mạch polymer."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Polymer thường được tổng hợp theo hai phương pháp phổ biến là phương pháp trùng hợp và phương pháp trùng ngưng. Trùng hợp là quá trình kết hợp nhiều phân tử nhỏ giống nhau hay tương tự nhau (monomer) tạo thành phân tử có phân tử khối lớn (polymer).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Điều kiện về cấu tạo để monomer có thể tham gia trùng hợp là trong phân tử phải có các liên kết bội như CH2=CH, CH2CHCl,… hoặc vòng như caprolactam.",
+          "b": "Poly(methyl methacrylate) được điều chế bằng phản ứng trùng hợp methyl methacrylate.",
+          "c": "PS, PE, PVC, tơ nitron, tơ nylon-6,6, cao su buna là các polymer được điều chế bằng phản ứng trùng hợp.",
+          "d": "Trùng hợp caprolactam thu được tơ nylon-7."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Polymer thường được tổng hợp theo hai phương pháp phổ biến là phương pháp trùng hợp và phương pháp trùng ngưng. Trùng ngưng là quá trình kết hợp nhiều phân tử nhỏ (monomer) thành phân tử lớn (polymer) đồng thời giải phóng phân tử nhỏ khác (thường là nước).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Điều kiện về cấu tạo để monomer tham gia phản ứng trùng ngưng là trong phân tử có ít nhất hai nhóm chức có khả năng phản ứng để tạo liên kết, chẳng hạn: H2N[CH2]5COOH,...",
+          "b": "Trùng ngưng ε-aminocaproic acid thu được polycaproamide.",
+          "c": "Nylon-6,6 thu được từ phản ứng trùng hợp adipic acid với hexamethylenediamine.",
+          "d": "Trùng ngưng HOOCC6H4COOH với HOCH2CH2OH thu được polyamide."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Poly(vinyl acetate) bị thủy phân trong môi trường kiềm theo phương trình hóa học sau: ( 2 | CH C H )− ot n + nNaOH ( -> 2 | CH C H )− 3n + nCH COONa OOCCH OH (1)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng (1) thuộc loại phản ứng cắt mạch polymer.",
+          "b": "Những polymer có liên kết đôi trong mạch có thể tham gia phản ứng cộng vào liên kết đôi làm cắt mạch polymer.",
+          "c": "Polymer thu được có tên gọi là poly(vinyl alcohol).",
+          "d": "Poly(vinyl alcohol) còn được điều chế bằng phản ứng trùng hợp vinyl alcohol."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Polymer có thể được phân loại theo 2 cơ sở: Theo nguồn gốc và theo phương pháp tổng hợp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Theo nguồn gốc, polymer được chia thành 3 loại: polymer thiên nhiên, polymer tổng hợp và polymer bán tổng hợp.",
+          "b": "Theo phương pháp tổng hợp, polymer được chia thành 2 loại: polymer trùng hợp và polymer trùng ngưng.",
+          "c": "Tơ visco, tơ acetate, cellulose là polymer thiên nhiên.",
+          "d": "PE, PVC, PS, tơ nitron là polymer trùng hợp."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Kevlar là một loại sợi tổng hợp có độ bền rất cao. Loại vật liệu này được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Kevlar được điều chế từ hai chất sau:",
+        "image": "quizzes/images/c4_149_p2_q8.png",
+        "table_html": null,
+        "items": {
+          "a": "Kevlar thuộc loại polyamide.",
+          "b": "1,4-diaminebenzene thuộc loại arylamine.",
+          "c": "Phản ứng tổng hợp kevlar từ terephthalic acid và 1,4-diaminebenzene thuộc loại phản ứng trùng ngưng.",
+          "d": "1 mol terephthalic acid phản ứng với dung dịch NaHCO3 dư sinh ra tối đa 1 mol CO2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Cho công thức một số polymer sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "( 2 | CH CH )− n 65 C H ;",
+          "b": "( NH[ 2CH ] 5CO ) n a. Polymer (a) và polymer (b) đều là polymer tổng hợp. b. Polymer (a) và (b) có tên gọi lần lượt là: polystyrene và polycaproamide.",
+          "c": "Polymer (a) được điều chế bằng phản ứng trùng hợp styrene, polymer (b) được điều chế bằng phản ứng trùng ngưng ε-aminocaproic acid.",
+          "d": "Polymer (a) và (b) đều có tính dẻo, là nguyên liệu dùng để sản xuất chất dẻo."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Polyisoprene phản ứng với hydrogen chloride theo phương trình hóa học sau: ( 22| CH CH C CH )− = − n + nHCl ( -> 2 2 2| CH CH CCl CH )− − − n 33 CH CH (1)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Polyisoprene được điều chế bằng phản ứng trùng hợp CH2=CH-CH=CH2.",
+          "b": "Phản ứng (1) thuộc loại phản ứng giữ nguyên mạch polymer.",
+          "c": "Cao su thiên nhiên, cao su buna,… do có liên kết đôi trong mạch nên có thể tham gia phản ứng cộng vào liên kết đôi mà không làm thay đổi mạch polymer.",
+          "d": "Khi đun nóng polyisoprene với sulfur thu được cao su lưu hóa. Phản ứng này cũng thuộc loại phản ứng giữ nguyên mạch polymer."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Các polymer đa dạng về nguồn gốc, thành phần, tính chất,… do đó có nhiều ứng dụng: tinh bột làm lương thực, protein làm thực phẩm, poly(methyl methacrylate) làm thủy tinh hữu cơ,… và rất nhiều vật liệu polymer khác có ứng dụng quan trọng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Theo nguồn gốc, các polymer được chia thành 4 loại: polymer tự nhiên, polymer tổng hợp, polymer nhân tạo và polymer bán tổng hợp.",
+          "b": "Một số polymer tham gia phản ứng giữ nguyên mạch polymer.",
+          "c": "Phản ứng thủy phân tinh bột, cellulose, polypeptide thuộc loại phản ứng cắt mạch polymer.",
+          "d": "Quá trình lưu hóa cao su xảy ra phản ứng tăng mạch polymer."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Thuộc da là quá trình mà da động vật được chuyển hóa thành da thuộc với những đặc tính ưu việt hơn như chịu nhiệt độ cao, không thối rữa khi tiếp xúc với nước và các môi trường khác. Quá trình thuộc da xử lí với HCHO là phản ứng tăng mạch carbon của protein dưới tác dụng của HCHO tạo sản phẩm có cấu trúc không gian.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Polymer khâu mạch khó nóng chảy và khó hoà tan hơn polymer chưa khâu mạch.",
+          "b": "Ở phản ứng khâu mạch carbon, các mạch polymer nối lại với nhau tạo mạng không gian nên bền hơn.",
+          "c": "Phản ứng xảy ra ở trên thuộc loại phản ứng trùng ngưng.",
+          "d": "Khi đun nóng da động vật trong dung dịch NaOH, sẽ xảy ra phản ứng depolymer hoá."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Vật liệu polymer đã và đang được sử dụng rộng rãi trong rất nhiều lĩnh cực. Với những ưu điểm vượt trội về tính chất, độ bền,… Vật liệu polymer được ứng dụng rộng rãi trong đời sống làm vật liệu cách điện và đặc biệt là vật liệu xây dựng mới như: sơn chống thấm, bê tông siêu nhẹ, gỗ công nghiệp,... Các polymer được điều chế bằng phản ứng trùng hợp hoặc trùng ngưng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sự khác biệt cơ bản giữa hai loại phản ứng điều chế polymer là: phản ứng trùng ngưng có tạo ra các phân tử nhỏ, còn trùng hợp thì không tạo ra phân tử nhỏ.",
+          "b": "Trùng hợp buta-1,3-diene thu được polymer có cấu trúc tương tự cao su tự nhiên.",
+          "c": "Poly(vinyl acetate) (PVA) được dùng chế tạo sơn, keo dán. Monomer dùng để trùng hợp tạo PVA là CH2=CHCOOCH3.",
+          "d": "Nylon-6,6 được sử dụng phổ biến trong ngành dệt may và được điều chế từ phản ứng trùng ngưng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Poly(phenol formaldehyde) (PPF) là polymer có tính cứng, chịu nhiệt, chống mài mòn và chống âm cao. Vì vậy, PPF được ứng dụng rộng rãi trong nhiều ngành công nghiệp như sử dụng làm chất kết dính trong sản xuất ván ép, ván MDE, giúp tăng độ bền và khả năng chống âm của vật liệu. PPF được điều chế từ phản ứng giữa phenol và formaldehyde ở pH và nhiệt độ thích hợp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "PPF được điều chế từ phản ứng trùng hợp.",
+          "b": "Các mạch polymer của PPF có thể tham gia phản ứng nối mạch polymer lại với nhau tạo thành mạng không gian.",
+          "c": "Rác thải nhựa làm từ vật liệu PPF có thể xử lí bằng cách đốt.",
+          "d": "PPF là vật liệu polymer thuộc loại chất dẻo."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Sự phát triển của công nghệ tạo ra nhiều phương pháp tổng hợp polymer nhằm phục vụ đời sống, bên cạnh việc khai thác các polymer sẵn có từ thiên nhiên.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cellulose là polymer trùng ngưng giữa các phân tử glucose.",
+          "b": "Poly(vinyl alcohol) được tổng hợp từ alcohol tương ứng.",
+          "c": "Polystyrenr được tổng hợp từ styrene bằng phản ứng trùng hợp.",
+          "d": "Tơ olon (hay polyacrylonitrile) được khai thác từ thiên nhiên."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Với nhu cầu chế tạo vật liệu an toàn với môi trường, năm 2005 sản phẩm “hộp bã mía” – bao bì từ thực vật và an toàn cho sức khoẻ với nhiều tính năng vượt trội so với hộp xốp đã ra đời. Đây là loại bao bì có thành phần hoàn toàn tự nhiên, phần lớn là sợi bã mía từ nhà máy đường, với khả năng chịu nhiệt rộng từ –40 đến 200 °C, bền nhiệt trong lò vi sóng, lò nướng nên an toàn với sức khoẻ con người.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thành phần chính của hộp bã mía là cellulose.",
+          "b": "Hộp bã mía phân huỷ sinh học được nên thân thiện với môi trường.",
+          "c": "Hộp xốp đựng thức ăn nhanh làm từ chất dẻo PS cũng là vật liệu dễ phân huỷ sinh học.",
+          "d": "Hộp bã mía có thành phần chính là polymer thiên nhiên, hộp xốp từ chất dẻo là polymer tổng hợp."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Với sự phát triển của công nghệ hiện đại, vật liệu composite đã nhanh chóng được đưa vào sử dụng ở nhiều lĩnh vực khác nhau, nhất là ngành vật liệu mới. Đặc biệt là các vật liệu composite polymer với các đặc tính ưu việt như nhẹ, bền với môi trường ăn mòn, độ dẫn nhiệt và dẫn điện thấp. Do vậy, loại vật liệu này được sử dụng rộng rãi trong hàng không, xây dựng,... Ví dụ, 50% vật liệu chế tạo máy bay Boeing 787 là vật liệu composite.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sợi carbon được dùng làm vật liệu cốt trong composite do độ bền cao, nhẹ, kháng hoá chất, chịu được nhiệt độ cao và giãn nở nhiệt thấp.",
+          "b": "Vật liệu nền là chất dẻo giúp các pha gián đoạn liên kết được với nhau để tạo một khối kết dính và thống nhất, giúp bảo vệ vật liệu cốt, ổn định màu sắc, giữ được độ dẻo dai,…",
+          "c": "Thành phần của các vật liệu composite gồm một vật liệu nền và một vật liệu cốt.",
+          "d": "Vật liệu composite với cốt là bột gỗ được sử dụng làm ván lát sàn, cánh cửa, tấm ốp trong nội thất."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Tơ sợi là một nguyên liệu quan trọng trong ngành dệt may và sản xuất vật liệu. Tơ sợi được sản xuất từ các nguồn nguyên liệu tự nhiên hoặc tổng hợp. Các loại tơ sợi phổ biến bao gồm tơ sợi tự nhiên như tơ tằm, lông cừu, sợi cotton và tơ sợi tổng hợp như nylon,…",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tơ nylon-6,6 và tơ capron thuộc loại tơ polyamide.",
+          "b": "Tơ nylon, tơ tằm, tơ visco đều bền với nhiệt độ.",
+          "c": "Quần áo được dệt bằng sợi len lông cừu, tơ tằm không nên giặt với xà phòng có độ kiềm cao.",
+          "d": "Tơ capron và tơ olon đều có thành phần chứa nhóm –CO–NH–."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 19,
+        "question": "Tơ visco được sản xuất phổ biến từ đầu thế kỉ XX, là một loại chất liệu được làm từ bột gỗ của cây như tre, đậu nành, mía,…, qua quá trình xử lí hoá học được sợi visco. Sợi visco thấm hút mồ hôi và thoáng khí, mềm mại nên rất phổ biến trong việc sản xuất quần áo, đặc biệt là trang phục mùa hè vì nó giúp người mặc cảm thấy mát mẻ và thoải mái.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tơ visco thuộc loại tơ thiên nhiên.",
+          "b": "Tơ visco thuộc loại tơ bán tổng hợp.",
+          "c": "Sợi visco có thành phần chính là cellulose đã được xử lí hoá chất.",
+          "d": "Tơ là vật liệu polymer hình sợi, dài, mảnh, có độ bền nhất định, mạch không nhánh."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Năm 1839, Charles Goodyear đã được cấp bằng sáng chế cho phát minh về quy trình hoá học để chế tạo ra cao su lưu hoá – một loại cao su có cấu trúc đặc biệt, bền cơ học, chịu được sự ma sát, va chạm, đàn hồi tốt và có thể đúc được.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cao su lưu hoá còn có tên gọi là cao su buna-S.",
+          "b": "Bản chất của việc lưu hoá cao su là tạo ra cầu nối disulfide –S–S– giữa các mạch cao su nên cao su lưu hoá có tính chất cơ lí nổi trội hơn.",
+          "c": "Trong mủ cao su thiên nhiên, polymer có tính đàn hồi là polyisoprene.",
+          "d": "Cao su lưu hoá có cấu trúc mạng không gian nên bền hơn cao su chưa lưu hoá."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Keo dán dùng để kết dính các vật liệu và được sử dụng rộng rãi trong đời sống, sản xuất.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhựa vá săm là dung dịch keo của cao su trong dung môi hữu cơ dùng để vá săm xe.",
+          "b": "Keo dán epoxy gồm hai thành phần là hợp chất có chứa hai nhóm epoxy ở hai đầu và chất đóng rắn.",
+          "c": "Bản chất của keo dán epoxy là tạo ra polymer có cấu trúc mạng không gian bền chắc, giúp gắn kết tốt hai vật liệu lại với nhau.",
+          "d": "Khi sử dụng keo dán poly(urea-formaldehyde) cần bổ sung chất đóng rắn để tạo polymer có mạch phân nhánh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Poly(ethylene terephthalate) (viết tắt là PET) là một polymer được điều chế từ terephthalic acid và ethylene glycol. PET được sử dụng để sản xuất tơ, chai đựng nước uống, hộp đựng thực phẩm. Để thuận lợi cho việc nhận biết, sử dụng và tái chế thì các đồ nhựa làm từ vật liệu chứa PET thường được in kí hiệu như hình bên.",
+        "image": "quizzes/images/c4_149_p5_q22.png",
+        "table_html": null,
+        "items": {
+          "a": "Tơ được chế tạo từ PET thuộc loại tơ tổng hợp.",
+          "b": "Trong một mắt xích PET, phần trăm khối lượng carbon là 62,5%.",
+          "c": "Phản ứng tổng hợp poly(ethylene terephthalate) từ terephthalic acid và ethylene glycol thuộc loại phản ứng trùng hợp.",
+          "d": "Trong dung dịch, ethylene glycol phản ứng với Cu(OH)2 tạo dung dịch màu xanh lam."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Poly(ethylene terephthalate) (viết tắt là PET) là một polymer được điều chế từ terephthalic acid và ethylene glycol. PET được sử dụng để sản xuất tơ, chai đựng nước uống, hộp đựng thực phẩm. Để thuận lợi cho việc nhận biết, sử dụng và tái chế thì các đồ nhựa làm từ vật liệu chứa PET thường được in kí hiệu như hình bên.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "PET thuộc loại polyester.",
+          "b": "Tơ được chế tạo từ PET thuộc loại tơ tổng hợp.",
+          "c": "Phản ứng tổng hợp poly(ethylene terephthalate) từ terephthalic acid và ethylene glycol thuộc loại phản ứng trùng hợp.",
+          "d": "1 mol terephthalic acid phản ứng với dung dịch NaHCO3 dư sinh ra tối đa 1 mol CO2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 24,
+        "question": "Chất X có công thức phân tử C8H10O. X có thể tham gia vào quá trình chuyển hoá sau: X 2HO− -> Y -> trïng hîp polystyrene (PS)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "PS thuộc loại polymer bán tổng hợp.",
+          "b": "Chất Y có đồng phân hình học.",
+          "c": "PS khi bị nhiệt phân thu được styrene.",
+          "d": "X chỉ có 1 công thức cấu tạo thỏa mãn."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Chất X có công thức phân tử C4H8O. Cho X tác dụng với H2 dư (chất xúc tác Ni, nhiệt độ cao) được chất Y. Đun Y với H2SO4 đặc ở nhiệt độ cao thu được chất hữu cơ Z. Trùng hợp Z, thu được polyisobutene.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Polyisobutene thuộc loại polymer tổng hợp.",
+          "b": "Z có tên gọi là but-2-ene.",
+          "c": "Tên thay thế của Y là: 2-methylpropan-1-ol.",
+          "d": "Chất X có 1 công thức cấu tạo thỏa mãn."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Polypropylene (PP) được sản xuất từ propylene. Polymer này được dùng nhiều trong sản xuất bao bì, hộp đựng thực phẩm.",
+        "image": "quizzes/images/c4_149_p5_q26.png",
+        "table_html": null,
+        "items": {
+          "a": "Polypropylene là chất nhiệt dẻo có thể tái chế.",
+          "b": "Monomer được dùng để trùng hợp tạo thành PP có công thức CH2=CHCH3.",
+          "c": "Polypropylene là polymer tổng hợp.",
+          "d": "Khi thủy phân polypropylene trong môi trường kiềm, đun nóng thu được propylene."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 27,
+        "question": "Poly(vinyl chloride) (PVC) là chất dẻo có tính cách điện tốt, bền với acid, dùng phổ biến để sản xuất vật liệu cách điện, ống dẫn nước, áo mưa.",
+        "image": "quizzes/images/c4_149_p6_q27.png",
+        "table_html": null,
+        "items": {
+          "a": "Poly(vinyl chloride) được điều chế từ vinyl chloride bằng phản ứng trùng ngưng.",
+          "b": "Công thức của vinyl chloride là CH2=CHCl.",
+          "c": "PVC khi đun nóng không nóng chảy mà bị phân hủy nên gọi là chất nhiệt rắn.",
+          "d": "Thủy phân PVC trong môi trường kiềm, đun nóng thu được poly(vinyl alcohol)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Poly(methyl methacrylate) là chất dẻo trong suốt, được sử dụng để sản xuất thủy tinh hữu cơ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của poly(methyl methacrylate) là 3 COOCH ( | 2 | CH C )− n 3 CH .",
+          "b": "Poly(methyl methacrylate) là polymer có cấu trúc mạch phân nhánh.",
+          "c": "Methyl methacrylate là ester đơn chức, được điều chế từ acrylic acid và methyl alcohol.",
+          "d": "Poly(methyl methacrylate) được điều chế từ methyl methacrylate (CH2=C(CH3)COOCH3) bằng phản ứng trùng ngưng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 29,
+        "question": "Polystyrene (PS) thường được dùng để sản xuất vỏ của các dụng cụ điện tử như tivi, tủ lạnh, điều hòa.",
+        "image": "quizzes/images/c4_149_p6_q29.png",
+        "table_html": null,
+        "items": {
+          "a": "Polystyrene (PS) được điều chế từ styrene bằng phản ứng trùng ngưng.",
+          "b": "Khi đun nóng, polystyrene bị nhiệt phân thu được styrene.",
+          "c": "Polystyren khi bị đun nóng đến nóng chảy thì trở nên mềm, dễ ăn khuôn và khi nguội đóng rắn lại. Polystyrene là polymer nhiệt dẻo.",
+          "d": "Polystyrene là chất dẻo có thể tái chế được."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 30,
+        "question": "Poly(phenol formaldehyde) (PPF) chủ yếu dùng để sản xuất bột ép, chất kết dính trong cao su,…",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Poly(phenol formaldehyde) được điều chế từ phản ứng của formaldehyde với phenol, có mặt acid làm xúc tác.",
+          "b": "Các mạch polymer của PPF có thể tham gia phản ứng nối mạch polymer lại với nhau tạo thành mạng không gian.",
+          "c": "Poly(phenol formaldehyde) khi đun nóng không nóng chảy mà bị phân hủy nên gọi là chất nhiệt rắn.",
+          "d": "Poly(phenol formaldehyde) là chất dẻo có thể tái chế được."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 31,
+        "question": "Tơ nylon-6,6 được điều chế từ adipic acid và hexamethylenediamine. Tơ nylon-6,6 có tính dai, mềm mại, óng mượt. Tơ này dùng để dệt vải, làm dây cáp, dây dù, võng, đan lưới.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nylon-6,6 thuộc loại tơ polyamide.",
+          "b": "Tơ nylon-6,6 được điều chế từ adipic acid và hexamethylenediamine bằng phản ứng trùng ngưng.",
+          "c": "Hexamethylenediamine thuộc loại amine bậc một.",
+          "d": "Nylon-6,6 bền trong môi trường acid và base."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 32,
+        "question": "Tơ nitron (olon) là tơ được sản xuất từ acrylonitrile. Loại tơ này bền với nhiệt và giữ nhiệt tốt nên được sử dụng để dệt vải, may áo ấm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Acrylonitrile (vinyl cyanide) có công thức CH2=CH-CN.",
+          "b": "Tơ nitron (olon) được sản xuất từ acrylonitrile bằng phản ứng trùng ngưng.",
+          "c": "Tơ nitron (olon) thuộc loại tơ bán tổng hợp (tơ nhân tạo).",
+          "d": "Tơ nitron là polymer có cấu trúc mạch không phân nhánh."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 33,
+        "question": "Tơ cellulose acetate là tơ được sản xuất từ cellulose khi thay nguyên tử hydrogen của nhóm hydoxyl bằng nhóm acetyl (CH3CO), ví dụ như cellulose triacetate (C6H7O2(OOCCH3)3)n. Loại tơ này được dùng làm vải mặc, băng từ, kính đeo mắt.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tơ cellulose acetate là tơ có nguồn gốc từ cellulose.",
+          "b": "Tơ cellulose acetate thuộc loại tơ tổng hợp.",
+          "c": "Tơ cellulose acetate, mỗi mắt xích cellulose thường chứa 2 hoặc 3 nhóm acetate.",
+          "d": "Một đoạn mạch cellulose triacetate có phân tử khối là 345 600 thì chứa 1 200 mắt xích."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 34,
+        "question": "Cao su buna được điều chế từ buta-1,3-diene qua phản ứng trùng hợp có mặt Na. Loại cao su này có độ bền và độ đàn hồi kém hơn cao su thiên nhiên. Cao su buna chủ yếu dùng để sản xuất lốp xe do khả năng chống mòn cao, chịu uốn tốt.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cao su buna thuộc loại cao su tổng hợp.",
+          "b": "Một mắt xích cao su buna có công thức là 22CH CH CH CH− − = − − .",
+          "c": "Buta-1,3-diene là 1 alkene có công thức phân tử là C4H8.",
+          "d": "Cao su buna có thể tham gia các phản ứng cộng với H2, HCl, Cl2,..."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 35,
+        "question": "Cao su isoprene được tổng hợp từ isoprene. Polyisoprene tổng hợp được sử dụng chủ yếu để sản xuất lốp xe, các sản phẩm cao su, giày dép.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cao su isoprene được tổng hợp từ isoprene bằng phản ứng đồng trùng hợp.",
+          "b": "Cao su isoprene và cao su thiên nhiên là một loại polymer có chứa các mắt xích isoprene.",
+          "c": "1 mol isoprene phản ứng tối đa được với 2 mol Br2 (trong CCl4).",
+          "d": "Tên thay thế của isoprene là: 2-methylbuta-1,3-diene."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 36,
+        "question": "Cao su chloroprene được tổng hợp từ chloroprene có nhiều tính chất quý giá như không cháy, bền cơ học, bền với dầu. Cao su chloroprene thường được dùng để bọc ống thủy lực công nghiệp và đặc biệt trong vật dụng kháng dầu và ozone.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của cao su chloroprene là: ( 22CH CCl CH CH )− = − n .",
+          "b": "Chloroprene có tên thay thế là: 3-chlorobuta-1,3-diene.",
+          "c": "Cao su chloroprene có cấu trúc mạch không phân nhánh. Khi cho cao su chloroprene tác dụng với sulfur thu được cao su lưu hóa có cấu trúc mạng không gian.",
+          "d": "Chloroprene có đồng phân hình học."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 37,
+        "question": "Cao su buna-S có tính đàn hồi cao, dùng để sản xuất lốp xe, đệm lót, đế giày, vật liệu chống thấm,...",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cao su buna-S được điều chế bằng phản ứng đồng trùng hợp buta-1,3-diene với styrene.",
+          "b": "Khi đồng trùng hợp buta-1,3-diene với acrylonitrile thu được cao su buna-N.",
+          "c": "Cao su buna-S còn được gọi là cao su lưu hóa.",
+          "d": "Cao su buna-S có cấu trúc mạng không gian nên có độ bền và độ đàn hồi cao."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ]
+  }
+}

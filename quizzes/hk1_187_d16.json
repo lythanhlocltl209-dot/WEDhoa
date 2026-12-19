@@ -1,0 +1,321 @@
+{
+  "lesson_id": "hk1_187_d16",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO KHÁNH HÒA — TRƯỜNG THPT PHAN BỘI CHÂU",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Tên gọi của polymer có công thức là",
+        "options": {
+          "A": "Poly(methyl methacrylate).",
+          "B": "Poly(vinyl chloride).",
+          "C": "Polyacrylonitrile.",
+          "D": "Polypropylene."
+        },
+        "answer": "D",
+        "key_note": "Thiếu hình CTCT; công thức [CH2-CH(CH3)]n bị lệch sang câu 7."
+      },
+      {
+        "id": 2,
+        "question": "Hợp chất nào sau đây là amino acid ?",
+        "options": {
+          "A": "H2NCH2COOCH3.",
+          "B": "H2NCH2COOH.",
+          "C": "CH3NHCH2CH3.",
+          "D": "HOCH2COOH."
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_187_d16_p4_part1_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Cho các mô tả hiện tượng thí nghiệm sau: -Thí nghiệm (1): Nhỏ từ từ đến dư dung dịch ethylamine 5% vào ống nghiệm đựng dung dịch CuSO4 5% thì thu được kết tủa xanh, sau đó kết tủa tan tạo dung dịch màu xanh lam. -Thí nghiệm (2): Nhỏ nước bromine vào ống nghiệm đựng dung dịch aniline thấy có kết tủa màu trắng xuất hiện. -Thí nghiệm (3): Nhỏ vài giọt phenolphthalein vào dung dịch đựng aniline, thấy dung dịch chuyển sang màu hồng. Các thí nghiệm mô tả đúng hiện tượng là",
+        "options": {
+          "A": "2,3.",
+          "B": "3.",
+          "C": "1,2,3.",
+          "D": "1,2."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_187_d16_p4_part1_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Chất nào sau đây là thành phần chính của chất giặt rửa tổng hợp?",
+        "options": {
+          "A": "CH3[CH2]11C6H4SO3Na.",
+          "B": "C3H5(OH)3.",
+          "C": "CH3[CH2]14COONa.",
+          "D": "CH3[CH2]16COOK."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_187_d16_p4_part1_q4.png"
+      },
+      {
+        "id": 5,
+        "question": "Ở điều kiện thường, chất nào sau đây là chất khí?",
+        "options": {
+          "A": "C2H5OH.",
+          "B": "CH3COOH.",
+          "C": "C2H5NH2.",
+          "D": "HCOOCH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Khi nhỏ acid HNO3 đậm đặc vào ống nghiệm chứa lòng trắng trứng ta thấy ...(1)...; khi đun nóng lòng trắng trứng hóa rắn là hiện tượng ...(2).... Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+        "options": {
+          "A": "(1) kết tủa vàng; (2) thủy phân.",
+          "B": "(1) kết tủa trắng; (2) kết tủa.",
+          "C": "(1) kết tủa xanh; (2) đông tụ.",
+          "D": "(1) kết tủa vàng; (2) đông tụ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Một học sinh sử dụng các thanh kim loại, dây dẫn, bóng đèn nhỏ, vôn kế và các quả chanh để lắp ráp các hệ thống như hình: ( 23CH CH(CH ) )− n Ở các hệ thống (1), (2) khi lắp ráp không để hai thanh kim loại chạm nhau. Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Bóng đèn ở hệ thống (1) phát sáng.",
+          "B": "Ở hệ thống (2), giá trị đọc được trên vôn kế chính là sức điện động chuẩn của pin Zn-Cu.",
+          "C": "Bóng đèn ở hệ thống (3) sáng hơn đèn ở hệ thống (1) do sử dụng nhiều chất điện li hơn.",
+          "D": "Bóng đèn ở hệ thống (3) không sáng."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_187_d16_p1_part1_q7.png"
+      },
+      {
+        "id": 8,
+        "question": "Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Sau khi lưu hóa, tính đàn hồi của cao su giảm đi.",
+          "B": "Tơ nylon–6,6 thuộc loại tơ thiên nhiên.",
+          "C": "Thành phần vật liệu composite gồm vật liệu cốt và vật liệu nền.",
+          "D": "PE là polymer được dùng làm cao su."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d16_p2_part1_q8.png"
+      },
+      {
+        "id": 9,
+        "question": "Chọn phát biểu không đúng về carbohydrate:",
+        "options": {
+          "A": "Glucose và saccharose đều là chất rắn có vị ngọt, dễ tan trong nước.",
+          "B": "Nhỏ vài giọt iodine vào dung dịch hồ tinh bột có màu xanh tím xuất hiện.",
+          "C": "Trong dung dịch, glucose và saccharose đều hòa tan Cu(OH)2, tạo phức màu xanh lam đậm.",
+          "D": "Khi thủy phân hoàn toàn hỗn hợp gồm cellulose và saccharose trong môi trường acid, chỉ thu được một loại monosaccharide duy nhất."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Cho các phản ứng sau: (1) (2) Phát biểu nào sau đây không đúng?",
+        "options": {
+          "A": "Phản ứng (2) là phản ứng lưu hóa cao su.",
+          "B": "Phản ứng (1) thuộc loại phản ứng giữ nguyên mạch polymer.",
+          "C": "Phản ứng (1) thuộc loại phản ứng cắt mạch polymer.",
+          "D": "Phản ứng (2) thuộc loại phản ứng tăng mạch polymer."
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_187_d16_p2_part1_q10.png",
+        "key_note": "Hình chỉ hiển thị phản ứng (2) lưu hóa cao su, thiếu phản ứng (1)."
+      },
+      {
+        "id": 11,
+        "question": "Chất béo là triester của …(1)… với acid béo, gọi chung là các triglyceride. Nội dung phù hợp trong ô trống (1) là",
+        "options": {
+          "A": "ethyl alcohol.",
+          "B": "methyl alcohol.",
+          "C": "glycerol.",
+          "D": "ethylene glycol."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Thủy phân ester E C4H8O2 trong dung dịch NaOH loãng thu được 2 sản phẩm hữu cơ X và Y. X là ethanol. Tên gọi của E là",
+        "options": {
+          "A": "propyl formate.",
+          "B": "ethyl acetate.",
+          "C": "ethyl alcohol.",
+          "D": "methyl propionate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Một học sinh tiến hành làm thí nghiệm tráng bạc của glucose theo hai bước sau: Bước 1: Cho vào một ống nghiệm sạch 1 mL dung dịch AgNO3 1%, sau đó nhỏ tiếp từng giọt dung dịch NH3 5% vào cho đến khi kết tủa vừa xuất hiện lại tan hết. Bước 2: Thêm tiếp 1 mL dung dịch glucose 2% vào ống nghiệm trên rồi đun nóng nhẹ. Phát biểu nào sau đây không đúng?",
+        "options": {
+          "A": "Hiện tượng quan sát được ở bước 2 là ống nghiệm xuất hiện kết tủa màu đỏ gạch.",
+          "B": "Ở bước 2, glucose đóng vai trò là chất khử.",
+          "C": "Dung dịch thu được sau bước 1 là thuốc thử Tollens.",
+          "D": "Nếu thay glucose ở bước 2 bằng fructose thì vẫn thu được kết tủa Ag."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Cho pin Galvani Zn-Cu ở điều kiện chuẩn có cấu tạo như hình vẽ bên dưới. Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "(1) là thanh Cu, (2) là cầu muối, (3) là thanh Zn.",
+          "B": "(1) là thanh Zn, (2) là thanh Cu, (3) là cầu muối.",
+          "C": "(1) là thanh Zn, (2) là cầu muối, (3) là thanh Cu.",
+          "D": "(1) là thanh Cu, (2) là thanh Zn, (3) là cầu muối."
+        },
+        "answer": "C",
+        "key_note": "Thiếu hình sơ đồ pin Zn–Cu (chú thích bị lệch sang Phần II Câu 1)."
+      },
+      {
+        "id": 15,
+        "question": "Ghép mỗi hiện tượng ở cột A với lời giải thích phù hợp nhất ở cột B.",
+        "options": {
+          "A": "1-d; 2-c; 3-a.",
+          "B": "1-b; 2-c; 3-a.",
+          "C": "1-b; 2-c; 3-d.",
+          "D": "1-d; 2-c; 3-b."
+        },
+        "answer": "B",
+        "key_note": "Bảng ghép cột A–B bị lệch sang Phần II Câu 1."
+      },
+      {
+        "id": 16,
+        "question": "Kết quả thí nghiệm của các dung dịch X, Y, Z với các thuốc thử được ghi lại dưới bảng sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch I2 Có màu xanh tím Y Cu(OH)2 trong môi trường kiềm Xuất hiện màu tím Z Dung dịch AgNO3 trong môi trường NH3 đun nóng Kết tủa Ag trắng sáng Dung dịch X, Y, Z lần lượt là",
+        "options": {
+          "A": "Hồ tinh bột; lòng trắng trứng; aniline.",
+          "B": "Hồ tinh bột, lòng trắng trứng, glucose.",
+          "C": "Hồ tinh bột, aniline, lòng trắng trứng.",
+          "D": "Lòng trắng trứng, hồ tinh bột, glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Carbohydrate (X) có công thức cấu tạo dưới đây. X là",
+        "options": {
+          "A": "maltose.",
+          "B": "saccharose.",
+          "C": "glucose.",
+          "D": "fructose."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_187_d16_p3_part1_q17.png"
+      },
+      {
+        "id": 18,
+        "question": "Khi thế điện cực chuẩn của hai cặp oxi hóa - khử được so sánh, cặp nào có giá trị thế điện cực chuẩn lớn hơn thì",
+        "options": {
+          "A": "dạng khử có tính khử mạnh hơn.",
+          "B": "dạng khử có tính khử yếu hơn.",
+          "C": "dạng oxi hóa có tính oxi hóa yếu hơn.",
+          "D": "dạng oxi hóa có tính khử yếu hơn."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Glucose tồn tại ở dạng mạch hở và chủ yếu tồn tại ở dạng mạch vòng như sau: Cột A Cột B (1) Thịt được ướp với nước ép dứa/đu đủ thì khi nấu sẽ mềm nhanh hơn. (a) Hàm lượng amylopectin trong gạo nếp cao hơn nên tạo độ dẻo, dính đặc trưng của xôi. (2) Uống sữa có thể giúp giảm ngộ độc do muối chì, muối thủy ngân. (b) Enzyme (bromelain/papain) trong dứa, đu đủ có tác dụng thủy phân protein . (3) Nấu xôi thường dùng gạo nếp chứ không dùng gạo tẻ. (c) Ion kim loại nặng (Pb²⁺, Hg²⁺) làm đông tụ protein (kết tủa protein), giảm hấp thu độc tính. (d) Gạo nếp có nhiều cellulose nên giữ nước tốt giúp xôi dẻo. (3) (1) (2) e- Dung dịch ZnSO4 Dung dịch CuSO4 - - + (1) (2) (3)",
+        "items": {
+          "a": "Chất (1) trong cấu tạo trên là β-glucose.",
+          "b": "Glucose thuộc loại monosaccharide.",
+          "c": "Ở dạng mạch vòng, glucose có khả năng phản ứng với CH3OH khi có mặt xúc tác HCl khan. Trong phản ứng này, nguyên tử H trong nhóm –OH ở vị trí carbon số 1 của glucose bị thay thế bằng gốc –CH3 của alcohol.",
+          "d": "Để chứng minh trong phân tử của glucose có nhiều nhóm hydroxy, người ta cho dung dịch glucose phản ứng với thuốc thử Tollens."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "key_note": "Thiếu hình α/β-glucose; text chứa dữ liệu lệch từ Phần I Câu 14–15."
+      },
+      {
+        "id": 2,
+        "question": "Cho biết: - Với mỗi môi trường có giá trị pH bằng 1,0; 3,2; 12,0, coi glutamic acid chỉ tồn tại ở dạng cho dưới đây: - Qui trình làm sữa chua: Pha Sữa (hòa sữa đặc, sữa tươi, đường rồi đun nóng khoảng 70- 80°C), Làm Nguội & Trộn Men (để nguội xuống 40-45°C, cho sữa chua cái vào khuấy đều), Rót và Ủ (rót vào hũ, ủ trong thùng có nước ấm khoảng 6-8 tiếng), và Làm Lạnh (cho vào tủ lạnh bảo quản)",
+        "items": {
+          "a": "Glutamic acid là chất rắn không tan trong nước ở điều kiện thường.",
+          "b": "Ở môi trường pH = 12, khi đặt trong điện trường thì dạng (III) di chuyển về phía điện cực dương.",
+          "c": "Thành phần tạo nên vị ngọt đặc trưng của nước mắm (được sản xuất từ cá) là các amino acid tạo thành từ sự thủy phân của protein có trong cá.",
+          "d": "Độ đặc của sữa chua là hiện tượng đông tụ protein do tác dụng của base."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Polymer X là nhựa nhiệt dẻo có thể chịu được nhiệt độ lên tới 160 °C nên được dùng làm ống dẫn nước nóng, hộp đựng thực phẩm có thể sử dụng trong lò vi sóng. Các vật dụng làm từ X thường được in kí hiệu như hình bên. Nhựa X thường không bị phân hủy sinh học trong môi trường tự nhiên, khi đốt cháy có thể tạo hỗn hợp các khí CO, CO2, hơi nước…",
+        "items": {
+          "a": "Polymer X có tên gọi là polyethylene.",
+          "b": "Nhựa làm từ X thuộc loại nhựa có thể tái chế.",
+          "c": "X được tổng hợp từ phản ứng trùng ngưng propylene.",
+          "d": "Rác thải làm từ X không nên chôn lấp mà nên được xử lý bằng cách đốt để không ảnh hưởng đến môi trường và sức khỏe con người."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Xét quá trình hoạt động của một pin điện hoá Cu – Ag được thiết lập ở điều kiện chuẩn như hình vẽ. Cho thế điện cực chuẩn của các cặp Cu2+/Cu và Ag+/Ag lần lượt là +0,340 V và +0,799 V.",
+        "items": {
+          "a": "Ở điều kiện chuẩn Cu có tính khử mạnh hơn Ag nên Cu đóng vai trò điện cực âm của pin.",
+          "b": "Ở điều kiện chuẩn, Ag+ có tính oxi hóa yếu hơn Cu2+.",
+          "c": "Phản ứng hoá học xảy ra trong pin là: Cu + 2Ag+ ⟶ Cu2+ + 2Ag.",
+          "d": "Trong quá trình pin hoạt động thì giá trị đo được trên vôn kế không đổi và luôn bằng sức điện động chuẩn của pin."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Khi giặt rửa bằng xà phòng với nước cứng (nước chứa nhiều ion Ca2+, Mg2+) sẽ gây ảnh hưởng ở nhận định số mấy trong các nhận định sau: (1). Gây ô nhiễm môi trường (2). Tạo ra kết tủa bám lên bề mặt vải, ảnh hưởng đến chất lượng vải, đồng thời làm giảm tác dụng giặt rửa của xà phòng. (3). Gây ngộ độc cho da.",
+        "answer": "2",
+        "image": "quizzes/images/hk1_187_d16_p5_part3_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Có tổng số bao nhiêu đồng phân cấu tạo amine bậc 1 ứng với công thức phân tử C3H9N?",
+        "answer": "2"
+      },
+      {
+        "id": 3,
+        "question": "Cho các tơ sau: tơ visco, tơ tằm, nylon-6, tơ olon, cellulose acetate, nylon-6,6. Số tơ thuộc loại tơ tổng hợp là bao nhiêu?",
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Thực hiện các thí nghiệm hóa học được đánh số thứ tự từ (1) đến (4) như sau: (1) Cho nhúm bông nhỏ vào cốc chứa nước Schweizer (dung dịch chứa phức của Cu2+ và NH3), khuấy đều. (2) Nhỏ phenolphthalein vào ống nghiệm chứa dung dịch methylamine. (3) Cho dung dịch methylamine vào ống nghiệm có chứa sẵn 1 mL dung dịch iron(III) chloride. (4) Cho vào bát sứ 2 mL dầu ăn và 5 mL dung dịch NaOH. Đun nóng hỗn hợp sôi nhẹ, liên tục khuấy đều và thỉnh thoảng cho thêm vài giọt nước cất. Sau 10 phút, ngừng đun, để nguội. Thêm 5 mL dung dịch NaCl bão hòa vào, khuấy nhẹ rồi để yên. Gán số thứ tự thí nghiệm theo hiện tượng quan sát được trong cốc, bát sứ và ống nghiệm: tạo dung dịch chuyển sang màu hồng, tạo dung dịch đồng nhất màu xanh lam, lớp chất rắn màu trắng nổi lên, xuất hiện kết tủa màu nâu đỏ và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321, ...).",
+        "answer": "2143"
+      },
+      {
+        "id": 5,
+        "question": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử như sau: Cặp oxi hóa – khử Cu2+/Cu Zn2+/Zn Fe2+/Fe Pb2+/Pb Ag+/Ag Thế điện cực chuẩn (V) +0,34 -0,76 -0,44 -0,13 +0,80 Thiết lập một pin Galvani ở điều kiện chuẩn với điện cực Fe nhúng trong dung dịch Fe2+ và điện cực còn lại là một trong các kim loại Ag, Cu, Zn, Pb nhúng trong dung dịch muối của chính kim loại đó. Tính số trường hợp pin Galvani có anode là Fe?",
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Người ta thiết lập các pin Galvani sau ở điều kiện chuẩn. Biết X, Y, M, Z là các thanh kim loại khác nhau (qui ước trong kí hiệu pin: kim loại phía trước là điện cực âm, kim loại phía sau là điện cực dương). Cho sức điện động chuẩn của các pin như sau: Pin Galvani X-Y M-Y M-Z Sức điện động chuẩn (V) 0.466 2.016 0.913 Bốn bạn học sinh sắp xếp theo trật tự tăng dần tính khử của các kim loại như sau. Bạn số mấy xếp đúng? Học sinh (1): X, Y, Z, M Học sinh (2): M, Z, Y, X Học sinh (3): Y, X, Z, M Học sinh (4): X, Y, M, Z",
+        "answer": "3"
+      }
+    ]
+  }
+}

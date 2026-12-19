@@ -1,0 +1,366 @@
+{
+  "lesson_id": "c4_152",
+  "section": "c4",
+  "title": "ĐỀ LUYỆN TẬP HỢP CHẤT NITROGEN-POLYMER",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Đã kiểm tra trực quan 4 ảnh (p1 q9, q15, q16, q18) và kiểm chứng %N lysine = 19,18% ≈ 19.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Công thức phân tử của ethylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C4H11N.",
+          "B": "CH5N.",
+          "C": "C3H9N.",
+          "D": "C2H7N."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Nhỏ vài giọt nước bromine vào ống nghiệm chứa aniline, hiện tượng quan sát được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "xuất hiện màu tím.",
+          "B": "có kết tủa màu trắng.",
+          "C": "có bọt khí thoát ra.",
+          "D": "xuất hiện màu xanh."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Alanine có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H5-NH2.",
+          "B": "CH3-CH(NH2)-COOH.",
+          "C": "H2N-CH2-COOH.",
+          "D": "H2N-CH2-CH2-COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Tính chất vật lý nào sau đây là tính chất đặc trưng của amino acid?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nhiệt độ nóng chảy cao.",
+          "B": "Không hòa tan trong nước.",
+          "C": "Là chất khí ở nhiệt độ phòng.",
+          "D": "Có độc tính cao."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Mỗi chuỗi polypeptide gồm các đơn vị...(1)... liên kết với nhau qua...(2)... theo một trật tự nhất định. Các cụm từ phù hợp cho mỗi khoảng trống trong câu trên lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "α-amino acid và liên kết peptide.",
+          "B": "monosaccharide và liên kết glycoside.",
+          "C": "β-amino acid và liên kết glycoside.",
+          "D": "monosaccharide và liên kết peptide."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Tên gọi của polymer có công thức cho dưới đây là CH2 CH nCl",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "poly (metyl metacrylate).",
+          "B": "poly (vinyl chloride).",
+          "C": "polyethylene.",
+          "D": "polystyrene."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Poly(methyl methacrylate) (PMMA) cho ánh sáng truyền qua trên 90% nên được sử dụng làm thuỷ tinh hữu cơ. Thực hiện phản ứng trùng hợp monomer nào sau đây thu được PMMA?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=C(CH3)COOCH3.",
+          "B": "CH2 = CH – COOCH3",
+          "C": "CH2=CHC6H5",
+          "D": "CH2 = CHCl"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Nhận xét về tính chất vật lí chung của polymer nào dưới đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Hầu hết là những chất rắn, không bay hơi, không có nhiệt độ nóng chảy xác định.",
+          "B": "Khi nóng chảy, đa số polymer cho chất lỏng nhớt, để nguội sẽ rắn lại gọi là chất nhiệt dẻo.",
+          "C": "Một số polymer không nóng chảy khi đun mà bị mà phân hủy, gọi là chất nhiệt rắn.",
+          "D": "Polymer không tan trong nước và trong bất kỳ dung môi nào."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Phản ứng phân hủy polystyrene xảy ra theo phương trình hóa học sau: Phản ứng trên thuộc loại phản ứng",
+        "image": "quizzes/images/c4_152_p1_q9.png",
+        "table_html": null,
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "giữ nguyên mạch polymer.",
+          "C": "tăng mạch polymer.",
+          "D": "trùng hợp polymer."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Quá trình lưu hoá cao su thuộc loại phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "tăng mạch polymer.",
+          "C": "giữ nguyên mạch polymer.",
+          "D": "phân huỷ polymer."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Polymer nào sau đây được dùng để chế tạo chất dẻo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Polybuta-1,3-diene.",
+          "B": "Poly(phenol-formaldehyde).",
+          "C": "Polyisoprene.",
+          "D": "Poly(urea-formaldehyde)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Polymer nào sau đây thuộc loại polymer bán tổng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ tằm.",
+          "B": "Polyethylene.",
+          "C": "Tinh bột.",
+          "D": "Tơ visco."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Keo dán là vật liệu polymer",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "có khả năng kết dính hai mảnh vật liệu rắn với nhau.",
+          "B": "có khả năng tạo liên kết hydrogen giữa các vật liệu được kết dính.",
+          "C": "có thành phần gồm vật liệu cốt và vật liệu nền là chất kết dính.",
+          "D": "có khả năng kết dính khi thêm chất đóng rắn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Cao su buna-S (hay còn gọi là cao su SBR) là loại cao su tổng hợp được sử dụng rất phổ biến, ước tính 50% lốp xe được làm từ SBR. Thực hiện phản ứng trùng hợp các chất nào dưới đây thu được sản phẩm là cao su buna-S?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CHCH=CH2 và C6H5CH=CH2.",
+          "B": "CH2=CHCH=CH2 và sulfur.",
+          "C": "CH2=CHCH=CH2 và CH2=CHCl.",
+          "D": "CH2=CHCH=CH2 và CH2=CHCN."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Cho các chất có công thức cấu tạo sau: Trong các hợp chất trên, những hợp chất nào thuộc loại dipeptide?",
+        "image": "quizzes/images/c4_152_p2_q15.png",
+        "table_html": null,
+        "options": {
+          "A": "Hợp chất (1) và (2).",
+          "B": "Hợp chất (1) và (3).",
+          "C": "Hợp chất (2) và (3).",
+          "D": "Hợp chất (2) và (4)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Cho biểu đồ nhiệt độ sôi (°C) của một số chất như sau: Số chất là chất khí ở điều kiện chuẩn (25 °C, 1 bar) là:",
+        "image": "quizzes/images/c4_152_p2_q16.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Các enzyme đóng vai trò quan trọng đối với cơ thể sinh vật, như xúc tác cho các quá trình sinh hoá và hoá học. Ví dụ, lipase là enzyme xúc tác cho quá trình thuỷ phân các chất béo chuỗi dài; protease là enzyme xúc tác cho quá trình thuẏ phân các liên kết peptide có trong protein và polypeptide. Các enzyme chỉ tồn tại và phát triển ở môi truờng gần trung tính và nhiệt độ tương đối thấp (gần với nhiệt độ của cơ thể sinh vật). Khi đóng vai trò là chất xúc tác trong các quá trình sinh hoá, các enzyme không có đặc điểm nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Có tính chọn lọc cao.",
+          "B": "Làm tăng tốc độ của các quá trình sinh hoá.",
+          "C": "Có tác dụng tốt ở nhiệt độ cao hoặc môi trường acid mạnh.",
+          "D": "Chỉ hoạt động trong điều kiện nhiệt độ phù hợp."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Đặt hỗn hợp dung dịch Ala, Lys, Glu trong môi trường có pH = 6 vào điện trường như hình 1, sau khi kết thúc thu được kết quả như ở hình 2. Hình 1 Hình 2 Trong hình 2, vệt số 3 là của chất nào?",
+        "image": "quizzes/images/c4_152_p3_q18.png",
+        "table_html": null,
+        "options": {
+          "A": "Ala.",
+          "B": "Lys.",
+          "C": "Glu.",
+          "D": "Lys hoặc Glu."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Thí nghiệm tạo phức của methylamine: - Bước 1: Cho khoảng 2 mL dung dịch CuSO4 0,1 M vào ống nghiệm. - Bước 2: Thêm từ từ dung dịch methylamine 0,1 M vào ống nghiệm, lắc đều.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thu được kết tủa xanh lam.",
+          "b": "Sau bước 2 thu được dung dịch trong suốt, không màu.",
+          "c": "Nếu thay methylamine bằng ethylamine thì hiện tượng quan sát được sau bước 2 không đổi.",
+          "d": "Phản ứng trên thể hiện tính base của methylamine."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Xét các phát biểu về amino acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các amino acid đều có thể tham gia phản ứng trùng ngưng tạo ra polypeptide.",
+          "b": "Dung dịch của glycine không làm đổi màu quỳ tím.",
+          "c": "Ở trạng thái tinh khiết, các amino acid tồn tại ở dạng muối 3H N RCOO+− .",
+          "d": "Khi đặt dung dịch glycine trong một điện trường, glycine chuyển dịch về phía cực âm."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Polymer thường được tổng hợp theo hai phương pháp chủ yếu là phương pháp trùng hợp và phương pháp trùng ngưng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trùng hợp là quá trình nhiều phân tử nhỏ giống nhau hay tương tự nhau tạo thành phân tử lớn đồng thời giải phóng ra phân tử nhỏ khác (thường là nước).",
+          "b": "Các monomer tham gia phản ứng trùng hợp thường có liên kết đôi hoặc vòng kém bền.",
+          "c": "Các chất polyethylene, polypropylene, polystyrene được điều chế bằng phản ứng trùng hợp từ các monomer tương ứng.",
+          "d": "Trùng ngưng -aminocaproic acid thu được polycaproamide."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Xét các phát biểu về vật liệu polymer:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất dẻo dễ bị biến dạng ở nhiệt độ cao.",
+          "b": "Tơ polyamide thuộc loại tơ bán tổng hợp.",
+          "c": "Cao su là những vật liệu polymer bị biến dạng dưới tác dụng của lực bên ngoài và vẫn giữ nguyên biến dạng đó khi thôi tác dụng.",
+          "d": "Vật liệu composite thường gồm hai thành phần chính là vật liệu cốt và vật liệu nền."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Số đồng phân amine có công thức C3H9N là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 2,
+        "question": "Phần trăm khối lượng của nitrogen trong lysine bằng bao nhiêu %? Kết quả làm tròn đến hàng đơn vị.",
+        "image": null,
+        "table_html": null,
+        "answer": "19"
+      },
+      {
+        "id": 3,
+        "question": "Trùng hợp ethylene thu được chất dẻo polyethylene được dùng để chế tạo nylon, màng mỏng, chai lọ nhựa, …. Phân tử khối của ethylene bằng bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "28"
+      },
+      {
+        "id": 4,
+        "question": "Cho các chất: (1) CH2 = CH2, (2) CH3COOH, (3) CH3COOCH=CH2, (4) CH2=CH-CH=CH2, (5) C2H5OH, (6) CH3COOC2H5. Hãy sắp xếp các chất có khả năng trùng hợp tạo polymer theo số thứ tự tăng dần thành một bộ số (ví dụ: 14, 234, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 5,
+        "question": "Cho các tơ sau: (1) tơ cellulose acetate, (2) tơ capron, (3) tơ nitron, (4) tơ visco, (5) tơ nylon-6,6. Hãy sắp xếp các tơ polyamide theo số thứ tự tăng dần thành một bộ số (ví dụ: 13, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "25"
+      },
+      {
+        "id": 6,
+        "question": "Cho các protein sau: (1) keratin (có ở tóc, móng); (2) collagen (có ở da, sụn); (3) myosin (có ở cơ bắp); (4) hemoglobin (có ở máu) và (5) albumin (có ở lòng trắng trứng). Hãy sắp xếp các protein có thể tan được trong nước tạo dung dịch keo theo số thứ tự tăng dần thành một bộ số (ví dụ: 23, 124, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "45"
+      }
+    ]
+  }
+}

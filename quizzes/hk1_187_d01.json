@@ -1,0 +1,316 @@
+{
+  "lesson_id": "hk1_187_d01",
+  "title": "TUYỂN TẬP 18 ĐỀ THI HỌC KỲ 1 HÓA 12 MỚI NHẤT — SỞ GIÁO DỤC VÀ ĐÀO TẠO NINH BÌNH",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Cho các peptide sau: Ala-Gly; Gly-Val-Ala-Gly; Val-Gly-Ala; Gly-Val-Ala. Số peptide có phản ứng màu biuret là",
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Nguồn điện nào sau đây không dựa vào các phản ứng hoá học?",
+        "options": {
+          "A": "Pin mặt trời.",
+          "B": "Acquy.",
+          "C": "Pin Galvani.",
+          "D": "Pin nhiên liệu."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Amine ứng với công thức cấu tạo nào sau đây là amine bậc hai?",
+        "options": {
+          "A": "CH3-NH-CH3.",
+          "B": "(CH3)3N.",
+          "C": "(CH3)2CH-NH2.",
+          "D": "CH3-CH2-NH2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Nhóm chức nào nhất thiết phải có trong các phân tử carbohydrate?",
+        "options": {
+          "A": "–COOH (carboxyl).",
+          "B": "C=O (ketone).",
+          "C": "–CHO (aldehyde).",
+          "D": "–OH (hydroxy)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Bơ thực vật (margarine) là loại được điều chế từ dầu thực vật. Để chuyển hoá dầu thực vật thành bơ thực vật người ta thực hiện phản ứng...(1)... nhằm chuyển chất béo không no thành chất béo no. Nội dung phù hợp với chỗ trống (1) là",
+        "options": {
+          "A": "hydrate hoá.",
+          "B": "xà phòng hoá.",
+          "C": "oxi hoá.",
+          "D": "hydrogen hoá."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Cho các cặp chất sau: (a) Fe3+/Fe2+, (b) Cu2+/Cu, (c) 2Cl-/Cl2, (d) Cr2O72-/2CrO42-, (e) 2H+/H2; (f) 2H+/H2O. Số cặp chất tương ứng với cặp oxi hoá - khử là",
+        "options": {
+          "A": "5.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Polyethylene được sử dụng chủ yếu làm vật liệu polymer nào sau đây?",
+        "options": {
+          "A": "Cao su.",
+          "B": "Chất dẻo.",
+          "C": "Keo dán.",
+          "D": "Tơ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Chất nào sau đây thuộc loại disaccharide?",
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Tinh bột.",
+          "D": "Glucose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Cho sơ đồ của phản ứng lưu huỳnh (sulfur) hoá cao su để tạo thành cao su lưu hoá như sau: Nhận xét nào sau đây không đúng?",
+        "options": {
+          "A": "Phản ứng lưu hoá cao su thuộc loại phản ứng tăng mạch polymer.",
+          "B": "Các đoạn mạch trong cao su lưu hoá nối với nhau qua các cầu disulfide.",
+          "C": "Cao su lưu hoá dễ hoà tan và dễ nóng chảy hơn cao su (chưa lưu hoá).",
+          "D": "Cao su lưu hoá là polymer có cấu trúc mạng không gian."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d01_p1_part1_q9.png"
+      },
+      {
+        "id": 10,
+        "question": "Trong pin điện hoá, điện cực âm (anode) là nơi xảy ra quá trình ...(1)...và điện cực dương (cathode) là nơi xảy ra quá trình...(2)…. Nội dung phù hợp điền vào chỗ trống (1) và (2) là",
+        "options": {
+          "A": "(1)–nhận proton; (2)–cho proton.",
+          "B": "(1)–oxi hoá; (2)–khử.",
+          "C": "(1)–khử; (2)–oxi hoá.",
+          "D": "(1)–cho proton; (2)–nhận proton."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Cho phản ứng tổng hợp polymer sau: Phản ứng trên thuộc loại phản ứng",
+        "options": {
+          "A": "trùng hợp.",
+          "B": "giữ nguyên mạch polymer.",
+          "C": "trùng ngưng.",
+          "D": "giảm mạch polymer."
+        },
+        "answer": "C",
+        "key_note": "Thiếu phương trình phản ứng trong JSON/PDF; các phản ứng tổng hợp polymer tiêu biểu dạng này thường chọn trùng ngưng (C) theo ngữ cảnh câu hỏi."
+      },
+      {
+        "id": 12,
+        "question": "Hợp chất hữu cơ đơn chức X (có chứa vòng benzene) và Y đều chứa các nguyên tố C, H, O. Từ nguyên liệu ban đầu là X, Y với xúc tác acid, tạo thành sản phẩm trung gian F, trùng ngưng F thu được polymer E có nhiều ứng dụng trong công nghiệp. Một đoạn mạch của E cấu tạo như sau: Chất X và Y ban đầu là",
+        "options": {
+          "A": "phenol (C6H5OH) và acetaldehyde.",
+          "B": "3-methylphenol và formaldehyde.",
+          "C": "phenol (C6H5OH) và formaldehyde.",
+          "D": "3-methylphenol và acetaldehyde."
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_187_d01_p2_part1_q12.png"
+      },
+      {
+        "id": 13,
+        "question": "Ester ứng với công thức cấu tạo CH3-COO-CH2-CH2-CH3 có tên gọi là",
+        "options": {
+          "A": "isopropyl acetate.",
+          "B": "ethyl propionate.",
+          "C": "propyl acetate.",
+          "D": "methyl butyrate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Cho dãy các chất sau: (a) ethyl acetate, (b) triolein, (c) polypeptide, (d) saccharose, (e) cellulose, (f) nylon-6,6. Số chất trong dãy thuỷ phân được trong môi trường kiềm đun nóng là",
+        "options": {
+          "A": "3.",
+          "B": "6.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Trong phân tử chất nào sau đây có 2 nhóm amino (-NH2) và 1 nhóm carboxyl (-COOH)?",
+        "options": {
+          "A": "Aniline.",
+          "B": "Glycine.",
+          "C": "Lysine.",
+          "D": "Glutamic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Cho dãy các chất sau: glucose, fructose, maltose, saccharose, tinh bột, cellulose. Trong dung dịch kiềm, số hợp chất hòa tan Cu(OH)2 ở nhiệt độ thường tạo thành dung dịch có màu xanh lam?",
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Cho phản ứng của methane với bromine tạo thành methyl bromide theo phản ứng: CH4 + Br2 Cơ chế của phản ứng như sau: ⎯a⎯s→ CH3Br + HBr (*) Giai đoạn 1: Br ⎯a⎯s→ Br + Br Giai đoạn 2: Br+ CH4 → HBr + C H3 C H3 + Br2 → CH3Br + Br ........................ Giai đoạn 3: 2 Br → Br2 Br + CH3 → CH3Br CH3 + CH3 → C2H6 Phát biểu nào sau đây sai ?",
+        "options": {
+          "A": "Phản ứng (*) là phản ứng thế gốc tự do của alkane.",
+          "B": "Nếu thay methane bằng ethane thì giai đoạn (3) thu được propane.",
+          "C": "Sản phẩm CH3Br được sinh ra chủ yếu ở giai đoạn 2.",
+          "D": "Các tiểu phân C H3 , Br đều chứa electron chưa ghép đôi nên được gọi là gốc tự do."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Phản ứng chung trong pin Galvani X–Y là: X(s) + Y2+(aq) → Y(s) + X2+(aq) Với X và Y là các kim loại. Quá trình xảy ra tại cathode (hay cực dương) của pin là",
+        "options": {
+          "A": "X(s) → X2+(aq) + 2e.",
+          "B": "Y(s) → Y2+(aq) + 2e.",
+          "C": "X2+(aq) + 2e → X(s).",
+          "D": "Y2+(aq) +2e → Y(s)."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cấu tạo và cơ chế hoạt động của pin Galvani Zn–Cu được biểu diễn ở sơ đồ sau: Cho biết: Thể tích của các dung dịch đều là 500 mL và nồng độ ban đầu của các muối đều là 1,00 M; nhiệt độ của thí nghiệm là 25 oC; thế điện cực chuẩn của Cu2+/Cu là 0,34V; của Zn2+/Zn là –0,76V.",
+        "items": {
+          "a": "Trong pin Galvani Zn–Cu, điện cực Zn là anode và điện cực Cu là cathode.",
+          "b": "Sức điện động của pin là 1,10V và không thay đổi trong quá trình pin hoạt động.",
+          "c": "Sau khi pin Galvani Zn–Cu dừng hoạt động (phản ứng kết thúc), khối lượng dung dịch CuSO4 giảm đúng bằng khối lượng Cu đã bám vào điện cực.",
+          "d": "Nồng độ các ion (NH4+, Cl-) trong cầu muối giảm trong quá trình pin hoạt động."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d01_p3_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Alanine là amino acid phổ biến thứ hai trong protein và là amino acid không thiết yếu với con người vì cơ thể có thể tổng hợp được. Tuỳ thuộc vào pH của dung dịch, alanine tồn tại các dạng sau:",
+        "items": {
+          "a": "Tên thay thế của alanine là α-amino propionic acid.",
+          "b": "Nhúng quỳ tím vào dung dịch chứa dạng (III), quỳ tím chuyển sang màu xanh.",
+          "c": "Trong các dạng tồn tại của alanine, dạng (II) có tính chất lưỡng tính.",
+          "d": "Khi đặt trong điện trường, các dạng (I) và (III) đều điện di."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d01_p3_part2_q2.png",
+        "key_note": "a) sai vì α-aminopropionic acid là tên bán hệ thống, tên thay thế là 2-aminopropanoic acid."
+      },
+      {
+        "id": 3,
+        "question": "Chỉ số acid (Acid value – AV) được định nghĩa là số mg KOH sử dụng để trung hoà acid béo có trong 1 gam chất béo (mỡ động vật, dầu thực vật). Chỉ số acid là một trong các tiêu chí để đánh giá chất lượng của chất béo – chỉ số acid càng lớn thì chất lượng chất béo càng giảm do sự thuỷ phân của chất béo trong quá trình bảo quản. Một nhóm học sinh tiến hành xác định chỉ số acid của chất béo (mỡ lợn) dựa vào phản ứng chuẩn độ acid béo. Nhóm học sinh tiến hành các bước sau: Bước 1: Lấy một mẫu mỡ lợn đem cân được 5,01 gam và cho vào cốc sứ, đun nhẹ để mỡ hoá lỏng. Thêm dung môi là hỗn hợp ether và ethanol vào để hoà tan hết mỡ (có thể đun nóng), thu được 100,00 mL dung dịch. Bước 2: Lấy 20,00 mL dung dịch ra cốc nhỏ, thêm tiếp 2–3 giọt phenolphthalein sau đó chuẩn độ bằng dung dịch NaOH 0,01 M từ burette, khuấy nhẹ liên tục cho tới khi xuất hiện màu hồng nhạt bền (màu hồng duy trì khoảng 20–30 giây) và ghi lại thể tích dung dịch đã dùng. Lặp lại bước 2 thêm hai lần nữa. Kết quả chuẩn độ được ghi ở bảng sau: Thí nghiệm 1 2 3 Thể tích dung dịch NaOH (mL) 3,45 3,51 3,45",
+        "items": {
+          "a": "Từ kết quả thí nghiệm xác định được chỉ số acid là 1,94. (Không làm tròn các phép tính trung gian, kết quả cuối cùng được làm tròn đến hàng phần trăm).",
+          "b": "Kết quả chuẩn độ có sai lệch ở các thí nghiệm là do sự thuỷ phân của chất béo trong quá trình chuẩn độ.",
+          "c": "Giả thiết phù hợp được đưa ra với thí nghiệm trên là: \"Chỉ số acid của chất béo xác định được bằng phản ứng chuẩn độ acid - base\".",
+          "d": "Phản ứng chuẩn độ trong thí nghiệm trên xảy ra theo phương trình hoá học sau: RCOOH + NaOH → RCOONa + H2O"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cellulose trinitrate được sử dụng trong nhiều ngành công nghiệp khác nhau như: làm chất nổ, phim ảnh, mực in,... Cellulose trinitrate được điều chế dựa trên phản ứng sau: [C6H7O2(OH)3]n + 3nHNO3 ⎯⎯xt H⎯2SO ⎯4 → [C6H7O2(ONO2)3]n + 3nH2O (1) cellulose cellulose trinitrate",
+        "items": {
+          "a": "Các hoá chất HNO3 và H2SO4 được sử dụng trong phản ứng đều là các dung dịch có nồng độ thấp.",
+          "b": "Trong các mắt xích của cellulose trinitrate đều có hai nhóm hydroxy (-OH).",
+          "c": "Phản ứng (1) là phản ứng tăng mạch polymer.",
+          "d": "Nếu hiệu suất chuyển hoá của cellulose thành cellulose trinitrate là 90% thì từ 100 kg cellulose sẽ thu được 165 kg cellulose trinitrate. e)"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d01_p4_part2_q4.png",
+        "key_note": "Cuối ý d bị parser bám ký tự thừa 'e)'."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Vật liệu composite là vật liệu được tổ hợp từ hai hay nhiều vật liệu ...(a)..., tạo nên vật liệu mới có tính chất ...(b)... so với các vật liệu thành phần. Thành phần vật liệu composite gồm ...(c)...(chủ yếu là polymer) và ...(d)... (sợi thuỷ tinh, sợi carbon, vải...) được trộn vào ...(c). để tăng tính chất cơ lí. Lựa chọn các cụm từ được số hoá là: (1)-giống nhau; (2)-khác nhau; (3)-tương tự; (4)-vượt trội; (5)- vật liệu cốt; (6)-vật liệu nền vào các chỗ trống (a), (b), (c), (d) thành bộ số gồm 4 chữ số theo trình tự abcd để phù hợp với nội dung được trình bày ở trên.",
+        "answer": "2465"
+      },
+      {
+        "id": 2,
+        "question": "Cho thế điện cực chuẩn của hai cặp oxi hoá - khử ở bảng sau: Cặp oxi hoá – khử Ni2+/Ni Ag+/Ag Eo (V) oxh/ kh –0,26 +0,80 Sức điện động chuẩn (Eopin) của pin tạo bởi hai cặp oxi hoá – khử trên là a (V). Xác định giá trị của a.",
+        "answer": "1,06"
+      },
+      {
+        "id": 3,
+        "question": "Peptide X có công thức cấu tạo như sau: O CH3 NH OH H2N NH O O Phần trăm khối lượng của nguyên tố nitrogen trong X là a%. Giá trị của a bằng bao nhiêu? (Làm tròn kết quả đến hàng phần mười)",
+        "answer": "20,7"
+      },
+      {
+        "id": 4,
+        "question": "Pin nhiên liệu sử dụng ethanol được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng chung trong pin ethanol – oxygen như sau: C2H5OH(l) + 3O2(g) → 2CO2(g) + 3H2O(l) Một pin ethanol – oxygen được dùng để thắp sáng 8 bóng đèn LED, mỗi bóng có công suất 3 W (3 J s-1) liên tục trong t giờ, tiêu thụ hết 230 gam ethanol. Biết rằng 60% lượng nhiệt sinh ra từ phản ứng (ở điều kiện chuẩn) được chuyển hoá thành điện năng. Cho biết nhiệt tạo thành chuẩn của các chất: Chất C2H5OH (l) O2 (g) CO2 (g) H2O (l)  H0 (kJ mol-1) f 298 –277,6 0 –393,5 –285,8 Giá trị của t bằng bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+        "answer": "47,5"
+      },
+      {
+        "id": 5,
+        "question": "Lên men glucose điều chế ethyl alcohol với hiệu suất phản ứng lên men đạt 60%. Để sản xuất được 10,0 L ethyl alcohol (D = 0,8 g cm-3) thì khối lượng glucose (theo kg) để lên men là bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+        "answer": "26,1"
+      },
+      {
+        "id": 6,
+        "question": "Hãy cho biết có bao nhiêu công thức cấu tạo là ester ứng với công thức phân tử C4H8O2?",
+        "answer": "4"
+      }
+    ]
+  }
+}

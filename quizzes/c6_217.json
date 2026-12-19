@@ -1,0 +1,644 @@
+{
+  "lesson_id": "c6_217",
+  "section": "c6",
+  "title": "BÀI TẬP ĐÚNG SAI ĐẠI CƯƠNG KIM LOẠI PHẦN 1",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã kiểm tra Python (q20: ne=0,06 mol, x=y=0,1 => m_cathode=3,44g). Câu 21, 30, 35 dạng bảng nhiều ý (a–m), đã chấm đúng 4 ý đầu a–d; giữ nguyên 6 ảnh minh họa.",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại có tính dẫn điện tốt nhất là bạc (Ag).",
+          "b": "Kim loại có nhiệt độ nóng chảy thấp nhất là lithium (Li).",
+          "c": "Kim loại có độ cứng lớn nhất là tungsten (W).",
+          "d": "Kim loại nhôm (Al) có thể kéo dài dát mỏng tốt."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại sắt (dư) cháy trong khí chlorine chỉ tạo một muối.",
+          "b": "Kim loại nhôm có thể tan trong dung dịch kiềm.",
+          "c": "Nhúng thanh Zn vào dung dịch CuSO4 thì khối lượng thanh Zn tăng.",
+          "d": "Kim loại Al, Fe đều không tan trong dung dịch H2SO4 đặc, nguội."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chromium thường được mạ bên ngoài một số đồ vật do kim loại này cứng và có khả năng chống mài mòn.",
+          "b": "Nhôm được sử dụng nhiều trong sản xuất máy bay do nhôm có ánh kim phản xạ các tia cực tím mặt trời.",
+          "c": "Đồng được dùng phổ biến làm dây dẫn điện vì đồng là kim loại có độ dẫn điện tốt nhất.",
+          "d": "Bạc được dùng để tráng gương do bạc là kim loại dẫn nhiệt tốt rất tốt."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Kim loại X được sử dụng trong nhiệt kế, áp kế và một số thiết bị khác. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X là kim loại thủy ngân.",
+          "b": "X tồn tại ở thể rắn.",
+          "c": "Nếu chẳng may nhiệt kế bị vỡ thì dùng lưu huỳnh để khử độc thủy ngân.",
+          "d": "X là kim loại có nhiệt độ nóng chảy lớn."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Các kim loại ở trạng thái rắn đều có tính dẻo, dẫn điện, dẫn nhiệt và có tính ánh kim. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các tính chất vật lý trên chủ yếu do các electron hóa trị tự do trong tinh thể kim loại gây ra.",
+          "b": "Kim loại dẻo nhất là Ag.",
+          "c": "Các kim loại dẫn điện tốt thì thường dẫn nhiệt tốt.",
+          "d": "Kim loại có tính ánh kim là do các electron tự do trong tinh thể kim loại phản xả hầu hết những tia sang mà mắt con người nhìn thấy được"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Một trong những chất liệu làm nên vẻ đẹp kì ảo của tranh sơn mài là những mảnh màu vàng lấp lánh cực mỏng. Đó chính là những lá vàng có chiều dày 1.10-4 mm. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Người ta đã ứng dụng tính ánh kim của vàng khi làm tranh sơn mài.",
+          "b": "Vàng là kim loại dẻo nhất.",
+          "c": "Vàng còn được sử dụng để chế tác thành đồ trang sức với nhiều kiểu dáng,vật liệu nha khoa, vật trang trí...",
+          "d": "Vàng dẫn điện kém hơn sắt."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Nhôm là kim loại có màu trắng bạc, được ứng dụng rộng rãi trong đời sống. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhôm là kim loại nặng.",
+          "b": "Nhôm có khả năng dẫn điện kém hơn sắt.",
+          "c": "Nhôm được dùng làm vật liệu kim loại dễ gia công như khung cửa, lon, hộp… hoặc làm vật liệu tản nhiệt trong các thiết bị.",
+          "d": "Các dụng cụ nhà bếp làm từ nhôm và hợp kim của nhôm an toàn với sức khỏe người sử dụng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Tiến hành thí nghiệm kim loại tác dụng với dung dịch muối: Chuẩn bị: - Hoá chất: Đinh sắt đã được đánh sạch bề mặt, dung dịch copper (II) sulfate 1M. - Dụng cụ: Cốc thủy tinh. Tiến hành: Cho đinh sắt vào cốc thủy tinh chứa dung dịch copper (II) sulfate 1M. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thấy có bọt khí thoát ra.",
+          "b": "Thấy xuất hiện kết tủa màu xanh.",
+          "c": "Thấy có lớp kim loại đồng bám vào đinh sắt, dung dịch nhạt màu dần.",
+          "d": "Thanh sắt tan dần, có lớp kim loại đồng bám vào, dung dịch nhạt màu dần."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Những phát biểu nào sau đây là đúng khi nói về khả năng phản ứng của kim loại với sulfuric acid?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chỉ các kim loại đứng trước H mới tham gia phản ứng với H2SO4 loãng.",
+          "b": "Các kim loại sắt, nhôm, chromium phản ứng được với dung dịch sulfuric acid đặc ở nhiệt độ cao, không phản ứng với dung dịch sulfuric acid đặc, nguội do sulfuric acid đặc nguội đã oxi hóa bề mặt kim loại tạo thành màng oxide có tính trơ, làm cho các kim loại này bị thụ động.",
+          "c": "Hiện tượng các kim loại sắt, nhôm, chromium không phản ứng với dung dịch sulfuric acid đặc, nguội được gọi là hiện tượng thụ động hóa, tương tự đối với nitric acid.",
+          "d": "Có thể dùng dung dịch sulfuric acid loãng để phân biệt đoạn dây bạc và đoạn dây platium."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Do có giá trị thế điện cực chuẩn dương nên các kim loại như Cu, Ag,… không tác dụng với dung dịch hydrochloric acid hoặc dung dịch sulfuric acid loãng.",
+          "b": "Do có giá trị thế điện cực chuẩn dương nên các kim loại như Cu, Ag,… không tác dụng với dung dịch sulfuric acid đặc.",
+          "c": "Potassium phản ứng được với nước do có thế điện cực nhỏ hơn -0,413V.",
+          "d": "Mức độ thể hiện tính khử của kim loại thường tương ứng với độ hoạt động hóa học của nó"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Cho thanh Zn tác dụng với dung dịch CuSO4. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Zn bị khử còn Cu2+ bị oxi hóa.",
+          "b": "Zn bị oxi hóa còn Cu2+ bị khử.",
+          "c": "Zn và Cu đều bị oxi hóa.",
+          "d": "Zn và Cu đều bị khử."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 12,
+        "question": "Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại Ba khử được nước ở điều kiện thường.",
+          "b": "Kim loại Cu tác dụng với dung dịch ZnSO4 thu được Zn.",
+          "c": "Hỗn hợp gồm Al và Zn có thể tan hết trong dịch HCl dư.",
+          "d": "Đốt nóng dây sắt trong khí Cl2 thu được FeCl2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Cho một mẩu sodium nhỏ vào cốc nước có chứa vài giọt dung dịch phenolphtalein. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sodium bị hoà tan nhanh chóng và xuất hiện bọt khí không màu.",
+          "b": "Cốc nước chuyển từ không màu sang màu xanh.",
+          "c": "Khí thoát ra trong thí nghiệm là một chất khí nhẹ hơn không khí; không cháy.",
+          "d": "Nếu thay mẩu sodium bằng mẩu potassium thì hiện tượng xảy ra tương tự."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại Na, K, Ba đều phản ứng mạnh với nước.",
+          "b": "Kim loại có nhiệt độ nóng chảy cao nhất là W.",
+          "c": "Kim loại Al tan trong dung dịch H2SO4 đặc, nguội.",
+          "d": "Dùng bột sulfur (S) để xử lý thuỷ ngân rơi vãi khi nhiệt kế bị vỡ."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Cho 3 thí nghiệm sau: - Thí nghiệm 1: Cho mẩu sodium vào nước đã thêm vài giọt dung dịch phenolphtalein. - Thí nghiệm 2: Cho một mẩu Aluminium ( nhôm) vào dung dịch hydrochloric acid loãng. - Thí nghiệm 3: Cho một mẩu đồng vào dung dịch sulfuric acid đặc. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại bị oxi hoá trong cả ba thí nghiệm trên.",
+          "b": "Cả ba thí nghiệm trên đều thu được khí không màu, nhẹ hơn không khí.",
+          "c": "Thí nghiệm 3 có sinh ra khí Z. Tỉ khối hơi của Z so với khí X thoát ra ở thí nghiệm 1 là 32.",
+          "d": "Tổng hệ số tối giản của các chất trong phương trình hoá học ở thí nghiệm 3 là 8."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Trong công nghiệp, nhôm được điều chế bằng cách điện phân nóng chảy hỗn hợp alumina (Al2O3) và cryolite (Na3AlF6) còn gọi là quy trình Hall-Héroul: 2Al2O3(l) -> 4Al(l) + 3O2(g) như hình dưới đây. Nhiệt độ nóng chảy của hỗn hợp alumina và cryolite khoảng 950oC, thấp hơn nhiều so với nhiệt độ nóng chảy của alumina (> 2000oC); ngoài ra, cryolite còn làm tăng độ dẫn điện của hỗn hợp nóng chảy. trong quá trình điện phân, cực dương làm bằng graphite bị ăn mòn và liên tục bị nhúng xuống bể điện phân. Sau một thời gian, các thanh graphite này sẽ được thay mới. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": "quizzes/images/c6_217_p3_q16.png",
+        "table_html": null,
+        "items": {
+          "a": "Nhôm kim loại được tách ra tại cathode.",
+          "b": "Cryolite được thêm vào bể điện phân giúp tiết kiệm được năng lượng, giảm chi phí sản xuất.",
+          "c": "Bên cạnh nhôm, oxygen tinh khiết cũng thu được trực tiếp từ quy trình này.",
+          "d": "Vì anode và cathode đều làm bằng graphite, nên nếu đổi chiều dòng điện (anode trở thành cathode và ngược lại) thì quy trình điện phân vẫn xảy ra bình thường."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại Fe, Al, Cu đều có thể điều chế bằng phương pháp dùng CO khử oxide kim loại tương ứng.",
+          "b": "Trong công nghiệp, kim loại Al chỉ có thể điều chế được bằng phương pháp điện phân.",
+          "c": "Để tách Ag khỏi các tạp chất Fe, Cu ta có thể cho hỗn hợp vào dung dịch AgNO3 dư.",
+          "d": "Trong công nghiệp, kim loại Na được điều chế bằng cách điện phân dung dich NaCl."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Xét trạng thái tự nhiên của kim loại. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đa số các nguyên tố kim loại tồn tại ở dạng kim loại tự do và muối không tan.",
+          "b": "Trong nước mặt và nước ngầm các nguyên tố kim loại tồn tại ở dạng cation, như Na+, Mg2+, Ca2+…",
+          "c": "Trong cơ thể sinh vật, nguyên tố calcium có trong xương và răng, các nguyên tố potassium, sắt, đồng…có trong máu.",
+          "d": "Nhôm và sắt là những nguyên tố kim loại chiếm hàm lượng cao trong vỏ trái đất."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Để tái chế nhôm, người ta có thể sử dụng phế liệu kim loại như vỏ của các lon, hộp chứa nước giải khát hay thực phẩm. Phế liệu này còn lẫn các tạp chất là các hợp chất hữu cơ và vô cơ (có trong nhãn, mác in hoặc sơn trên vỏ lon, hộp). Phế liệu được cắt, băm nhỏ rồi cho vào lò nung đến khi chảy lỏng. Phần lớn các tạp chất biến thành xỉ lỏng, nổi lên trên, được vớt ra khỏi lò. Phần còn lại trong lò là nhôm tái chế ở trạng thái nóng chảy. Lon nhôm phế liệu Những phát biểu nào sau đây là đúng hay sai?",
+        "image": "quizzes/images/c6_217_p4_q19.png",
+        "table_html": null,
+        "items": {
+          "a": "Quá trình tái chế nhôm thể hiện sự chuyển thể của nhôm lần lượt là sự nóng chảy, sự đông đặc.",
+          "b": "Có thể sử dụng nhôm tái chế theo quy trình trên để tạo dụng cụ nhà bếp, y tế…",
+          "c": "Giai đoạn cắt, băm nhỏ phế liệu nhôm trước khi nung chảy: giúp giảm bớt thể tích và tiết kiệm nhiên liệu đốt nung nóng chảy.",
+          "d": "Tái chế nhôm ít gây ô nhiễm môi trường."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Những phát biểu nào sau đây là đúng hay sai? Điện phân 200 mL dung dịch chứa hai muối Cu(NO3)2 x M và AgNO3 y M với cường độ dòng điện 0,804A. Sau thời gian điện phân là 2 giờ, khối lượng cathode tăng thêm 3,44 g và bắt đầu thoát khí.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại nào có nồng độ cao hơn sẽ được tạo thành trước.",
+          "b": "Giá trị của x và y đều bằng 0,1.",
+          "c": "Sau 2 giờ trong bình điện phân chỉ còn 1 chất tan.",
+          "d": "Số mol khí thoát ra ở anode sau 2 giờ điện phân là 0,2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Em hãy cho biết những thí nghiệm sau đây có thể tạo thành kim loại là đúng hay sai bằng cách đánh dấu √ vào bảng theo mẫu sau: Thí nghiệm Đúng Sai",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cho kim loại Zn vào dung dịch AgNO3.",
+          "b": "Cho kim loại Fe vào dung dịch Fe2(SO4)3.",
+          "c": "Cho kim loại Na vào dung dịch CuSO4.",
+          "d": "Dẫn khí CO (dư) qua bột CuO, đun nóng. e) Cho kim loại Cu vào dung dịch FeCl3 dư g) Điện phân dung dịch AgNO3 (với điện cực trơ). h) Nung nóng hỗn hợp Al và FeO (không có không khí). i) Cho kim loại Ba vào dung dịch CuSO4 dư. k) Điện phân Al2O3 nóng chảy."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Xét các phát biểu sau về tái chế kim loại. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tái chế kim loại là quá trình thu kim loại từ các phế liệu.",
+          "b": "Phế liệu kim loại là các kim loại, hợp kim có trong thiết bị máy móc, vật dụng hỏng, cũ, không còn sử dụng được nữa.",
+          "c": "Tái chế kim loại từ phế liệu kim loại góp phần bảo vệ tài nguyên và môi trường.",
+          "d": "Tái chế kim loại thường được thực hiện qua các công đoạn sau: Thu gom, phân loại phế liệu – Nghiền, băm nhỏ - Luyện kim – Tạo vật liệu – Vận chuyển."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Xét các phát biểu sau về tách kim loại. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phương pháp để tách kim loại ra khỏi hợp chất là khử cation kim loại thành nguyên tử.",
+          "b": "Phương pháp thuỷ luyện dùng để tách các kim loại hoạt động trung bình và yếu.",
+          "c": "Phương pháp thuỷ luyện cho sản phẩm có độ tinh khiết cao.",
+          "d": "Tách các kim loại nhóm IA, IIA và nhôm (aluminium) thường dùng phương pháp điện phân dung dịch."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 24,
+        "question": "Lon đồ uống làm bằng nhôm (aluminium) thường được tái chế bằng phương pháp trên theo sơ đồ sau đây: Quy trình tái chế lon nhôm phế liệu Bước 1: Lon nhôm trước tiên được phân loại từ rác thải đô thị, và cắt thành mảnh nhỏ có kích thước bằng nhau để giảm bớt thể tích và làm cho nó dễ dàng hơn cho các máy phân loại. Bước 2: Mảnh nhôm được làm sạch và bị nén chặt thành khối. Bước 3: Khối nhôm được nạp vào lò, nung nóng đến khoảng 750°C để tạo ra nhôm nóng chảy. Bước 4: Cặn bã, tạp chất được loại bỏ và cả hydrogen sinh ra cũng được loại bỏ bằng việc khử khí. Bước 5: Các mẫu được lấy để phân tích quang phổ nhằm xác định thành phần nguyên tố. Tùy vào yêu cầu sản phẩm cuối cùng mong muốn, nhôm tinh khiết cao, đồng, kẽm, mangan, silic, magiê được thêm vào để thay đổi thành phần nhằm thay đổi các đặc điểm kỹ thuật của hợp kim. Bước 6: Lò được khởi động, nhôm nóng chảy đổ ra. Quá trình này được lặp lại một lần nữa cho các đợt tiếp theo. Tùy thuộc vào sản phẩm cuối cùng, nhôm nóng chảy có thể được đúc thành thỏi, phôi, thanh, hình thành tấm lớn cho quá trình cán, phun thành bột, được chuyển đến một máy đùn hoặc vận chuyển trong trạng thái nóng chảy đến các cơ sở sản xuất để chế biến tiếp. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": "quizzes/images/c6_217_p5_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Quy trình tái chế lon nhôm phế liệu được thực hiện qua các công đoạn chính theo sơ đồ sau: Thu gom, phân loại phế liệu – Nghiền, băm nhỏ - Luyện kim – Tạo vật liệu – Vận chuyển.",
+          "b": "Mục đích ở bước 2 là để giảm thiểu thiệt hại do quá trình oxy hóa khi nấu nóng chảy bởi vì các bề mặt nhôm dễ bị khử trở lại thành aluminum oxide khi tiếp xúc với oxygen.",
+          "c": "Việc tái chế nhôm phế liệu tạo ra nhiều việc làm cho người lao động, góp phần phát triển kinh tế địa phương.",
+          "d": "Tái chế nhôm phế liệu giúp tiết kiệm nguồn tài nguyên thiên nhiên, giảm thiểu sự khai thác quặng bauxite, làm giảm tác động tiêu cực đến môi trường."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Một học sinh đã đưa ra các phương án để điều chế copper như sau. Phương án nào đúng, phương án nào sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Điện phân dung dịch CuSO4.",
+          "b": "Dùng potassium cho vào dung dịch CuSO4.",
+          "c": "Dùng thanh Fe cho vào dung dịch CuSO4.",
+          "d": "Dùng CO khử CuO ở nhiệt độ cao."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 26,
+        "question": "Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong hợp kim, kim loại chính có hàm lượng lớn nhất được gọi là kim loại cơ bản.",
+          "b": "Trong hợp kim, tên của kim loại cơ bản được sử dụng làm tên gọi của hợp kim.",
+          "c": "Trong hợp kim, kim loại cơ bản có hàm lượng lớn nhất được gọi là chất tan.",
+          "d": "Trong hợp kim, kim loại cơ bản có hàm lượng trên 90%."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 27,
+        "question": "Khung xe đạp, xe máy, ô tô hay thân vỏ máy bay thường được làm bằng hợp kim. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hợp kim là vật liệu kim loại chứa hai kim loại cơ bản và một số kim loại khác hoặc phi kim.",
+          "b": "Gang là hợp kim của iron và carbon.",
+          "c": "Nhìn chung hợp kim có tính chất hóa học khác tính chất của các đơn chất tham gia tạo thành hợp kim.",
+          "d": "Tính chất của hợp kim phụ thuộc vào thành phần của các đơn chất tham gia tạo hợp kim và cấu tạo mạng tinh thể của hợp kim."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 28,
+        "question": "Từ thời cổ đại, con người đã biết sử dụng hợp kim để làm công cụ lao động và vũ khí",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hợp kim là hỗn hợp rắn của nhiều nguyên tố kim loại.",
+          "b": "Hợp kim của nhôm cứng, nhẹ và bền thường được sử dụng trong ngành công nghiệp chế tạo máy bay",
+          "c": "Hợp kim thường được điều chế bằng cách nung chảy các thành phần rồi để nguội",
+          "d": "Tính chất của hợp kim phụ thuộc vào thành phần và cấu tạo của hợp kim."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Từ thời cổ đại, con người đã biết sử dụng hợp kim để làm công cụ lao động và chế tạo vũ khí. Ngày nay, hợp kim được sử dụng rộng rãi trong đời sống và sản xuất. Trong lĩnh vực chế tạo máy bay, ô tô,... sử dụng những hợp kim nhẹ, bền, chịu nhiệt,... Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hợp kim là vật liệu kim loại chứa một kim loại cơ bản và một số kim loại khác hoặc phi kim.",
+          "b": "Vàng tây có thành phần chính là Au-Cu, vàng tây là một hợp kim.",
+          "c": "Khi để trong không khí, bề mặt của lá nhôm bị oxygen hoá tạo lớp phủ oxide. Trong trường hợp này lá nhôm trở thành hợp kim.",
+          "d": "Nếu thả một mẩu thép vào dung dịch HNO3 loãng thì có thể thu được hỗn hợp khí chứa NO và CO2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 30,
+        "question": "Em hãy cho biết những thí nghiệm sau đây Fe bị ăn mòn điện hoá là đúng hay sai bằng cách đánh dấu vào bảng theo mẫu sau: Thí nghiệm Đúng Sai",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thả một viên sắt vào dung dịch HCl.",
+          "b": "Thả một viên sắt vào dung dịch FeCl3.",
+          "c": "Thả một viên sắt vào dung dịch Cu(NO3)2.",
+          "d": "Đốt một dây sắt trong bình kín chứa đầy khí O2. e) Nối một dây nickel với một dây sắt rồi để trong không khí ẩm. g) Thả một viên sắt vào dung dịch chứa đồng thời CuSO4 và HCl loãng."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 31,
+        "question": "Hằng năm, sự ăn mòn kim loại làm tổn thất nhiều về kinh tế, thậm chí gây nguy hiểm cho người lao động khi vận hành các thiết bị máy móc tại các công trình dân dụng, công nghiệp, nông nghiệp,… Những phát biểu nào sau đây là đúng hay sai?",
+        "image": "quizzes/images/c6_217_p6_q31.png",
+        "table_html": null,
+        "items": {
+          "a": "Ăn mòn kim loại là sự phá hủy kim loại hoặc hợp kim do tác dụng của các chất trong môi trường.",
+          "b": "Phản ứng xảy ra trong quá trình ăn mòn kim loại thuộc loại phản ứng oxi hóa – khử.",
+          "c": "Trong hình ảnh trên, thép bị ăn mòn điện hoá, Fe là anode và bị khử.",
+          "d": "Để lâu miếng gang trong không khí khô thì xảy ra ăn mòn điện hoá."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 32,
+        "question": "Thực hiện thí nghiệm như hình vẽ bên dưới. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": "quizzes/images/c6_217_p7_q32.png",
+        "table_html": null,
+        "items": {
+          "a": "Thí nghiệm trên mô tả cho quá trình ăn mòn điện hóa học.",
+          "b": "Thanh Zn bị tan dần và khí hydrogen chỉ thoát ra ở phía thanh Zn.",
+          "c": "Thanh Zn là cực âm và thanh Cu là cực dương của pin điện.",
+          "d": "Nếu thay dung dịch H2SO4 loãng bằng dung dịch NaOH thì xảy ra ăn mòn hoá học."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 33,
+        "question": "Vỏ tàu thép được gắn những khối Zn như hình ảnh dưới đây: Những phát biểu nào sau đây là đúng hay sai?",
+        "image": "quizzes/images/c6_217_p7_q33.png",
+        "table_html": null,
+        "items": {
+          "a": "Vỏ tàu biển được làm từ hợp kim của Fe.",
+          "b": "Vỏ tàu thép được gắn Zn, nếu xảy ra ăn mòn kim loại thì Zn bị ăn mòn hoá học.",
+          "c": "Gắn Zn vào vỏ tàu thép, người ta đã vận dụng phương pháp điện hoá để chống ăn mòn kim loại.",
+          "d": "Có thể thay tấm Zn bằng tấm Ni hoặc tấm Cu."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 34,
+        "question": "Tiến hành thí nghiệm theo các bước sau đây: - Bước 1: Nhỏ vào ba ống nghiệm, mỗi ống nghiệm 3 ml dung dịch HCl loãng cùng nồng độ. - Bước 2: Cho lần lượt mẫu Al, mẫu Fe, mẫu Cu có số mol bằng nhau vào 3 ống nghiệm. - Bước 3: Nhỏ tiếp vài giọt dung dịch CuSO4 vào các ống nghiệm. Những phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khí H2 thoát ở 2 ống nghiệm chứa Al và Fe; Al và Fe bị ăn mòn hoá học.",
+          "b": "Mẫu Fe bị hòa tan nhanh hơn so với mẫu Al.",
+          "c": "Ở bước 3, Al, Fe bị ăn mòn điện hoá, Cu bị ăn mòn hoá học.",
+          "d": "Ở bước 3, khí thoát ra nhanh hơn so với ở bước 2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 35,
+        "question": "Em hãy cho biết những thí nghiệm sau đây xảy ra ăn mòn điện hoá là đúng hay sai bằng cách đánh dấu vào bảng theo mẫu sau: Thí nghiệm Đúng Sai",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ngâm lá đồng trong dung dịch AgNO3.",
+          "b": "Ngâm lá kẽm trong dung dịch HCl loãng.",
+          "c": "Ngâm lá nhôm trong dung dịch NaOH.",
+          "d": "Ngâm lá sắt được quấn dây đồng trong dung dịch HCl. e) Đặt một vật bằng gang ngoài không khí ẩm. g) Ngâm một miếng đồng vào dung dịch Fe2(SO4)3. h) Nhúng sợi dây bạc trong dung dịch HNO3. i) Đốt bột nhôm trong khí O2. k) Cho thanh sắt tiếp xúc với thanh đồng rồi đồng thời nhúng vào dung dịch HCl. l) Thanh kẽm nhúng trong dung dịch CuSO4. m) Nhúng thanh thép vào dung dịch HNO3 loãng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      }
+    ]
+  }
+}

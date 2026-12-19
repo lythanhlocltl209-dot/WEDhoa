@@ -61,9 +61,9 @@ Nhờ cấu hình `Cache-Control: public, max-age=0, must-revalidate` trong [`ve
 
 ## 3. Thêm Đề Thi / Bộ Luyện Tập Số Hóa (`quizzes/`)
 
-Hệ thống **Làm bài / Phòng thi Native** đọc câu hỏi từ `./quizzes/<lesson_id>.json` và kiểm tra danh mục tại `./quizzes/index.json`:
+Hệ thống **Làm bài / Phòng thi Native** hiện đã tích hợp **148 đề** (**6.756 câu**, **1.003 ảnh PNG** tại `quizzes/images/`): C1 (30), C2 (21), C3 (15), C4 (11), C5 (17), C6 (10), C7 (8), C8 (2), HK1 (32: 18 đề `hk1` + 14 đề `hk1_2526`), và 2 đề mẫu (`_demo`, `_demo_practice`).
 
-1. Lấy `id` của bài học trong `hoa12.json` (ví dụ `c1_8`, `s100_hc_10`, `thuc_chien_5`...).
+1. Lấy `id` của bài học trong `hoa12.json` (ví dụ `c1_8`, `c2_67`, `c5_174`...).
 2. Tạo tệp `quizzes/<lesson_id>.json` theo cấu trúc mẫu của [`quizzes/_demo.json`](./quizzes/_demo.json) (đề thi 3 phần `mode: "exam"`, `scoring_mode: "bgd"`) hoặc [`quizzes/_demo_practice.json`](./quizzes/_demo_practice.json) (bộ luyện chuyên đề `mode: "practice"`, `duration_minutes: null`, `scoring_mode: "scale_10"`). Các phần rỗng sẽ tự động ẩn trên giao diện.
 3. Khai báo `<lesson_id>` vào [`quizzes/index.json`](./quizzes/index.json) để nút **`Làm bài` / `Phòng thi`** của bài học đó tự động bật sáng.
 

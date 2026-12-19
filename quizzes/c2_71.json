@@ -1,0 +1,361 @@
+{
+  "lesson_id": "c2_71",
+  "section": "c2",
+  "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 02",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Carbohydrate nào sau đây thuộc loại disaccharide?",
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Amylose.",
+          "C": "Cellulose.",
+          "D": "Glucose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Một phân tử saccharose có",
+        "table_html": null,
+        "options": {
+          "A": "một đơn vị β-glucose và một đơn vị β-fructose.",
+          "B": "một đơn vị β-glucose và một đơn vị α-fructose.",
+          "C": "hai đơn vị α-glucose.",
+          "D": "một đơn vị α-glucose và một đơn vị β-fructose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Tại một nhà máy rượu, cứ 10 tấn tinh bột sẽ sản xuất được 1,5 tấn ethanol nguyên chất. Hiệu suất cả quá trình điều chế là",
+        "table_html": null,
+        "options": {
+          "A": "26,4%.",
+          "B": "15,0%.",
+          "C": "85,0%.",
+          "D": "32,7%."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Cho các chất: Glucose; fructose; saccharose; tinh bột; cellulose; benzyl acetate; glycerol. Số chất có thể tham gia phản ứng thủy phân trong môi trường acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "6."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Carbohydrate nào dưới đây không có nhóm -OH hemiacetal (hoặc hemikatal)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Saccharose.",
+          "D": "Maltose"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Maltose là một loại disaccharide có nhiều trong mạch nha. Công thức phân tử của maltose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H12O6.",
+          "B": "(C6H10O5)n",
+          "C": "C12H22O11.",
+          "D": "C3H6O2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Đơn vị glucose và đơn vị fructose trong phân tử saccharose liên kết với nhau qua nguyên tử",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "hydrogen.",
+          "B": "nitrogen.",
+          "C": "carbon.",
+          "D": "oxygen."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Khi thủy phân saccharose thì thu được sản phẩm là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethanol.",
+          "B": "glucose và fructose.",
+          "C": "glucose.",
+          "D": "fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Cellulose thuộc loại polysaccharide, là thành phần chính tạo nên màng tế bào thực vật, có nhiều trong gỗ, bông gòn. Công thức của cellulose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(C6H10O5)n.",
+          "B": "C12H22O11.",
+          "C": "C6H12O6.",
+          "D": "C2H4O2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Polymer thiên nhiên X được sinh ra trong quá trình quang hợp của cây xanh. Ở nhiệt độ thường, X tạo với dung dịch iodine hợp chất có màu xanh tím. Polymer X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh bột.",
+          "B": "cellulose.",
+          "C": "saccharose.",
+          "D": "glicogen."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Trong tinh bột chứa khoảng 20% phần có khả năng tan trong nước, đó là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Amylopectin",
+          "B": "Amylose.",
+          "C": "Glucose.",
+          "D": "Fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Trong dãy các chất sau: acetic acid, glycerol, glucose, ethyl alcohol, cellulose. Số chất hòa tan được Cu(OH)2 ở nhiệt độ thường là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "5.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Cho vào ống nghiệm 3 – 4 giọt dung dịch CuSO4 2% và 2 – 3 giọt dung dịch NaOH 10%. Tiếp tục nhỏ 2 – 3 giọt dung dịch chất X vào ống nghiệm, lắc nhẹ, thu được dung dịch màu xanh lam. Chất X không thể là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glycerol.",
+          "B": "Saccharose.",
+          "C": "ethylene glycol.",
+          "D": "ethanol."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Lên men 90 gam glucose thành ethanol với hiệu suất 70%, thu được V lít khí CO2 (đkc). Giá trị V là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "24,79.",
+          "B": "17,353.",
+          "C": "34,706.",
+          "D": "11,20."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Amylose và amylopectin đều được cấu tạo từ các gốc α-glucose.",
+          "B": "Glucose và fructose đều chỉ tồn tại ở dạng mạch hở.",
+          "C": "Glucose và fructose đều có phản ứng với nước bromine.",
+          "D": "Thủy phân phenyl acetate và benzyl formate đều thu được phenol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Cho các phát biểu sau: (a) Thủy phân hoàn toàn tinh bột thu được glucose. (b) Fructose là chất rắn, có vị ngọt ở điều kiện thường. (c) Cellulose trinitrate được dùng làm thuốc súng không khói. (d) Amylose có mạch carbon phân nhánh. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "1.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Cho sơ đồ phản ứng: Cellulose o HO H , t X men röôïu Y men giaám Z Y T. Công thức của T là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH.",
+          "B": "CH3COOC2H5.",
+          "C": "C2H5COOH.",
+          "D": "C2H5COOCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho 1,8 gam fructose (C6H12O6) tác dụng hết với lượng dư dung dịch AgNO3 trong NH3, thu được m gam Ag. Giá trị của m là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3,24.",
+          "B": "1,08.",
+          "C": "2,16.",
+          "D": "4,32."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Saccharose có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt. Công thức cấu tạo của saccharose được cho ở hình dưới đây.",
+        "image": "quizzes/images/c2_71_p2_q1.png",
+        "table_html": null,
+        "items": {
+          "a": "Saccharose cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose.",
+          "b": "Trong phân tử saccharose có chứa liên kết α-1,4-glycoside.",
+          "c": "Phân tử saccharose thuộc vào disaccharide.",
+          "d": "Phân tử saccharose thể hiện tính chất của polyalcohol."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Melibiose là một disaccharide có vị ngọt gấp 30 lần saccharose có công thức cấu tạo như sau:",
+        "image": "quizzes/images/c2_71_p2_q2.png",
+        "table_html": null,
+        "items": {
+          "a": "Melibiose được cấu tạo nên từ hai đơn vị monosaccharide liên kết với nhau qua liên kết α-1,4- glycoside.",
+          "b": "Melibiose được cấu tạo nên từ một đơn vị glucose và một đơn vị fructose.",
+          "c": "Melibiose tham gia phản ứng với Cu(OH)2 cho dung dịch có màu xanh lam.",
+          "d": "Ở dạng mạch hở, melibiose có chứa nhóm chức aldehyde."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Carbohydrate là những hợp chất hữu cơ tạp chức và thường có công thức chung là Cn(H2O)m. Carbohydrate được chia thành 3 nhóm chính gồm monosaccharide, disaccharide, polysaccharide. Công thức của một số carbohydrate được cho dưới đây: Chất (1) Chất (2) Chất (3)",
+        "image": "quizzes/images/c2_71_p3_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Chất (2) và (3) thuộc vào polysaccharide.",
+          "b": "Chất (2) và (3) có cùng công thức dạng Cn(H2O)m.",
+          "c": "Chất (2) được cấu tạo nên từ 2 đơn vị của chất số (1).",
+          "d": "Chất (2), (3) được tạo nên từ các đơn vị monosaccharide thông qua liên kết α-1,4-glycoside."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Tiến hành thí nghiệm như sau: Bước 1: Cho khoảng 2 mL dung dịch AgNO3 1% vào ống nghiệm, thêm từ từ dung dịch ammonia 5%, lắc đều đến khi kết tủa tan hết. Bước 2: Thêm vào ống nghiệm khoảng 2 mL dung dịch glucose 2%, lắc đều. Sau đó, ngâm ống nghiệm vào cốc thuỷ tinh chứa nước nóng trong vài phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thí nghiệm trên chứng minh glucose có tính chất của aldehyde.",
+          "b": "Trong thí nghiệm trên, glucose đóng vai trò là chất bị khử.",
+          "c": "Sau bước 2, thấy có lớp kim loại màu trắng bạc bám lên thành ống nghiệm.",
+          "d": "Thay glucose bằng fructose thấy hiện tượng xảy ra tương tự, chứng tỏ fructose có nhóm chức của aldehyde."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các chất: methanol, glycerol, glucose, maltose, acetic acid, fructose, cellulose. Có bao nhiêu chất thuộc loại carbohydrate?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 2,
+        "question": "Cho các tính chất hoặc thuộc tính sau: (1) là chất rắn. (2) tan tốt trong nước và tạo dung dịch có vị ngọt; (3) phản ứng với Cu(OH)2 trong NaOH ở nhiệt độ thường; (4) tồn tại ở dạng mạch vòng và mạch hở; (5) có phản ứng với thuốc thử Tollens. (6) thủy phân trong môi trường acid thu được glucose và fructose. Có bao nhiêu tính chất đúng với saccharose?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Cho sơ đồ phản ứng sau: (a) C6H12O6 men X + CO2; (b) X + O2 ot Y + H2O; (c) X + Y oH , t Z + H2O. Khối lượng phân tử của Z là bao nhiêu?",
+        "table_html": null,
+        "answer": "88"
+      },
+      {
+        "id": 4,
+        "question": "Lên men 162 gam bột nếp (chứa 80% tinh bột). Hiệu suất quá trình lên men là 55%. Lượng ethanol thu được đem pha loãng thành V lít alcohol 23o. Biết khối lượng riêng của alcohol nguyên chất là 0,8g/mL. Giá trị của V là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "0,22"
+      },
+      {
+        "id": 5,
+        "question": "Để tráng một số lượng gương soi có diện tích bề mặt 0,35 m2 với độ dày 0,1 m người ta đun nóng dung dịch chứa 30,6 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm3, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "80"
+      },
+      {
+        "id": 6,
+        "question": "Phản ứng tổng hợp glucose trong cây xanh cần được cung cấp năng lượng là 2813 kJ cho mỗi mol glucose tạo thành. 6CO2 + 6H2O as chÊt diÖp lôc -> C6H12O6 + 6O2 Nếu trong một phút, mỗi cm2 lá xanh nhận được khoảng 2,09 J năng lượng mặt trời, nhưng chỉ 10% được sử dụng vào phản ứng tổng hợp glucose. Với một ngày nắng (từ 6h00 – 17h00) diện tích lá xanh là 1 m2, lượng glucose tổng hợp được bao nhiêu? (Làm tròn thành giá trị nguyên gần nhất)",
+        "image": null,
+        "table_html": null,
+        "answer": "88"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

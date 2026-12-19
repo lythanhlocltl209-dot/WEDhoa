@@ -1,0 +1,796 @@
+{
+  "lesson_id": "c2_90",
+  "section": "c2",
+  "title": "TỔNG ÔN CARBOHYDRATE PHẦN 2-KHÓA ĐOM ĐÓM",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "complete",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Số nguyên tử carbon trong phân tử saccharose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6.",
+          "B": "5.",
+          "C": "12.",
+          "D": "10."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Số nguyên tử oxygen trong phân tử saccharose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "12.",
+          "B": "11.",
+          "C": "6.",
+          "D": "5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Đường mía là loại đường nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose.",
+          "B": "Glucose.",
+          "C": "Fructose.",
+          "D": "Saccharose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Chất thuộc loại disaccharide là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "saccharose.",
+          "C": "cellulose.",
+          "D": "fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Saccharose là một disaccharide tạo bởi hai đơn vị",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "α-glucose và β-fructose nối với nhau bởi liên kết α-1,2-glycoside.",
+          "B": "α-glucose nối với nhau bởi liên kết α-1,4-glycoside.",
+          "C": "β-glucose nối với nhau bởi liên kết β-1,4-glycoside.",
+          "D": "β-galactose và β-glucose và nối với nhau bởi liên kết β-1,4-glycoside."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Phân tử maltose được tạo bởi",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "một gốc glucose và một gốc maltose.",
+          "B": "hai gốc fructose.",
+          "C": "một gốc glucose và một gốc fructose.",
+          "D": "hai gốc glucose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Carbohydrate nào dưới đây không có nhóm –OH hemiacetal hoặc nhóm –OH hemiketal?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose.",
+          "B": "Fructose.",
+          "C": "Saccharose.",
+          "D": "Glucose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Maltose được tạo ra từ quá trình nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thuỷ phân saccharose.",
+          "B": "Thuỷ phân tinh bột.",
+          "C": "Kết hợp glucose và fructose.",
+          "D": "Lên men ethanol."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Saccharose thường được tìm thấy trong loại thực vật nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cây đậu nành.",
+          "B": "Cây lúa mì.",
+          "C": "Củ cải đường.",
+          "D": "Cây cà phê."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Cho các tính chất sau: (1) có vị ngọt, dễ tan trong nước; (2) có phản ứng tráng bạc; (3) bị thuỷ phân trong môi trường acid; (4) hoà tan Cu(OH)2 thành dung dịch màu xanh lam. Số tính chất đúng với maltose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Carbohydrate E có các đặc điểm: (1) là chất rắn kết tinh, có vị ngọt; (2) phân tử có nhiều nhóm –OH alcohol; (3) phân tử có liên kết glycoside nối hai gốc monosaccharide khác nhau; (4) hoà tan Cu(OH)2 tạo dung dịch màu xanh lam. Carbohydrate E là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "fructose.",
+          "B": "glycerol.",
+          "C": "glucose.",
+          "D": "saccharose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Saccharose tham gia phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng với thuốc thử Tollens.",
+          "B": "Phản ứng với nước bromine.",
+          "C": "Phản ứng với Cu(OH)2 tạo dung dịch màu xanh lam.",
+          "D": "Phản ứng thuỷ phân trong môi trường kiềm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Phản ứng đặc trưng của maltose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "phản ứng với dung dịch NaOH.",
+          "B": "phản ứng màu với iodine.",
+          "C": "phản ứng thuỷ phân tạo ra glucose.",
+          "D": "phản ứng lên men trực tiếp tạo ra ethanol."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Saccharose và maltose đều tham gia phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng với thuốc thử Tollens.",
+          "B": "Phản ứng thuỷ phân trong môi trường acid.",
+          "C": "Phản ứng với dung dịch nước bromine.",
+          "D": "Phản ứng với Cu(OH)2 tạo kết tủa đỏ gạch."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Sự khác nhau về tính chất hóa học của maltose với saccharose thể hiện ở phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tác dụng với dung dịch nước bromine.",
+          "B": "Tác dụng với Cu(OH)2 ở nhiệt độ thường.",
+          "C": "Tác dụng với acetic anhydride ((CH3CO)2O).",
+          "D": "Tác dụng với H2O (H+, to)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Chất nào dưới đây không có phản ứng tráng bạc khi cho phản ứng với thuốc thử Tollens?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Glucose.",
+          "C": "Maltose.",
+          "D": "Fructose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Saccharose tham gia phản ứng hóa học nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng tráng gương.",
+          "B": "Phản ứng thủy phân.",
+          "C": "Phản ứng xà phòng hóa.",
+          "D": "Phản ứng ester hóa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Khi thuỷ phân saccharose, sản phẩm thu được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose và fructose.",
+          "B": "glucose.",
+          "C": "fructose.",
+          "D": "tinh bột."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "question": "Để phân biệt saccharose và glucose người ta dùng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "dung dịch H2SO4 loãng.",
+          "B": "dung dịch NaOH.",
+          "C": "dung dịch AgNO3/NH3.",
+          "D": "Na kim loại."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "Khi nghiên cứu carbohydrate X ta nhận thấy: - X không tráng gương, chỉ tồn tại ở dạng vòng; - X thuỷ phân trong nước được hai sản phẩm. Vậy X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "fructose.",
+          "B": "saccharose.",
+          "C": "cellulose.",
+          "D": "tinh bột."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Khi cho dung dịch saccharose vào ống nghiệm chứa Cu(OH)2/NaOH, lắc nhẹ ống nghiệm thì thấy có hiện tượng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kim loại màu vàng sáng bám trên bề mặt ống nghiệm.",
+          "B": "Kết tủa màu đỏ gạch xuất hiện trong ống nghiệm.",
+          "C": "Dung dịch trở nên đồng nhất và có màu xanh lam.",
+          "D": "Chất lỏng trong ống nghiệm tách thành hai lớp và xuất hiện kết tủa màu xanh nhạt lắng xuống đáy ống nghiệm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 22,
+        "question": "Chất X có các đặc điểm sau: phân tử có nhiều nhóm –OH, có vị ngọt, hoà tan Cu(OH)2 ở nhiệt độ thường, phân tử có liên kết glycoside, làm mất màu nước bromine. Chất X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cellulose.",
+          "B": "maltose.",
+          "C": "glucose.",
+          "D": "saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "question": "Chất nào dưới đây khi cho vào dung dịch AgNO3 trong NH3 dư, đun nóng, không xảy ra phản ứng tráng bạc?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose.",
+          "B": "Fructose.",
+          "C": "Saccharose.",
+          "D": "Glucose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 24,
+        "question": "Người ta nhận thấy khi đun nước đường (dung dịch saccharose) có thêm một ít nước chanh thì dung dịch thu được sẽ ngọt hơn. Nguyên nhân của hiện tượng trên là vì nước chanh có thành phần chủ yếu là citric acid, đóng vai trò xúc tác cho quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "thủy phân saccharose thành glucose và fructose, trong đó glucose là một carbohydrate có vị ngọt hơn saccharose.",
+          "B": "lên men saccharose thành alcohol có vị ngọt hơn saccharose.",
+          "C": "chuyển hóa saccharose thành maltose là một carbohydrate có vị ngọt hơn saccharose.",
+          "D": "thủy phân saccharose thành fructose và glucose, trong đó fructose là một carbohydrate có vị ngọt hơn saccharose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 25,
+        "question": "Dãy các chất nào dưới đây đều phản ứng được với Cu(OH)2 ở điều kiện thường?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethylene glycol, glycerol và ethyl alcohol.",
+          "B": "Glucose, glycerol và saccharose.",
+          "C": "Glucose, glycerol và methyl acetate.",
+          "D": "Glycerol, glucose và ethyl acetate. Khóa học online-Thầy Phạm Văn Trọng Trang 3"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Dung dịch chất nào sau đây hòa tan Cu(OH)2, thu được dung dịch có màu xanh lam?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Ethyl alcohol.",
+          "C": "Propan-1,3-diol.",
+          "D": "Anbumin."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "Cho cấu trúc phân tử của một carbohydrate như sau: Liên kết glycoside là liên kết nào?",
+        "image": "quizzes/images/c2_90_p3_q27.png",
+        "table_html": null,
+        "options": {
+          "A": "Liên kết (z).",
+          "B": "Liên kết (x).",
+          "C": "Liên kết (y).",
+          "D": "Liên kết (t)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 28,
+        "question": "Dung dịch nước của một carbohydrate X có 3 tính chất sau: (a) Hòa tan Cu(OH)2 tạo ra dung dịch có màu xanh lam. (b) Không cho kết tủa bạc khi tác dụng với thuốc thử Tollens. (c) Đun nóng với acid loãng, sản phẩm tạo được kết tủa Cu2O với tác nhân Cu(OH)2. Vậy X có thể là dung dịch của chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Maltose.",
+          "D": "Cellulose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 29,
+        "question": "Cho các đặc điểm sau: (1) có nhiều nhóm –OH trong phân tử; (2) có liên kết glycoside; (3) là chất rắn kết tinh, không màu; (4) có công thức phân tử dạng Cn(H2O)m. Số đặc điểm đúng với cả phân tử glucose và saccharose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "Khi tồn tại ở dạng mạch vòng, các carbohydrate có vị ngọt và có nhóm –OH hemiacetal hoặc –OH hemiketal trong phân tử được gọi là đường khử; ngược lại khi phân tử các chất này không có nhóm –OH hemiacetal hoặc –OH hemiketal, chúng được gọi là đường không có tính khử. Trong các đường saccharose, maltose, glucose, fructose, đường không có tính khử là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "saccharose.",
+          "B": "glucose.",
+          "C": "maltose.",
+          "D": "fructose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "Khi đun nóng dung dịch chứa carbohydrate X và Cu(OH)2 trong môi trường kiềm, X có phản ứng với Cu(OH)2 tạo kết tủa đỏ gạch. X không thể là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "saccharose.",
+          "B": "glucose.",
+          "C": "fructose.",
+          "D": "maltose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "Cho các dung dịch sau: saccharose, glucose, acetaldehyde, maltose, glycerol, ethylene glycol, methanol. Số lượng dung dịch có thể hoà tan Cu(OH)2 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "5.",
+          "C": "6.",
+          "D": "7."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "question": "Cặp chất nào sau đây có thể phân biệt được bằng thuốc thử Tollens?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose và maltose.",
+          "B": "Tinh bột và cellulose.",
+          "C": "Saccharose và maltose.",
+          "D": "Glucose và fructose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "Để nhận biết 3 dung dịch: glucose, ethyl alcohol, saccharose đựng riêng biệt trong 3 lọ mất nhãn, ta dùng thuốc thử là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu(OH)2/OH–.",
+          "B": "Na.",
+          "C": "dung dịch AgNO3/NH3.",
+          "D": "CH3OH/HCl."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "question": "Một carbohydrate (Z) có các phản ứng diễn ra theo sơ đồ chuyển hóa sau: Z 2Cu(OH) /NaOH -> dung dịch xanh lam ot -> kết tủa đỏ gạch Vậy, Z không thể là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "saccharose.",
+          "C": "fructose.",
+          "D": "maltose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose và saccharose đều là carbohydrate.",
+          "B": "Trong dung dịch, glucose và fructose đều hòa tan được Cu(OH)2.",
+          "C": "Glucose và saccharose đều có phản ứng tráng bạc.",
+          "D": "Glucose và fructose là đồng phân của nhau."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose không có nhóm −OH hemiacetal.",
+          "B": "Một phân tử saccharose gồm hai đơn vị α-glucose.",
+          "C": "Hai đơn vị α-glucose trong maltose liên kết với nhau bằng liên kết α-1,2-glycoside.",
+          "D": "Saccharose và maltose có cùng công thức phân tử."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 38,
+        "question": "Saccharose là một disaccharide. Phát biểu nào sau đây về saccharose là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose không bị thuỷ phân trong môi trường acid.",
+          "B": "Thuỷ phân saccharose chỉ thu được glucose.",
+          "C": "Thuỷ phân saccharose thu được cả glucose và fructose.",
+          "D": "Thuỷ phân saccharose chỉ thu được fructose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Một disaccharide X tác dụng với dung dịch AgNO3/NH3. Thuỷ phân X (xúc tác acid) thu được một monosaccharide Y duy nhất. Dung dịch Y vừa làm mất màu dung dịch bromine, vừa tạo kết tủa Ag với thuốc thử Tollens. Phát biểu nào sau đây về X và Y là không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Y thuộc loại hợp chất 2,3,4,5,6-pentahydroxyhexanal.",
+          "B": "Giữa 2 đơn vị monosaccharide có liên kết α -1,4-glycoside.",
+          "C": "Trong dung dịch Y có chứa fructose.",
+          "D": "X là maltose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 40,
+        "question": "Cho các phát biểu sau: (a) Ở điều kiện thường, maltose và saccharose đều là những chất rắn, dễ tan trong nước; (b) Saccharose bị hóa đen trong H2SO4 đặc; (c) Trong công nghiệp dược phẩm, saccharose được dùng để pha chế thuốc. (d) Maltose được sử dụng trong công nghiệp sản xuất bia. Có bao nhiêu phát biểu đúng trong các phát biểu trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "Saccharose và maltose đều có công thức phân tử là C12H22O11. Cho các phát biểu sau: (1) Ở dạng mạch vòng, số nhóm -OH trong saccharose và maltose bằng nhau. (2) Hai gốc monosaccharide trong saccharose liên kết với nhau qua nguyên tử oxygen bằng liên kết α-1,2-glycoside. (3) Hai gốc monosaccharide trong maltose liên kết với nhau qua nguyên tử oxygen bằng liên kết α-1,4-glycoside. (4) Saccharose và maltose đều có tính chất của polyalcohol và đều có phản ứng thủy phân. Trong các phát biểu trên, có bao nhiêu phát biểu đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 42,
+        "question": "Cho các phát biểu sau: (a) Saccharose là một monosaccharide. (b) Saccharose là chất rắn, vị ngọt, tan tốt trong nước ở điều kiện thường. (c) Maltose là đồng phân của saccharose. (d) Maltose có vị ngọt hơn glucose. (e) Saccharose và maltose đều có cấu tạo dạng mạch hở và mạch vòng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "Cho cấu tạo dạng mạch vòng của saccharose và maltose như sau: Khóa học online-Thầy Phạm Văn Trọng Trang 5 Nhận định nào sau đây đúng?",
+        "image": "quizzes/images/c2_90_p5_q43.png",
+        "table_html": null,
+        "options": {
+          "A": "Maltose và saccharose đều có dạng mở vòng.",
+          "B": "Nhóm OH (X) trong công thức maltose là nhóm OH hemiacetal.",
+          "C": "Nhóm OH (Y) trong công thức saccharose là nhóm OH hemiketal.",
+          "D": "Saccharose và maltose đều có 7 nhóm OH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 44,
+        "question": "Cho các carbohydrate sau: glucose, fructose, saccharose và maltose. Số carbohydrate có khả năng mở vòng trong dung dịch nước là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 45,
+        "question": "Cho các thuốc thử và điều kiện thực hiện tương ứng: (1) AgNO3 trong NH3, đun nóng; (2) Cu(OH)2 trong NaOH, đun nóng; (3) Cu(OH)2 ở điều kiện thường; (4) nước bromine ở điều kiện thường. Có thể phân biệt 2 dung dịch maltose và saccarozơ chỉ bằng bằng một thuốc thử X. Trong 4 thuốc thử trên, có bao nhiêu thuốc thử có thể là X?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 46,
+        "question": "Cho các tính chất sau: (1) có vị ngọt, (2) dễ tan trong nước, (3) có phản ứng tráng bạc, (4) bị thủy phân trong môi trường acid, (5) hòa tan Cu(OH)2 thành dung dịch màu xanh lam. Số tính chất đúng với saccharose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "Melibiose là một disaccharide có vị ngọt gấp 30 lần saccharose có công thức cấu tạo như sau: Cho các phát biểu sau: (a) Melibiose được cấu tạo nên từ hai đơn vị monosaccharide liên kết với nhau qua liên kết α-1,4- glycoside. (b) Melibiose được cấu tạo nên từ một đơn vị glucose và một đơn vị fructose. (c) Melibiose tham gia phản ứng với Cu(OH)2 cho dung dịch có màu xanh lam. (d) Ở dạng mạch hở, melibiose có chứa nhóm chức aldehyde. Số phát biểu đúng là?",
+        "image": "quizzes/images/c2_90_p5_q47.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 48,
+        "question": "Saccharose có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt. Công thức cấu tạo của saccharose được cho ở hình dưới đây. Cho các phát biểu sau: (a) Saccharose cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose. (b) Trong phân tử saccharose có chứa liên kết α-1,4-glycoside. (c) Phân tử saccharose thuộc vào disaccharide. (d) Phân tử saccharose thể hiện tính chất của polyalcohol. Số phát biểu đúng là?",
+        "image": "quizzes/images/c2_90_p6_q48.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 49,
+        "question": "Saccharose được cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose. Công thức cấu tạo của saccharose như hình dưới: Cho các phát biểu sau: (a) Saccharose là một polysaccharide có công thức phân tử là C12H22O11. (b) Các đơn vị α-glucose và β-fructose liên kết với nhau qua liên kết α-1,2-glycoside. (c) Do được cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose, vì vậy saccharose có khả năng tham gia phản ứng với thuốc thử Tollens. (d) Nhóm –OH ở vị trí C4 (đơn vị α-glucose) là nhóm –OH hemiacetal. Số phát biểu đúng là?",
+        "image": "quizzes/images/c2_90_p6_q49.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 50,
+        "question": "Carbohydrate là những hợp chất hữu cơ tạp chức và thường có công thức chung là Cn(H2O)m. Carbohydrate được chia thành 3 nhóm chính gồm monosaccharide, disaccharide, polysaccharide. Công thức của một số carbohydrate được cho dưới đây: Chất (1) Chất (2) Chất (3) Cho các phát biểu sau: (a) Chất (2) và (3) thuộc vào polysaccharide. (b) Chất (2) và (3) có cùng công thức dạng Cn(H2O)m. (c) Chất (2) được cấu tạo nên từ 2 đơn vị của chất số (1). (d) Chất (2), (3) được tạo nên từ các đơn vị monosaccharide thông qua liên kết α-1,4- glycoside. Số phát biểu đúng là?",
+        "image": "quizzes/images/c2_90_p6_q50.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4. Khóa học online-Thầy Phạm Văn Trọng Trang 7"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 51,
+        "question": "Phân tử maltose được tạo bởi hai đơn vị glucose, liên kết với nhau qua nguyên tử oxygen giữa C1 của đơn vị glucose này và C4 của đơn vị glucose kia. Công thức cấu tạo của maltose như hình dưới: Cho các phát biểu sau: (a) Maltose là một disaccharide có công thức phân tử là C12H22O11. (b) Hai đơn vị glucose liên kết với nhau qua liên kết α-1,4-glycoside. (c) Dạng mở vòng, maltose chứa nhóm –CH=O, vì vậy maltose có khả năng tham gia phản ứng với thuốc thử Tollens. (d) Dạng mạch vòng, nhóm –OH ở vị trí C1 và C4 là nhóm –OH hemiacetal. Số phát biểu đúng là?",
+        "image": "quizzes/images/c2_90_p7_q51.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 52,
+        "question": "Cho sơ đồ phản ứng (X, Y, Z, T là các chất hữu cơ khác nhau): Saccharose + H2O, H +, t o X Y AgNO3/NH3+ + Br2 + H2O T Z (a) Có thể phân biệt X và Y bằng thuốc thử Tollens. (b) X, Y, Z, T đều có nhiều nhóm hydroxyl trong phân tử. (c) Từ T có thể chuyển hóa thành Z bằng một phản ứng. (d) Chất X tác dụng với nước bromine tạo ra Z. Số phát biểu đúng là?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B",
+        "key_note": "Sơ đồ phản ứng bị nén text OCR; hiểu theo sơ đồ chuẩn: X = glucose, Y = fructose, X + Br2/H2O -> Z (gluconic acid), Y + AgNO3/NH3 -> T (ammonium gluconate); (b),(c),(d) đúng."
+      },
+      {
+        "id": 53,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho khoảng 2 mL dung dịch NaOH 10% vào ống nghiệm. Sau đó, thêm khoảng 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ. Bước 2: Cho khoảng 3 mL dung dịch saccharose 5% vào ống nghiệm, lắc đều. Cho các phát biểu sau: (a) Ở bước 1, nếu thay dung dịch NaOH bằng dung dịch KOH thì hiện tượng ở bước 2 xảy ra tương tự. (b) Sau bước 2, kết tủa tan tạo thành dung dịch màu xanh lam. (c) Thí nghiệm trên chứng minh saccharose có tính chất của polyalcohol. (d) Nếu thay dung dịch saccharose bằng dung dịch glucose, sau bước 2 đun nóng thu được kết tủa Cu2O đỏ gạch. Số phát biểu đúng là?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 54,
+        "question": "Saccharose được sử dụng như một chất làm ngọt phổ biến trong sản xuất thực phẩm, có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt. Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho khoảng 2 mL dung dịch NaOH 10% vào ống nghiệm. Sau đó, thêm khoảng 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ. Bước 2: Cho khoảng 3 mL dung dịch saccharose 5% vào ống nghiệm, lắc đều, thu được dung dịch X. Bước 3: Đun nóng dung dịch X. Cho các phát biểu sau: (a) Công thức cấu tạo của saccharose là (b) Bước 1 xuất hiện kết tủa màu xanh, bước 2 thu được dung dịch X có màu vàng. (c) Do trong phân tử saccharose không còn nhóm –OH hemiacetal và nhóm –OH hemiketal nên ở bước 3 không thấy xuất hiện kết tủa màu đỏ gạch. (d) Nếu bước 1 thay dung dịch CuSO4 bằng dung dịch FeSO4 thì hiện tượng ở bước 2 vẫn tương tự. Số phát biểu đúng là",
+        "image": "quizzes/images/c2_90_p8_q54.png",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 55,
+        "question": "Saccharose bị thủy phân trong môi trường acid hoặc dưới tác dụng của enzyme. Cho các phát biểu sau: (a) Sản phẩm của phản ứng thủy phân saccharose là glucose và fructose. (b) Phản ứng trên chứng tỏ saccharose là một disaccharide. (c) Sản phẩm của phản ứng thủy phân saccharose khi đun nóng với Cu(OH)2/OH– thu được kết tủa Cu2O đỏ gạch. (d) Thủy phân hoàn toàn 1 mol saccharose trong môi trường acid thu được dung dịch Y. Cho toàn bộ Y tác dụng hoàn toàn với dung dịch AgNO3/NH3 thu được 2 mol Ag. Số phát biểu đúng là?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 56,
+        "question": "Maltose và saccharose là chất có trong tự nhiên và có nhiều ứng dụng trong đời sống. Cho các phát biểu sau: (a) Maltose có trong một số hạt nảy mầm. Maltose chủ yếu được tạo ra trong quá trình thủy phân tinh bột. (b) Saccharose được sử dụng như một chất làm ngọt phổ biến trong sản xuất thực phẩm như bánh, kẹo, nước giải khát và đồ uống có gas,… (c) Khi bị ốm, mất sức, nhiều người bệnh thường được truyền dịch đường để bổ sung nhanh năng lượng. Chất trong dịch truyền có tác dụng trên là saccharose. (d) Maltose thường được sử dụng để sản xuất bia và chất tạo ngọt trong một số loại bánh kẹo. Số phát biểu đúng là?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 57,
+        "question": "Thủy phân saccharose, thu được hai monosaccharide X và Y. Chất X có trong máu người người trưởng thành, khỏe mạnh vào lúc đói với nồng độ khoảng 4,4 – 7,2 mmol/L (hay 80 – 130 mg/dL). Cho các phát biểu sau: (a) Y bị thủy phân trong môi trường kiềm. (b) X không có phản ứng tráng bạc. (c) X có phân tử khối bằng 180. (d) Y không tan trong nước. Số phát biểu đúng là?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4. Khóa học online-Thầy Phạm Văn Trọng Trang 9"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 58,
+        "question": "Cấu trúc phân tử saccharose và maltose được cho dưới đây: Cho các phát biểu sau: (a) Phân tử saccharose không còn nhóm –OH hemiacetal và nhóm –OH hemiketal. (b) Phân tử saccharose và maltose đều không có khả năng mở vòng. (c) Phân tử saccharose tạo bởi một đơn vị β-glucose và một đơn vị α-fructose, liên kết với nhau qua nguyên tử oxygen giữa C1 của đơn vị β-glucose và C1 của đơn vị α-fructose. (d) Saccharose và maltose đều là các disaccharide. Số phát biểu đúng là?",
+        "image": "quizzes/images/c2_90_p9_q58.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 59,
+        "question": "Một nhà máy cần tráng một lớp bạc dày 0,25 m cho một đơn hàng gồm 6000 chiếc gương hình tròn có bán kính 50 cm. Để hoàn thành đơn hàng này, nhà máy cần thủy phân m kg saccharose thành các monosaccharide rồi tiến hành tráng bạc. Biết hiệu suất của quá trình thủy phân, tráng bạc lần lượt là 80% và 95%, khối lượng riêng của bạc (silver) là 10,5 g/cm3; 1 m = 610− m;  = 3,14. Giá trị gần nhất của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "12,88 kg.",
+          "B": "10,26 kg.",
+          "C": "9,56 kg.",
+          "D": "8,48 kg."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 60,
+        "question": "Trong công nghiệp chế biến đường từ mía, nho, củ cải đường sẽ tạo ra sản phẩm phụ, gọi là rỉ đường hay rỉ mật, sử dụng rỉ đường (chứa 95% saccharose) để lên men tạo ra ethanol trong điều kiện thích hợp với hiệu suất cả quá trình là 81%. Biết rằng ở điều kiện thích hợp cả glucose và fructose đều có khả năng lên men tạo thành ethanol. Thể tích ethanol (D = 0,8 g/ml) thu được từ 1 tấn rỉ đường mía là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "435,5.",
+          "B": "645,7.",
+          "C": "414,0.",
+          "D": "517,5."
+        },
+        "answer": "D"
+      }
+    ]
+  },
+  "answer_source": "solved_pass2_python_verified"
+}

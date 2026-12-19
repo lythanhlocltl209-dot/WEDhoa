@@ -1,0 +1,316 @@
+{
+  "lesson_id": "hk1_187_d07",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO NINH BÌNH — TRƯỜNG THPT GIA VIỄN C",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Thế điện cực chuẩn của các cặp oxi hoá - khử của kim loại M+/M và R2+/R lần lượt là +0,799 V và +0,34 V. Nhận xét nào sau đây là đúng ở điều kiện chuẩn?",
+        "options": {
+          "A": "M có tính khử mạnh hơn R.",
+          "B": "M khử được ion H+ thành H2.",
+          "C": "M+có tính oxi hoá yếu hơn R2+.",
+          "D": "R khử được ion M+ thành M."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Ephedrine được sử dụng với hàm lượng nhất định trong các loại thuốc điều trị cảm và dị ứng. Ephedrine có mùi tanh và dễ bị oxi hoá trong không khí, do đó người ta thường hạn chế sử dụng trực tiếp. Ephedrine hydrochloride khó bị oxi hoá, không mùi và vẫn giữ được hoạt tính của hợp chất. Ephedrine hydrochloride được điều chế từ phản ứng của ephedrine với hydrochloric acid. Ephedrine có công thức cấu tạo như sau: Công thức cấu tạo của Ephedrine Phát biểu không đúng là",
+        "options": {
+          "A": "Ephedrine là một amine đơn chức bậc III.",
+          "B": "Công thức phân tử của ephedrine là C10H15NO.",
+          "C": "Ephedrine là hợp chất hữu cơ tạp chức.",
+          "D": "Ephedrine hydrochloride có công thức phân tử là C10H16NOCl."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_187_d07_p1_part1_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Thủy phân methyl acetate trong môi trường acid hiện tượng quan sát được sau khi kết thúc phản ứng như thế nào nếu tỉ lệ các chất tham gia phản ứng là vừa đủ?",
+        "options": {
+          "A": "Hỗn hợp thu được đồng nhất.",
+          "B": "Sinh ra kết tủa.",
+          "C": "Hỗn hợp vẫn tách 2 lớp.",
+          "D": "Sinh ra chất khí."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Polymer nào sau đây có cấu trúc mạch phân nhánh?",
+        "options": {
+          "A": "Cellulose.",
+          "B": "Amylopectin.",
+          "C": "Amylose.",
+          "D": "Polyethylene."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Trong quá trình hoạt động của pin điện Ni - Cu, quá trình xảy ra ở anode là",
+        "options": {
+          "A": "Ni → Ni2+ + 2e.",
+          "B": "Ni2+ + 2e → Ni.",
+          "C": "Cu2+ + 2e → Cu.",
+          "D": "Cu → Cu2+ + 2e."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Chất nào sau đây là amine bậc II?",
+        "options": {
+          "A": "CH3NH2.",
+          "B": "(CH3)2NH.",
+          "C": "C6H5NH2.",
+          "D": "(CH3)3N."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Poly(vinyl chloride) được điều chế trực tiếp từ monomer nào sau đây?",
+        "options": {
+          "A": "CH2=CH-CH=CH2.",
+          "B": "CH2=CH-Cl.",
+          "C": "CH2=CH-CN.",
+          "D": "CH2=CH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Glycine không phản ứng được với dung dịch nào sau đây?",
+        "options": {
+          "A": "NaOH.",
+          "B": "Br2.",
+          "C": "HCl.",
+          "D": "C2H5OH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Hợp chất nào dưới đây thuộc loại ester?",
+        "options": {
+          "A": "HOCH2CH2CHO.",
+          "B": "HOCH2COCH3.",
+          "C": "CH3CH2COOCH3.",
+          "D": "CH3CH2CH2COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Sợi visco thuộc loại",
+        "options": {
+          "A": "polymer trùng ngưng.",
+          "B": "polymer tổng hợp.",
+          "C": "polymer bán tổng hợp.",
+          "D": "polymer thiên nhiên."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "X là dung dịch lòng trắng trứng. Phát biểu nào sau đây không đúng?",
+        "options": {
+          "A": "Nhỏ HNO3 đặc chỉ có biến đổi vật lý, không có biến đổi hóa học xảy ra.",
+          "B": "Chất tan trong X thuộc loại protein.",
+          "C": "Nhỏ X hoặc Gly–Gly–Ala vào Cu(OH)2 trong môi trường kiềm đều thu được dung dịch màu đặc trưng giống nhau.",
+          "D": "Đun X có hiện tượng đông tụ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Cho các phát biểu sau: (a) Tơ tằm, len được sản xuất từ lông cừu là các protein. (b) Các polymer thuộc loại tơ tổng hợp đều tổng hợp từ phản ứng trùng ngưng. (c) Trong phản ứng lưu hóa cao su, các nguyên tử lưu huỳnh phá vỡ các liên kết C=C. (d) Polymer là những chất rắn, có nhiệt độ nóng chảy xác định. (e) Nylon-6 và tơ nitron đều được điều chế bằng phản ứng trùng ngưng. (g) Các polymer bán tổng hợp đều có nguồn gốc từ các polymer thiên nhiên. (h) Cao su lưu hóa có khả năng đàn hồi và độ bền cơ học cao hơn cao su thiên nhiên. Số phát biểu đúng là",
+        "options": {
+          "A": "5.",
+          "B": "3.",
+          "C": "4.",
+          "D": "6."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d07_p2_part1_q12.png"
+      },
+      {
+        "id": 13,
+        "question": "Ion kim loại nào sau đây có tính oxi hóa mạnh nhất",
+        "options": {
+          "A": "Mg2+.",
+          "B": "Al3+.",
+          "C": "Cu2+.",
+          "D": "Zn2+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Cho các phát biểu sau: (a) Xà phòng bị giảm hoặc mất tác dụng tẩy rửa khi dùng nước cứng vì tạo các muối kết tủa với cation Ca2+, Mg2+. (b) Bột giặt tổng hợp vẫn có thể sử dụng với nước cứng được vì muối sulfonate có độ tan lớn nên không bị kết tủa với ion Ca2+, Mg2+. (c) Những chất giặt rửa tổng hợp có chứa gốc hydrocarbon phân nhánh không gây ô nhiễm môi trường vì chúng dễ bị các vi sinh vật phân hủy. (d) Mỡ động vật, dầu thực vật có thể dùng làm nguyên liệu để sản xuất chất giặt rửa tổng hợp. Số phát biểu sai là",
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Polymer nào sau đây được dùng để chế tạo chất dẻo?",
+        "options": {
+          "A": "Polyisoprene.",
+          "B": "Poly(phenol formaldehyde).",
+          "C": "Polybuta-1,3-diene.",
+          "D": "Poly(urea-formaldehyde)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Trong các nguồn điện sau, đâu không phải là nguồn điện hóa học? Pin con thỏ Acquy xe điện Pin nhiên liệu hydrogen – oxygen Pin mặt trời",
+        "options": {
+          "A": "Acquy xe điện.",
+          "B": "Pin nhiên liệu hydrogen – oxygen.",
+          "C": "Pin Mặt trời.",
+          "D": "Pin con thỏ."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d07_p2_part1_q16.png"
+      },
+      {
+        "id": 17,
+        "question": "Điện cực tan dần trong pin Galvani Zn – Cu là",
+        "options": {
+          "A": "điện cực âm.",
+          "B": "cả hai điện cực đều tan dần.",
+          "C": "điện cực dương.",
+          "D": "cả hai điện cực đều không tan."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Trong quá trình hoạt động của pin điện hoá Cu - Ag nồng độ của các ion trong dung dịch biến đổi như thế nào?",
+        "options": {
+          "A": "Nồng độ ion Ag+ tăng dần và nồng độ Cu2+ giảm dần.",
+          "B": "Nồng độ ion Ag+ tăng dần và nồng độ Cu2+ tăng dần.",
+          "C": "Nồng độ ion Ag+ giảm dần và nồng độ Cu2+ tăng dần.",
+          "D": "Nồng độ ion Ag+ giảm dần và nồng độ Cu2+ giảm dần."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Ethylene ở điều kiện thường là loại khí không màu, có khả năng kích thích hoa quả mau chín. Bên cạnh đó, thực vật có xu hướng sinh ra nhiều ethylene hơn khi bị thương tổn hay gặp điều kiện bất lợi (hạn hán, ngập úng, …). Ngoài ra ethylene còn có ứng dụng sản xuất ra vật liệu polymer như chất dẻo polyethylene (nhựa PE).",
+        "items": {
+          "a": "Nhựa PE có thể tự phân hủy ngoài môi trường tự nhiên nhanh chóng nhưng cũng cần tránh lạm dụng.",
+          "b": "Trong quá trình tổng hợp polyethylene (PE), các phân tử ethylene có thể được hoà tan trong một số dung môi như methyl alcohol, nước, cyclohexane hay hex–1–ene để ethylene phản ứng với nhau để tạo thành polymer.",
+          "c": "Khi bày bán trong siêu thị, rau thường được chứa trong các túi nylon kín, không có lỗ hổng.",
+          "d": "Phản ứng tổng hợp nhiều phân tử ethylene tạo thành polyethylene là phản ứng trùng hợp."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d07_p3_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Tơ capron là polymer có tính dai, bền, mềm óng mượt, ít thấm nước, mau khô. Bên cạnh ứng dụng trong ngành may mặc, tơ capron còn được sử dụng làm dây cáp, dù, đan lưới, chế tạo các chi tiết máy… Một qui trình sản xuất tơ capron từ cylohexaneol được thực hiện theo sơ đồ sau:",
+        "items": {
+          "a": "Nếu hiệu suất toàn bộ quá trình là 80% thì cứ 1 tấn cyclohexanol thu được 0,92 tấn tơ capron.",
+          "b": "Thành phần phần trăm theo khối lượng của carbon trong tơ capron là 63,72%.",
+          "c": "Tơ capron thuộc loại polyamide.",
+          "d": "Phản ứng (3) là phản ứng trùng hợp."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d07_p3_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Pin Galvani Zn – Cu được thiết lập như hình dưới đây. Cho biết o Zn / ZnE + = –0,762 V; o Cu /CuE + = +0,340 V.",
+        "items": {
+          "a": "Sự oxi hóa xảy ra ở cực cathode.",
+          "b": "Giá trị hiển thị trên Volt kế là 1,102 V.",
+          "c": "Trong cầu muối, các cation 4NH+ (hoặc K+) di chuyển sang cốc đựng dung dịch ZnSO4, các anion 3NO− di chuyển sang cốc đựng dung dịch CuSO4 làm cân bằng điện tích, nên các dung dịch luôn trung hòa về điện.",
+          "d": "Các chất phản ứng trong pin Galvani Zn – Cu là Cu2+ và Zn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d07_p3_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "X, Y, Z và T là một trong số các dung dịch sau: Saccharose; tinh bột, cellulose và glucose. Thực hiện các thí nghiệm để nhận biết chúng và có kết quả như sau: Chất T Z X Y Thuốc thử Tollens Kết tủa bạc sáng bóng Cu(OH)2/OH- Dung dịch màu xanh lam Dung dịch màu xanh lam I2 Màu xanh tím Chú ý: Ô để trống là không có hiện tượng xảy ra.",
+        "items": {
+          "a": "Chất X có công thức đơn giản nhất là CH2O.",
+          "b": "Chất T là nguyên liệu dùng để sản xuất ethanol, sản xuất tơ nhân tạo, thuốc súng không khói.",
+          "c": "Chất Z không được sinh ra trong quá trình quang hợp.",
+          "d": "Thủy phân chất Y khi có mặt enzyme thu được một monosaccharide duy nhất."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho suất điện động của các pin điện hóa: Eo(Fe−Cu) = 0,78V; Eo(Cu−Ag) = 0,46V. Suất điện động của pin Fe – Ag là bao nhiêu V?",
+        "answer": "1,24"
+      },
+      {
+        "id": 2,
+        "question": "Có bao nhiêu chất trong số những chất sau được điều chế hoặc sản xuất từ chất béo: xà phòng (1), chất giặt rửa tự nhiên (2), glycerol (3), chất giặt rửa tổng hợp (4), ethylene glycol (5), nhiên liệu sinh học (biodiesel) (6)?",
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Cho dãy các kim loại và ion sau: Mg, Fe, Mg2+, Fe2+, Fe3+. Có bao nhiêu cặp oxi hoá – khử có thể tạo từ các kim loại và ion đó?",
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Ở nước ta, nước mắm truyền thống được sản xuất thủ công từ cá cơm theo các giai đoạn chính như sau: + Giai đoạn 1: rửa sạch cá cơm rồi trộn cá với muối ăn theo tỉ lệ nhất định. + Giai đoạn 2: ủ hỗn hợp (cá cơm và muối ăn) trong các thùng gỗ, chum, sành...từ 6 đến 24 tháng. + Giai đoạn 3: thu được nước cốt của mắm (gọi là mắm nhĩ) có hàm lượng đạm rất cao. + Giai đoạn 4: lọc mắm nhĩ, pha chế và đóng chai. Trước đây, người ta thường dùng than củi sạch trong quá trình lọc mắm. Cho các phát biểu sau: (a) Quá trình làm nước mắm có bản chất là thủy phân protein trong cá cơm thành các amino acid. (b) Không nhất thiết phải sử dụng muối ăn làm nguyên liệu để sản xuất nước mắm. (c) Hàm lượng đạm trong nước mắm được tính theo hàm lượng nguyên tố oxygen. (d) Than củi sạch có tác dụng hấp phụ các tạp chất, bụi bẩn có trong nước mắm. (e) Chai nước mắm khi sử dụng lâu ngày có thể có tinh thể muối ăn đóng cặn ở đáy chai. (f) Ở giai đoạn 2, thời gian ủ càng lâu thì chất lượng mắm càng cao. Có bao nhiêu phát biểu đúng?",
+        "answer": "3",
+        "image": "quizzes/images/hk1_187_d07_p4_part3_q4.png"
+      },
+      {
+        "id": 5,
+        "question": "Terephthalic acid là chất rắn màu trắng, tiền thân của polyester PET, được sử dụng để sản xuất quần áo và chai nhựa. Quá trình tổng hợp terephthalic acid từ p-xylene theo sơ đồ sau: Có bao nhiêu phân tử oxygen đã phản ứng với 1 phân tử p-xylene trong phản ứng trên?",
+        "answer": "3",
+        "image": "quizzes/images/hk1_187_d07_p4_part3_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Cho các polymer sau: (1) tơ tằm; (2) sợi bông; (3) tơ visco; (4) tơ capron; (5) sợi đay, (6) tơ cellulose acetate. Có bao nhiêu loại tơ có nguồn gốc cellulose?",
+        "answer": "4"
+      }
+    ]
+  }
+}

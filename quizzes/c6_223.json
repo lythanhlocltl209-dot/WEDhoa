@@ -1,0 +1,1408 @@
+{
+  "lesson_id": "c6_223",
+  "section": "c6",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ĐẠI CƯƠNG KIM LOẠI PHẦN 02",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã giải đủ 100/100 câu; chuyển Câu 40, 56 về PHẦN I và Câu 5 về PHẦN III; gắn đúng 2 ảnh pin điện hoá (q26, q29) ở PHẦN II và xoá ảnh gắn trùng ở PHẦN I.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Trong vỏ Trái Đất, những kim loại nào sau đây tồn tại chủ yếu dưới dạng đơn chất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag, Au.",
+          "B": "Zn, Fe.",
+          "C": "Mg, Al.",
+          "D": "Na, Ba."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Hai nguyên tố kim loại phổ biến nhất trong vỏ Trái Đất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg, Ca.",
+          "B": "Na, Ca.",
+          "C": "Au, Ag.",
+          "D": "Al, Fe."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Nhôm (Al) là nguyên tố phổ biến thứ ba (sau oxyen và silicon) và là kim loại phổ biến nhất trong vỏ Trái Đất. Nhôm chiếm khoảng 17% khối lớp rắn của Trái Đất. Trong tự nhiên, quặng chính chứa nhôm là bauxite và quặng này là nguyên liệu chính để sản xuất nhôm trong công nghiệp. Thành phần chính của quặng bauxite là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na3AlF6.",
+          "B": "Al2O3.2H2O.",
+          "C": "KAl(SO4)2.12H2O.",
+          "D": "K2O.Al2O3.6SiO2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Sắt (Fe) là nguyên tố kim loại phổ quặng chứa các khoáng vật như: magnetite pyrite (FeS2). Trong các khoáng vật trên, biến trong vỏ Trái Đất, nó tồn tại ở dạng (Fe3O4), hematite (Fe2O3), siderite (FeCO3), khoáng vật có hàm lượng Fe cao nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "magnetite (Fe3O4).",
+          "B": "pyrite (FeS2).",
+          "C": "siderite (FeCO3).",
+          "D": "hematite (Fe2O3)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Nguyên tắc tách kim loại ra khỏi hợp chất của chúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "khử ion kim loại trong hợp chất thành nguyên tử.",
+          "B": "oxi hoá ion kim loại trong hợp chất thành nguyên tử.",
+          "C": "hoà tan các khoáng vật có trong quặng để thu được kim loại.",
+          "D": "dựa trên tính chất của kim loại như từ tính, khối lượng riêng lớn để tách chúng ra khỏi quặng."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Phương pháp chung để điều chế các kim loại Na, Ca, Al trong công nghiệp là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "điện phân dung dịch.",
+          "B": "điện phân nóng chảy.",
+          "C": "nhiệt luyện.",
+          "D": "thuỷ luyện."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Trong công nghiệp, Mg có thể được điều chế bằng cách nào dưới đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Điện phân nóng chảy MgCl2.",
+          "B": "Cho kim loại Zn vào dung dịch MgCl2.",
+          "C": "Điện phân dung dịch MgSO4.",
+          "D": "Cho kim loại Na vào dung dịch Mg(NO3)2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Với quá trình tách natri (sodium) bằng phương pháp điện phân sodium chloride nóng chảy, phát biểu nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tại anode xảy ra quá trình khử ion Na+.",
+          "B": "Tại cathode xảy ra quá trình khử ion Cl–.",
+          "C": "Tại cathode xảy ra quá trình khử ion Na+.",
+          "D": "Tại anode xảy ra quá trình khử ion Cl–."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Nhôm (Al) là kim loại có nhiều ứng dụng trong đời sống và sản xuất. Trong công nghiệp, Al được sản xuất từ quặng bauxite theo sơ đồ sau: Quặng bauxite NaOH + -> d­(aq) NaAlO2(aq) 2CO+ -> (g) Al(OH)3(s) ot -> Al2O3 -> Al. Phương pháp nào đã được sử dụng trong quá trình khử Al2O3 thành Al?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thuỷ luyện.",
+          "B": "Nhiệt luyện.",
+          "C": "Điện phân nóng chảy.",
+          "D": "Điện phân dung dịch."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Trong công nghiệp, kim loại nào sau đây được điều chế bằng phương pháp nhiệt luyện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Fe.",
+          "C": "Na.",
+          "D": "Al."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Kim loại nào sau đây có thể được điều chế bằng phương pháp thuỷ luyện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Au.",
+          "B": "Ca.",
+          "C": "Na.",
+          "D": "Mg."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Phản ứng nào sau đây không điều chế được kim loại Cu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cho Fe tác dụng với dung dịch CuSO4.",
+          "B": "Cho Na tác dụng với dung dịch CuSO4.",
+          "C": "Điện phân dung dịch CuSO4 (điện cực trơ).",
+          "D": "Cho H2 tác dụng với CuO, đun nóng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Gang và thép là hai hợp kim quan trọng nhất của sắt. Chúng có rất nhiều ứng dụng trong đời sống và sản xuất. Để sản xuất gang, người ta khử oxide của sắt (Fe2O3 hoặc Fe3O4) trong quặng sắt bằng khí CO (được tạo ra do đốt cháy than cốc). Sắt được tạo ra trong quá trình sản xuất gang bằng phương pháp nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kết tinh.",
+          "B": "Nhiệt luyện.",
+          "C": "Thuỷ luyện.",
+          "D": "Chiết."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Kim loại kẽm (zinc, Zn) được sản xuất trong công nghiệp từ quặng sphalerite (có thành phần chính là ZnS) theo sơ đồ: ZnS o 2O , t+ -> ZnO oC, t+ -> Zn. Phương pháp điều chế kim loại nào đã được sử dụng trong quá trình sản xuất Zn theo sơ đồ trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thuỷ luyện.",
+          "B": "Nhiệt luyện.",
+          "C": "Điện phân.",
+          "D": "Kết tinh."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Vàng (Au) tồn tại trong tự nhiên ở dạng đơn chất. Tuy nhiên, hàm lượng Au trong quặng hoặc trong đất thường rất thấp vì vậy rất khó tách Au bằng phương pháp cơ học. Trong công nghiệp, người ta tách vàng từ quặng theo sơ đồ sau: Quặng chứa vàng (Au) 22O KCN H O+ + + -> K[Au(CN)2] (aq) Zn + -> d­ Au(s) Phương pháp điều chế kim loại nào đã được sử dụng trong quá trình sản xuất Au theo sơ đồ trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thuỷ luyện.",
+          "B": "Nhiệt luyện.",
+          "C": "Điện phân.",
+          "D": "Chiết."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Cho các kim loại sau: K, Ba, Cu và Ag. Số kim loại có thể được điều chế bằng phương pháp điện phân dung dịch (với điện cực trơ) là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Dãy gồm các kim loại được có thể được điều chế bằng phương pháp nhiệt luyện là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Al, Na, Ba.",
+          "B": "Ca, Ni, Zn.",
+          "C": "Mg, Fe, Cu.",
+          "D": "Fe, Cr, Zn."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Dãy nào sau đây gồm những kim loại điều chế được bằng phương pháp thuỷ luyện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca, Fe, Cu.",
+          "B": "Ag, Au, Cu.",
+          "C": "Al, K, Mg.",
+          "D": "Na, Au, Pd."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Cho các oxide kim loại sau: (1) Silver oxide; (2) Calcium oxide và (3) Mercury (II) oxide. Nung nóng oxide kim loại nào ở trên thu được kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1).",
+          "B": "(2).",
+          "C": "(1); (3).",
+          "D": "(2); (3)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "Cho luồng khí CO dư qua hỗn hợp các oxide CuO, Fe2O3, Al2O3, MgO nung nóng ở nhiệt độ cao. Sau phản ứng, hỗn hợp chất rắn thu được gồm",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu, Fe, Al, Mg.",
+          "B": "Cu, FeO, Al2O3, MgO.",
+          "C": "Cu, Fe, Al2O3, MgO.",
+          "D": "Cu, Fe, Al, MgO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 21,
+        "question": "Cho ba kim loại được tách từ quặng của chúng theo các cách tương ứng sau: Kim loại Phương pháp tách thông dụng X Điện phân Y Nhiệt phân, nung nóng trực tiếp Z Nung nóng với carbon Khả năng hoạt động hoá học của các kim loại giảm dần theo thứ tự nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "X, Z, Y.",
+          "B": "Y, Z, X.",
+          "C": "X, Y, Z.",
+          "D": "Z, Y, X."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 22,
+        "question": "Kim loại nào sau đây không được tái chế trong công nghiệp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na.",
+          "B": "Al.",
+          "C": "Fe.",
+          "D": "Cu."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 23,
+        "question": "Tái chế kim loại hiện là quá trình sử dụng nguyên liệu là phế thải kim loại để điều chế và sản xuất ra các vật liệu kim loại. Quy trình tái chế kim loại gồm nhiều giai đoạn. Hãy cho biết giai đoạn nào sau đây không có trong quá trình tái chế kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thu gom và phân loại phế liệu.",
+          "B": "Tạo vật liệu.",
+          "C": "Tinh luyện kim loại.",
+          "D": "Tinh chế quặng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 24,
+        "question": "Cho phương trình hoá học của các phản ứng sau: (1) CuO + CO -> Cu + CO2. (2) 2CuSO4 + 2H2O -> 2Cu + O2 + 2H2SO4 (3) Fe + CuSO4 -> FeSO4 + Cu (4) ZnO + C -> CO + Zn Số phản ứng có thể được dùng để điều chế kim loại bằng phương pháp nhiệt luyện là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 25,
+        "question": "Cho các phát biểu về tách kim loại: (1) Đồng có thể được tách từ copper(II) oxide bằng cách nung nóng. (2) Trong phương pháp điện phân nóng chảy aluminium oxide, có thể thu được nhôm nóng chảy ở điện cực âm của bình điện phân. (3) Kẽm có thể được tách từ zinc oxide bằng cách nung nóng zinc oxide với carbon. Các phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) và (2).",
+          "B": "(2) và (3).",
+          "C": "(1) và (3).",
+          "D": "(1), (2) và (3)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Hợp kim là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "một kim loại tinh khiết.",
+          "B": "hỗn hợp các kim loại có thành phần tuỳ ý.",
+          "C": "hỗn hợp của kim loại nền với kim loại khác hoặc phi kim, có thành phần xác định.",
+          "D": "hỗn hợp hai phi kim."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 27,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tính chất vật lí của hợp kim khác nhiều so với của đơn chất thành phần.",
+          "B": "Tính chất hoá học của hợp kim tương tự tính chất của đơn chất thành phần.",
+          "C": "Tính chất cơ học của hợp kim phụ thuộc vào thành phần đơn chất của hợp kim.",
+          "D": "Tính chất cơ học của hợp kim không phụ thuộc vào hàm lượng các đơn chất."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 28,
+        "question": "Đồng thau là một hợp kim của",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đồng và thiếc.",
+          "B": "Đồng và nickel.",
+          "C": "Đồng và aluminium.",
+          "D": "Đồng và kẽm."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "Thêm chromium vào thép thì tính chất nào sau đây được tăng cường?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Chống ăn mòn.",
+          "B": "Tính dẫn điện.",
+          "C": "Tính chất từ.",
+          "D": "Tính dễ kéo sợi."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 30,
+        "question": "Duralumin là hợp kim của nhôm có thành phần chính là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhôm và đồng.",
+          "B": "nhôm và sắt.",
+          "C": "nhôm và carbon.",
+          "D": "nhôm và thuỷ ngân."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "Gang là vật liệu kim loại có thành phần chính là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhôm và magnesium.",
+          "B": "sắt và carbon.",
+          "C": "đồng và kẽm.",
+          "D": "đồng và thiếc."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 32,
+        "question": "“Thép 304” là một loại thép không gỉ được dùng phổ biến trong đời sống. Các kim loại chủ yếu tạo nên loại thép này bao gồm",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe, C, Cr.",
+          "B": "Fe, Cr, Ni.",
+          "C": "Fe, Cu, Cr.",
+          "D": "Fe, C, Cr, Ni."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 33,
+        "question": "Sự phá huỷ kim loại hay hợp kim do kim loại tác dụng trực tiếp với các chất oxi hoá trong môi trường được gọi là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sự khử kim loại.",
+          "B": "sự tác dụng của kim loại với nước.",
+          "C": "sự ăn mòn hoá học.",
+          "D": "sự ăn mòn điện hoá học."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "Phát biểu về hiện tượng ăn mòn kim loại nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khi kim loại bị ăn mòn, các đặc tính hữu ích của kim loại như tính dẻo, dễ dát mỏng, dễ kéo sợi và tính dẫn điện bị suy giảm.",
+          "B": "Khi kim loại bị ăn mòn, các đặc tính hữu ích của kim loại như tính dẻo, dễ dát mỏng, dễ kéo sợi và tính dẫn điện không bị ảnh hưởng.",
+          "C": "Khi kim loại bị ăn mòn, các đặc tính hữu ích của kim loại như tính dẻo, dễ dát mỏng, dễ kéo sợi và tính dẫn điện được tăng cường.",
+          "D": "Khi kim loại bị ăn mòn, các kim loại không phản ứng với dung dịch acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "question": "Đinh sắt bị ăn mòn khi gắn với kim loại nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Magnesium.",
+          "B": "Nhôm.",
+          "C": "Kẽm.",
+          "D": "Đồng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 36,
+        "question": "Nhúng thanh kim loại Zn vào dung dịch chất nào sau đây thì xảy ra hiện tượng ăn mòn điện hoá?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "KCl.",
+          "B": "HCl.",
+          "C": "CuSO4.",
+          "D": "MgCl2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "Quấn sợi dây kim loại X quanh một đinh sắt rồi nhúng vào ống nghiệm đựng dung dịch HCl loãng. Biết rằng thí nghiệm xảy ra sự ăn mòn điện hoá của đinh sắt. Kim loại X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Al.",
+          "C": "Cu.",
+          "D": "Zn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 38,
+        "question": "Trường hợp nào sau đây kim loại bị ăn mòn điện hoá học?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đốt dây sắt trong khí oxygen khô.",
+          "B": "Thép carbon để trong không khí ẩm.",
+          "C": "Kim loại kẽm trong dung dịch HCl.",
+          "D": "Kim loại sắt trong dung dịch HNO3 loãng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 39,
+        "question": "Điều kiện nào sau đây là điều kiện cần thiết để xảy ra hiện tượng gỉ sắt?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Môi trường có oxygen và nước.",
+          "B": "Môi trường có oxygen và nhiệt độ cao.",
+          "C": "Môi trường có nước và nhiệt độ cao.",
+          "D": "Môi trường có oxygen, nước và nhiệt độ cao."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "Cho các trường hợp sau: (1) Bọc đinh sắt bằng dây đồng; (2) Bọc đinh sắt bằng dây kẽm; (3) Nhúng đinh sắt vào dung dịch acid. Trường hợp đinh sắt bị rỉ nhanh hơn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) và (2).",
+          "B": "(1) và (3).",
+          "C": "(2) và (3).",
+          "D": "(1), (2) và (3)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 41,
+        "question": "Cho các cặp kim loại nguyên chất tiếp xúc trực tiếp với nhau: Fe và Pb; Fe và Zn; Fe và Sn; Fe và Ni. Khi nhúng các cặp kim loại trên vào dung dịch acid, số cặp kim loại trong đó Fe bị phá huỷ trước là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 42,
+        "question": "Để các hợp kim: Fe – Cu; Fe – C; Zn – Fe; Mg – Fe lâu ngày trong không khí ẩm. Số hợp kim mà trong đó Fe bị ăn mòn điện hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 43,
+        "question": "Cho 4 dung dịch riêng biệt: (1) HCl, (2) CuCl2, (3) FeCl3, (4) hỗn hợp HCl, CuCl2. Nhúng một thanh sắt nguyên chất vào mỗi dung dịch nếu trên. Số trường hợp xuất hiện ăn mòn điện hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "0.",
+          "B": "1.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "Lần lượt nối thanh Zn với mỗi kim loại sau đây và cho vào dung dịch HCl. Quá trình ăn mòn thanh Zn xảy ra nhanh nhất khi nối với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Pb.",
+          "C": "Ag.",
+          "D": "Cu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "Cho một thanh Fe tiếp xúc với một thanh Cu, sau đó nhúng vào dung dịch HCl, hiện tượng sẽ quan sát được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "thanh Fe tan và bọt khí chỉ thoát ra từ thanh Cu.",
+          "B": "cả 2 thanh tan đồng thời và khí thoát ra từ 2 thanh.",
+          "C": "thanh Fe tan trước và bọt khí thoát ra trên thanh Fe.",
+          "D": "thanh Fe tan và bọt khí thoát ra từ cả thanh Fe và thanh Cu."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 46,
+        "question": "Cho lá Al vào dung dịch HCl, có khí thoát ra. Thêm vài giọt dung dịch CuSO4 vào thì",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tốc độ thoát khí tăng.",
+          "B": "tốc độ thoát khí không đổi.",
+          "C": "phản ứng ngừng lại.",
+          "D": "tốc độ thoát khí giảm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 47,
+        "question": "Khi một vật bằng sắt tây (sắt tráng thiếc) bị xây sát sâu tới lớp sắt bên trong để lâu trong không khí ẩm sẽ xảy ra quá trình nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sn bị ăn mòn điện hoá.",
+          "B": "Fe bị ăn mòn điện hoá.",
+          "C": "Fe bị ăn mòn hoá học.",
+          "D": "Sn bị ăn mòn hoá học."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Nếu vật làm bằng hợp kim Fe – Zn bị ăn mòn điện hoá thì trong quá trình ăn mòn",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "zinc (Zn) đóng vài trò cathode và bị oxi hóa.",
+          "B": "iron (Fe) đóng vài trò anode và bị oxi hoá.",
+          "C": "iron (Fe) đóng vài trò cathode và ion H+ bị oxi hóa.",
+          "D": "zinc (Zn) đóng vài trò anode và bị oxi hoá."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 49,
+        "question": "Một vật làm bằng hợp kim Zn – Fe đặt trong không khí ẩm sẽ bị ăn mòn điện hoá. Các quá trình xảy ra tại điện cực là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Anode: Fe -> Fe2+ + 2e và cathode: O2 + 2H2O + 4e -> 4OH–.",
+          "B": "Anode: Zn -> Zn2+ + 2e và cathode: Fe + 2e -> Fe2+.",
+          "C": "Anode: Fe -> Fe2+ + 2e và cathode: 2H+ + 2e -> H2.",
+          "D": "Anode: Zn -> Zn2+ + 2e và cathode: O2 + 2H2O + 4e -> 4OH–."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 50,
+        "question": "Trường hợp nào sau đây kim loại bị phá huỷ chủ yếu do ăn mòn hoá học?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thiết bị làm bằng thép trong lò đốt lâu ngày bị phá huỷ.",
+          "B": "Thép xây dựng bị gỉ khi để lâu ngày trong không khí ẩm.",
+          "C": "Ống nước làm bằng gang bị gì khi chôn dưới đất lâu ngày.",
+          "D": "Vỏ tàu biển làm bằng thép bị gỉ sau một thời gian sử dụng."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 51,
+        "question": "Trường hợp nào sau đây kim loại bị phá huỷ chủ yếu do ăn mòn điện hoá học?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thiết bị làm bằng sắt trong lò đốt lâu ngày bị phá huỷ.",
+          "B": "Thước nhôm để trong không khí bị phủ bởi lớp Al2O3 ở bề mặt.",
+          "C": "Cánh cửa làm bằng thép nhanh bị gì khi để ngoài trời mưa.",
+          "D": "Đốt dây sắt trong bình khí chlorine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 52,
+        "question": "Thí nghiệm nào sau đây chỉ xảy ra ăn mòn hóa học?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nhúng thanh Zn vào dung dịch hỗn hợp gồm H2SO4 và CuSO4.",
+          "B": "Nhúng thanh Zn vào dung dịch H2SO4 loãng.",
+          "C": "Để đinh iron (Fe) (làm bằng thép carbon) trong không khí ẩm.",
+          "D": "Nhúng thanh iron (Fe) (làm bằng thép carbon) vào dung dịch H2SO4 loãng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 53,
+        "question": "Thí nghiệm nào sau đây không xảy ra ăn mòn điện hoá?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đốt cháy dây sắt trong không khí khô.",
+          "B": "Cho hợp kim Fe – Cu vào dung dịch CuSO4.",
+          "C": "Đặt mẫu gang lâu ngày trong không khí ẩm.",
+          "D": "Cho kim loại Fe vào dung dịch AgNO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 54,
+        "question": "Trường hợp nào sau đây đã sử dụng phương pháp điện hoá để chống ăn mòn kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mạ vàng lên quai đồng hồ.",
+          "B": "Bôi dầu mỡ lên xích xe đạp.",
+          "C": "Gắn tấm kẽm lên mặt ngoài vỏ tàu biển.",
+          "D": "Sơn kín bề mặt khung cửa thép."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 55,
+        "question": "Để bảo vệ vỏ tàu biển làm bằng thép người ta thường gắn vào vỏ tàu (phần ngâm dưới nước) những tấm kim loại nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sn.",
+          "B": "Pb.",
+          "C": "Zn.",
+          "D": "Cu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 56,
+        "question": "Cho một số phương pháp bảo vệ kim loại khỏi bị ăn mòn: (1) Cách li kim loại với môi trường xung quanh. (2) Dùng hợp kim chống gỉ. (3) Dùng chất kìm hãm. (4) Ngâm kim loại trong H2O. (5) Dùng phương pháp điện hoá. Các phương pháp đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (3), (4), (5).",
+          "B": "(1), (2), (3), (4).",
+          "C": "(2), (3), (4), (5).",
+          "D": "(1), (2), (3), (5)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 57,
+        "question": "Tiến hành các thí nghiệm sau: (a) Nhúng thanh copper (Cu) nguyên chất vào dung dịch FeCl3. (b) Cắt miếng iron (Fe) tây (Fe tráng Sn), để trong không khí ẩm. (c) Nhúng thanh zinc (Zn) vào dung dịch H2SO4 loãng có nhỏ vài giọt dung dịch CuSO4. (d) Quấn sợi dây copper (Cu) vào đinh iron (Fe) rồi nhúng vào cốc nước muối. Trong các thí nghiệm trên, số thí nghiệm chỉ xảy ra ăn mòn hóa học là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 58,
+        "question": "Thực hiện các thí nghiệm sau: (1) Ngâm lá đồng trong dung dịch AgNO3. (2) Ngâm lá kẽm trong dung dịch HCl loãng. (4) Ngâm lá sắt được cuộn dây đồng trong dung dịch HCl. (5) Đặt một vật làm bằng gang ngoài không khí ẩm trong nhiều ngày. (6) Ngâm một miếng đồng vào dung dịch Fe2(SO4)3. Số thí nghiệm xảy ra ăn mòn điện hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 59,
+        "question": "Thực hiện các thí nghiệm sau: (1) Nhúng sợi dây bạc trong dung dịch HNO3. (2) Đốt dây nhôm trong không khí. (3) Lấy sợi dây đồng quấn quanh đinh sắt rồi nhúng vào dung dịch HCl. (4) Nhúng thanh kẽm trong dung dịch CuSO4. Số trường hợp xuất hiện ăn mòn điện hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 60,
+        "question": "Thực hiện các thí nghiệm sau: (1) Cho khí CO đi qua ống đựng Fe2O3 nung nóng. (2) Ngâm một đinh sắt nguyên chất vào dung dịch H2SO4 loãng có nhỏ thêm vài giọt dung dịch CuSO4. (3) Nhỏ từng giọt dung dịch Fe(NO3)2 vào dung dịch AgNO3. (4) Đặt một thanh thép trong không khí ẩm. (5) Ngâm một lá kẽm nguyên chất vào dung dịch CuSO4. (6) Quấn hai sợi dây điện làm bằng nhôm và đồng rồi để trong không khí ẩm. Số trường hợp xảy ra ăn mòn điện hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "5.",
+          "D": "6."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Trong công nghiệp, nhôm được sản xuất bằng cách điện phân nóng chảy hỗn hợp alumina (Al2O3) và cryolite (Na3AlF6) còn gọi là quy trình Hall Héroult: 2Al2O3(l) -> 4Al(l) + 3O2(g). Nhiệt độ nóng chảy của hỗn hợp alumina và cryolite khoảng 950 °C, thấp hơn nhiều so với nhiệt độ nóng chảy của alumina (> 2 000 °C); ngoài ra, cryolite còn làm tăng độ dẫn điện của hỗn hợp nóng chảy. Trong quá trình điện phân, cực dương làm bằng graphite bị ăn mòn và liên tục được nhúng xuống bể điện phân. Sau một thời gian, các thanh graphite này sẽ được thay mới. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhôm kim loại được tách ra tại cathode.",
+          "b": "Cryolite được thêm vào bể điện phân giúp tiết kiệm năng lượng, giảm chi phí sản xuất.",
+          "c": "Bên cạnh nhôm, oxygen tinh khiết cũng có thể thu được trực tiếp từ quy trình này.",
+          "d": "Vì anode và cathode đều làm bằng graphite, nên nếu đổi chiều dòng điện (anode trở thành cathode và ngược lại) thì quy trình điện phân vẫn diễn ra bình thường."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong công nghiệp, nhôm được sản xuất bằng cách điện phân dung dịch AlCl3.",
+          "b": "Cho mẫu nhỏ Na vào dung dịch CuSO4, thu được chất rắn là kim loại Cu.",
+          "c": "Tái chế kim loại là giải pháp giúp con người sử dụng hiệu quả hơn nguồn tài nguyên.",
+          "d": "Tất cả hợp kim của sắt đều dễ bị ăn mòn trong không khí ẩm."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Nhôm phế liệu thường lẫn các tạp chất là các chất hữu cơ và vô cơ (có trong nhãn, mác do in hoặc sơn). Khi tái chế, phế liệu được cắt, băm nhỏ rồi cho vào lò nung đến khi chảy lỏng. Phần lớn các tạp chất này biến thành xi lỏng, nổi lên và được vớt ra khỏi lò. Phần còn lại là nhôm tái chế ở trạng thái lỏng và được đưa vào đúc khuôn.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Việc tái chế nhôm giúp giảm giá thành sản phẩm.",
+          "b": "Việc tái chế nhôm giúp giảm chất thải ra môi trường.",
+          "c": "Không nên dùng nhôm tái chế để chế tạo dụng cụ nhà bếp và y tế.",
+          "d": "Đem cắt, băm nhỏ nhôm phế liệu để quá trình khử Al2O3 xảy ra dễ hơn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại Fe, Al, Cu đều có thể điều chế bằng phương pháp dùng CO khử oxide kim loại tương ứng.",
+          "b": "Trong công nghiệp, kim loại Al chỉ có thể điều chế được bằng phương pháp điện phân nóng chảy.",
+          "c": "Để tách Ag khỏi các tạp chất Fe, Cu ta có thể cho hỗn hợp vào dung dịch AgNO3 dư.",
+          "d": "Trong công nghiệp, kim loại Na được điều chế bằng cách điện phân dung dịch NaCl."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Cho hỗn hợp bột Zn và Fe vào dung dịch CuSO4 tới phản ứng hoàn toàn, thu được chất rắn X gồm hai kim loại và dung dịch Y gồm hai muối.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X gồm hai kim loại là Fe và Cu.",
+          "b": "Zn phản ứng hết, Fe phản ứng một phần.",
+          "c": "Y gồm hai muối là ZnSO4 và FeSO4.",
+          "d": "Zn và Fe phản ứng hết, CuSO4 còn dư."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Xét quá trình điện phân nóng chảy hỗn hợp aluminium oxide và cryolite với các điện cực than chì để sản xuất nhôm trong công nghiệp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại cathode xảy ra quá trình khử: Al3+ + 3e -> Al.",
+          "b": "Cryolite làm giảm nhiệt độ nóng chảy của chất điện li.",
+          "c": "Điện cực anode không bị tiêu hao trong quá trình điện phân .",
+          "d": "Nhôm lỏng tạo thành nằm bên dưới chất điện li nóng chảy."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Trong công nghiệp, kẽm được tách từ quặng zinc blende theo hai giai đoạn chính: - Đốt cháy quặng bằng oxygen không khí: 2ZnS(s) + 3O2(g) ot -> 2ZnO(s) + 2SO2(g) (1) - Khử zinc oxide bằng than cốc ở nhiệt độ cao: ZnO(s) + C(s) ot -> Zn(g) + CO(g) (2)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quặng zinc blende có thành phần chính là ZnCO3.",
+          "b": "Ở phản ứng (2), zinc được tạo thành ở thể hơi.",
+          "c": "Ở phản ứng (2), ZnO là chất oxi hoá, C là chất khử.",
+          "d": "Ở phản ứng (1), mỗi phân tử ZnS nhường 4 electron."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Trong quá trình điện phân nóng chảy MgCl2, mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở cathode xảy ra quá trình khử ion Mg2+.",
+          "b": "Mg2+ di chuyển về cực dương, ion Cl– di chuyển về cực âm.",
+          "c": "Ở anode xảy ra quá trình oxi hóa ion Cl–.",
+          "d": "Anode nối với cực dương, cathode nối với cực âm của nguồn điện."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai khi nói về phương pháp tách kim loại ra khỏi hợp chất của chúng?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại Cu được tác ra khỏi tinh thể CuSO4 nhờ phản ứng với kim loại Fe.",
+          "b": "Kim loại Zn được tách ra khỏi ZnO bằng phương pháp nhiệt luyện.",
+          "c": "Kim loại Mg được tách ra khỏi dung dịch MgCl2 bằng phương pháp điện phân dung dịch.",
+          "d": "Kim loại Al được tách ra khỏi Al2O3 bởi CO bằng phương pháp nhiệt luyện."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Hoà tan hoàn toàn hỗn hợp A gồm CuO, Fe2O3, Mg vào dung dịch HCl dư thu được dung dịch X. Cho dung dịch NaOH đến dư vào dung dịch X, thu được kết tủa Y. Lọc để lấy kết tủa Y, nung trong không khí đến khi phản ứng xảy ra hoàn toàn, thu được chất rắn Z. Dẫn khí CO dư qua chất rắn Z (nung nóng) thu được chất rắn T.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch X chứa các chất: FeCl2, FeCl3, CuCl2, MgCl2 và HCl.",
+          "b": "Kết tủa Y gồm: Fe(OH)3, Cu(OH)2 và Mg(OH)2.",
+          "c": "Chất rắn Z gồm: Fe2O3, CuO và Mg(OH)2.",
+          "d": "Chất rắn T gồm: Fe và Cu."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Gang và thép là hai hợp kim quan trọng của sắt. Chúng được sử dụng trong nhiều lĩnh vực quan trọng của đời sống, sản xuất, xây xây dựng và công nghiệp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thép và gang đều là hợp kim chứa kim loại cơ bản là sắt.",
+          "b": "Hàm lượng carbon trong gang cao hơn trong thép.",
+          "c": "Trong thép và gang chỉ có hai đơn chất là sắt và carbon.",
+          "d": "Tính chất cơ học của thép có thể thay đổi khi có sự điều chỉnh thành phần."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Hợp kim duralumin được sử dụng rộng rãi trong ngành công nghiệp chế tạo máy bay.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hợp kim duralumin là hợp kim của nhôm (aluminium).",
+          "b": "Hợp kim duralumin có đặc điểm nhẹ, cứng, bền cơ học.",
+          "c": "Hợp kim duralumin được sản xuất bằng cách nấu chảy quặng bauxite.",
+          "d": "Hợp kim duralumin bền trong môi trường acid và môi trường kiềm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong hợp kim, kim loại chính có hàm lượng lớn nhất được gọi là kim loại cơ bản.",
+          "b": "Trong hợp kim, tên của kim loại cơ bản được sử dụng làm tên gọi của hợp kim.",
+          "c": "Trong hợp kim, kim loại cơ bản có hàm lượng lớn nhất được gọi là chất tan.",
+          "d": "Trong hợp kim, kim loại cơ bản có hàm lượng trên 90%."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Thép là hợp kim quan trọng và được con người sử dụng với khối lượng lớn nhất trong tất cả các hợp kim.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thép là hợp kim của sắt chứa ít hơn 2,0% carbon và một số nguyên tố khác.",
+          "b": "Tính chất cơ học của thép không phụ thuộc vào thành phần nguyên tố pha tạp.",
+          "c": "Thép là vật liệu chủ yếu trong ngành chế tạo máy, vật liệu xây dựng.",
+          "d": "Thép không gỉ có khả năng chống ăn mòn cao hơn so với sắt nguyên chất."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại A có nhiệt độ nóng chảy cao hơn kim loại B, nhiệt độ nóng chảy của hợp kim A-B luôn cao hơn nhiệt độ nóng chảy của B.",
+          "b": "Tính chất hoá học của hợp kim thường tương tự tính chất của các kim loại thành phần.",
+          "c": "Hợp kim có thể cứng hơn rất nhiều các kim loại tạo nên nó.",
+          "d": "Hợp kim thường khó bị oxi hoá hơn các đơn kim loại thành phần."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai khi so sánh ăn mòn điện hoá và ăn mòn hoá học?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cả 2 quá trình đều là quá trình oxi hoá – khử.",
+          "b": "Ăn mòn hoá học có electron của kim loại chuyển trực tiếp đến các chất trong môi trường còn ăn mòn điện hoá có electron chuyển dời từ cực âm đến cực dương.",
+          "c": "Cả 2 quá trình đều phát sinh dòng điện.",
+          "d": "Ăn mòn điện hoá diễn ra nhanh hơn ăn mòn hoá học."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Sự ăn mòn điện hoá xảy ra khi",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "cho miếng hợp kim Ag – Cu trong dung dịch HCl loãng.",
+          "b": "đặt hợp kim Zn – Cu trong không khí ẩm.",
+          "c": "đốt hợp kim Zn – Fe trong bình chứa khí O2 dư.",
+          "d": "ngâm kim loại Cu tinh khiết trong dung dịch muối ăn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Phát biểu nào sau đây là đúng hay sai khi nói về sự ăn mòn của gang, thép trong không khí ẩm?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dạng ăn mòn hoá học là chủ yếu, do sắt dễ dàng phản ứng với oxygen trong không khí.",
+          "b": "Oxygen đóng vai trò là chất oxi hoá.",
+          "c": "Tại anode, Fe bị oxi hoá thành Fe2+.",
+          "d": "Carbon đóng vai trò là cực âm (anode), sắt là cực dương (cathode) khi sự ăn mòn xảy ra."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 19,
+        "question": "Phát biểu nào dưới đây là đúng hay sai về chống ăn mòn kim loại?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phủ lên bề mặt của kim loại một lớp sơn, dầu, mỡ, chất dẻo hoặc tráng, mạ bằng một kim loại khác là những các cách chống ăn mòn kim loại theo phương pháp phủ bề mặt.",
+          "b": "Nối kim loại cần bảo vệ với một kim loại hoạt động hoá học mạnh hơn là cách chống ăn mòn kim loại theo phương pháp điện hoá.",
+          "c": "Quấn một dây kẽm quanh đinh sắt là cách để chống ăn mòn kẽm trong môi trường có chất điện li.",
+          "d": "Đồ trang sức bằng bạc có thể bị chuyển sang màu đen do có phản ứng giữa bạc với O2 và H2S trong không khí để tạo thành Ag2S và hơi nước. Đây là sự ăn mòn hoá học đối với đồ trang sức bằng bạc."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Vỏ tàu biển làm bằng thép, khi sử dụng lâu ngày sẽ bị gỉ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Vỏ tàu bị gỉ chủ yếu do xảy ra ăn mòn điện hoá học.",
+          "b": "Để chống sự ăn mòn vỏ tàu người ta phải phủ kín vỏ tàu bằng một lớp sơn.",
+          "c": "Vỏ tàu bị ăn mòn là do sắt tác dụng với NaCl trong nước biển.",
+          "d": "Người ta gắn một số tấm kẽm vào phần chìm dưới nước của vỏ tàu để hạn chế sự ăn mòn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Để lợp nhà, các tấm tôn (thép mỏng mạ kẽm) được gắn với nhau bởi các đinh thép. Theo thời gian, các tấm tôn bị ăn mòn.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Vị trí đóng đinh thép dễ xảy ra ăn mòn hơn các vị trí khác.",
+          "b": "Tấm tôn bị ăn mòn từ trong ra ngoài do thép bị ăn mòn trước kẽm.",
+          "c": "Sắt trong tấm tôn không bị ăn mòn theo thời gian.",
+          "d": "Lớp tráng kẽm bị ăn mòn trước."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Trong không khí ẩm, các vật dụng, thiết bị làm bằng gang, thép rất dễ bị ăn mòn và bị phá huỷ ở điều kiện thường. Phát biểu sau đây đúng hay sai khi nói về sự ăn mòn của gang, thép carbon trong không khi ẩm?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Gang, thép carbon bị phá huỷ chủ yếu do ăn mòn điện hoá học.",
+          "b": "Chất oxi hoá trong quá trình ăn mòn là oxygen trong không khí.",
+          "c": "Khi để trong không khí ẩm, trên bề mặt gang và thép xuất hiện vô số pin điện hoá.",
+          "d": "Các electron của sắt (iron) được chuyển trực tiếp cho oxygen trong không khí."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 23,
+        "question": "Khi để trong không khí ẩm lâu ngày, các vật dụng làm bằng thép carbon sẽ bị gỉ (bị ăn mòn).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thép bị ăn mòn trong không khí ẩm chủ yếu là do ăn mòn điện hoá học.",
+          "b": "Khi xảy ra ăn mòn, electron di chuyển từ cực âm (anode) là sắt đến cực dương (cathode) là carbon thông qua dung dịch điện li.",
+          "c": "Sản phẩm quá trình ăn mòn của thép chủ yếu là Fe(OH)2.",
+          "d": "Nếu thép được ngâm trong dầu hoả hoặc dầu nhờn sẽ chống được ăn mòn."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Một miếng vỏ đồ hộp làm bằng sắt tây (sắt tráng thiếc) bị xây xát bên trong, để trong không khí ẩm thì thiếc sẽ bị ăn mòn trước.",
+          "b": "Nối thanh kẽm với vỏ tàu thuỷ bằng thép thì vỏ tàu thuỷ được bảo vệ.",
+          "c": "Để đồ vật bằng thép ra ngoài không khí ẩm thì đồ vật đó bị ăn mòn điện hoá.",
+          "d": "Các thiết bị máy móc bằng kim loại tiếp xúc với hơi nước ở nhiệt độ cao có khả năng bị ăn mòn hoá học."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Tiến hành thí nghiệm như sau: Rót dung dịch NaCl bão hoà vào cốc 1, cốc 2, cốc 3; cho dầu nhờn vào cốc 4. Cho vào cốc 1 và cốc 4 một đinh sắt sạch, cho vào cốc 2 đinh sắt sạch được quấn bởi dây kẽm, cho vào cốc 3 đinh sắt sạch được quấn bởi dây đồng. Để 4 cốc trong không khí khoảng 5 ngày.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở cốc 4, đinh sắt không bị gỉ (không bị ăn mòn).",
+          "b": "Ở cốc 2, đinh sắt không bị gỉ, dây Zn bị ăn mòn và có khí thoát ra.",
+          "c": "Ở cốc 3, đinh sắt bị gỉ nhiều nhất và dây đồng không bị ăn mòn.",
+          "d": "Ở cốc 1, đinh sắt bị gỉ và dung dịch có màu vàng của FeCl2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1. Cho vào cốc thuỷ tinh 30 mL dung dịch H2SO4 0,5 M. Bước 2. Cho một lá nhôm và một lá đồng vào cốc sao cho chúng không tiếp xúc với nhau. Để yên khoảng 1 phút. Bước 3. Dùng dây dẫn điện nối lá nhôm và lá đồng với một vôn kế. Biết: o Al /AlE 1,676 V+ =− ; o 2H /HE 0 V+ = ; o Cu /CuE 0,34 V+ =+ .",
+        "image": "quizzes/images/c6_223_p10_q26.png",
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 2, lá nhôm bị ăn mòn hoá học còn lá đồng không bị ăn mòn.",
+          "b": "Ở bước 3, có sự tạo thành cặp pin điện hoá, trong đó lá nhôm là cathode và lá đồng là anode.",
+          "c": "Ở bước 3, khí chỉ thoát ra ở bề bặt lá đồng, còn ở lá nhôm không có khí thoát ra.",
+          "d": "Ở bước 3, kim vôn kế chỉ 1,336 V."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 27,
+        "question": "Chuẩn bị hai dây thép sạch cùng loại có kích thước như nhau, hai cốc chứa cùng thể tích nước muối có nồng độ NaCl như nhau. Quấn một dây kẽm vào một dây thép rồi cho vào cốc (1), quấn dây đồng vào dây thép còn lại rồi cho vào cốc (2). Để yên vài ngày trong không khí.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở cốc (1) xảy ra hiện ăn mòn điện hoá, ở cốc (2) không xảy ra ăn mòn kim loại.",
+          "b": "Dây thép ở cốc (1) bị gỉ chậm hơn dây thép ở cốc (2).",
+          "c": "Nếu thay cốc nước muối bằng cốc nước cất thì dây thép sẽ bị gì chậm hơn.",
+          "d": "Dung dịch trong cốc (2) có màu xanh xuất hiện."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1. Lấy hai ống nghiệm sạch, cho 3 mL dung dịch H2SO4 1 M vào ống (1), cho 3 mL dung dịch H2SO4 1 M và 2 – 3 giọt dung dịch CuSO4 vào ống (2). Bước 2. Cho đồng thời vào hai ống, mỗi ống một đinh sắt có kích thước như nhau đã được làm sạch bề mặt rồi để yên một thời gian.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 2, tốc độ thoát khí ở ống (1) và ống (2) là như nhau.",
+          "b": "Ở bước 2, ống (1) xảy ra ăn mòn hoá học, ống (2) xảy ra ăn mòn điện hoá.",
+          "c": "Ở bước 2, trong ống (2) có chất rắn màu đỏ cam bám lên bề mặt đinh sắt.",
+          "d": "Nếu thay dung dịch CuSO4 bằng MgSO4 thì khí thoát ra ở ống (2) sẽ nhanh hơn ống (1)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 29,
+        "question": "Tiến hành thí nghiệm về ăn mòn điện hoá như hình sau:",
+        "image": "quizzes/images/c6_223_p10_q29.png",
+        "table_html": null,
+        "items": {
+          "a": "Điện cực Zn là anode, điện cực Cu là cathode.",
+          "b": "Khí H2 chỉ thoát ra trên bề mặt thanh Cu, trên thanh Zn không có khí thoát ra.",
+          "c": "Nồng độ cation Zn2+ trong dung dịch tăng dần.",
+          "d": "Sau một thời gian tốc độ thoát khí sẽ giảm dần và màu xanh của dung dịch đậm dần."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1. Cho 1 viên kẽm (zinc, Zn) vào ống nghiệm chứa 5 mL dung dịch H2SO4 1 М. Để yên khoảng 2 phút. Bước 2. Sau bước 1, nhỏ tiếp 5 giọt dung dịch CuSO4 1 M vào ống nghiệm trên.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 1, viên kẽm tan và có khí không màu thoát ra.",
+          "b": "Ở bước 2, xuất hiện chất rắn màu đỏ bám lên viên Zn.",
+          "c": "Ở bước 2, tốc độ thoát khí tăng lên so với thời điểm cuối bước 1.",
+          "d": "Ở bước 1, nếu thay dd H2SO4 1 M bằng dung dịch HCl 1 M thì tốc độ hoà tan Zn vẫn không đổi."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các kim loại sau: K, Ba, Mg, Na, Ni, Cu và Ag. Số kim loại có thể được điều chế bằng phương pháp điện phân dung dịch (với điện cực trơ) là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Cho các kim loại sau: K, Ca, Mg, Na, Al, Fe và Ag. Số kim loại có thể được điều chế bằng phương pháp điện phân nóng chảy là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành các thí nghiệm sau: (a) Cho kim loại Cu vào dung dịch FeCl3 dư. (b) Điện phân dung dịch AgNO3 (điện cực trơ). (c) Cho kim loại Ba vào dung dịch CuSO4 dư. (d) Điện phân Al2O3 nóng chảy. (e) Nung nóng hỗn hợp bột Al và FeO (không có không khí). Số thí nghiệm tạo thành kim loại là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Tiến hành các thí nghiệm sau: (a) Điện phân MgCl2 nóng chảy. (b) Cho dung dịch Fe(NO3)2 vào dung dịch AgNO3 dư. (c) Nhiệt phân hoàn toàn CaCO3. (d) Cho kim loại Na vào dung dịch CuSO4 dư. (e) Dẫn khí H2 dư đi qua bột CuO nung nóng. Sau khi các phản ứng kết thúc, số thí nghiệm thu được kim loại là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Tiến hành các thí nghiệm sau: (a) Cho kim loại Zn vào dung dịch AgNO3. (b) Cho kim loại Fe vào dung dịch Fe2(SO4)3. (c) Cho kim loại Na vào dung dịch CuSO4. (d) Dẫn khí CO (dư) qua bột CuO, đun nóng. e) Cho kim loại Cu vào dung dịch FeCl3 dư. g) Điện phân dung dịch AgNO3 (với điện cực trơ). h) Nung nóng hỗn hợp Al và FeO (không có không khí). i) Cho kim loại Ba vào dung dịch CuSO4 dư. k) Điện phân Al2O3 nóng chảy. Sau khi các phản ứng kết thúc, số thí nghiệm thu được kim loại là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 6,
+        "question": "Có 4 dung dịch riêng biệt: CuSO4, ZnCl2, FeCl3, AgNO3. Nhúng vào mỗi dung dịch một thanh Ni. Số trường hợp xuất hiện ăn mòn điện hoá là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 7,
+        "question": "Cho các thí nghiệm sau: (a) Thả một viên sắt vào dung dịch HCl. (b) Thả một viên sắt vào dung dịch FeCl3. (c) Thả một viên sắt vào dung dịch Cu(NO3)2. (d) Đốt một dây sắt trong bình kín chứa đầy khí O2. (e) Nối một dây nickel với một dây sắt rồi để trong không khí ẩm. (g) Thả một viên sắt vào dung dịch chứa đồng thời CuSO4 và HCl loãng. Số thí nghiệm mà sắt bị ăn mòn điện hoá là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 8,
+        "question": "Cho các thí nghiệm sau: (a) Ngâm lá đồng trong dung dịch AgNO3. (b) Ngâm lá kẽm trong dung dịch HCl loãng. (c) Ngâm lá nhôm trong dung dịch NaOH. (d) Ngâm lá sắt được quấn dây đồng trong dung dịch HCl. (e) Đặt một vật bằng gang ngoài không khí ẩm. (g) Ngâm một miếng đồng vào dung dịch Fe2(SO4)3. (h) Nhúng sợi dây bạc trong dung dịch HNO3. (i) Đốt bột nhôm trong khí O2. (k) Cho thanh sắt tiếp xúc với thanh đồng rồi đồng thời nhúng vào dung dịch HCl. (l) Thanh kẽm nhúng trong dung dịch CuSO4. (m) Nhúng thanh thép vào dung dịch HNO3 loãng. Số thí nghiệm xảy ra ăn mòn điện hóa là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 9,
+        "question": "Có bao nhiêu trường hợp xảy ra ăn mòn điện hoá trong các quá trình sau? (a) Vỏ tàu bằng thép có gắn các khối kẽm, neo đậu tại một cảng biển. (b) Vật dụng bằng bạc bị sẫm màu khi tiếp xúc với không khí có lẫn H2S. (c) Tấm tôn trầy xước trên mái nhà tiếp xúc với nước mưa. (d) Hợp kim Na – K nóng đỏ, bốc cháy khi tiếp xúc với khí chlorine. (e) Một cổ vật làm bằng đồng thau (hợp kim Cu – Zn) chìm trong nước biển. (g) Dây chảy cầu chì làm bằng hợp kim Pb – Sn đứt khi cường độ dòng điện tăng đột ngột.",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 10,
+        "question": "Thực hiện các thí nghiệm sau Thí nghiệm 1: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn sạch. Thí nghiệm 2: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn sạch, sau đó thêm vài giọt dung dịch CuSO4. Thí nghiệm 3: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một mẩu dây đồng. Thí nghiệm 4: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn và một mẩu dây Cu tiếp xúc với nhau. Số thí nghiệm xuất hiện ăn mòn điện hóa là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "lesson_id": "c3_110",
+  "section": "c3",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 04 (bổ sung)",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Cho công thức cấu tạo và kí hiệu của bốn amino acid sau: Công thức cấu tạo của amino acid nào biểu diễn nhiều nhóm amino nhất?",
+        "image": "quizzes/images/c3_110_p1_q1.png",
+        "table_html": null,
+        "options": {
+          "A": "Glu.",
+          "B": "Ala.",
+          "C": "Lys.",
+          "D": "Gly."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Phát biểu nào sau đây không đúng về peptide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong thành phần peptide luôn có nguyên tố nitrogen.",
+          "B": "Peptide được tạo nên từ các gốc β- hoặc γ- amino acid.",
+          "C": "Peptide Gly-Ala-Val-Gly có phản ứng màu biuret.",
+          "D": "Peptide bị thủy phân bởi acid hoặc base."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Nhỏ dung dịch methylamine vào dung dịch FeCl3, thấy xuất hiện kết tủa màu nâu đỏ. Điều này chứng tỏ",
+        "image": "quizzes/images/c3_110_p4_q3.png",
+        "table_html": null,
+        "options": {
+          "A": "methylamine có tính oxi hóa.",
+          "B": "methylamine có tính acid.",
+          "C": "methylamine có tính khử.",
+          "D": "methylamine có tính base."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Trong cơ thể người, leucine đóng vai trò quan trọng trong việc thúc đẩy tổng hợp protein, điều hòa đường huyết. Với mỗi môi trường có giá trị pH bằng 2,3 và 6,0, coi leucine chỉ tồn tại ở dạng cho dưới đây: pH 2,3 6,0 Dạng tồn tại (I) (II) Trong quá trình điện di, ion sẽ di chuyển về phía điện cực trái dấu với ion. Cho các phát biểu sau về quá trình điện di của leucine: (a) Với môi trường pH = 2,3 thì dạng (I) di chuyển về phía cực dương. (b) Với môi trường pH = 6,0 thì dạng (II) hầu như không dịch chuyển về các điện cực. (c) Với môi trường pH = 6,0 thì leucine tồn tại ở dạng ion lưỡng cực. (d) Dạng tồn tại chủ yếu của leucine ở pH = 12,0 là (CH3)2CHCH2CH(NH2)COO−. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phát biểu sau: (1) Dung dịch ethylamine và dung dịch aniline đều làm xanh giấy quỳ tím. (2) Nhỏ từ từ đến dư dung dịch methylamine vào dung dịch copper(II) sulfate, ban đầu thấy xuất hiện kết tủa màu xanh nhạt, sau đó kết tủa tan tạo thành dung dịch màu xanh lam. (3) Cho dung dịch methylamine vào ống nghiệm đựng dung dịch iron(III) chloride thấy xuất hiện kết tủa nâu đỏ. (4) Nhỏ vài giọt dung dịch aniline vào ống nghiệm đựng nước bromine thấy xuất hiện kết tủa trắng. Số phát biểu đúng là",
+        "image": "quizzes/images/c3_110_p6_q5.png",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "1.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Chất nào sau đây là amine bậc một?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5NH2.",
+          "B": "(C2H5)3N.",
+          "C": "(C2H5)2NH.",
+          "D": "CH3NHC2H5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Insulin là hocmon có tác dụng điều tiết lượng đường trong máu. Thủy phân một phần insulin thu được heptapeptide X mạch hở. Khi thủy phân không hoàn toàn X, thu được hỗn hợp chứa các peptide: Phe-Phe-Tyr, Pro-Lys-Thr, Tyr-Thr-Pro, Phe-Tyr-Thr. Nếu đánh số thứ tự đầu N là số 1, thì amino acid ở vị trí số 4 trong X có kí hiệu là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Lys.",
+          "B": "Pro.",
+          "C": "Tyr.",
+          "D": "Thr."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Cho các phát biểu sau : (a) Dung dịch aniline tạo được kết tủa trắng với nước bromine. (b) Đun nóng dung dịch lòng trắng trúng có hiện tượng đông tụ protein. (c) Tất cả các peptide đều phản ứng với thuốc thử biuret. (d) Protein dễ bị thủy phân bởi acid, base hoặc enzyme. (e) Hầu hết enzyme là xúc tác và có tính chọn lọc cao. Số phát biểu đúng là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Tên gọi theo danh pháp thay thế của chất có công thức cấu tạo NH2CH(CH3)COOH là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "α-aminopropionic acid.",
+          "B": "α-aminopropanoic acid.",
+          "C": "2-aminopropanoic acid.",
+          "D": "2-aminopropionic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Cho các chất có công thức cấu tạo như sau: CH3 O OH NH2 (1) O NH2 CH3 OH (2) (3) H2N OH O (4) NH2 OH O Có bao nhiêu chất trong số các chất trên không phải là α–amino acid?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Khi nhỏ acid HNO3 đậm đặc vào ống nghiệm chứa lòng trắng trứng ta thấy …(1)…. Mặt khác, nêu đun nóng ống nghiệm chứa lòng trắng trứng ta thấy lòng trắng trứng hóa rắn đó là hiện tượng…(2)… Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) kết tủa xanh; (2) đông tụ.",
+          "B": "(1) kết tủa vàng; (2) thủy phân.",
+          "C": "(1) kết tủa trắng; (2) kết tủa.",
+          "D": "(1) kết tủa vàng; (2) đông tụ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Phenylalanine (Phe) là một loại amino acid thiết yếu, tham gia vào cấu tạo của protein và được sử dụng làm thuốc hỗ trợ điều trị bệnh trầm cảm, bệnh bạch biến trong y học. Công thức cấu tạo của Phe như hình dưới. Cho độ tan của Phe (gam/100 gam nước) ở các nhiệt độ khác nhau: Nhiệt độ (°C) 0 25 50 75 100 Độ tan 1,00 1,41 2,19 3,71 6,89 Cho các nhận định sau: (a) Phe thuộc loại α-amino acid và có tính chất lưỡng tính. (b) Ở pH = 2, Phe di chuyển về phía cực dương của điện trường. (c) Ở 25°C, dung dịch Phe bão hoà có nồng độ là 1,41%. (d) Tinh chế được Phe bằng phương pháp kết tinh. Các nhận định đúng là",
+        "image": "quizzes/images/c3_110_p2_q12.png",
+        "table_html": null,
+        "options": {
+          "A": "(b), (d).",
+          "B": "(a), (c).",
+          "C": "(b), (c).",
+          "D": "(a), (d)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Nhận định nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethylamine tác dụng với HNO3 đặc ở nhiệt độ thường tạo thành ethanol.",
+          "B": "Dung dịch lysine không đổi màu quỳ tím.",
+          "C": "Glycine có công thức cấu tạo là H2N-CH(CH3)-COOH.",
+          "D": "Dimethylamine là amine bậc hai."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Salbutamol là chất cẩm thường bị lạm dung trong chăn nuôi heo để tăng tỉ lệ nạc. Tồn dư của nó trong thực phẩm có thể gây ảnh hưởng đến sức khoẻ của con người. Cho công thức cấu tạo của Salbutamol như hình bên. Phát biểu nào sau đây không đúng?",
+        "image": "quizzes/images/c3_110_p3_q14.png",
+        "table_html": null,
+        "options": {
+          "A": "Salbutamol có chứa nhóm chức amine bậc 3.",
+          "B": "Salbutamol có chứa 1 nhóm chức amine và 2 nhóm chức alcohol.",
+          "C": "Công thức phân tử của Salbutamol là C13H21O3N.",
+          "D": "Salbutamol tác dụng được với dung dịch HCl và với dung dịch NaOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Peptide mạch hở X có cấu trúc phân tử như sau: Phát biểu nào sau đây sai?",
+        "image": "quizzes/images/c3_110_p3_q15.png",
+        "table_html": null,
+        "options": {
+          "A": "X tác dụng với dung dịch NaOH theo tỷ lệ mol nX : nNaOH = 1 : 5.",
+          "B": "Trong phân tử X có 4 liên kết peptide.",
+          "C": "Amino acid đầu C của peptide X là valine.",
+          "D": "X phản ứng được với Cu(OH)2 trong môi trường kiềm tạo dung dịch màu tím đặc trưng."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Ứng với công thức C7H9N, trong các đồng phân amine chứa vòng benzene, có x đồng phân amine bậc 1, có y đồng phân amine bậc 2. Bộ số xy là bao nhiêu? (ví dụ: nếu x = 1; y = 2 thì ghi kết quả là 12)",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "41.",
+          "B": "31.",
+          "C": "42.",
+          "D": "32."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Hầu hết các amino acid cấu tạo nên protein trong cơ thể sống đều là α-amino acid. Trong dung dịch, các amino acid chủ yếu tồn tại dạng ion lưỡng cực nhờ phản ứng acid–base nội phân tử giữa nhóm –COOH và –NH2: ( ) ( )23H N–CH R –COOH H N –CH R –COO + −   (*) Cho các phát biểu sau : (a) H2N–CH2–CH2–COOH là α-amino acid. (b) Xét chiều thuận của cân bằng (*), nhóm carboxyl đã nhường proton (H+) cho nhóm amino. (c) Các α-amino acid kết hợp với nhau tạo thành peptide nhờ phản ứng trùng hợp. (d) Ở điều kiện thường, các amino acid là chất rắn do tồn tại ở dạng ion lưỡng cực. Số phát biểu đúng là :",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Aniline là hóa chất được sử dụng nhiều trong lĩnh vực phẩm nhuộm, dược phẩm. Trong phòng thí nghiệm, quá trình điều chế aniline từ nitrobenzene được thực hiện theo sơ đồ phản ứng sau: Cho các nhận định sau: (a) Trong phản ứng khử nitrobenzene bằng (Zn + HCl), tác nhân khử là hydrogen mới sinh [H]. (b) Trong phản ứng ở giai đoạn (2), cation C6H5NH3+ là một base theo thuyết Brønsted – Lowry. (c) Theo sơ đồ tổng hợp aniline ở trên, từ 61,5 gam nitrobenzene có thể thu được 37,2 gam aniline, với hiệu suất của quá trình tổng hợp aniline từ nitrobenzene là 80%. (d) Phương pháp có thể sử dụng để tách aniline ra khỏi hỗn hợp sau kiềm hóa là phương pháp chiết lỏng – lỏng. Aniline dễ dàng được chiết tách ra khỏi pha nước bằng các dung môi hữu cơ như ether, benzene hoặc dichloromethane. Số nhận định đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Benzylamine được sử dụng làm tiền chất trong tổng hợp hữu cơ. Benzylamine được điều chế từ ammonia và CxHyBr theo phản ứng: CxHyBr + NH3 -> C6H5CH2NH2 + HBr",
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tử nitrogen trong phân tử benzylamine có cặp electron hóa trị chưa liên kết.",
+          "b": "Oxi hóa benzylamine bằng hydrogen chloride thu được benzylamine hydrochloride.",
+          "c": "CxHyBr được tổng hợp từ phản ứng của benzene với bromine có mặt FeBr3 làm xúc tác.",
+          "d": "Benzylamine phản ứng với nitrous acid ở nhiệt độ thấp (0 – 5 °C) sinh ra muối diazonium."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Glycine là chất rắn kết tinh, không màu, được tìm thấy với nồng độ cao trong da, mô cơ, mô liên kết của các khớp. Glycine còn được sử dụng làm chất phụ gia cho thực phẩm, thuốc, mỹ phẩm. Hiện nay, glycine được sản xuất chủ yếu bằng cách cho chloroacetic acid tác dụng với ammonia theo phương trình hóa học: ClCH2COOH + 2NH3 → H2NCH2COOH + NH4Cl. Chloroacetic acid Glycine",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "NH4Cl được thu hồi sau quá trình sản xuất có thể dùng làm phân đạm, giup tối ưu chi phí và giảm thiểu đáng kể tình trạng ô nhiễm nitrogen gây hiện tượng phú dưỡng.",
+          "b": "Một kỹ sư hóa chất cho 18,9 kg chloroacetic acid tác dụng với dung dịch ammonia 25% (D = 0,91 g/mL, dùng dư). Thêm methanol vào sản phẩm để glycine kết tinh khỏi dung dịch (phụ phẩm vẫn tan phần lớn trong hỗn hợp). Lọc và sấy khô, thu được 12,8 kg sản phẩm glycine thô. Phân tích mẫu glycine thô này bằng phương pháp chuẩn độ, kết quả cho thấy hàm lượng glycine nguyên chất trong mẫu đạt 94,12%. Hiệu suất của quá trình sản xuất glycine là 90,2%. (Chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng phần mười).",
+          "c": "Dung dịch của glycine làm quỳ tím hóa đỏ.",
+          "d": "Glycine là α–amino acid đơn giản nhất có công thức phân tử C2H5NO2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Khí thiên nhiên có vai trò quan trọng trong nhiều lĩnh vực của đời sống và công nghiệp. Khí thiên nhiên chưa được xử lý thường lẫn H2S, CO2, gây ăn mòn thiết bị, ảnh hưởng đến quá trình chế biến, do đó, khí thiên nhiên cần được khử H2S, CO2 trước khi đưa vào sử dụng. Phương pháp khử H2S, CO2 phổ biến hiện nay là hấp thụ bằng dung dịch của các alkanolamine như MEA, DEA, MDEA (sau đây gọi chung là AEA). Công thức cấu tạo của các AEA như sau:",
+        "table_html": null,
+        "items": {
+          "a": "MEA, DEA, MDEA có công thức phân tử lần lượt là C2H7NO, C4H11NO2, C5H13NO2.",
+          "b": "MEA, DEA và MDEA đều là các hợp chất hữu cơ đa chức, lần lượt chứa nhóm chức amine bậc một, bậc hai và bậc ba.",
+          "c": "Dung dịch của AEA có tính base nên tác dụng được với H2S, CO2.",
+          "d": "Thành phần khí thiên nhiên tại một mỏ dầu thuộc bể Nam Côn Sơn - Việt Nam như sau: Khí/ hơi Methane Ethane Propane Butane Dầu nhẹ (C5 trở lên) N2 CO2 H2S % thể tích 76,111 7,1 4,337 2,135 0,942 0,814 8,354 1 Nguồn: Nguyễn Bá Khoa. Tạp chí Dầu khí, (Số 8), tr. 18 Một nhà máy cần khử H2S, CO2 trong 100.000 m3 (đkc) khí thiên nhiên nêu trên. Dung dịch các AEA được dùng chứa MEA, DEA, MDEA theo tỷ lệ mol lần lượt là 1 : 2 : 2. Giả thiết trong điều kiện vận hành, 1,0 mol AEA hấp thụ tối đa 0,4 mol H2S hoặc CO2. Khối lượng AEA tối thiểu cần sử dụng cho quy trình trên là 96 tấn. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng đơn vị)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Trong công nghiệp, một hợp chất màu azo Y dùng để nhuộm vải được sản xuất theo quy trình sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sản phẩm hữu cơ tạo thành ở phản ứng (1) là hợp chất tan tốt trong nước.",
+          "b": "Phản ứng (2) chứng minh aniline có tính base mạnh hơn NaOH.",
+          "c": "Phản ứng (3) tạo thành hợp chất hữu cơ X có nhóm -OH và giải phóng khí nitrogen.",
+          "d": "Biết hiệu suất toàn bộ quá trình theo sơ đồ trên là 70%. Để sản xuất 500 kg hợp chất màu Y thì khối lượng nitrobenzene cần sử dụng là 444 kg. (Kết quả được làm tròn đến hàng đơn vị)."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Có bao nhiêu công thức cấu tạo của amine bậc 3 ứng với công thức phân tử C5H13N?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Insulin là loại protein đơn giản, hình cầu, gồm hai chuỗi polypeptide được liên kết với nhau bằng liên kết disulfide, sinh ra từ tuyến tụy, có chức năng điều hòa lượng carbohydrate và chất béo. Cho các phát biểu sau: (1) Phân tử insulin có chứa nhóm chức −COOH và −NH2. (2) Insulin có thành phần nguyên tố gồm C, H, N và O. (3) Insulin có thể bị thủy phân trong cả môi trường acid và base. (4) Dung dịch insulin có phản ứng màu biuret. Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+        "image": null,
+        "table_html": null,
+        "answer": "1234"
+      },
+      {
+        "id": 3,
+        "question": "Cho các phát biểu sau: (1) Các aminoacid là chất rắn, kết tinh ở điều kiện thường. (2) Collagen là protein dạng hình sợi, dễ tan trong nước. (3) Dung dịch methylamine phản ứng được với Cu(OH)2. (4) Để rửa sạch lọ đựng aniline sau khi làm thí nghiệm thì có thể tráng bằng dung dịch NaOH loãng rồi rửa lại bằng nước. (5) Cho dung dịch HNO3 đặc vào lòng trắng trứng xuất hiện kết tủa màu vàng. Sắp xếp các phát biểu đúng theo thứ tự từ bé đến lớn, ví dụ:12;123,1234…",
+        "table_html": null,
+        "answer": "135"
+      },
+      {
+        "id": 4,
+        "question": "Cho bảng thông số về sự điện di của alanine pH của dung dịch chứa alanine x y z Dung dịch tồn tại của alanine (1) (2) (3) Chuyển động của alanine Hầu như không di chuyển về 2 điện cực. Di chuyển về cực dương của điện trường. Di chuyển về cực âm của điện trường. Hãy sắp xếp số kí hiệu các dạng tồn tại của alanine (thành bộ 3 số tự nhiên) theo chiều tăng dần giá trị pH tương ứng của dung dịch.",
+        "image": null,
+        "table_html": null,
+        "answer": "312"
+      },
+      {
+        "id": 5,
+        "question": "Paracetamol còn được gọi là acetaminophen, là một loại thuốc có tác dụng hạ sốt và giảm đau. Paracetamol (C8H9NO2) có thể tổng hợp trực tiếp từ 4-aminophenol (C6H7NO) và acetic anhydride (C4H6O3) theo phương trình như sau : Để sản xuất 10000 hộp paracetamol (quy cách 10 vỉ x 10 viên mỗi hộp, mỗi viên hàm lượng 500mg) với hiệu suất cả quá trình đạt 70% cần sử dụng m tấn 4-aminophenol (độ tinh khiết 98%). Giá trị của m là bao nhiêu? (Kết quả làm tròn đến hàng phần trăm)",
+        "table_html": null,
+        "answer": "0,53"
+      },
+      {
+        "id": 6,
+        "question": "Hợp chất hữu cơ (X) có công thức cấu tạo dưới đây. Khi thủy phân không hoàn toàn (X) sẽ thu được tối đa bao nhiêu tripeptide?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

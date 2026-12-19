@@ -8,7 +8,7 @@
  * - Không nạp sẵn bất kỳ <iframe> YouTube/Google Drive nào khi mở trang.
  */
 
-import { loadQuizRegistry, hasDigitizedQuiz, initQuizEngine } from "./quiz.js";
+import { loadQuizRegistry, hasDigitizedQuiz, getExtraQuizzesForSection, initQuizEngine } from "./quiz.js";
 
 const DATA_URLS = ["./hoa12.json", "./data/hoa12.json"];
 
@@ -591,6 +591,40 @@ function renderSections(visibleEntries, byTab) {
         );
       }
 
+      const sectionLessonIds = (section.lessons || []).map((l) => l.id);
+      const extraQuizzes = getExtraQuizzesForSection(section.id, sectionLessonIds);
+      const extraQuizzesHtml = extraQuizzes.length
+        ? `
+          <div class="section-quizzes-bar">
+            <div class="section-quizzes-head">
+              <strong>Bộ đề số hóa online (${extraQuizzes.length} đề)</strong>
+              <span>Bấm chọn đề để làm trực tiếp trong Phòng thi</span>
+            </div>
+            <div class="section-quizzes-grid">
+              ${extraQuizzes
+                .map((qz) => {
+                  const m = /_d(\d+)$/i.exec(qz.id);
+                  const shortLabel = m ? `Đề ${m[1].padStart(2, "0")}` : qz.id;
+                  const fullTitle = qz.title || qz.id;
+                  const qCount = qz.question_count || qz.total_questions || "";
+                  return `
+                    <button
+                      type="button"
+                      class="section-quiz-chip"
+                      data-open-quiz="${escapeHtml(qz.id)}"
+                      title="${escapeHtml(fullTitle)}"
+                    >
+                      <span>📝 ${escapeHtml(shortLabel)}</span>
+                      ${qCount ? `<small>${escapeHtml(qCount)}c</small>` : ""}
+                    </button>
+                  `;
+                })
+                .join("")}
+            </div>
+          </div>
+        `
+        : "";
+
       return `
         <section class="chapter-card${deferredClass}" id="sec-${escapeHtml(section.id)}">
           <details class="chapter-details" open>
@@ -603,6 +637,7 @@ function renderSections(visibleEntries, byTab) {
               <span class="chapter-chevron" aria-hidden="true">${ICON_CHEVRON}</span>
             </summary>
             ${renderChapterDocBar(section)}
+            ${extraQuizzesHtml}
             <ol class="lesson-list">
               ${lessons.map(renderLessonRow).join("")}
             </ol>

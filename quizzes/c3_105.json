@@ -1,0 +1,555 @@
+{
+  "lesson_id": "c3_105",
+  "section": "c3",
+  "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 02",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Khi thay thế một hay nhiều nguyên tử hydrogen trong phân tử ammonia bằng một hay nhiều gốc hydrocarbon, ta thu được amine.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong phân tử CH3NH2, một nguyên tử hydrogen đã được thay thế bằng một gốc methyl.",
+          "b": "Trong phân tử C6H5CH2NH2 một nguyên tử hydrogen đã được thay thế bằng một gốc benzyl.",
+          "c": "Nếu gốc hydrocarbon liên kết với nguyên tử nitrogen là gốc alkyl, ta thu được alkylamine.",
+          "d": "Arylamine là amine có nguyên tử nitrogen liên kết trực tiếp với nguyên tử carbon của vòng benzene."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Amine có thể được phân loại theo bậc amine. Bậc amine được tính bằng số gốc hydrocarbon liên kết trực tiếp với nguyên tử nitrogen.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "CH3NHC2H5 là amine bậc 2.",
+          "b": "CH3–CH2–NH2 là amine bậc 3.",
+          "c": "(CH3)3N là amine bậc 3.",
+          "d": "Theo bậc amine, có 4 loại amine tương ứng là amine bậc 1, bậc 2, bậc 3 và bậc 4."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Amphetamine là chất kích thích (mạnh hơn caffeine) làm tăng sự tỉnh táo và giảm cảm giác thèm ăn. Nó được sử dụng rộng rãi trong thế chiến thứ hai để ngăn chặn sự mệt mỏi khi chiến đấu. Công thức của amphetamine như sau:",
+        "image": "quizzes/images/c3_105_p1_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của amphetamine là C9H13N.",
+          "b": "Amphetamine là amine bậc 1.",
+          "c": "Độ bất bão hòa trong amphetamine là 3.",
+          "d": "Amphetamine là arylamine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Naftifine là một chất có tác dụng chống nấm. Naftifine có công thức cấu tạo như hình dưới đây.",
+        "image": "quizzes/images/c3_105_p1_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "Naftifine là amine bậc 3.",
+          "b": "Naftifine là arylamine.",
+          "c": "Naftifine có thể làm mất màu dung dịch bromine, dung dịch KMnO4.",
+          "d": "Phân tử naftifine có số nguyên tử hydrogen bằng số nguyên tử carbon."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Lòng trắng trứng có chứa albumin là một loại protein có dạng hình cầu.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Albumin (có ở trong lòng trắng trứng) tan được trong nước tạo dung dịch keo.",
+          "b": "Khi đun nóng lòng trắng trứng thấy thu được sản phẩm rắn màu trắng, đây là hiện tượng đông tụ protein dưới tác dụng của nhiệt.",
+          "c": "Cho khoảng 4 mL dung dịch lòng trắng trứng vào ống nghiệm chứa Cu(OH)2, lắc đều. Sau một thời gian, trong ống nghiệm tạo thành dung dịch màu xanh lam.",
+          "d": "Lòng trắng trứng phản ứng với nitrous acid cho sản phẩm rắn có màu vàng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Tiến hành thí nghiệm về phản ứng giữa polypeptide và Cu(OH)2. Bước 1: Cho khoảng 1 mL dung dịch NaOH 30% vào ống nghiệm, nhỏ thêm 2 – 3 giọt dung dịch CuSO4 2%, lắc đều. Bước 2: Cho khoảng 4 mL dung dịch lòng trắng trứng (polypeptide) vào ống nghiệm, lắc đều.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thấy xuất hiện kết tủa có màu xanh.",
+          "b": "Sau bước 2 thu được dung dịch màu tím.",
+          "c": "Nếu thay lòng trắng trứng (polypeptide) bằng peptide Gly-Ala thì hiện tượng quan sát được sau bước 2 là không đổi.",
+          "d": "Có thể dùng thí nghiệm trên để phân biệt lòng trắng trứng với các dipeptide."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Thí nghiệm về phản ứng màu của protein với nitric acid. Bước 1. Cho vào ống nghiệm khoảng 2,0 mL dung dịch lòng trắng trứng. Bước 2. Thêm tiếp 2,0 mL dung dịch HNO3 đặc, lắc đều hỗn hợp, sau đó để yên ống nghiệm trong khoảng 1 - 2 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 2 thấy xuất hiện chất rắn màu vàng.",
+          "b": "Trong phản ứng trên xảy ra đồng thời phản ứng của protein với nitric acid và sự đông tụ protein dưới tác dụng của acid.",
+          "c": "Trong thí nghiệm đã xảy ra phản ứng của amino acid chứa vòng benzene trong protein với HNO3.",
+          "d": "Thí nghiệm trên cũng đồng thời giải thích vì sao da người bị vàng khi vô tình tiếp xúc với HNO3."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Rasagiline là một loại thuốc được bán dưới tên thương mại Azilect để điều trị bệnh Parkinson có công thức hóa học như sau:",
+        "image": "quizzes/images/c3_105_p2_q8.png",
+        "table_html": null,
+        "items": {
+          "a": "Rasagiline là amine bậc 1.",
+          "b": "Rasagiline tham gia phản ứng với thuốc thử Tollens tạo kết tủa có màu vàng.",
+          "c": "Phân tử rasagiline có chứa 13 nguyên tử carbon.",
+          "d": "Khối lượng phân tử của rasagiline là 171."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Do đặc điểm cấu tạo phân tử, các amine có những tính chất vật lí riêng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các amine có phân tử khối thấp như methylamine, ethylamine, dimethylamine, trimethylamine tồn tại ở trạng thái khí trong điều kiện thường.",
+          "b": "Tất cả các amine đều tan tốt trong nước tương tự ammonia.",
+          "c": "Các amine có phân tử khối thấp đều có mùi khó chịu (như mùi tanh của cá).",
+          "d": "Sự hình thành liên kết hydrogen giữa các phân tử amine với nhau và giữa các phân tử amine với phân tử nước ảnh hưởng đến nhiệt độ nóng chảy, nhiệt độ sôi, độ tan trong nước của amine."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Ethylamine là khí không màu, có mùi nồng nặc giống ammonia. Nó ngưng tụ ngay dưới nhiệt độ phòng thành chất lỏng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức của ethylamine là C2H5NH2.",
+          "b": "Ethylamine tan tốt trong nước.",
+          "c": "Ethylamine nhiệt độ sôi cao hơn ethanol.",
+          "d": "Amine X có cùng công thức phân tử với ethylamine và là amine bậc 2, tên gọi của X là diethylamine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Hai amine sau thường được sử dụng để huấn luyện chó tìm thi thể đã chết: CH2 CH2 CH2 CH2 CH2 CH2 CH2 CH2 CH2 CH2 CH2 CH2 CH2 NH2 NH2a) (alkane có 13-carbon có tên là tridecane) b) CH2 CH2 CH2 CH2 CH2 NH2 NH2",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tên thay thế của amine a) là tridecane-1,13-diamine.",
+          "b": "Hai amine a) và b) đều thuộc cùng một dãy đồng đẳng.",
+          "c": "Quá trình phân huỷ thi thể có tạo thành các amine trên.",
+          "d": "Nhiệt độ sôi của amine a) cao hơn amine b) do liên kết hydrogen trong a) bền hơn."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 12,
+        "question": "Fluoxetine được sử dụng trong điều trị trầm cảm và rối loạn ám ảnh cưỡng chế, được bán với tên thương mại Prozac. Công thức cấu tạo của fluoxetine là",
+        "image": "quizzes/images/c3_105_p3_q12.png",
+        "table_html": null,
+        "items": {
+          "a": "Fluoxetine là amine bậc một.",
+          "b": "Fluoxetine có công thức phân tử là C17H16F3NO.",
+          "c": "Fluoxetine tan tốt trong dung dịch hydrochloric acid.",
+          "d": "Mỗi phân tử fluoxetine có 5 nguyên tử có khả năng tạo liên kết hydrogen với chất khác."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Mùi tanh của cá (đặc biệt là cá Mè) là do hỗn hợp một số amine (nhiều nhất là trimethylamine) và một số chất khác gây nên. Khi cá chết, các enzyme sẽ phân huỷ một số protein trong cá tạo ra các amine. Putrescine và cadaverine là Câu về các hợp chất có trong cá đang thối rữa. Chúng cũng có mặt trong nước tiểu, góp phần tạo nên mùi đặc trưng của nước tiểu. Công thức cấu tạo của putrescine và cadaverine là",
+        "image": "quizzes/images/c3_105_p3_q13.png",
+        "table_html": null,
+        "items": {
+          "a": "Trimethylamine có công thức phân tử là C3H9N.",
+          "b": "Trimethylamine, putrescine và cadaverine đều là alkylamine.",
+          "c": "Tên thay thế của cadaverine là pentane-1,5-diamine.",
+          "d": "Trimethylamine, putrescine và cadaverine đều tạo được liên kết hydrogen liên phân tử."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Trong phân tử amine, nguyên tử N liên kết với một hoặc hai hoặc ba gốc hydrocarbon. Nguyên tử N trong phân tử amine có cấu trúc giống nguyên tử N trong phân tử ammonia, do đó amine có nhiều tính chất giống ammonia.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong phân tử arylamine có chứa vòng benzene.",
+          "b": "Các amine bậc một tác dụng với dung dịch acid HNO2 ở nhiệt độ thấp (khoảng 5 oC) tạo thành alcohol và giải phóng khí nitrogen.",
+          "c": "Dung dịch của nhiều amine làm đổi màu quỳ tím thành xanh.",
+          "d": "Khi cho dung dịch ethylamie vào dung dịch chứa ion kim loại như Mg2+, Fe3+, Cu2+… tạo được kết tủa hydroxide của kim loại tương ứng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Tương tự ammonia, các amine đều có khả năng thể hiện tính base.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính base của aniline mạnh hơn methylamine.",
+          "b": "Aniline tan ít trong nước nhưng tan nhiều trong dung dịch hydrochloric acid là do phản ứng với acid tạo thành muối tan.",
+          "c": "Dung dịch ethylamine làm đổi màu phenolphthalein.",
+          "d": "Dung dịch aniline làm đổi màu quỳ tím."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Ngoài tính base, các amine còn có khả năng thể hiện tính khử.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên nhân các amine thể hiện tính khử là do chúng kém bền và chứa nguyên tử nitrogen có số oxi hóa -3.",
+          "b": "Các alkylamine bậc 1 ở điều kiện thường tác dụng với nitric acid tạo alcohol và giải phóng nitrogen.",
+          "c": "Aniline tác dụng với nitrous acid ở nhiệt độ thấp (0 – 5oC) tạo thành muối diazonium.",
+          "d": "Phản ứng của aniline với dung dịch bromine cũng là phản ứng thể hiện tính khử của aniline."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Phản ứng bromine hóa aniline trong phòng thí nghiệm được thực hiện như sau: - Cho vào ống nghiệm 1 mL dung dịch aniline. - Thêm tiếp từ từ 0,5 – 1 mL nước bromine, lắc đều ống nghiệm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kết thúc thí nghiệm, ta quan sát được hiện tượng có kết tủa trắng tạo thành.",
+          "b": "Kết tủa hình thành trong ống nghiệm có tên gọi là 2,4,6-tribromoaniline.",
+          "c": "Phản ứng xảy ra trong thí nghiệm thuộc loại phản ứng cộng nguyên tử halogen vào vòng benzene của phân tử aniline.",
+          "d": "Phản ứng trên có thể được dùng để phân biệt dung dịch aniline và dung dịch methylamine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Tiến hành thí nghiệm: Bước 1: Cho 2 mL dung dịch lòng trắng trứng vào ống nghiệm. Bước 2: Đun nóng ống nghiệm trên ngọn lửa đèn cồn trong 2 – 3 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 2 thấy xuất hiện sản phẩm có màu trắng.",
+          "b": "Thí nghiệm trên cho thấy lòng trắng trứng bị đông tụ khi đun nóng.",
+          "c": "Khi xảy ra sự đông tụ protein cấu tạo ban đầu của protein không bị biến đổi.",
+          "d": "Khi vắt nước chanh vào sữa tươi cũng thấy sữa bị đông đặc lại đây cũng là hiện tượng đông tụ protein dưới tác dụng của base."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 19,
+        "question": "Glutamic acid là một amino acid có vai trò quan trọng trong việc trao đổi chất của cơ thể động vật có công thức cấu tạo như hình:",
+        "image": "quizzes/images/c3_105_p4_q19.png",
+        "table_html": null,
+        "items": {
+          "a": "Glutamic acid là hợp chất hữu cơ đa chức.",
+          "b": "Tên gọi theo danh pháp thay thế của glutamic acid là 2-aminopentane-1,5-dioic acid.",
+          "c": "Trong phân tử glutamic acid có chứa 5,12% hydrogen về khối lượng.",
+          "d": "1 mol glutamic acid có thể phản ứng tối đa với 1 mol NaOH (trong dung dịch)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 20,
+        "question": "Các amino acid có khả năng di chuyển về cực dương hoặc cực âm trong điện trường tuỳ thuộc vào pH của môi trường.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở pH thích hợp, ala có thể tồn tại ở dạng ion lưỡng cực với tổng điện tích bằng không.",
+          "b": "Ở pH thấp (môi trường acid), ala nhận proton trở thành cation và di chuyển về điện cực âm trong điện trường.",
+          "c": "Do lys có số nhóm NH2 nhiều hơn nhóm COOH nên sẽ luôn di chuyển về điện cực dương .",
+          "d": "Do ở dạng ion lưỡng cực nên các amino acid luôn bị dịch chuyển trong điện trường."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Phenylalanine (kí hiệu là Phe) có công thức cấu tạo như sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phe là α-amino acid.",
+          "b": "Phe tham gia phản ứng với dung dịch HCl và dung dịch NaOH.",
+          "c": "Phe có độ bất bão hòa là 3.",
+          "d": "Phe tham gia phản ứng thế với nước bromine tạo kết tủa trắng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Glycine là amino acid đơn giản nhất trong dãy các amino acid với công thức phân tử là C2H5NO2.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glycine có công thức là H2N-CH2-COOH.",
+          "b": "Glycine làm đổi màu phenolphthalein từ không màu sang màu hồng.",
+          "c": "Glycine tham gia phản ứng với methanol khi có mặt xúc tác acid mạnh.",
+          "d": "Khi đặt vào một điện trường, ở pH = 4, phân tử glycine nhận proton trở thành anion, di chuyển về phía cực dương."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 23,
+        "question": "Clomipramine được bán trên thị trường dưới tên thương mại Anafranil và được sử dụng trong điều trị rối loạn ám ảnh cưỡng chế. N Cl N (1) Clomipramine",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhóm chức amine trong chlomipramine đều là bậc ba.",
+          "b": "Công thức phân tử của chlomipramine là C19H23ClN2.",
+          "c": "Do không còn nguyên tử hydrogen liên kết với nitrogen nên clomipramine không có tính base.",
+          "d": "Các nguyên tử nằm trong ô vuông được đánh số (1) trên hình đều nằm trong cùng mặt phẳng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Thủy phân hoàn toàn 1 mol peptide X, thu được 1 mol glycine (Gly), 1 mol alanine (Ala), 2 mol valine (Val) và 1 mol phenylalanine (Phe). Thủy phân không hoàn toàn X thu được dipeptide Phe-Val và tripeptide Val-Ala-Gly nhưng không thu được dipeptide Val-Val.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X là pentapeptide.",
+          "b": "Khối lượng phân tử của peptide X là 509.",
+          "c": "Peptide X luôn có amino acid đầu C là Val.",
+          "d": "Có 1 công thức cấu tạo duy nhất thỏa mãn tính chất của peptide X."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Insulin là một loại hormone được sản sinh bởi tuyến tuỵ, có chức năng điều hoà quá trình chuyển hoá glucose trong cơ thể. Insulin thúc đẩy sự hấp thu glucose của các tế bào và dự trữ glucose dư thừa trong gan và cơ.",
+        "image": "quizzes/images/c3_105_p5_q25.png",
+        "table_html": null,
+        "items": {
+          "a": "Thuỷ phân hoàn toàn insulin thu được 51 amino acid.",
+          "b": "Cấu tạo hình trên biểu diễn thứ tự amino acid trong insulin.",
+          "c": "Insulin được cấu tạo bởi hai polypeptide mạch A và mạch B nối với nhau bởi ba cấu nối disulfide.",
+          "d": "Tính chọn lọc trong tính chất của insulin với glucose là do thứ tự các amino acid quyết định."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 26,
+        "question": "Một peptide X có tên gọi như sau: Gly-Ala-Glu-Ala.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X là tripeptide do trong phân tử có chứa 3 liên kết peptide.",
+          "b": "Trong phân tử X có chứa 5 nguyên tử oxygen.",
+          "c": "Thủy phân không hoàn toàn X có thể thu được 2 tripeptide khác nhau.",
+          "d": "Thủy phân hoàn toàn 1 mol chất X cần vừa đủ 4 mol NaOH."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 27,
+        "question": "Hình dưới đây biểu thị công thức của một peptide X.",
+        "image": "quizzes/images/c3_105_p6_q27.png",
+        "table_html": null,
+        "items": {
+          "a": "X là tetrapeptide.",
+          "b": "Peptide X có amino acid đầu N là Ala.",
+          "c": "X tham gia phản ứng màu biuret.",
+          "d": "Khối lượng phân tử của peptide X là 236."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Ở pH = 6.0, amino acid sẽ di chuyển trong điện trường tùy thuộc vào điện tích của nó. Những amino acid có điện tích dương sẽ di chuyển về phía cathode (điện cực âm), trong khi những amino acid có điện tích âm sẽ di chuyển về phía anode (điện cực dương). Các amino acid ở trạng thái trung hòa điện tại pH này sẽ không di chuyển trong điện trường.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Lysine dịch chuyển về phía cực âm.",
+          "b": "Glycine hầu như không dịch chuyển.",
+          "c": "Glutamic acid dịch chuyển về phía cực dương.",
+          "d": "Tất cả các amino acid dịch chuyển về phía cực âm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 29,
+        "question": "Glycine là một amino acid không thiết yếu, đóng vai trò quan trọng trong việc tổng hợp protein và collagen, duy trì sức khỏe của da, xương, và mô liên kết. Nó cũng tham gia vào quá trình truyền dẫn thần kinh, hỗ trợ giấc ngủ và chức năng não bộ. Glycine có thể được tìm thấy trong các thực phẩm như thịt, cá, và các sản phẩm từ sữa. Glycine có công thức cấu tạo là NH2-CH2-COOH.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glycine là amino acid đơn giản nhất.",
+          "b": "Glycine là chất rắn ở nhiệt độ thường..",
+          "c": "Glycine tồn tại chủ yếu ở dạng ion lưỡng cực trong dung dịch nước.",
+          "d": "Glycine không phản ứng với acid mạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Amino acid là hợp chất hữu cơ tạp chức.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi thay nguyên tử hydrogen trong phân tử hydrocarbon bằng nhóm amino và nhóm carbonyl, thu được hợp chất amino acid.",
+          "b": "Trong phân tử amino acid có đồng thời nhóm amino và nhóm carboxyl.",
+          "c": "Ứng với công thức phân tử C4H9NO2 có 3 α-amino acid là đồng phân cấu tạo của nhau.",
+          "d": "Alanine và glycine là các amino acid thiên nhiên."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

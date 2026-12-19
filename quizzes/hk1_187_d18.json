@@ -1,0 +1,221 @@
+{
+  "lesson_id": "hk1_187_d18",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO ĐÀ NẴNG — TRƯỜNG THPT TRẦN CAO VÂN",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Chất nào sau đây thuộc loại amine bậc hai?",
+        "options": {
+          "A": "Dimethylamine.",
+          "B": "Ethylamine.",
+          "C": "Methylamine.",
+          "D": "Aniline."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Chất có công thức cấu tạo NH₂–CH₂–COOH có tên thường gọi là",
+        "options": {
+          "A": "alanine.",
+          "B": "glycine.",
+          "C": "glutamic acid.",
+          "D": "valine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Bản chất của quá trình lưu hoá cao su là",
+        "options": {
+          "A": "làm cao su dễ ăn khuôn, không thấm nước và khí.",
+          "B": "giảm giá thành cao su khi bán ra thị trường.",
+          "C": "tạo cầu nối disulfide giữa các phân tử polyisoprene tạo thành polymer có cấu tạo mạng không gian.",
+          "D": "tạo loại cao su nhẹ hơn, không dẫn điện."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Keo dán là vật liệu có",
+        "options": {
+          "A": "khả năng kết dính bề mặt của hai vật liệu rắn với nhau mà không làm biến đổi bản chất vật liệu được kết dính.",
+          "B": "khả năng tạo liên kết hydrogen liên phân tử giữa các vật liệu được kết dính.",
+          "C": "hai thành phần cơ bản: vật liệu cốt và vật liệu nền là chất kết dính.",
+          "D": "khả năng kết dính khi thêm chất đóng rắn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Cho biết: o Al /AlE + = −1,676 V; o Zn /ZnE + = −0,763 V ; o Pb /PbE + = −0,126 V; o Cu /CuE + = +0,340 V.Trong các pin điện hoá sau, pin nào có sức điện động chuẩn lớn nhất?",
+        "options": {
+          "A": "Pin Zn-Pb.",
+          "B": "Pin Pb-Cu.",
+          "C": "Pin Zn-Cu.",
+          "D": "Pin Al-Zn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Một mol (pentapeptide ) X có thể bị thuỷ phân hoàn toàn trong môi trường acid để tạo ra được 2 mol Gly, 1 mol Ala, 1 mol Val và 1 mol Phe. Khi thủy phân không hoàn toàn X, thu được dipeptide Val–Phe và tripeptide Gly–Ala–Val, nhưng không thu được dipeptide Gly–Gly. Tên viết tắt của X là",
+        "options": {
+          "A": "Gly–Phe–Gly–Ala–Val.",
+          "B": "Gly–Ala–Val–Val–Phe.",
+          "C": "Gly–Ala–Val–Phe–Gly.",
+          "D": "Val–Phe–Gly–Ala–Gly."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Tên gọi của ester CH3COOC6H5 là",
+        "options": {
+          "A": "ethyl propionate.",
+          "B": "benzyl acetate.",
+          "C": "Methyl bezoate.",
+          "D": "Phenyl acetate"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Chất nào sau đây là thành phần chính của xà phòng?",
+        "options": {
+          "A": "C6H5COONa.",
+          "B": "C17H35COONa.",
+          "C": "CH3[CH2]11OSO3Na.",
+          "D": "CH3[CH2]11SO3Na."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Saccharose là một loại disaccharide có nhiều trong",
+        "options": {
+          "A": "cây mía, hoa thốt nốt, củ cải đường,…",
+          "B": "ngũ cốc nảy mầm, các loại thực vật,…",
+          "C": "có trong nhiều loại trái cây chín.",
+          "D": "có nhiều trong các loại hạt, củ, quả."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Carbohydrate nào tạo thành từ quá trình quang hợp của cây xanh?",
+        "options": {
+          "A": "Fructose.",
+          "B": "Maltose.",
+          "C": "Tinh bột.",
+          "D": "Saccarose"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Glucose là chất dinh dưỡng và được dùng làm thuốc tăng lực cho người già, trẻ em và người ốm. Số nguyên tử carbon trong phân tử glucose là",
+        "options": {
+          "A": "6.",
+          "B": "11.",
+          "C": "5.",
+          "D": "12."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Polystyrene bị nhiệt phân thu được styrene theo phản ứng sau: Phản ứng trên thuộc loại phản ứng",
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "giữ nguyên mạch polymer.",
+          "C": "tăng mạch polymer.",
+          "D": "phân huỷ polymer."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_187_d18_p2_part1_q12.png"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Giá trị pH mà khi đó amino acid có nồng độ ion lưỡng cực là cực đại được gọi là điểm đẳng điện (kí hiệu là pI). Khi pH pI thì amino acid đó tồn tại chủ yếu ở dạng cation, còn khi pH pI thì amino acid đó tồn tại chủ yếu ở dạng anion. Khi đặt trong một điện trường, dạng anion sẽ di chuyền về cực dương còn dạng cation sẽ di chuyển về cực âm. Tính chất này được gọi là tính điện di và được dùng đề tách, tinh chế amino acid ra khỏi hỗn hợp của chúng. Cho các giá trị pl của các chất sau: Chất glycine glutamic acid lysine pI 6,0 3,2 9,7",
+        "items": {
+          "a": "Phân tử glycine có chứa một nhóm carboxyl (-COOH) và một nhóm amino (-NH2)",
+          "b": "Hiện tượng điện di phụ thuộc vào bản chất của amino acid và pH của môi trường.",
+          "c": "Tại pH 6= không thể để tách ba chất trên ra khỏi hỗn hợp.",
+          "d": "Ở pH 9,7= glycine và glutamic acid đều di chuyền về cực dương, trong khi lysine đứng yên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Cho cấu tạo của pin Galvani Zn-Cu như hình dưới: Cho thế điện cực chuẩn E0 của các cặp oxy hóa – khử: Zn2+/ Zn = - 0,76 V , Cu2+/Cu = + 0,34 V",
+        "items": {
+          "a": "Thanh Zn là cực dương (cathode) và thanh Cu là cực âm (anode).",
+          "b": "Phản ứng xảy ra trong pin là: Zn(s) + Cu2+(aq) → Zn2+(aq) + Cu(s).",
+          "c": "Khi Zn(s) hoặc Cu2+(aq) hết thì phản ứng trong pin sẽ ngừng lại.",
+          "d": "Sức điện động của pin ở điều kiện chuẩn là 032(V)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d18_p2_part2_q2.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các chất sau: aniline, glutamic acid, glycine, Gly-Ala-Gly. Có bao nhiêu chất tác dụng được với dung dịch NaOH?",
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Cho dãy các chất sau: glucose, fructose, saccharose, cellulose, maltose. Có bao nhiêu chất trong dãy có khả năng tham gia phản ứng với thuốc thử Tollens ([Ag(NH3)2]OH)?",
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Cho các polymer sau: polyethylene, polybutadiene, poly(phenol formaldehyde), polypropylene, polystyrene, poly(vinyl chloride), polyisoprene, poly(methyl methacrylate). Số polymer được sử dụng làm chất dẻo là bao nhiêu?",
+        "answer": "6"
+      },
+      {
+        "id": 4,
+        "question": "Cho giá trị thế điện cực chuẩn của một số cặp oxi hóa – khử theo bảng sau: Cặp oxi hoá - khử /Ag Ag+ 2 /Mg Mg+ 2 /Cu Cu+ 2 /Zn Zn+ 2 /Fe Fe+ 3 /Al Al+ /nRRE + (V) 0,799 -2,356 0,340 -0,763 -0,440 -1,676 Có bao nhiêu ion kim loại có tính oxi hóa mạnh hơn ion Fe2+? B. PHẦN TỰ LUẬN (3,0 điểm)",
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Hiện nay, xăng sinh học E10 (xăng chứa 10% ethanol về thể tích) đang được sử dụng ở nước ta để thay thế một phần xăng truyền thống. Trong một nhà máy, ethanol được sản xuất từ cellulose theo sơ đồ sau (với hiệu suất của cả quá trình là 75%): (C6H10O5)n → C6H12O6 → C2H5OH Toàn bộ lượng ethanol thu được từ m tấn mùn cưa (chứa 60% cellulose) dùng để pha chế thành 100 m3 xăng E10. Biết ethanol có khối lượng riêng là 0,8 g/ml. Tính giá trị của m?",
+        "answer": "31,3",
+        "image": "quizzes/images/hk1_187_d18_p3_part3_q1.png",
+        "key_note": "Tự luận Câu 1 (đánh lại id=5 để tránh trùng với Phần III)."
+      },
+      {
+        "id": 6,
+        "question": "Viết các phương trình phản ứng xảy ra dưới dạng CTCT thu gọn: a) Alanine tác dụng với dung dịch NaOH. b) Thủy phân ester ethylacetate trong dung dịch NaOH.",
+        "answer": "a) Ala+NaOH→H2N-CH(CH3)-COONa+H2O; b) CH3COOC2H5+NaOH→CH3COONa+C2H5OH",
+        "key_note": "Tự luận Câu 2 (đánh lại id=6 để tránh trùng với Phần III)."
+      },
+      {
+        "id": 7,
+        "question": "Cho pin điện hoá tạo bởi hai cặp oxi hoá – khử ở điều kiện chuẩn: Pb2+/Pb và Zn2+/Zn. a) Viết các quá trình xảy ra ở các điện cực và phương trình hoá học của phản ứng xảy ra trong pin? b) Cho sức điện động chuẩn của các pin điện hoá sau: o pin(Pb X)E − = 0,925 V; o pin(Y Pb)E − = 1,55 V; o pin(Z Pb)E − = 0,277 V (với X, Y, Z là ba kim loại). - Tính thế điện cực chuẩn của của các cặp oxi hoá khử X+/X, Y²+/Y, Z²+/Z được tạo bởi các kim loại X, Y, Z ở trên, biết / 0,126( )Pb PbEV+ =− . - Hãy sắp xếp các kim loại X, Y, Z trên và Pb theo chiều tăng dần tính khử.",
+        "answer": "E0(X+/X)=+0,799V; E0(Y2+/Y)=-1,676V; E0(Z2+/Z)=-0,403V; X<Pb<Z<Y",
+        "key_note": "Tự luận Câu 3 (đánh lại id=7 để tránh trùng với Phần III)."
+      }
+    ]
+  }
+}

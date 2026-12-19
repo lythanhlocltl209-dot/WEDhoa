@@ -1,0 +1,860 @@
+{
+  "lesson_id": "c7_238",
+  "section": "c7",
+  "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 7.",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã giải toàn bộ 65 câu lý thuyết; lưu ý câu 50a đề in thiếu tên tính chất (\"Thứ tự giảm dần của các kim loại kiềm là...\").",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "[MH2 - 2025] Nguyên tố natri (sodium, Na) có số hiệu nguyên tử là 11. Ở trạng thái cơ bản, cấu hình electron của ion Na + là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2 2 6 11 s 2 s 2p 3 s .",
+          "B": "2 2 61 s 2 s 2p .",
+          "C": "2 2 51 s 2 s 2p .",
+          "D": "2 2 6 21 s 2 s 2p 3 s ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "[MH2 - 2025] Thành phần chính của baking soda là 3NaHCO . Tên của hợp chất này là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sodium hydrogencarbonate.",
+          "B": "sodium carbonate.",
+          "C": "sodium hydrogensulfide.",
+          "D": "potassium hydrogencarbonate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "[MH2 - 2025] Hóa chất nào sau đây không sử dụng để làm mềm nước cứng tạm thời?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "23Na CO .",
+          "B": "34Na PO .",
+          "C": "2Ca(OH) .",
+          "D": "HCl. ♦ Phát triển đề minh họa Trắc nghiệm nhiều phương án lựa chọn ➢ Mức độ BIẾT"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Nguyên tố natri (sodium, Na) có số hiệu nguyên tử là 11. Ở trạng thái cơ bản, cấu hình electron của nguyên tử Na là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2 2 6 11 s 2 s 2p 3 s .",
+          "B": "2 2 61 s 2 s 2p .",
+          "C": "2 2 51 s 2 s 2p .",
+          "D": "2 2 6 21 s 2 s 2p 3 s ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Nguyên tố magnesium (Mg) có số hiệu nguyên tử là 12. Ở trạng thái cơ bản, cấu hình electron của nguyên tử Mg là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1s22s22p63s2.",
+          "B": "2 2 61 s 2 s 2p .",
+          "C": "1s22s22p63s1.",
+          "D": "1s22s22p63s23p1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Nguyên tố magnesium (Mg) có số hiệu nguyên tử là 12. Ở trạng thái cơ bản, cấu hình electron của ion Mg2+ là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1s22s22p63s2.",
+          "B": "2 2 61 s 2 s 2p .",
+          "C": "1s22s22p63s1.",
+          "D": "1s22s22p63s23p1."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Nguyên tố potassium (K) có số hiệu nguyên tử là 19. Ở trạng thái cơ bản, cấu hình electron của ion K+ là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1s22s22p63s23p5.",
+          "B": "1s22s22p63s23p64s2.",
+          "C": "1s22s22p63s23p64s1.",
+          "D": "1s22s22p63s23p6."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "[KNTT – SBT] Ở trạng thái cơ bản nguyên tử K có cấu hình electron là [Ar]4s1. Trong bảng tuần hoàn, nguyên tố K thuộc nhóm.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "IIIA.",
+          "B": "IA.",
+          "C": "IVA.",
+          "D": "IIA."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "[KNTT – SBT] Nhiệt độ nóng chảy của các kim loại nhóm IA từ Li đến Cs biến đổi như thế nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tăng dần.",
+          "B": "Không đổi.",
+          "C": "Không có quy luật.",
+          "D": "Giảm dần."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "[KNTT – SBT] Ở điều kiện thường kim loại có khối lượng riêng, nhỏ nhất là.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "K.",
+          "B": "Rb.",
+          "C": "Li.",
+          "D": "Na."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Cho dãy các kim loại: Na, Cu, Al, Cr. Kim loại mềm nhất trong dãy là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu.",
+          "B": "Al.",
+          "C": "Cr.",
+          "D": "Na."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "[CD - SBT] Trong các phản ứng sau đây, phản ứng nào diễn ra mãnh liệt nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Lithium và bromine.",
+          "B": "Potassium và chlorine",
+          "C": "Lithium và chlorine.",
+          "D": "Sodium và bromine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "[MH - 2023] Sodium phản ứng với chlorine sinh ra sản phẩm nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "KCl.",
+          "B": "NaCl.",
+          "C": "NaClO.",
+          "D": "NaOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "[KNTT – SBT] Khi đốt nóng tinh thể LiCl trong ngọn lửa đèn khí không màu thì tạo ra ngọn lửa có màu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Da cam.",
+          "B": "Tím nhạt.",
+          "C": "Vàng.",
+          "D": "Đỏ tía."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "[QG.21 - 203] Sodium carbonate là hóa chất quan trọng trong công nghiệp thủy tinh, bột giặt, phẩm nhuộm, giấy, sợi. Công thức của Sodium carbonate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na2CO3.",
+          "B": "NaHCO3.",
+          "C": "MgCO3.",
+          "D": "CaCO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "[KNTT – SBT] Ở một số quốc gia, khoáng vật trona là nguyên liệu chính để sản xuất soda. Thành phần hóa học chính của trona là.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3NaF.AlF3.",
+          "B": "NaCl.KCl.",
+          "C": "Na2CO3.NaHCO3.2H2O.",
+          "D": "NaNO3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "[KNTT – SBT] Trong công nghiệp, quá trình điện phân dung dịch NaCl bão hòa (điện cực trơ màng, ngăn xốp) để sản xuất các hóa chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na và Cl2.",
+          "B": "Na, H2 và Cl2.",
+          "C": "NaOH, H2 và Cl2.",
+          "D": "NaOH, O2 và Cl2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "[KNTT – SBT] Quá trình sản xuất soda bằng phương pháp Solvay không sử dụng nguyên liệu nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Carbon dioxide.",
+          "B": "Muối ăn.",
+          "C": "Xút ăn da.",
+          "D": "Ammonia."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 19,
+        "question": "Khi nhiệt phân hoàn toàn NaHCO3 thì sản phẩm của phản ứng nhiệt phân là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaOH, CO2, H2.",
+          "B": "Na2O, CO2, H2O.",
+          "C": "Na2CO3, CO2, H2O.",
+          "D": "NaOH, CO2, H2O."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "[KNTT - SBT] Ở trạng thái cơ bản, cấu hình electron lớp ngoài cùng của các kim loại nhóm IIA có dạng chung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ns1.",
+          "B": "ns2.",
+          "C": "ns2np3.",
+          "D": "ns2np5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Hai kim loại đều thuộc nhóm IIA trong bảng tuần hoàn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sr, K.",
+          "B": "Na, Ba.",
+          "C": "Be, Al.",
+          "D": "Ca, Ba."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Trong hợp chất, các kim loại kiềm thổ có số oxi hóa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "+1.",
+          "B": "+2.",
+          "C": "+4.",
+          "D": "+3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "question": "[MH2 - 2020] Ở nhiệt độ thường, kim loại nào sau đây tan hết trong nước dư?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ba.",
+          "B": "Al.",
+          "C": "Fe.",
+          "D": "Cu"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "(Q.15): Ở điều kiện thường, kim loại nào sau đây không phản ứng với nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ba.",
+          "B": "Na.",
+          "C": "Be.",
+          "D": "K."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "[KNTT - SBT] Ở nhiệt độ thường, kim loại nào sau đây phản ứng chậm với nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Ca.",
+          "C": "Sr.",
+          "D": "Ba."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 26,
+        "question": "[KNTT - SBT] Có thể nhận biết dung dịch BaCl2 bằng dung dịch chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaOH.",
+          "B": "Na2CO3.",
+          "C": "NaCl.",
+          "D": "NaNO3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 27,
+        "question": "[KNTT - SBT] Muối nào sau đây chỉ tồn tại trong dung dịch và bị phân huỷ khi đun nóng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca(NO3)2.",
+          "B": "Ca(HCO3)2.",
+          "C": "CaCl2.",
+          "D": "CaSO4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 28,
+        "question": "[KNTT - SBT] Khi đốt nóng tinh thể BaCl2 trong ngọn lửa đèn khí không màu thì tạo ra ngọn lửa có màu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tím nhạt.",
+          "B": "Đỏ son.",
+          "C": "Đỏ cam.",
+          "D": "Lục vàng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "[KNTT - SBT] Trong tự nhiên, calcium sulfate tồn tại dưới dạng muối ngậm nước (CaSO4.2H2O) được gọi là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "vôi sống.",
+          "B": "vôi tôi.",
+          "C": "thạch cao sống.",
+          "D": "đá vôi."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 30,
+        "question": "[KNTT - SBT] Nước cứng gây nhiều tác hại trong đời sống và sản xuất như đóng cặn đường ống dẫn nước, làm cho xà phòng có ít bọt khi giặt quần áo, làm giảm mùi vị thực phẩm khi nấu ăn. Nước cứng là nước có chứa nhiều các ion",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca2+ và Mg2+.",
+          "B": "Cl- và SO42-.",
+          "C": "HCO3- và Cl-.",
+          "D": "Na+ và K+."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "[CTST – SGK] Nước cứng tạm thời có chứa chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca(HCO3)2.",
+          "B": "MgSO4.",
+          "C": "CaCl2.",
+          "D": "MgCl2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "[KNTT - SBT] Trong cốc nước chứa nhiều các ion sau: Ca2+, Mg2+, Cl-, SO42-. Nước trong cốc trên thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "có tính cứng vĩnh cửu.",
+          "B": "không có tính cứng.",
+          "C": "có tính cứng tạm thời.",
+          "D": "có tính cứng toàn phần."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 33,
+        "question": "[CTST - SBT] Hai chất nào sau đây được dùng để làm mềm nước có tính cứng vĩnh cửu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaCl và Ca(OH)2",
+          "B": "Na2CO3 và Na3PO4",
+          "C": "Na2CO3 và Ca(OH)2",
+          "D": "Na2CO3 và HCl ➢ Mức độ HIỂU"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 34,
+        "question": "[KNTT – SBT] Trong dãy kim loại nhóm IA từ Li đến Cs. Nhiệt độ nóng chảy giảm dần là do nguyên nhân nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Độ bền liên kết kim loại giảm dần.",
+          "B": "Số electron hóa trị tăng dần.",
+          "C": "Khối lượng nguyên tử tăng dần.",
+          "D": "Độ âm điện giảm dần."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "question": "[CD - SBT] Các kim loại kiềm có khối lượng riêng nhỏ và độ cứng thấp hơn nhiều so với các kim loại khác. Nguyên nhân là do: (1) Tinh thể có kiểu mạng lập phương tâm khối. (2) Khối lượng nguyên tử nhỏ hơn các kim loại khác. (3) Có lực liên kết kim loại yếu.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2) và (3).",
+          "B": "(2) và (3).",
+          "C": "(1) và (3).",
+          "D": "(1) và (3)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 36,
+        "question": "[CD - SBT] Trong tự nhiên, các nguyên tố nhóm IA chỉ tồn tại ở dạng hợp chất là do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "các nguyên tố nhóm IA chỉ có thể tìm được trong nước ngầm, nước biển.",
+          "B": "các nguyên tốt nhóm IA đều là những kim loại hoạt động hóa học mạnh nên không tồn tại dạng đơn chất.",
+          "C": "các nguyên tố nhóm IA thường kết hợp với nhau dể tạo thành các hợp kim bền.",
+          "D": "các nguyên tố nhóm IA có độ âm điện lớn nên dễ dàng kết hợp với các nguyên tố khác."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 37,
+        "question": "[CD - SBT] Nhúng que platinum sạch vào dung dịch chất X, sau đó đưa lên ngọn lửa đèn khí, đèn khí cháy với ngọn lửa màu vàng. Mặt khác, thêm vài giọt dung dịch chất X vào dung dịch silver nitrate thất xuất hiện kết tủa vàng. X có thể là chất nào sau đây? (1) Potassium iodide. (2) Sodium iodide. (3) Sodium phosphate. (4) Potassium phosphate.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) hoặc (4).",
+          "B": "(2) hoặc (3).",
+          "C": "(2).",
+          "D": "(3) hoặc (4)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 38,
+        "question": "[CTST - SBT] Nước Javel là sản phẩm của quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sục khí chlorine vào vôi sữa",
+          "B": "cho dung dịch NaOH loãng tác dụng với khí chlorine",
+          "C": "điện phân dung dịch NaOH có màng ngăn giữa hai điện cực",
+          "D": "điện phân nóng chảy NaOH không có màng ngăn"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 39,
+        "question": "[CD - SBT] Những phát biểu nào sau đây là đúng về hợp chất sodium hydrogencarbonate? (1) Còn gọi là sodium bicarbonate hay baking soda. (2) Được dùng để điều trị chứng dư aCid trong dạ dày, làm mền thực phẩm. (3) Là chất dạng bột màu trắng, dễ bị oxi hóa bởi oxygen trong không khí",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) và (2).",
+          "B": "(1), (2) và (3).",
+          "C": "(1) và (3).",
+          "D": "(2)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "[KNTT – SBT] Trong một giai đoạn của quá trình Solvay có tồn tại cân bằng giữa các muối trong dung dịch:NaCl + NH4HCO3 NaHCO3 + NH4Cl Dựa trên tính chất nào của NaHCO3 để kết tinh muối này từ dung dịch hỗn hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Độ tan thấp.",
+          "B": "Tính lưỡng tính.",
+          "C": "Độ bền nhiệt thấp.",
+          "D": "Tính acid Bronsted."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 41,
+        "question": "[KNTT - SBT] Độ tan trong dãy muối sulfate từ MgSO4 đến BaSO4 biến đổi như thế nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tăng dần.",
+          "B": "Giảm dần.",
+          "C": "Không có quy luật.",
+          "D": "Không đổi."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 42,
+        "question": "[KNTT - SBT] Độ bền nhiệt trong dãy muối carbonate từ MgCO3 đến BaCO3 biến đổi như thế nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tăng dần.",
+          "B": "Giảm dần.",
+          "C": "Không có quy luật.",
+          "D": "Không đổi."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "[KNTT - SBT] Ở nhiệt độ phòng, hydroxide nào sau đây có độ tan lớn nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg(OH)2.",
+          "B": "Ca(OH)2.",
+          "C": "Ba(OH)2.",
+          "D": "Sr(OH)2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "[KNTT - SBT] Ở nơi tồn ứ rác thải, chất nào sau đây được các công nhân vệ sinh môi trường dùng để xử lí tạm thời nhằm sát trùng, diệt khuẩn, phòng chống dịch bệnh?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cát vàng.",
+          "B": "Than đá.",
+          "C": "Đá vôi.",
+          "D": "Vôi bột."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 45,
+        "question": "[KNTT - SBT] Khi để vôi sống trong không khí ẩm một thời gian sẽ có hiện tượng một phần bị chuyển hoá trở lại thành đá vôi. Khí nào sau đây có trong không khí gây ra hiện tượng trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Oxygen.",
+          "B": "Methane.",
+          "C": "Nitrogen.",
+          "D": "Carbon dioxide."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 46,
+        "question": "[KNTT - SBT] Tiến hành thí nghiệm theo các bước sau: Bước 1: Chuẩn bị hai ống nghiệm, ống (1) chứa 2 ml dung dịch CaCl2, ống (2) chứa 2 ml dung dịch BaCl2 1M. Bước 2: Nhỏ đồng thời vào mỗi ống nghiệm 3 giọt dung dịch CuSO4 1 M, thấy ống (1) xuất hiện kết tủa chậm hơn và ít hơn so với ống (2). Nhận định nào sau đây đúng khi so sánh CaSO4 với BaSO4?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khó nhiệt phân hơn.",
+          "B": "Khó thuỷ phân hơn.",
+          "C": "Dễ kết tủa hơn.",
+          "D": "Dễ tan hơn."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 47,
+        "question": "[CD - SBT] Nhiệt độ phân hủy thành oxide của các muối carbonate của kim loại nhóm IIA giảm dần theo dãy:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "MgCO3, CaCO3, SrCO3, BaCO3.",
+          "B": "BaCO3, SrCO3, CaCO3, MgCO3.",
+          "C": "BaCO3, CaCO3, SrCO3, MgCO3.",
+          "D": "MgCO3, BaCO3, SrCO3, CaCO3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "[CTST - SBT] Phản ứng giải thích sự hình thành thạch nhũ các hang động núi đá vôi là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CaCO3 + CO2 +H2O → Ca(HCO3)2",
+          "B": "CaCO3 + 2HCl → CaCl2 + CO2 + H2O",
+          "C": "CaCO3 → CaO + CO2",
+          "D": "Ca(HCO3)2 → CaCO3 + CO2 + H2O Trắc nghiệm đúng sai"
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 49,
+        "question": "[CD - SBT] Dùng panh lấy các mẫu kim loại (Li, Na hoặc K) có kích cỡ xấp xỉ nhau đã thấm khô dầu và cho vào các chậu thủy tinh đã chứa khoảng 1/3 thể tích nước. Thêm 2 – 3 giọt dung dịch phenolphthalein vào chậu sau khi kim loại tan hết.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các dung dịch thu được sau phản ứng đề có màu hồng.",
+          "b": "Trong nước, potassium tan nhanh hơn so với sodium, sodium tan nhanh hơn so với lithium.",
+          "c": "Các cặp oxi hóa – khử M+/M (M: Li, Na, K) đều có giá trị thế điện cực chuẩn lớn hơn giá trị thế điện cực chuẩn của cặp oxi hóa – khử 2H2O/H2 + 2OH–.",
+          "d": "Kết quả thí nghiệm cho kết luận tính khử của các kim loại tăng dần theo dãy K, Na, Li."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 50,
+        "question": "[KNTT – SBT] Xét các phát biểu về kim loại nhóm IA.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thứ tự giảm dần của các kim loại kiềm là: Cs, Rb, K, Na, Li.",
+          "b": "Phương pháp chung để điều chế kim loại kiềm là điện phân dung dịch.",
+          "c": "Để bảo quản kim loại Na cần ngâm Na trong cồn tinh khiết.",
+          "d": "Na2O tan trong nước tạo dung dịch trong suốt và thoát ra khí H2."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 51,
+        "question": "[CD - SBT] Công đoạn chính của công nghiệp chlorine – kiềm là điện phân dung dịch sodium chlorine bão hòa trong bể điện phân có màng ngăn xốp. Phương trình hóa học của quá trình điện là: 2NaCl + 2H2O → 2NaOH + H2 + Cl2.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Anion Cl – bị khử thành khí chlorine tại anode.",
+          "b": "Tại cathode, thu được đồng thời dung dịch bão hòa và tinh thể sodium hydroxide.",
+          "c": "Nếu không có màng ngăn xốp, nước Javel được hình thành trong bể điện phân.",
+          "d": "Hydrogen cũng là một sản phẩm có giá trị của công nghiệp chlorine – kiềm."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 52,
+        "question": "[KNTT – SBT] Xét các phát biểu về hợp chất kim loại nhóm IA.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Điện phân dung dịch NaCl có màng ngăn xốp thu được NaOH, H2, O2.",
+          "b": "NaHCO3 là hợp chất lưỡng tính.",
+          "c": "Na2CO3 là nguyên liệu sản xuất thủy tinh.",
+          "d": "Phương pháp Solvay sản xuất NaHCO3 từ nguyên liệu là NH3, NaCl và CO2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 53,
+        "question": "Trong bảng hệ thống tuần hoàn, sodium (IA) và magnesium (IIA) đứng kề nhau trong một chu kỳ. Thế điện cực chuẩn của cặp Mg2+/Mg bằng –2,356 V, của cặp Na+/Na bằng –2,710 V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Mg và Na là các kim loại có tính khử mạnh.",
+          "b": "Mg có tính khử mạnh hơn Na.",
+          "c": "Mg và Na đều phản ứng mãnh liệt với nước ở điều kiện thường.",
+          "d": "Ion Mg2+ có tính oxi hóa mạnh hơn ion Na+."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 54,
+        "question": "Nhóm IIA gồm các nguyên tố: beryllium (Be), magnesium (Mg), calcium (Ca), strontium (Sr), barium (Ba) và radium (Ra). Nhận định khi nói về kim loại nhóm IIA:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính khử của kim loại tăng khi bán kính nguyên tử tăng.",
+          "b": "Tính oxi hóa của ion kim loại tăng khi bán kính nguyên tử tăng.",
+          "c": "Nhiệt độ nóng chảy của kim loại giảm khi bán kính nguyên tử tăng.",
+          "d": "Độ tan của các hydroxide kim loại nhóm IIA tăng dần từ Be(OH)2 đến Ba(OH)2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 55,
+        "question": "Cho độ tan của các hydroxide kim loại nhóm IIA ở 20°C như sau: Hydroxide Mg(OH)2 Ca(OH)2 Sr(OH)2 Ba(OH)2 Độ tan (g/100g nước) 0,00125 0,173 1,77 3,89",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Độ tan của các hydroxide giảm dần từ Mg(OH)2 đến Ba(OH)2",
+          "b": "ở 20 °C, nồng độ dung dịch Ba(OH)2 bão hoà là 3,89%",
+          "c": "Mức độ phản ứng với nước tăng dần từ Mg đến Ba",
+          "d": "Mg(OH)2 là chất không tan, Ca(OH)2 là chất ít tan"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 56,
+        "question": "Các muối carbonate của kim loại nhóm IIA đều bị phân hủy bởi nhiệt. Xét phản ứng nhiệt phân: MCO3 → MO + CO2 + H2O ∆rH298 Cho biết: Muối MgCO3(s) CaCO3(s) SrCO3(s) BaCO3(s) ∆rH298 (KJ) 100,7 179,2 234,6 271,5 Nhiệt độ bắt đầu xảy ra phản ứng nhiệt phân (sắp xếp ngẫu nhiên) các muối carbonate là 882°C; 1360°C; 542°C; 1155°C.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Độ bền nhiệt của các muối tăng dần từ MgCO3 đến BaCO3.",
+          "b": "Các phản ứng nhiệt phân ở trên đều là phản ứng toả nhiệt.",
+          "c": "Ở nhiệt độ 1155°C, phản ứng nhiệt phân SrCO3 bắt đầu xảy ra.",
+          "d": "Trong quá trình nung vôi xảy ra phản ứng nhiệt phân CaCO3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 57,
+        "question": "Nước chứa nhiều ion Ca2+ và Mg2+ được gọi là nước cứng. Nước chứa ít hoặc không chứa các ion Ca2+ và Mg2+ được gọi là nước mềm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nước cứng vĩnh cửu có chứa các ion: Ca2+, Mg2+, HCO3-, Cl-, SO42-.",
+          "b": "Nước cứng được phân làm ba loại: nước có tính cứng tạm thời, nước có tính cứng vĩnh cửu và nước có tính cứng toàn phần.",
+          "c": "Na2CO3 có khả năng làm mềm được nước có tính cứng vĩnh cửu.",
+          "d": "Đun nước cứng lâu ngày trong ấm nước xuất hiện một lớp cặn. Để loại bỏ lớp cặn lâu ngày người ta có thể dùng dung dịch muối ăn. Trắc nghiệm trả lời ngắn"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 58,
+        "question": "Các kim loại kiềm có bao nhiêu electron ở lớp ngoài cùng? ĐÁP SỐ:...............",
+        "image": null,
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 59,
+        "question": "Kim loại kiềm thổ có bao nhiêu electron ở lớp ngoài cùng? ĐÁP SỐ:...............",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 60,
+        "question": "Cho các kim loại: (1) Na, (2) Mg, (3) K, (4) Fe, (5) Zn, (6) Cs. Hãy sắp xếp các kim loại thuộc nhóm IA theo số thứ tự tăng dần (ví dụ 15, 134, …) ĐÁP SỐ:...............",
+        "image": null,
+        "table_html": null,
+        "answer": "136"
+      },
+      {
+        "id": 61,
+        "question": "Cho các kim loại: (1) Na, (2) Mg, (3) Ca, (4) K, (5) Ag, (6) Ba, (7) Sr. Hãy sắp xếp các kim loại thuộc nhóm IIA theo số thứ tự tăng dần (ví dụ 15, 134, …) ĐÁP SỐ:...............",
+        "image": null,
+        "table_html": null,
+        "answer": "2367"
+      },
+      {
+        "id": 62,
+        "question": "Có bao nhiêu nguyên tử trong một phân tử baking soda? ĐÁP SỐ:...............",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 63,
+        "question": "Cho các dãy kim loại sau: (1) Fe, (2) Na, (3) K, (4) Cu và (5) Li. Hãy sắp xếp các kim loại trong dãy tác dụng mạnh với nước ở nhiệt độ thường theo số thứ tự tăng dần (ví dụ 15, 134, …) ĐÁP SỐ:...............",
+        "image": null,
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 64,
+        "question": "Cho các kim loại: (1) Na, (2) Ba, (3) Mg, (4) K, (5) Fe, (6) Be, (7) Ca. Hãy sắp xếp các kim loại trong dãy tác dụng mạnh với nước ở nhiệt độ thường theo số thứ tự tăng dần (ví dụ 15, 134, …) ĐÁP SỐ:...............",
+        "image": null,
+        "table_html": null,
+        "answer": "1247"
+      },
+      {
+        "id": 65,
+        "question": "Cho các hydroxide: (1) NaOH, (2) Be(OH)2, (3) Mg(OH)2, (4) KOH, (5) Ba(OH)2, (6) Sr(OH)2. Hãy sắp xếp các hydroxide tan tốt trong nước ở điều kiện thường theo số thứ tự tăng dần (ví dụ 15, 134, …) ĐÁP SỐ:...............",
+        "image": null,
+        "table_html": null,
+        "answer": "1456"
+      }
+    ]
+  }
+}

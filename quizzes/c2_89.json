@@ -1,0 +1,764 @@
+{
+  "lesson_id": "c2_89",
+  "section": "c2",
+  "title": "TỔNG ÔN CARBOHYDRATE PHẦN 1-KHÓA ĐOM ĐÓM",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "complete",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Carbohydrate là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "những hợp chất hữu cơ đa chức và thường có công thức chung là Cn(H2O)m.",
+          "B": "những hợp chất hữu cơ tạp chức và thường có công thức chung là Cn(H2O)m.",
+          "C": "những hợp chất hữu cơ tạp chức và thường có công thức chung C(H2O)m.",
+          "D": "những hợp chất hữu cơ đa chức và thường có công thức chung là Cn(H2O)n."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Chất thuộc loại disaccharide là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "saccharose.",
+          "C": "cellulose.",
+          "D": "fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Tinh bột và cellulose thuộc loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "monosaccharide.",
+          "B": "lipid.",
+          "C": "disaccharide.",
+          "D": "polysaccharide."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Chất nào sau đây thuộc loại polysaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Fructose.",
+          "D": "Glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Cho 6 carbohydrate sau: glucose, fructose, maltose, saccharose, tinh bột và cellulose. Có bao nhiêu carbohydrate đã cho thuộc nhóm polysaccharide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "3",
+          "D": "4"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Cho dãy các chất tinh bột, cellulose, glucose, fructose, saccharose. Số chất trong dãy thuộc loại monosaccharide là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3",
+          "C": "4",
+          "D": "2"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Nguyên tố nào dưới đây không phải thành phần cấu tạo nên carbohydrate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Oxygen.",
+          "B": "Nitrogen.",
+          "C": "Hydrogen.",
+          "D": "Carbon."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Công thức cấu tạo dạng mạch hở của glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2OH[CHOH]4CHO.",
+          "B": "CH2OH[CHOH]4CH2OH.",
+          "C": "CH2OH[CHOH]5CHO.",
+          "D": "CH2OH[CHOH]4COOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Glucose là chất dinh dưỡng và được dùng làm thuốc tăng lực cho người già, trẻ em và người ốm. Số nguyên tử carbon trong phân tử glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6.",
+          "B": "11.",
+          "C": "5.",
+          "D": "12."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Bệnh nhân suy nhược phải tiếp đường (tiêm hoặc truyền dung dịch đường vào tĩnh mạch), đó là loại đường nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose",
+          "B": "Fructose",
+          "C": "Maltose",
+          "D": "Glucose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Carbohydrate có nhiều trong mật ong và các quả ngọt như dứa, xoài là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose",
+          "B": "Tinh bột",
+          "C": "fructose",
+          "D": "Cellulose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Phát biểu nào sau đây về glucose không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose phản ứng được với thuốc thử Tollens.",
+          "B": "Glucose phản ứng được với nước bromine.",
+          "C": "Glucose có công thức phân tử C6H12O6.",
+          "D": "Glucose thuộc loại disaccharide."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Công thức cấu tạo dạng mạch vòng của α-glucose là O OH OH OH OH OH",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "OHO OH OH OH OH",
+          "B": "6 OHOH OH OH OH O",
+          "C": "OH OH OH O OH OH",
+          "D": ""
+        },
+        "answer": "A",
+        "key_note": "Thiếu hình công thức các phương án A-D trong JSON; chọn tạm theo đề gốc."
+      },
+      {
+        "id": 14,
+        "question": "Công thức cấu tạo dạng mạch vòng  - fructose là Khóa học online-Thầy Phạm Văn Trọng Trang 2 O OH OH OH OH OH",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "OHO OH OH OH OH",
+          "B": "6 OHOH OH OH OH O",
+          "C": "OH OH OH O OH OH",
+          "D": ""
+        },
+        "answer": "C",
+        "key_note": "Thiếu hình công thức các phương án A-D trong JSON; chọn tạm theo đề gốc."
+      },
+      {
+        "id": 15,
+        "question": "Trong công thức cấu tạo dạng mạch vòng α- glucose như hình. Nhóm –OH hemiacetal là –OH gắn ở carbon số mấy?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "1. O OH OH OH OH OH α- glucose"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Đồng phân mạch hở và mạch vòng của glucose có thể chuyển hóa lẫn nhau. Cấu tạo dạng mạch hở của glucose và dạng vòng 6 cạnh α- glucose được cho ở hình bên. Liên kết nào trong số các liên kết được đánh số (1), (2), (3), (4) sẽ bị phá vỡ khi mở vòng α-glucose để chuyển hóa thành dạng mạch hở?",
+        "image": "quizzes/images/c2_89_p2_q16.png",
+        "table_html": null,
+        "options": {
+          "A": "(1).",
+          "B": "(3).",
+          "C": "(2).",
+          "D": "(4)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Ứng dụng nào sau đây không phải của glucose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sản xuất ethanol.",
+          "B": "Nhiên liệu cho động cơ đốt trong",
+          "C": "Tráng gương, tráng ruột phích",
+          "D": "Thuốc tăng lực trong y tế."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Hàm lượng glucose trong máu người trưởng thành, khỏe mạnh và lúc đói có một lượng nhỏ glucose với nồng độ khoảng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4,4 – 7,2 mmol/L.",
+          "B": "4,2 – 7,2 mmol/L.",
+          "C": "4,4 – 7,4 mmol/L.",
+          "D": "4,5 – 7,4 mmol/L."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "question": "Hợp chất X là chất bột màu trắng không tan trong nước, trương lên trong nước nóng. Sản phẩm cuối cùng của quá trình thuỷ phân là chất Y. Dưới tác dụng của enzyme, chất Y tạo nên chất Z có hai loại nhóm chức trong phân tử. Chất Z có thể được tạo nên khi sữa bị chua. Chất nào dưới đây không thể là một trong các chất X, Y, Z?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Lactic acid.",
+          "C": "Tinh bột.",
+          "D": "Ethanol."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 20,
+        "question": "Carbohydrate có hàm lượng nhiều nhất (chiếm tới 40%) và làm cho mật ong có vị ngọt sắc là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "fructose.",
+          "C": "cellulose.",
+          "D": "saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Trong cơ thể người, glucose được vận chuyển từ đường máu đến các tế bào, cung cấp năng lượng cho cơ thể hoạt động. Chất E sinh ra ở tuyến tụy sẽ giúp duy trì lượng glucose trong máu ổn định ở giá trị khoảng 4,4 -7,2 mmol/l. Theo bạn, chất E là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "enzyme amylase.",
+          "B": "insulin.",
+          "C": "triolein.",
+          "D": "aspirin."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "Trong các phát biểu sau đây, phát biểu nào không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong y học glucose được dùng làm thuốc tăng lực (huyết thanh glucose) cho người bệnh.",
+          "B": "Glucose là nguyên liệu để sản xuất ethyl alcohol.",
+          "C": "Trong công nghiệp glucose dùng để tráng gương, tráng ruột phích.",
+          "D": "Trong công nghiệp dược phẩm glucose dùng để pha chế một số thuốc."
+        },
+        "answer": "D",
+        "key_note": "Cả 4 ý đều gần đúng về ứng dụng; theo bộ đề chuẩn thường chọn D (nhầm với ứng dụng pha thuốc của saccharose)."
+      },
+      {
+        "id": 23,
+        "question": "Trong điều kiện thích hợp glucose lên men tạo thành khí CO2 và",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH.",
+          "B": "CH3COOH.",
+          "C": "HCOOH.",
+          "D": "CH3CHO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Thuốc thử dùng để phân biệt glucose với fructose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "AgNO3/ NH3.",
+          "B": "Cu(OH)2.",
+          "C": "dung dịch Br2.",
+          "D": "H2. Khóa học online-Thầy Phạm Văn Trọng Trang 3"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "Glucose tham gia phản ứng với Cu(OH)2/OH-, đun nóng tạo kết tủa đỏ gạch Cu2O. Trong phản ứng này chứng minh tính chất của nhóm chức nào trong phân tử glucose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tính chất của polyalcohol.",
+          "B": "Tính chất của aldehyde.",
+          "C": "Tính chất ketone.",
+          "D": "Tính chất nhóm –OH hemiacetal."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Nhận xét nào dưới đây là không đúng khi nói về glucose và fructose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều tạo dung dịch màu xanh lam khi tác dụng với Cu(OH)2 trong môi trường kiềm.",
+          "B": "Đều tạo kết tủa đỏ gạch Cu2O khi tác dụng với Cu(OH)2, đun nóng trong môi trường kiềm.",
+          "C": "Đều làm mất màu nước bromine.",
+          "D": "Đều xảy ra phản ứng với thuốc thử Tollens."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 27,
+        "question": "Chất T có các đặc điểm: (1) thuộc loại monosaccharide; (2) có nhiều trong quả nho chín; (3) tác dụng với nước bromine; (4) có phản ứng tráng gương. Chất T là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "saccharose.",
+          "C": "fructose.",
+          "D": "cellulose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "Khi nói về glucose, điều nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tồn tại chủ yếu ở 2 dạng mạch vòng (α, β) và không thể chuyển hoá lẫn nhau.",
+          "B": "Là hợp chất tạp chức, phân tử có nhóm chức của alcohol và aldehyde.",
+          "C": "Phản ứng với Cu(OH)2 ở nhiệt độ phòng cho dung dịch màu xanh lam.",
+          "D": "Tham gia phản ứng với thuốc thử Tollens."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 29,
+        "question": "Nhận xét nào sau đây không đúng với cả glucose và fructose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều có phản ứng với thuốc thử Tollens.",
+          "B": "Đều thể hiện tính chất của nhóm chức aldehyde.",
+          "C": "Đều tham gia phản ứng hòa tan Cu(OH)2.",
+          "D": "Trong phân tử có cùng số lượng nhóm hydroxy."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "Phát biểu nào dưới đây không đúng khi nói về glucose và fructose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose và fructose là đồng phân cấu tạo của nhau.",
+          "B": "Glucose và fructose là carbohydrate thuộc nhóm monosaccharide.",
+          "C": "Có thể phân biệt glucose và fructose bằng thuốc thử Tollens.",
+          "D": "Glucose và fructose đều thuộc loại hợp chất polyhydroxy carbonyl."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 31,
+        "question": "Phát biểu nào dưới đây không đúng khi nói về glucose và fructose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose và fructose đều có công thức dạng mạch vòng 6 cạnh.",
+          "B": "Phân tử glucose và fructose đều chứa nhóm chức hydroxy và nhóm chức carbonyl.",
+          "C": "Ở dạng mạch hở, trong phân tử glucose có nhóm chức aldehyde, còn trong phân tử fructose có nhóm chức ketone.",
+          "D": "Có thể phân biệt glucose và fructose bằng nước bromine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "Cho các phát biểu sau (a) Glucose và fructose là các hợp chất hữu cơ tạp chức. (b) Dung dịch glucose và fructose đều hòa tan được Cu(OH)2. (c) Glucose và fructose đều tham gia phản ứng với thuốc thử Tollens. (d) Glucose và fructose đều tồn tại cả ở dạng mạch hở và mạch vòng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "question": "Cho các phát biểu sau: (a) Có thể dùng nước bromine để phân biệt dung dịch glucose và dung dịch fructose. (b) Trong môi trường acid, glucose và fructose có thể chuyển hoá lẫn nhau. (c) Có thể phân biệt glucose và fructose bằng phản ứng với dung dịch AgNO3 trong NH3. (d) Trong dung dịch, glucose và fructose đều hoà tan Cu(OH)2 ở nhiệt độ thường cho dung dịch màu xanh lam. (e) Ở dạng mạch vòng, fructose tồn tại ở dạng mạch vòng 5 cạnh. (g) Glucose tồn tại ở dạng vòng 6 cạnh (α và β) chuyển hoá qua lại lẫn nhau. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "5.",
+          "C": "4.",
+          "D": "3. Khóa học online-Thầy Phạm Văn Trọng Trang 4"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch NH3, lắc đều cho đến khi kết tủa tan hết. Bước 3: Thêm tiếp khoảng 1 mL dung dịch glucose 1% vào ống nghiệm; đun nóng nhẹ. Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sản phẩm hữu cơ thu được sau bước 3 là ammonium gluconate.",
+          "B": "Thí nghiệm trên chứng minh glucose có tính chất của polyalcohol.",
+          "C": "Sau bước 3, có lớp bạc kim loại bám trên thành ống nghiệm.",
+          "D": "Trong phản ứng ở bước 3, glucose đóng vai trò là chất khử."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "Cho các phát biểu sau: (1) Glucose và fructose không tham gia phản ứng thủy phân. (2) Có thể phân biệt glucose và fructose bằng nước bromine. (3) Carbohydrate là những hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H2O)m. (4) Chất béo không phải carbohydrate. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 36,
+        "question": "Các nghiên cứu về cấu tạo cho biết glucose có một dạng mạch hở và hai dạng mạch vòng (α-glucose và β-glucose) chuyển hóa qua lại lẫn nhau như hình dưới: Phát biểu nào sau đây không đúng?",
+        "image": "quizzes/images/c2_89_p4_q36.png",
+        "table_html": null,
+        "options": {
+          "A": "Ở dạng mạch hở, phân tử glucose có 5 nhóm hydroxy và 1 nhóm chức aldehyde.",
+          "B": "Nhóm –OH ở vị trí carbon số 1 trong glucose dạng mạch vòng gọi là -OH hemiacetal.",
+          "C": "Glucose làm mất màu dung dịch nước bromine.",
+          "D": "Glucose có phản ứng hòa tan Cu(OH)2 ở điều kiện thường tạo dung dịch phức màu tím."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 37,
+        "question": "Mật ong để lâu hoặc ở nhiệt độ dưới 20°C và thấp hơn, thường thấy có những hạt rắn xuất hiện ở đây chai là hiện tượng gì? Biết trong mật ong chứa chủ yếu là đường glucose và frutose.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nước trong mật ong bay hơi làm kết tinh tinh bột.",
+          "B": "Mật ong bị oxi hóa chậm trong không khi tạo kết tủa.",
+          "C": "Nước trong mật ong bay hơi làm kết tinh đường saccharose.",
+          "D": "Nước trong mật ong bay hơi làm kết tinh đường glucose và fructose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 38,
+        "question": "Các phát biểu sau: (a) Trong môi trường acid, glucose và fructose có thể chuyển hóa lẫn nhau. (b) Có thể phân biệt glucose và fructose bằng phản ứng với dung dịch AgNO3 trong NH3. (c) Glucose và fructose đều hòa tan Cu(OH)2 ở nhiệt độ thường cho dung dịch màu xanh lam. (d) Fructose là hợp chất đa chức. (e) Có thể điều chế ethyl alcohol từ glucose bằng phương pháp sinh hóa. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Cho phản ứng chuyển hóa sau: Khóa học online-Thầy Phạm Văn Trọng Trang 5 OH O H OH OH H H OH H OH A OH OH H OH OH H H OH H OH Glucose Sorbitol Tác nhân (A) thích hợp cho phản ứng trên là (xem như điều kiện phản ứng có đủ)",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2.",
+          "B": "Br2.",
+          "C": "[Ag(NH3)2]OH.",
+          "D": "HCl."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "Theo các tài liệu được công bố, đường huyết lúc đói (với người không ăn gì it nhất 8 tiếng) sẽ được coi là nguy hiểm khi cao hơn 0,130 gam glucose /100 mL máu ở người bệnh tiểu đường và vượt quá mức 100 mg / dL ở người không mắc bệnh. Lượng dường glucose trong máu của anh X là 0,140 gam glucose /100 mL máu. Khi anh X uống dung dịch chứa 2,0 gam glucose, lượng đường trong máu sẽ tăng lên. Giả sử toàn bộ lượng đường này được hấp thụ vào trong máu và tổng thể tích máu trong cơ thể anh X không đổi là 5,0 L . Cho các phát biểu sau: (1) Lượng đường trong máu của anh X đang ở mức nguy hiểm. (2) Tổng khối lượng glucose trong cơ thể anh X trước khi hấp thụ glucose là 6,5gam . (3) Tồng khối lượng glucose trong cơ thể anh X sau khi hấp thụ glucose là 7, 4gam . (4) Đường huyết trong máu anh X sau khi hấp thụ là 0,180 gam glucose /100 mL máu. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "Con ong làm mật, yêu hoa. Ong sử dụng những chiếc vòi của mình hút mật từ hoa và lưu trữ nó trong túi dạ dày đặc biệt. Mỗi túi mật có thể lưu trữ đến gần 70mg. Để đầy đủ túi dạ dày, mỗi con ong cần từ 100 đến 1500 bông hoa, tùy thuộc vào loại hoa và năng lượng cần thiết. Sau khi túi dạ dày đầy, chúng trở về tổ và chuyển mật hoa cho những con ong thợ khác, ong thợ nhận mật hoa và lưu giữ trong miệng của mình. Sau đó, trong khoảng nửa tiếng, chúng “nhai” mật hoa, cho phép enzim trong miệng phân hủy các loại đường phức tạp trong mật hoa thành các loại đường đơn giản. Trong các nhận định sau đây, nhận định nào không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong quá trình lưu trữ mật ong, vẫn 1 lượng nhỏ đường lên men C6H12O6 → 2C2H5OH + 2CO2, nên mật ong để lâu có hiện tượng sủi bọt khí.",
+          "B": "Không nên đựng mật ong trong những chai bằng kim loại, do dưới tác dụng của enzyme, một phần đường trong mật ong sẽ biến thành acid. Chất này ăn mòn lớp kim loại làm tăng hàm lượng kim loại trong mật ong, làm mật biến chất không tốt cho sức khỏe.",
+          "C": "Trong thành phần mật ong có khoảng 40% đường fructose, 30% đường glucose, 30% nước, vi tamin, khoáng chất….",
+          "D": "Glucose và fructose trong mật ong đều tác dụng được với CH3OH (xt HCl; t°), nước bromine, thuốc thử tollens. Khóa học online-Thầy Phạm Văn Trọng Trang 6"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 42,
+        "question": "Thực hiện thí nghiệm theo hình vẽ sau: Phát biểu nào sau đây đúng?",
+        "image": "quizzes/images/c2_89_p6_q42.png",
+        "table_html": null,
+        "options": {
+          "A": "Sau bước 2, thu được kết tủa có màu xanh lam.",
+          "B": "Phản ứng xảy ra ở bước 1 là phản ứng oxi hóa khử.",
+          "C": "Sau khi kết thúc bước 5, thu được kết tủa có màu đỏ gạch.",
+          "D": "Thí nghiệm chứng minh tính chất của nhóm aldehyde có trong glucose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "Trong quá trình lên men tinh bột thành ethanol, nấm men là chất xúc tác giúp chuyển hóa glucose thành ethanol và khí CO₂ trong điều kiện yếm khí (không có oxygen), quá trình lên men tỏa nhiệt. Từ 300 gam glucose, thực hiện quá trình lên men rượu trong phòng thí nghiệm, kết quả biểu diễn theo đồ thị sau: Kết quả nghiên cứu nhận thấy: - Tốc độ phản ứng tăng lên và dung dịch trở nên đặc và nhiệt độ dung dịch tăng dần. - Sau ngày thứ 10, phản ứng hầu như dừng lại mặc dù trong dung dịch vẫn còn glucose chưa bị chuyển hóa hết. Cho các nhận định sau: (a) Ngoài ethanol (C₂H₅OH), trong quá trình lên men, có thể sinh ra các sản phẩm phụ như acetaldehyde (CH₃CHO), acetic acid (CH₃COOH) hoặc ethyl acetate (CH₃COOC₂H₅) tùy theo các điều kiện của quá trình lên men. (b) Từ 300gam glucose, sau 12 ngày thực hiện quá trình lên men rượu trong phòng thí nghiệm thì thu được 2mol ethyl alcohol. (c) Hiệu suất của quá trình lên men tại ngày thứ 10 là 85%. (d) Phương trình lên men tinh bột là: C6H12O6 men ruou -> 2C2H5OH + 2CO2 Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "Cho hình vẽ cấu tạo phân tử glucose như sau: 0.5 1.5 0 2 4 6 8 10 12 14 số mol ethyl alcohol Ngày (i) (ii) Khóa học online-Thầy Phạm Văn Trọng Trang 7 Cho các nhận định sau: (a) Ở dạng mạch hở có năm nhóm hydroxy và một nhóm ketone. (b) Có công thức cấu tạo là CH2OH[CHOH]4CH=O. (c) Có một dạng mạch hở và hai dạng mạch vòng là (α và ꞵ) chuyển hoá qua lại lẫn nhau. (d) Hình (i) là α-glucose và hình (ii) là ꞵ-glucose. Các nhận định đúng là",
+        "image": "quizzes/images/c2_89_p6_q44.png",
+        "table_html": null,
+        "options": {
+          "A": "(a), (b), (d).",
+          "B": "(a), (c), (d).",
+          "C": "(b), (c), (d).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "Cho hai chất M1 và M2 có công thức cấu tạo như sau: Sản phẩm tạo thành khi dẫn khí hydrogen chloride vào dung dịch của glucose trong methanol",
+        "image": "quizzes/images/c2_89_p7_q45.png",
+        "table_html": null,
+        "options": {
+          "A": "không là M1 hoặc M2.",
+          "B": "chỉ là M1.",
+          "C": "chỉ là M2.",
+          "D": "là hỗn hợp của M1 và M2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 46,
+        "question": "Cho 180 gam dung dịch glucose 1% vào lượng dư dung dịch AgNO3 trong NH3, đun nóng nhẹ đến phản ứng hoàn toàn thu được m gam Ag. Giá trị m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2,40.",
+          "B": "2,16.",
+          "C": "1,08.",
+          "D": "1,20."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 47,
+        "question": "Một ruột phích có diện tích bề mặt là 0,35 m2. Để tráng được 1500 ruột phích như trên với độ dày lớp bạc là 0,1 m thì cần dùng m gam glucose tác dụng với lượng dư dung dịch AgNO3 trong NH3. Biết hiệu suất phản ứng tráng bạc là 70% và khối lượng riêng của silver là 10,49 g/cm3. Giá trị của m gần nhất với giá trị nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "745,6.",
+          "B": "655,7.",
+          "C": "843,6.",
+          "D": "724,5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Một loại gương soi có diện tích bề mặt là 0,8 m2. Để tráng được 540 chiếc gương trên với độ dày lớp bạc được tráng là 0,2 m thì cần dùng m gam glucose tác dụng với lượng dư dung dịch AgNO3 trong NH3. Biết hiệu suất phản ứng tráng bạc là 75% và khối lượng riêng của silver là 10,49 g/cm3. Giá trị của m gần nhất với giá trị nào sau đây?",
+        "image": "quizzes/images/c2_89_p7_q48.png",
+        "table_html": null,
+        "options": {
+          "A": "998.",
+          "B": "4746.",
+          "C": "1525.",
+          "D": "1007."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 49,
+        "question": "Ethyl alcohol được điều chế bằng cách lên men tinh bột theo sơ đồ: -> -> enzyme enzyme 6 10 5 n 6 12 6 2 5(C H O ) C H O C H OH Để điều chế 10 lít ethyl alcohol 46o cần m kg gạo (chứa 75% tinh bột, còn lại là tạp chất trơ). Biết hiệu suất của cả quá trình là 80% và khối lượng riêng của ethyl alcohol nguyên chất là 0,8 g/mL. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3,600.",
+          "B": "6,912.",
+          "C": "10,800.",
+          "D": "8,100. Khóa học online-Thầy Phạm Văn Trọng Trang 8"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 50,
+        "question": "Củ sắn khô chứa 38% khối lượng là tinh bột, còn lại là các chất không có khả năng lên men thành ethyl alcohol. Lên men 1 tấn sắn khô với hiệu suất cả quá trình là 81%. Toàn bộ lượng ethyl alcohol sinh ra để điều chế xăng E5 (có chứa 5% về thể tích ethyl alcohol). Biết khối lượng riêng của ethanol là 0,8 g/mL, thể tích xăng E5 thu được sau pha trộn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "218,5 lít.",
+          "B": "4370 lít.",
+          "C": "5430 lít.",
+          "D": "534 lít."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 51,
+        "question": "Dung dịch glucose (C6H12O6) 5%, có khối lượng riêng là 1,02 g/mL, phản ứng oxi hoá 1 mol glucose tạo thành CO2 (g) và H2O(l) tỏa ra nhiệt lượng là 2 803,0 kJ. Một người bệnh được truyền một chai chứa 500 mL dung dịch glucose 5%. Năng lượng tối đa từ phản ứng oxi hoá hoàn toàn glucose mà bệnh nhân đó có thể nhận được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "+397,09 kJ.",
+          "B": "-397,09 kJ.",
+          "C": "+416,02 kJ.",
+          "D": "-416,02 kJ"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 52,
+        "question": "Chai 500 mL dung dịch đường glucose 5% rất phổ biến trong việc phục hồi và cung cấp năng lượng cho cơ thể người bệnh. Trung bình, 1 mol glucose khi được đưa vào sẽ cung cấp 3060 kJ năng lượng cho cơ thể và dung dịch đường glucose 5% có khối lượng riêng là 1,02 g/mL. Giả sử để một người bệnh phục hồi cần 1300kJ năng lượng thì cần truyền cho người bệnh đó bao nhiêu chai dung dịch đường glucose 5%?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4 chai.",
+          "B": "3 chai.",
+          "C": "2 chai.",
+          "D": "1 chai."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 53,
+        "question": "Phản ứng tổng hợp glucose trong cây xanh cần được cung cấp năng lượng từ ánh sáng mặt trời: 6CO2 + 6H2O + 673 kcal as chÊt diÖp lôc -> C6H12O6 + 6O2 Cứ trong một phút, mỗi cm2 lá xanh nhận được 0,5 cal năng lượng mặt trời, nhưng chỉ có 10% được sử dụng vào phản ứng tổng hợp glucose. Thời gian để một cây có 1000 lá xanh (diện tích mỗi lá 10 cm2) sản sinh được 18 gam glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2 giờ 14 phút 36 giây.",
+          "B": "4 giờ 29 phút 12 giây.",
+          "C": "2 giờ 30 phút 15 giây.",
+          "D": "5 giờ 00 phút 00 giây."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 54,
+        "question": "Giả thiết phản ứng tổng hợp glucose ở cây lương thực như sau: 6CO2 + 6H2O ánh sáng clorophin  C6H12O6 + 6O2↑ ∆H = 2800 kJ/mol. Trung bình mỗi phút, 1 m2 mặt đất nhận được từ Mặt Trời 60 kJ nhưng chỉ 1% được hấp thụ ở quá trình quang hợp. Khối lượng glucose tổng hợp được trong 7 giờ trên 1 sào (360 m2) trồng cây lương thực là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6480 gam.",
+          "B": "5832 gam.",
+          "C": "6804 gam.",
+          "D": "4536 gam. Khóa học online-Thầy Phạm Văn Trọng Trang 9"
+        },
+        "answer": "B"
+      }
+    ],
+    "part3": [
+      {
+        "id": 55,
+        "question": "Để tráng một số lượng gương soi có diện tích bề mặt 0,35 m2 với độ dày 0,1 m người ta đun nóng dung dịch chứa 91,8 gam glucose với một lượng dung dịch bạc nitrat trong ammonia. Biết khối lượng riêng của bạc là 10,49 g/cm3, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được là bao nhiêu chiếc? Kết quả làm tròn đến hàng đơn vị.",
+        "image": null,
+        "table_html": null,
+        "answer": "240"
+      },
+      {
+        "id": 56,
+        "question": "Glucose trong cơ thể được hình thành từ quá trình thủy phân tinh bột dưới tác dụng của enzyme. Trong quá trình hô hấp tế bào, cứ 1 mol glucose bị oxi hóa hoàn toàn thông qua các phản ứng sinh hóa tạo thành carbon dioxide, nước và giải phóng năng lượng là 2803 kJ. Trong khẩu phần ăn hằng ngày của một người trưởng thành có 300 gam gạo. Hàm lượng tinh bột trong gạo là 80 %. Giả sử 60 % lượng tinh bột trong gạo chuyển hoá thành glucose và toàn bộ lượng glucose này tham gia vào quá trình hô hấp tế bào. Năng lượng giải phóng từ sự oxi hoá hoàn toàn glucose chiếm x % so với nhu cầu năng lượng trung bình (2500 Calo/ ngày) của một người trưởng thành. Tính giá trị của x (kết quả làm tròn đến hàng phần mười). Cho biết: 1 Calo = 4,18 kJ.",
+        "image": null,
+        "table_html": null,
+        "answer": "23,8"
+      },
+      {
+        "id": 57,
+        "question": "Trong 100 gam trái nho tươi cung cấp trung bình khoảng 18 gam đường (gồm glucose và fructose), cùng nhiều chất cần thiết cho con người. Tại một nhà máy sản xuất rượu vang, cứ 1 tấn nho tươi sẽ sản xuất được bao nhiêu m3 rượu vang 130? (cho khối lượng riêng của ethanol nguyên chất là 0,8 g/cm3, hiệu suất của quá trình sản xuất là 75%, biết rằng chỉ có glucose và fructose lên men tạo thành ethanol và khí carbonic với các enzyme xúc tác khác nhau, kết quả làm tròn đến hàng phần trăm).",
+        "image": null,
+        "table_html": null,
+        "answer": "0,66"
+      },
+      {
+        "id": 58,
+        "question": "Một loại mật ong chứa lần lượt 40% fructose, 30% glucose và 4% saccarose về khối lượng (phần còn lại không chứa đường). Người ta thường hòa tan 5 ml (tương đương 1 thìa nhỏ) mật ong với V ml nước ấm để tạo thành nước mật ong làm thức uống vào buổi sáng sớm nhằm cải thiện hệ tiêu hóa của cơ thể. Khối lượng riêng của loại mật ong này và nước lần lượt là 1,36 gam/ml và 1 gam/ml. Biết rằng tổng nồng độ phần trăm các loại đường trong nước mật ong thích hợp sau khi pha là 3,21%. V có giá trị là? (làm tròn kết quả đến hàng đơn vị)",
+        "image": null,
+        "table_html": null,
+        "answer": "150"
+      },
+      {
+        "id": 59,
+        "question": "Glucose là một loại monosaccharide với công thức phân tử C6H12O6 được tạo ra bởi thực vật và hầu hết các loại tảo trong quá trình quang hợp từ nước và CO2, sử dụng năng lượng từ ánh sáng mặt trời. Dung dịch glucose 5% (D = 1,1g/mL) là dung dịch đường tiêm tĩnh mạch, là loại thuốc thiết yếu, quan trọng của Tổ chức Y tế Thế giới (WHO) và hệ thống y tế cơ bản. Phương trình nhiệt hóa học của phản ứng oxi hóa glucose: C6H12O6 (s) + 6O2 (g) → 6CO2 (g) + 6H2O (g) Tính năng lượng tối đa khi một người bệnh được truyền 1 chai 500ml dung dịch glucose 5% (Làm tròn đến hàng đơn vị). Biết các giá trị nhiệt tạo thành (∆𝑓𝐻298 0 ) của các chất ở điều kiện chuẩn được cho trong bảng sau: Chất C6H12O6 (s) CO2 (g) H2O(g) ∆𝑓𝐻298 0 (kJ/mol) -1273,3 -393,5 -241,8",
+        "image": null,
+        "table_html": null,
+        "answer": "388"
+      },
+      {
+        "id": 60,
+        "question": "Theo khuyến nghị của Bộ Y tế Việt Nam, năng lượng cần thiết đối với nữ giới độ tuổi từ 15-19 và có mức vận động thể lực nhẹ là khoảng 2110 kcal mỗi ngày/người. Trong đó có 55 65%− năng lượng nên được cung cấp từ nhóm bột đường. Biết rằng trong cơ thể, tinh bột được thủy phân hoàn toàn thành glucose, sau đó glucose bị oxi hóa hoàn toàn để cung cấp năng lượng cho tế bào. Phản ứng oxi hóa hoàn toàn glucose trong cơ thể như sau: 6 12 6 2 2 2 (l)C H O (aq) 6O ( g) 6CO ( g) 6H O+ → + Biến thiên enthalpy tạo thành chuẩn của các chất: Một nữ sinh thực hiện chế độ ăn 2110kcal / ngày với 60% năng lượng từ tinh bột. Hãy tính khối lượng tinh bột (tính bằng gam) mà nữ sinh này cần ăn mỗi ngày để đáp ưng đủ nhu cầu năng lượng từ tinh bột theo chế độ. (1kcal=4,18 kJ. Làm tròn kết quả đến hàng đơn vị)",
+        "image": "quizzes/images/c2_89_p10_q60.png",
+        "table_html": null,
+        "answer": "315"
+      }
+    ]
+  },
+  "answer_source": "solved_pass2_python_verified"
+}

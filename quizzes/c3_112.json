@@ -1,0 +1,1464 @@
+{
+  "lesson_id": "c3_112",
+  "section": "c3",
+  "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 3",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "[MH2 - 2025] Công thức cấu tạo thu gọn của dimethylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3 – NH2.",
+          "B": "CH3 – NH – CH3.",
+          "C": "CH3 – NH – CH2 – CH3.",
+          "D": "CH3 – CH2 – NH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "[MH2 - 2025] \"Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm chức... (1)... và nhóm chức... (2)...\". Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "carboxyl (-COOH), amino (-NH2).",
+          "B": "carboxyl (-COOH), hydroxyl (-OH).",
+          "C": "hydroxyl (-OH), amino (-NH2).",
+          "D": "carbonyl (-CO-), carboxyl (-COOH). ♦ Phát triển đề minh họa Trắc nghiệm nhiều phương án lựa chọn ➢ Mức độ BIẾT"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Công thức cấu tạo thu gọn của methylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3 – NH2.",
+          "B": "CH3 – NH – CH3.",
+          "C": "CH3 – NH – CH2 – CH3.",
+          "D": "CH3 – CH2 – NH2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Công thức cấu tạo thu gọn của ethylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3 – NH2.",
+          "B": "CH3 – NH – CH3.",
+          "C": "CH3 – NH – CH2 – CH3.",
+          "D": "CH3 – CH2 – NH2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "[QG.22 - 201] Công thức phân tử của ethylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C4H11N.",
+          "B": "CH5N.",
+          "C": "C3H9N.",
+          "D": "C2H7N."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "(202 – Q.17). Công thức phân tử của dimethylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H8N2.",
+          "B": "C2H7N.",
+          "C": "C4H11N.",
+          "D": "CH6N2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "[QG.22 - 202] Chất X có công thức CH3NH2. Tên gọi của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "trimethylamine.",
+          "B": "ethylamine.",
+          "C": "methylamine.",
+          "D": "dimethylamine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "[QG.23 - 201] Hợp chất C2H5NHC2H5 có tên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethylmethylamine.",
+          "B": "dimethylamine.",
+          "C": "propylamine.",
+          "D": "diethylamine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "[QG.23 - 203] Hợp chất CH3NHCH3 có tên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "propylamine",
+          "B": "ethylmethylamine",
+          "C": "dimethylamine",
+          "D": "diethylamine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "[KNTT - SBT] Tên thay thế của amine CH3-NH-CH2-CH2-CH3 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "methylpropylamine.",
+          "B": "N-methylpropan-1-amine.",
+          "C": "N-methylpropan-3-amine.",
+          "D": "N-propylmethanamine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "[KNTT - SBT] Amine nào sau đây là amine bậc hai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3CH2CH2NH2.",
+          "B": "CH3CH(NH2)CH3.",
+          "C": "CH3NHCH2CH3.",
+          "D": "(CH3)3N."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "(M.15): Chất nào sau đây là amine bậc hai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2N-CH2-NH2.",
+          "B": "(CH3)2CH-NH2.",
+          "C": "CH3-NH-CH3.",
+          "D": "(CH3)3N."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "(QG.2016): Chất nào sau đây thuộc loại amine bậc ba?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(CH3)3N.",
+          "B": "CH3-NH2.",
+          "C": "C2H5-NH2.",
+          "D": "CH3-NH-CH3"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Trong phân tử chất nào sau đây có chứa vòng benzene?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phenylamine.",
+          "B": "Propylamine.",
+          "C": "Ethylamine.",
+          "D": "Methylamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Trong điều kiện thường, chất nào sau đây ở trạng thái khí?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethanol.",
+          "B": "Methyl acetate.",
+          "C": "Aniline.",
+          "D": "Methylamine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "[KNTT - SBT] Amine nào sau đây ở trạng thái lỏng ở nhiệt độ phòng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Methylamine.",
+          "B": "Ethylamine.",
+          "C": "Dimethylamine.",
+          "D": "Aniline."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "[KNTT - SBT] Trong phân tử amine, nguyên tử nitrogen có số cặp electron chưa liên kết là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "một cặp.",
+          "B": "hai cặp.",
+          "C": "ba cặp.",
+          "D": "không cặp."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "question": "(C.14): Dung dịch chất nào sau đây làm xanh quỳ tím?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phenylamine.",
+          "B": "Methylamine.",
+          "C": "Alanine.",
+          "D": "Glycine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "question": "[KNTT - SBT] Dung dịch amine nào dưới đây không làm quỳ tím đổi sang màu xanh?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Aniline.",
+          "B": "Ethylamine.",
+          "C": "Methylamine.",
+          "D": "Dimethylamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 21,
+        "question": "Aniline (C6H5NH2) có phản ứng với dung dịch nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaOH.",
+          "B": "Na2CO3",
+          "C": "NaCl.",
+          "D": "HCl."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Ethylamine (C2H5NH2) không tác dụng được với chất nào sau đây trong dung dịch?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CuSO4.",
+          "B": "NaOH.",
+          "C": "HCl.",
+          "D": "FeCl3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "question": "Methylamine (C2H5NH2) tác dụng được với chất nào sau đây tạo alcohol?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HNO2.",
+          "B": "HCl.",
+          "C": "CuSO4.",
+          "D": "FeCl3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "(204 – Q.17). Nhỏ vài giọt nước bromine vào ống nghiệm chứa aniline, hiện tượng quan sát được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "xuất hiện màu tím.",
+          "B": "có kết tủa màu trắng.",
+          "C": "có bọt khí thoát ra.",
+          "D": "xuất hiện màu xanh."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 25,
+        "question": "[KNTT - SBT] Thêm ethylamine đến dư vào dung dịch CuSO4 thì thu được",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "kết tủa màu xanh nhạt.",
+          "B": "dung dịch màu xanh lam.",
+          "C": "kết tủa màu xanh lam.",
+          "D": "dung dịch màu xanh nhạt."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "[KNTT - SBT] Thêm methylamine đến dư vào dung dịch FeCl3 thì thu được",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "kết tủa màu nâu đỏ.",
+          "B": "dung dịch màu vàng nâu.",
+          "C": "kết tủa màu vàng nâu.",
+          "D": "dung dịch màu nâu đỏ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "[CTST - SBT] Amine nào sau đây phản ứng được với nitrous acid tạo thành muối diazonium bền ơ nhiệt độ thấp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Methanamine.",
+          "B": "Methanediamine.",
+          "C": "Benzenamine.",
+          "D": "Phenylmethanamine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 28,
+        "question": "[KNTT - SBT] Hợp chất nào sau đây là amino acid",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "H2NCH2COOCH3",
+          "B": "CH3NHCH2CH3",
+          "C": "H2NCH2COOH",
+          "D": "HOCH2COOH"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 29,
+        "question": "[CD - SBT] Chất nào dưới đây không phải là amino acid?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Lysine.",
+          "B": "Glycine.",
+          "C": "Aniline.",
+          "D": "Glutamic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 30,
+        "question": "(201 – Q.17). Hợp chất H2NCH2COOH có tên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "valine.",
+          "B": "lysine.",
+          "C": "alanine.",
+          "D": "glycine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "(B.12): Alanine có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H5-NH2.",
+          "B": "CH3-CH(NH2)-COOH.",
+          "C": "H2N-CH2-COOH.",
+          "D": "H2N-CH2-CH2-COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 32,
+        "question": "(C.12): Số nhóm amino và số nhóm carboxyl có trong một phân tử glutamic acid tương ứng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1 và 2.",
+          "B": "1 và 1.",
+          "C": "2 và 1.",
+          "D": "2 và 2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 33,
+        "question": "Số nhóm amino và số nhóm carboxyl có trong một phân tử lysine tương ứng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1 và 2.",
+          "B": "1 và 1.",
+          "C": "2 và 1.",
+          "D": "2 và 2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "[KNTT - SBT] H2N-CH2-COOH tồn tại chủ yếu ở dạng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "phân tử trung hòa.",
+          "B": "ion lưỡng cực.",
+          "C": "cation.",
+          "D": "anion"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "[CTST - SBT] Ở điều kiện thường, trạng thái tồn tại của amino acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "thể lỏng.",
+          "B": "thể khí.",
+          "C": "thể rắn.",
+          "D": "thể rắn và lỏng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 36,
+        "question": "[KNTT - SBT] Tính chất hóa học nào sau đây là đặc trưng của amino acid?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tính oxi hóa mạnh.",
+          "B": "Tính khử mạnh.",
+          "C": "Tính lưỡng tính.",
+          "D": "Tính acid mạnh"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "Chất X vừa tác dụng được với acid, vừa tác dụng được với base. Chất X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH.",
+          "B": "H2NCH2COOH.",
+          "C": "CH3CHO.",
+          "D": "CH3NH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 38,
+        "question": "Chất nào sau đây vừa phản ứng được với dung dịch KOH, vừa phản ứng được với dung dịch HCl?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H5NH2",
+          "B": "CH3CH(NH2)COOH",
+          "C": "CH3COOH",
+          "D": "C2H5OH"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 39,
+        "question": "[KNTT - SBT] Quá trình di chuyển của các amino acid trong điện trường được gọi là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sự điện di.",
+          "B": "Sự điện li.",
+          "C": "Sự điện phân.",
+          "D": "Sự thủy phân."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "[CTST - SBT] Amino acid không có loại phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "phản ứng với acid và base.",
+          "B": "phản ứng ester hoá.",
+          "C": "phản ứng trùng ngưng",
+          "D": "phản ứng thủy phân."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 41,
+        "question": "[KNTT - SBT] Peptide là các hợp chất hữu cơ được hình thành từ các",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "đơn vị glucose",
+          "B": "acid béo",
+          "C": "đơn vị α - amino acid",
+          "D": "đơn vị hydrocarbon"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 42,
+        "question": "[KNTT - SBT] Chất nào dưới đây là dipeptide",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Gly-Ala",
+          "B": "Gly-Ala-Val",
+          "C": "Gly-Gly-Ala-Val",
+          "D": "Val"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "[QG.21 - 201] Chất nào sau đây là tripeptide?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Gly-Gly.",
+          "B": "Gly-Ala.",
+          "C": "Ala-Ala-Gly.",
+          "D": "Ala-Gly."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "[QG.22 - 202] Số liên kết peptide trong phân tử peptide Gly-Ala-Gly là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "1.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 45,
+        "question": "[QG.22 - 201] Số liên kết peptide trong phân tử peptide Gly-Ala-Val-Gly là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "4.",
+          "C": "3.",
+          "D": "1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 46,
+        "question": "Trong môi trường kiềm, tripeptide tác dụng với Cu(OH)2 cho hợp chất màu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "vàng.",
+          "B": "tím.",
+          "C": "xanh.",
+          "D": "đỏ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 47,
+        "question": "[CTST - SGK] Hợp chất nào sau đây thuộc loại protein?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Triglyceride.",
+          "C": "Albumin.",
+          "D": "Cellulose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 48,
+        "question": "[CTST - SGK] Chất cơ sở để hình thành nên các phân tử protein đơn giản là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "amino acid.",
+          "B": "acid béo.",
+          "C": "các loại đường.",
+          "D": "tinh bột."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 49,
+        "question": "[KNTT - SBT] Loại hợp chất nào sau đây chứa các thành phần \"phi protein\" như nucleic acid, lipid, carbohydrate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Protein đơn giản.",
+          "B": "Protein phức tạp.",
+          "C": "Chất béo.",
+          "D": "Polysaccharide."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 50,
+        "question": "Trong môi trường kiềm, protein có phản ứng màu biuret với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg(OH)2.",
+          "B": "KCl.",
+          "C": "NaCl.",
+          "D": "Cu(OH)2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 51,
+        "question": "Cho lòng trắng trứng vào nước, sau đó đun sôi. Hiện tượng xảy ra là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "xuất hiện kết tủa màu đỏ gạch.",
+          "B": "xuất hiện dung dịch màu tím.",
+          "C": "lòng trắng trứng sẽ đông tụ lại.",
+          "D": "xuất hiện dung dịch màu xanh lam."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 52,
+        "question": "Cho dung dịch HNO3 vào lòng trắng trứng rồi lắc đều. Hiện tượng quan sát được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Xuất hiện kết tủa xanh.",
+          "B": "Xuất hiện kết tủa vàng.",
+          "C": "Dung dịch chuyển sang màu tím.",
+          "D": "Xuất hiện bọt khí."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 53,
+        "question": "[KNTT - SBT] Protein không tham gia loại phản ứng nào dưới đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng thuỷ phân.",
+          "B": "Phản ứng màu với Cu(OH)2",
+          "C": "Phản ứng màu với HNO3.",
+          "D": "Phản ứng khử thành alcohol. ➢ Mức độ HIỂU"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 54,
+        "question": "[CTST - SBT] Amine có công thức cấu tạo: Tên gọi và bậc của amine này là:",
+        "image": "quizzes/images/c3_112_p4_q54.png",
+        "table_html": null,
+        "options": {
+          "A": "3-methylbutan-4-amine, bậc một.",
+          "B": "2-methylbutan-2-amine, bậc hai.",
+          "C": "2-methylbutan-1-amine, bậc hai.",
+          "D": "2-methylbutan-1-amine, bậc một."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 55,
+        "question": "Bằng phương pháp hóa học, thuốc thử dùng để phân biệt ba dung dịch: methylamine, aniline, acetic acid là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "phenolphtalein.",
+          "B": "quỳ tím.",
+          "C": "sodium hydroxide.",
+          "D": "sodium chloride."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 56,
+        "question": "Thuốc thử để phân biện ethylamine và dimethylamine là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HNO2.",
+          "B": "HCl.",
+          "C": "quì tím.",
+          "D": "FeCl3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 57,
+        "question": "Aniline (C6H5NH2) và phenol (C6H5OH) đều có phản ứng với",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "dung dịch NaCl",
+          "B": "nước Br2",
+          "C": "dung dịch NaOH",
+          "D": "dung dịch HCl."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 58,
+        "question": "[CTST - SBT] Trong dãy các chất sau đây, tính base của amine thể hiện qua phản ứng với các chất:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCl, H2SO4, CuCl2.",
+          "B": "Cl2, H2SO4, FeCl3.",
+          "C": "NaOH, HCl, FeCl3.",
+          "D": "O2, HCl, CuCl2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 59,
+        "question": "[CD - SBT] Mùi tanh của cá là hỗn hợp các amine và một số tạp chất khác. Để khử mùi tanh của cá trước khi chế biến thực phẩm, nên áp dụng cách nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ngâm cá trong nước để amine tan vào nước.",
+          "B": "Rửa cá bằng giấm ăn.",
+          "C": "Rửa cá bằng dung dịch soda (Na2CO3).",
+          "D": "Rửa cá bằng dung dịch nước muối."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 60,
+        "question": "[CD - SBT] Cho các chất có công thức cấu tạo dưới đây: Những hợp chất nào trong số các chất trên thuộc loại α-amino acid?",
+        "image": "quizzes/images/c3_112_p4_q60.png",
+        "table_html": null,
+        "options": {
+          "A": "Chất (2), chất (3) và chất (4).",
+          "B": "Chất (1 và chất (2).",
+          "C": "Chất (1) và chất (3).",
+          "D": "Chất (1), chất (2) và chất (4)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 61,
+        "question": "[CD - SBT] Các amino acid tồn tại ở trạng thái ion lưỡng cực, do đó chúng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "có nhiệt độ nóng chảy cao và tan tốt trong nước.",
+          "B": "có nhiệt độ nóng chảy cao và ít tan trong nước.",
+          "C": "dễ nóng chảy và tan tốt trong nước.",
+          "D": "dễ nóng chảy và ít tan trong nước."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 62,
+        "question": "Phát biểu nào sau đây là đúng khi nói về tính điện di của amino acid?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong dung dịch, dạng tồn tại chủ yếu của amino acid chỉ phụ thuộc vào pH của dung dịch.",
+          "B": "Ở pH thấp, amino acid tồn tại chủ yếu ở dạng anion (tích điện âm), di chuyển về điện cực dương trong điện trường.",
+          "C": "Ở pH cao, amino acid tồn tại chủ yếu ở dạng cation (tích điện dương), di chuyển về điện cực âm trong điện trường.",
+          "D": "Tính điện di của amino acid là khả năng di chuyển khác nhau trong điện trường tùy thuộc vào pH của môi trường."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 63,
+        "question": "[CD - SBT] Cho dung dịch chứa amino acid X tồn tại ở dạng ion lưỡng cực: Đặt dung dịch này trong một điện trường. Khi đó:",
+        "image": "quizzes/images/c3_112_p5_q63.png",
+        "table_html": null,
+        "options": {
+          "A": "Chất X sẽ di chuyển về phía cực âm của điện trường.",
+          "B": "Chất X sẽ di chuyển về phía cực dương của điện trường.",
+          "C": "Chất X không di chuyển dưới tác dụng của điện trường.",
+          "D": "Chất X chuyển hoàn toàn về dạng H2NCH(R)COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 64,
+        "question": "[KNTT - SBT] Mỗi chuỗi polypeptide gồm các đơn vị...(1)... liên kết với nhau qua...(2)... theo một trật tự nhất định. Các cụm từ phù hợp cho mỗi khoảng trống trong câu trên lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "α-amino acid và liên kết peptide.",
+          "B": "monosaccharide và liên kết glycoside.",
+          "C": "β-amino acid và liên kết glycoside.",
+          "D": "monosaccharide và liên kết peptide."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 65,
+        "question": "[CD - SBT] Thuỷ phân tripeptide X bằng xúc tác enzyme thu được hỗn hợp gồm alanine, lysine và glutamic acid. Đặt hỗn hợp sản phẩm trong điện trường ở pH = 6,0. Phát biểu nào sau đây về sự di chuyển của các amino acid dưới tác dụng của điện trường là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cả ba amino acid đều di chuyển về phía cực âm.",
+          "B": "Cả ba amino acid đều di chuyển về phía cực dương.",
+          "C": "Có hai amino acid di chuyển về phía cực âm.",
+          "D": "Một amino acid không di chuyển; mỗi một điện cực có một amino acid di chuyển về."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 66,
+        "question": "[CD - SBT] Cho các peptide sau: Gly-Val-Ala-Gly (1); Ala-Gly (2); Val-Gly-Ala (3); Gly − Val-Ala (4). Những peptide nào có phản ứng tạo màu biuret với 2Cu(OH) trong môi trường kiềm?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2).",
+          "B": "(2), (3) và (4).",
+          "C": "(1), (3) và (4).",
+          "D": "(3) và (4)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 67,
+        "question": "(C.11): Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Trong một phân tử tetrapeptide mạch hở có 4 liên kết peptide.",
+          "B": "Trong môi trường kiềm, dipeptide mạch hở tác dụng được với Cu(OH)2 cho hợp chất màu tím.",
+          "C": "Các hợp chất peptide kém bền trong môi trường base nhưng bền trong môi trường acid.",
+          "D": "Amino acid là hợp chất có tính lưỡng tính."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 68,
+        "question": "[MH2 - 2020] Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch lysine không làm đổi màu quỳ tím.",
+          "B": "Methylamine là chất tan nhiều trong nước.",
+          "C": "Protein đơn giản chứa các gốc α-amino acid.",
+          "D": "Phân tử Gly-Ala-Val có ba nguyên tử nitrogen."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 69,
+        "question": "[CD - SBT] Phát biểu nào sau đây là không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khi bị đun nóng, lòng trắng trứng chuyển từ trạng thái lỏng sang trạng thái rắn.",
+          "B": "Protein là chuỗi polypeptide được tạo thành từ nhiều đơn vị  -amino acid.",
+          "C": "Albumin trong lòng trắng trứng là protein có dạng hình sợi và không tan trong nước.",
+          "D": "Khi nhỏ nitric acid vào lòng trắng trứng, màu trắng của lòng trắng trưng chuyển thành màu vàng"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 70,
+        "question": "(203 – Q.17). Thủy phân hoàn toàn 1 mol pentapeptide X mạch hở, thu được 3 mol glycine, 1 mol alanine và 1 mol valine. Mặt khác, thủy phân không hoàn toàn X, thu được hỗn hợp sản phẩm trong đó có Ala- Gly, Gly-Ala, Gly-Gly-Val. Cấu tạo của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Gly-Ala-Gly-Gly-Val.",
+          "B": "Ala-Gly-Gly-Val-Gly.",
+          "C": "Gly-Gly-Val-Gly-Ala.",
+          "D": "Gly-Gly-Ala-Gly-Val"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 71,
+        "question": "(B.10): Thủy phân hoàn toàn 1 mol pentapeptide X, thu được 2 mol glycine (Gly), 1 mol alanine (Ala), 1 mol valine (Val) và 1 mol phenylalanine (Phe). Thủy phân không hoàn toàn X thu được dipeptide Val-Phe và tripeptide Gly-Ala-Val nhưng không thu được dipeptide Gly-Gly. Chất X có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Gly-Phe-Gly-Ala-Val.",
+          "B": "Gly-Ala-Val-Val-Phe.",
+          "C": "Gly-Ala-Val-Phe-Gly.",
+          "D": "Val-Phe-Gly-Ala-Gly. Trắc nghiệm đúng sai"
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 72,
+        "question": "Xét amine có công thức phân tử: C2H7N.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có hai amine là đồng phân cấu tạo có cùng công thức phân tử C2H7N.",
+          "b": "Tên gốc - chức amine bậc một có công thức phân tử C2H7N là ethylamine.",
+          "c": "Công thức cấu tạo thu gọn của amine bậc hai ứng với C2H7N là CH3 – NH – C2H5.",
+          "d": "Không tồn tại amine bậc ba có công thức phân tử C2H7N."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 73,
+        "question": "Xét amine có công thức phân tử C3H9N.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có ba amine là đồng phân cấu tạo có cùng công thức C3H9N.",
+          "b": "Công thức phân tử trên là của alkylamine.",
+          "c": "Có hai amine bậc hai đều có cùng công thức phân tử C3H9N.",
+          "d": "Tên gọi gốc – chức của amin bậc ba ứng với công thức C3H9N là trimethylamine."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 74,
+        "question": "Xét tính chất vật lí của amine ở điều kiện thường.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có bốn amine thể khí là methylamine, ethylamine, dimethylamine, propylamine.",
+          "b": "Các amine có số carbon lớn thường tan tốt trong nước do tạo liên kết hydrogen với nước.",
+          "c": "Amine có nhiệt độ sôi cao hơn so với hydrocarbon có cùng số nguyên tử carbon.",
+          "d": "Aniline là chất lỏng, ít tan trong nước."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 75,
+        "question": "Tương tự ammonia, amine thể hiện tính base yếu.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch methylamine, ethylamine, aniline đều làm đổi màu quỳ tím.",
+          "b": "Các amine đều tác dụng được với dung dịch HCl tạo thành muối ammonium.",
+          "c": "Khi cho methylamine tác dụng với dung dịch FeCl3 thấy xuất hiện kết tủa nâu đỏ.",
+          "d": "Tính base tăng dần theo thứ tự: methylamine, ammonia, aniline."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 76,
+        "question": "Xét 3 thí nghiệm minh họa tính base của amine. TN1: Đĩa thủy tinh TN2: Ống nghiệm (1) TN3: Ống nghiệm (2) Bước 1 Đặt vào mẩu giấy quỳ tím. Lấy 2 mL dung dịch CH3NH2 và nhỏ thêm vài giọt phenolphthalein. Lấy khoảng 1 mL dung dịch FeCl3. Bước 2 Nhỏ vài giọt dung dịch CH3NH2 vào mẩu giấy quỳ tím. Nhỏ từ từ 2 mL dung dịch HCl vào, lắc đều. Nhỏ từ từ khoảng 3 mL dung dịch CH3NH2 vào, lắc đều.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thí nghiệm 1 thấy quỳ tím chuyển sang màu xanh.",
+          "b": "Thí nghiệm 2 thấy dung dịch từ không màu chuyển sang màu hồng.",
+          "c": "Thí nghiệm 3 thấy xuất hiện kết tủa nâu đỏ.",
+          "d": "Nếu thay CH3NH2 bằng C6H5NH2 (C6H5-: phenyl) thì hiện tượng cả ba thí nghiệm trên không đổi."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 77,
+        "question": "Thí nghiệm tạo phức của methylamine: - Bước 1: Cho khoảng 2 mL dung dịch CuSO4 0,1 M vào ống nghiệm. - Bước 2: Thêm từ từ dung dịch methylamine 0,1 M vào ống nghiệm, lắc đều.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thu được kết tủa xanh lam.",
+          "b": "Sau bước 2 thu được dung dịch trong suốt, không màu.",
+          "c": "Nếu thay methylamine bằng ethylamine thì hiện tượng quan sát được sau bước 2 không đổi.",
+          "d": "Phản ứng trên thể hiện tính base của methylamine."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 78,
+        "question": "Xét phản ứng của amine với nitrous acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các amine đều có khả năng phản ứng với nitrous acid để tạo alcohol và giải phóng N2.",
+          "b": "Aniline tác dụng được với nitrous acid ở nhiệt độ thấp (0 – 5oC) tạo alcohol và giải phóng N2.",
+          "c": "Phản ứng trên thể hiện tính khử của amine.",
+          "d": "Để nhận biết methylamine và dimethylamine ta có thể dùng nitrous acid."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 79,
+        "question": "Thí nghiệm phản ứng của aniline với nước bromine.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thấy xuất hiện kết tủa trắng.",
+          "b": "Sau bước 2 thấy xuất hiện kết tủa trắng, dung dịch mất màu.",
+          "c": "Sản phẩm hữu cơ tạo thành sau bước 2 có tên gọi là 2, 4, 6 – tribromoaniline.",
+          "d": "Phản ứng trên chứng tỏ ảnh hưởng của nhóm NH2 đến vòng benzene trong aniline."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 80,
+        "question": "Xét đặc điểm cấu tạo và tính chất vật lí của amino acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong phân tử amino acid, các nhóm -COOH và -NH2 tương tác với nhau làm cho chúng tồn tại chủ yếu ở dạng ion lưỡng cực.",
+          "b": "Ở điều kiện thường, amino acid là chất lỏng hoặc rắn.",
+          "c": "Ở dạng kết tinh, amino acid có màu trắng.",
+          "d": "Amino acid có nhiệt độ nóng chảy cao và thường tan tốt trong nước vì chúng tồn tại ở dạng ion lưỡng cực."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 81,
+        "question": "Cho amino acid X có công thức: H2N – CH2 – COOH.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của X là C2H5O2N.",
+          "b": "X có tên thay thế là glycine.",
+          "c": "Ở điều kiện thường, X là chất rắn, tan tốt trong nước.",
+          "d": "X tác dụng được với dung dịch NaOH không tác dụng được với dung dịch HCl."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 82,
+        "question": "Xét phân tử valine.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức cấu tạo thu gọn của valine là (CH3)2CH – CH(NH2)COOH.",
+          "b": "Ở điều kiện thường, valine tồn tại chủ yếu ở dạng ion lưỡng cực.",
+          "c": "Ở điều kiện thường, valine là chất rắn, khi ở dạng kết tinh thì có màu trắng.",
+          "d": "Valine có tính lưỡng tính."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 83,
+        "question": "Xét phân tử glutamic acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức cấu tạo thu gọn của glutamic acid là HOOC – (CH2)2 – CH(NH2) – COOH.",
+          "b": "Tên gọi bán hệ thống của glutamic acid là , -diamino caproic acid.",
+          "c": "Glutamic acid có nhiệt độ nóng chảy cao và tan tốt trong nước vì tồn tại ở dạng ion lưỡng cực.",
+          "d": "Glutamic acid có 1 nhóm -NH2 và 2 nhóm -COOH nên có tính acid, không có tính base."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 84,
+        "question": "Xét tính chất điện di của amino acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong dung dịch, dạng tồn tại chủ yếu của amino acid phụ thuộc vào pH của dung dịch và bản chất của amino acid.",
+          "b": "Ở pH thấp, amino acid tồn tại chủ yếu ở dạng anion (tích điện âm), di chuyển về điện cực dương trong điện trường.",
+          "c": "Ở pH cao, amino acid tồn tại chủ yếu ở dạng cation (tích điện dương), di chuyển về điện cực âm trong điện trường.",
+          "d": "Tính điện di của amino acid là khả năng di chuyển khác nhau trong điện trường tùy thuộc và pH của môi trường."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 85,
+        "question": "Xét phản ứng ester hóa của amino acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các amino acid có khả năng phản ứng với alcohol tạo ester khi có mặt acid mạnh.",
+          "b": "Phản ứng ester hóa giữa glycine và ethyl alcohol cần xúc tác là dung dịch HCl loãng hoặc H2SO4 loãng.",
+          "c": "H2N – CH2 – COOC2H5 thuộc loại hợp chất hữu cơ đơn chức.",
+          "d": "Sản phẩm hữu cơ tạo thành khi cho glycine tác dụng với methyl alcohol có mặt HCl khan, dư là ClH3N – CH2 – COOCH3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 86,
+        "question": "Xét phản ứng trùng ngưng của amino acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các ε – amino acid hoặc ω – amino acid có khả năng tham gia phản ứng trùng ngưng.",
+          "b": "Sản phẩm của phản ứng trùng ngưng ε – amino acid hoặc ω – amino acid là polymer và nước.",
+          "c": "Polymer tạo thành trong phản ứng trùng ngưng amino acid thuộc loại polyester.",
+          "d": "Nhóm chức amide là nhóm - CO – NH -."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 87,
+        "question": "Cho peptide X có tên gọi như sau: Gly – Ala – Val",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Amino acid đầu N của X là Gly.",
+          "b": "X thuộc loại tetrapeptide.",
+          "c": "X chứa 2 liên kết peptide.",
+          "d": "Thủy phân không hoàn toàn X có thể thu được dipeptide Gly – Val."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 88,
+        "question": "Cho peptide X có tên gọi như sau: Gly – Val – Lys – Glu.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X thuộc loại tripeptide.",
+          "b": "Amino acid đầu C của X là Glu.",
+          "c": "X thủy phân không hoàn toàn có thể thu được tối đa 3 dipeptide.",
+          "d": "Có thể phân biệt X với các dipeptide bằng phản ứng màu biuret."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 89,
+        "question": "Xét tính chất vật lí của protein.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Protein hình sợi không tan trong nước.",
+          "b": "Protein hình cầu tan trong nước tạo thành dung dịch keo.",
+          "c": "Albumin (có trong lòng trắng trứng) là một protein hình sợi.",
+          "d": "Keratin (có trong tóc, móng) là một protein hình cầu."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 90,
+        "question": "Xét tính chất hóa học của protein.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tương tự peptide, protein bị thủy phân trong môi trường acid, base hoặc nhờ xúc tác enzyme.",
+          "b": "Thủy phân hoàn toàn các protein sẽ thu được α – amino acid.",
+          "c": "Các dung dịch protein đều có phản ứng màu biuret với Cu(OH)2 trong môi trường kiềm tạo hợp chất màu tím đặc trưng.",
+          "d": "Nhiều protein bị đông tụ khi đun nóng hoặc thêm acid, base, ion kim loại nặng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 91,
+        "question": "Phần lớn enzyme là những protein xúc tác cho các phản ứng hóa học và sinh hóa, bên cạnh đó enzyme cũng có nhiều ứng dụng trong công nghệ sinh học.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Xúc tác enzyme thường có tính chọn lọc cao, mỗi enzyme chỉ xúc tác cho một hay một số phản ứng sinh hóa nhất định.",
+          "b": "Tốc độ phản ứng có xúc tác enzyme bằng với tốc độ xúc tác hóa học.",
+          "c": "Trong công nghiệp thực phẩm, enzyme có thể được dùng để sản xuất, bảo quản, chế biến thực phẩm.",
+          "d": "Trong y học, dược phẩm, enzyme có thể được dùng định lượng định tính và chẩn đoán trong các xét nghiệm. Trắc nghiệm trả lời ngắn"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 2,
+        "question": "[MH2 - 2025] Có tổng số bao nhiêu đồng phân cấu tạo amine bậc 1 và bậc 2 ứng với công thức phân tử C4H11N?",
+        "image": null,
+        "table_html": null,
+        "answer": "7"
+      },
+      {
+        "id": 92,
+        "question": "Số đồng phân amine có công thức C2H7N là bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 93,
+        "question": "Số đồng phân amine có công thức C3H9N là bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 94,
+        "question": "Số đồng phân amine có công thức C4H11N là bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "8"
+      },
+      {
+        "id": 95,
+        "question": "Số đồng phân amine bậc ba có công thức C5H13N là bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 96,
+        "question": "Có bao nhiêu amino acid có cùng công thức phân tử C3H7O2N? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 97,
+        "question": "Có bao nhiêu amino acid có cùng công thức phân tử C4H9O2N? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 98,
+        "question": "Ethylamine có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "45"
+      },
+      {
+        "id": 99,
+        "question": "Trimethylamine có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "59"
+      },
+      {
+        "id": 100,
+        "question": "Glycine có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "75"
+      },
+      {
+        "id": 101,
+        "question": "Alanine có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "89"
+      },
+      {
+        "id": 102,
+        "question": "Valine có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "117"
+      },
+      {
+        "id": 103,
+        "question": "Lysine có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "146"
+      },
+      {
+        "id": 104,
+        "question": "Glutamic acid có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "147"
+      },
+      {
+        "id": 105,
+        "question": "Monosodium glutamate được sử dụng làm bột ngọt có công thức: HOOC – CH2 – CH2 – CH(NH2) – COONa. Phân tử khối của monosodium glutamate bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "169"
+      },
+      {
+        "id": 106,
+        "question": "Peptide Gly – Ala – Val có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "245"
+      },
+      {
+        "id": 107,
+        "question": "Peptide Gly – Val – Glu – Lys có phân tử khối bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "431"
+      },
+      {
+        "id": 108,
+        "question": "[CTST - SBT] Cho các chất: (1) CH3NH2, (2) CH3NH3Cl, (3) (NH2)2CO, (4) CH3NHCH3, (5) CH3CH2NH2, (6) NH2CH2NH2, (7) (CH3)3N, (8) C6H5NH2 (aniline). Hãy sắp xếp các amine bậc một theo số thứ tự tăng dần thành một bộ số (ví dụ: 23, 145, 2457, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "1568"
+      },
+      {
+        "id": 109,
+        "question": "Cho các amine: (1) methylamine, (2) dimethylamine, (3) phenylamine, (4) trimethylamine, (5) propylamine. Hãy sắp xếp các alkylamine trong các chất trên theo số thứ tự tăng dần thành một bộ số (ví dụ: 12, 135, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "1245"
+      },
+      {
+        "id": 110,
+        "question": "Cho các amine: (1) methylamine, (2) ethylamine, (3) propylamine, (4) dimethylamine, (5) diethylamine. Hãy sắp xếp các amine thể khí điều kiện thường trong các chất trên theo số thứ tự tăng dần thành một bộ số (ví dụ: 23, 245, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 111,
+        "question": "Cho dung dịch methylamine lần lượt tác dụng với: (1) dung dịch HCl, (2) dung dịch FeCl3, (3) dung dịch NaOH, (4) dung dịch Br2, (5) HNO2. Hãy sắp xếp các chất xảy ra phản ứng với methylamine theo số thứ tự tăng dần thành một bộ số (ví dụ: 12, 134, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "125"
+      },
+      {
+        "id": 112,
+        "question": "Cho các chất: (1) methylamine, (2) glycine, (3) alanine, (4) acetic acid, (5) glutamic acid. Hãy sắp xếp các chất phản ứng với dung dịch HCl tạo muối theo số thứ tự tăng dần thành một bộ số (ví dụ: 12, 134, …). ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "1235"
+      },
+      {
+        "id": 113,
+        "question": "Cho các chất: (1) methylamine, (2) glycine, (3) aniline, (4) acetic acid, (5) lysine, (6) valine. Hãy sắp xếp các chất phản ứng với dung dịch NaOH tạo muối theo số thứ tự tăng dần thành một bộ số (ví dụ: 12, 134, …). ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "2456"
+      },
+      {
+        "id": 114,
+        "question": "(QG.18 - 202): Cho các dung dịch: (1) glycerol; (2) albumin; (3) saccharose; (4) glucose. Hãy sắp xếp các dung dịch phản ứng với Cu(OH)2 trong môi trường kiềm theo số thứ tự tăng dần thành một bộ số (ví dụ: 12, 134, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "1234"
+      },
+      {
+        "id": 115,
+        "question": "[KNTT - SBT] Cho các protein sau: (1) keratin (có ở tóc, móng); (2) collagen (có ở da, sụn); (3) myosin (có ở cơ bắp); (4) hemoglobin (có ở máu) và (5) albumin (có ở lòng trắng trứng). Hãy sắp xếp các protein có thể tan được trong nước tạo dung dịch keo theo số thứ tự tăng dần thành một bộ số (ví dụ: 23, 124, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "45"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

@@ -1,0 +1,313 @@
+{
+  "lesson_id": "hk1_2526_195_d03",
+  "title": "ĐỀ 03-ĐỀ THI HỌC KỲ I-SỞ BẮC NINH — PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí ",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Ở điều kiện thường, chất tồn tại ở trạng thái khí là",
+        "options": {
+          "A": "saccharose.",
+          "B": "ethyl acetate.",
+          "C": "methylamine.",
+          "D": "aniline."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Alanine thuộc loại α-amino acid. Phân tử khối của alanine là",
+        "options": {
+          "A": "75.",
+          "B": "117.",
+          "C": "103.",
+          "D": "89."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_2526_195_d03_p1_part1_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Sản phẩm nào sau đây có nguồn gốc từ tự nhiên được sử dụng làm chất giặt rửa?",
+        "options": {
+          "A": "Nước đun từ quả bồ kết.",
+          "B": "Đường mía.",
+          "C": "Chất giặt rửa tổng hợp.",
+          "D": "Xà phòng."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Cho pin Galvani Al-Pb. Quá trình xảy ra ở cực âm của pin là",
+        "options": {
+          "A": "Al3+ + 3e →Al.",
+          "B": "Pb2+ + 2e →Pb.",
+          "C": "Al → Al3+ + 3e.",
+          "D": "Pb → Pb2+ + 2e."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Khi pin Galvani Zn – Cu hoạt động thì nồng độ",
+        "options": {
+          "A": "Cu2+ tăng, Zn2+ tăng.",
+          "B": "Cu2+ giảm, Zn2+ giảm.",
+          "C": "Cu2+ tăng, Zn2+ giảm.",
+          "D": "Cu2+ giảm, Zn2+ tăng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Hình dưới đây biểu thị cấu trúc của hợp chất carbohydrate có tên gọi là",
+        "options": {
+          "A": "cellulose.",
+          "B": "maltose.",
+          "C": "saccharose.",
+          "D": "fructose."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d03_p1_part1_q6.png"
+      },
+      {
+        "id": 7,
+        "question": "Nhận định nào sau đây về pin nhiên liệu không đúng?",
+        "options": {
+          "A": "Một trong những hạn chế của pin nhiên liệu là sự lưu trữ nhiên liệu.",
+          "B": "Chất oxi hoá thường dùng trong pin nhiên liệu là oxygen.",
+          "C": "Pin nhiên liệu biến đổi năng lượng hoá học thành điện năng.",
+          "D": "Pin nhiên liệu tạo ra điện năng nhờ năng lượng mặt trời."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Cho biết thế điện cực chuẩn của cặp: Ni /Ni Cu /CuE 0,257 V; E 0,340 V   Sức điện động chuẩn của pin Galvani Ni-Cu là",
+        "options": {
+          "A": "0,423 V.",
+          "B": "0,083 V.",
+          "C": "0,174 V.",
+          "D": "0,597 V."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào ống nghiệm 1 mL dung dịch aniline Bước 2: Thêm tiếp 0,5 – 1 mL nước bromine, vừa thêm vừa lắc Hiện tượng xảy ra sau thí nghiệm trên là",
+        "options": {
+          "A": "nước bromine không bị mất màu, có kết tủa màu vàng.",
+          "B": "nước bromine mất màu, có kết tủa màu trắng.",
+          "C": "nước bromine mất màu, có kết tủa màu vàng.",
+          "D": "nước bromine không bị mất màu, có kết tủa màu xanh."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Chất nào sau đây là tripeptide?",
+        "options": {
+          "A": "Ala-Val.",
+          "B": "Val-Gly.",
+          "C": "Gly-Ala.",
+          "D": "Gly-Ala-Val."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Trong cùng điều kiện, kim loại nào sau đây có tính khử mạnh nhất?",
+        "options": {
+          "A": "Mg.",
+          "B": "Ag.",
+          "C": "Cu.",
+          "D": "Au."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Phổ khối lượng (MS) là phương pháp hiện đại để xác định phân tử khối của các hợp chất hữu cơ. Kết quả phân tích phổ khối lượng cho thấy phân tử khối của hợp chất hữu cơ X là 60. Chất X có thể là",
+        "options": {
+          "A": "acetic acid.",
+          "B": "ethyl formate.",
+          "C": "ethanol.",
+          "D": "formaldehyde."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Trong cùng điều kiện, ion kim loại nào sau đây có tính oxi hóa mạnh nhất?",
+        "options": {
+          "A": "Au3+.",
+          "B": "K+.",
+          "C": "Mg2+.",
+          "D": "Al3+."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Kí hiệu nào sau đây biểu diễn đúng kí hiệu của cặp oxi hoá – khử?",
+        "options": {
+          "A": "Cu/Cu2+.",
+          "B": "Fe2+/Fe.",
+          "C": "2Cl-/Cl2.",
+          "D": "Cr2+/Cr3+."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Monomer được dùng để điều chế polystyrene (PS) có công thức là",
+        "options": {
+          "A": "CH2=CH2.",
+          "B": "C6H5CH=CH2.",
+          "C": "CH2=CHCH=CH2.",
+          "D": "CH2=CHCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Công thức của ethyl formate là",
+        "options": {
+          "A": "HCOOCH3.",
+          "B": "HCOOC2H5.",
+          "C": "CH3COOCH3.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Biện pháp nào sau đây không làm giảm rác thải nhựa?",
+        "options": {
+          "A": "Khuyến khích sử dụng túi nilon.",
+          "B": "Mang theo túi đựng khi đi mua sắm.",
+          "C": "Sử dụng vật liệu phân hủy sinh học.",
+          "D": "Tái chế và tái sử dụng đồ nhựa đã dùng."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d03_p2_part1_q17.png"
+      },
+      {
+        "id": 18,
+        "question": "Glucose là chất dinh dưỡng và được dùng làm thuốc tăng lực cho người già, trẻ em và người ốm. Số nguyên tử carbon trong phân tử glucose là",
+        "options": {
+          "A": "5.",
+          "B": "6.",
+          "C": "11.",
+          "D": "12."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Nhựa PE là một loại chất dẻo có nhiều ứng dụng rộng rãi như: dùng làm áo mưa, khăn trải bàn, túi nilon … Nhựa PE được tạo nên từ polymer là polyethylene và các chất phụ gia như chất hóa dẻo, chất độn, chất màu, chất ổn định, …",
+        "items": {
+          "a": "Sử dụng nhựa PE trong cuộc sống rất thuận tiện và rác thải từ nhựa PE không gây ảnh hưởng xấu đến môi trường.",
+          "b": "Nếu phân tử khối trung bình của polyethylene là 420000 thì số mắt xích trung bình là 15000.",
+          "c": "Polyethylene được điều chế bằng phản ứng trùng hợp CH2=CH2.",
+          "d": "Thành phần của polyethylene chỉ chứa 2 nguyên tố C, H."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Tiến hành thí nghiệm phản ứng màu biuret theo các bước sau: Bước 1: Cho vào ống nghiệm khoảng 1 mL dung dịch NaOH 30%, thêm vài giọt dung dịch CuSO4 2%. Bước 2: Thêm tiếp vào ống nghiệm khoảng 3 mL dung dịch protein (lòng trắng trứng), lắc đều hỗn hợp rồi đặt lên giá ống nghiệm khoảng 2–3 phút. Cho các phát biểu sau:",
+        "items": {
+          "a": "Thí nghiệm này được dùng để nhận biết dung dịch protein.",
+          "b": "Kết quả thí nghiệm chứng tỏ trong phân tử protein có nhiều nhóm hydroxy (–OH) ở vị trí kề nhau.",
+          "c": "Sau bước 1, trong ống nghiệm xuất hiện kết tủa màu xanh.",
+          "d": "Sau bước 2, kết tủa trong ống nghiệm bị hòa tan và xuất hiện màu tím."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Thiết lập một pin Galvani Zn – Cu. Cho các phát biểu sau:",
+        "items": {
+          "a": "Trong pin Galvani, điện cực âm là nơi xảy ra quá trình khử.",
+          "b": "Dòng electron trong pin di chuyển từ cực Zn sang cực Cu.",
+          "c": "Phản ứng hoá học xảy ra trong pin Galvani là phản ứng oxi hóa – khử tự diễn biến.",
+          "d": "Trong quá trình pin hoạt động năng lượng được chuyển đổi từ hóa năng thành điện năng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Salbutamol nằm trong số nguyên liệu được sử dụng để sản xuất thuốc điều trị hen suyễn, điều trị bệnh phổi tắc nghẽn mãn tính. Tuy nhiên, nhằm đạt lợi ích kinh tế, một số trang trại chăn nuôi lợn đã dùng một số hóa chất cấm để trộn vào thức ăn với liều lượng cao, trong đó có salbutamol. Salbutamol giúp lợn lớn nhanh, tỉ lệ nạc cao, màu sắc thịt đỏ hơn. Nếu con người ăn phải thịt lợn còn tồn dư salbutamol thì có thể gây ra nhược cơ, giảm vận động của cơ, khớp, khiến cơ thể phát triển không bình thường. Salbutamol có công thức cấu tạo thu gọn nhất như sau:",
+        "items": {
+          "a": "Salbutamol là hợp chất hữu cơ tạp chức, chứa 2 nhóm chức phenol, 1 nhóm chức alcohol và 1 nhóm chức amine bậc hai.",
+          "b": "Cho a mol salbutamol có thể phản ứng với tối đa với 3a mol NaOH trong dung dịch.",
+          "c": "Salbutamol có khả năng phản ứng với dung dịch Br2 ở điều kiện thường.",
+          "d": "Cho 0,1 mol salbutamol phản ứng với 0,2 mol HCl thu được dung dịch X. Cho dung dịch X tác dụng với dung dịch NaOH dư thu được dung dịch Y. Khối lượng muối thu được trong dung dịch Y là 37,8 gam."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "key_note": "Thiếu hình cấu tạo salbutamol trong JSON; giải theo công thức chuẩn C13H21NO3 (1 -OH phenol, 2 -OH alcohol, 1 -NH-)."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Trong quá trình sản xuất bia, maltose được tạo ra từ quá trình lên men của mạch nha. Một nhà máy bia dự định sản xuất 10000 kg maltose để đáp ứng nhu cầu sản xuất bia thì nhà máy này cần nhập bao nhiêu bao mạch nha? (Biết 1 kg mạch nha có thể tạo ra 0,8 kg maltose, khối lượng mỗi bao mạch nha là 50 kg). (kết quả làm tròn đến hàng đơn vị)",
+        "answer": "250",
+        "image": "quizzes/images/hk1_2526_195_d03_p3_part3_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Cho sức điện động chuẩn của các pin Galvani Zn – Fe; Zn – Cu lần lượt là 0,323 V và 1,103 V. Tính giá trị sức điện động chuẩn của pin Galvani Fe – Cu? (kết quả làm tròn đến hàng phần trăm)",
+        "answer": "0,78"
+      },
+      {
+        "id": 3,
+        "question": "Linoleic acid (LA) có cấu tạo như hình dưới đây: Linoleic acid thuộc nhóm omega-6 là một trong những acid béo có lợi cho sức khoẻ tim mạch, ngăn ngừa các bệnh về tim, động mạch vành. Số nguyên tử H trong một phân tử LA là bao nhiêu?",
+        "answer": "32"
+      },
+      {
+        "id": 4,
+        "question": "Cho các chất: ethyl acetate, tristearin, saccharose, glycerol, glycine, methylamine. Có bao nhiêu chất tác dụng được với NaOH trong dung dịch khi đun nóng?",
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Cho các polymer sau: polyethylene, tơ tằm, poly(methyl methacrylate), poly(vinyl chloride), nylon- 6. Có bao nhiêu polymer trong các polymer trên trong thành phần có chứa nitrogen?",
+        "answer": "2"
+      },
+      {
+        "id": 6,
+        "question": "Cho các phát biểu sau: (1) Phân tử lysine có một nguyên tử nitrogen. (2) Aniline là chất lỏng tan nhiều trong nước. (3) Phân tử Gly-Ala-Ala có 4 nguyên tử oxygen. (4) Khi làm đậu phụ từ sữa đậu nành có xảy ra sự đông tụ protein. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 134; ...).",
+        "answer": "34"
+      }
+    ]
+  }
+}

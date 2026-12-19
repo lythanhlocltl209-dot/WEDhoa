@@ -1,0 +1,315 @@
+{
+  "lesson_id": "hk1_187_d12",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO NINH BÌNH — TRƯỜNG THPT KIM BẢNG A",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Ester nào sau đây tác dụng với dung dịch NaOH thu được sodium acetate?",
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "C2H5COOCH3.",
+          "C": "HCOOCH3.",
+          "D": "HCOOC2H5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Chất nào sau đây là acid béo?",
+        "options": {
+          "A": "Formic acid.",
+          "B": "Acetic acid.",
+          "C": "Palmitic acid.",
+          "D": "Propionic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Bơ thực vật là một thuật ngữ chỉ chung về các loại bơ có nguồn gốc từ thực vật và là loại bơ được chế biến từ dầu thực vật. Phương pháp chế biến bơ từ dầu thực vật là",
+        "options": {
+          "A": "hydogen hóa acid béo.",
+          "B": "hydogen hóa dầu thực vật.",
+          "C": "Hydrate hóa dầu thực vật.",
+          "D": "Xà phòng hóa dầu thực vật."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Phần kị nước trong xà phòng và chất giặt rửa là",
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfate.",
+          "C": "các gốc hydrocarbon mạch dài.",
+          "D": "nhóm sulfonate."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Fructose là một loại monosaccharide có nhiều trong mật ong, có vị ngọt sắc. Công thức phân tử của fructose là",
+        "options": {
+          "A": "C6H12O6.",
+          "B": "(C6H10O5)n.",
+          "C": "C2H4O2.",
+          "D": "C12H22O11."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Carbohydrate nào sau đây kém tan trong nước lạnh nhưng tan được trong nước nóng tạo dung dịch keo, nhớt?",
+        "options": {
+          "A": "Glucose.",
+          "B": "Tinh bột.",
+          "C": "Cellulose.",
+          "D": "Saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Trong công nghiệp chế biến đường từ mía sẽ tạo ra sản phẩm phụ, gọi là rỉ đường hay rỉ mật (chứa 90% saccharose). Người ta sử dụng rỉ đường để lên men tạo ra ethanol trong điều kiện thích hợp với hiệu suất của cả quá trình là 40%. C12H22O11 + H2O enzyme -> C6H12O6 + C6H12O6 Saccharose glucose fructose C6H12O6 enzyme -> 2C2H5OH + 2CO2 Glucose/fructose ethanol Khối lượng ethanol thu được từ 1 tấn rỉ đường mía theo 2 phương trình trên là",
+        "options": {
+          "A": "193,7 kg.",
+          "B": "124,5 kg.",
+          "C": "184,2 kg.",
+          "D": "238,0 kg."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Để khử mùi tanh của cá do các amine gây ra người ta thường rửa cá bằng",
+        "options": {
+          "A": "nước lạnh.",
+          "B": "nước muối.",
+          "C": "giấm",
+          "D": "nước vôi."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Hợp chất không làm đổi màu giấy quì ẩm là.",
+        "options": {
+          "A": "CH3NH2",
+          "B": "H2NCH2COOH",
+          "C": "C6H5ONa",
+          "D": "H2N-CH2-CH(NH2)COOH"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Một peptide X có cấu trúc như sau: NH2 CH CH3 C N O CH CH2 C H CH2 COOH O N CH2 COOH H Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "X có amino acid đầu N là Gly.",
+          "B": "X có phản ứng màu biuret.",
+          "C": "1 mol X phản ứng tối đa với 2 mol NaOH.",
+          "D": "X thuộc loại dipeptide."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Insulin là hormon có tác dụng điều tiết lượng đường trong máu. Thủy phân một phần insulin thu được heptapeptide X mạch hở. Khi thủy phân không hoàn toàn X, thu được hỗn hợp có chứa các peptide: Glu- Gln-Cys, Gly-lle-Val, Gln-Cys-Cys, Val-Glu-Gln. Nếu đánh số thứ tự amino acid đầu N là số 1 thì amino acid ở vị trí số 4 trong X là",
+        "options": {
+          "A": "Gln.",
+          "B": "Val.",
+          "C": "Glu.",
+          "D": "Cys."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "PVC là polymer được điều chế từ phản ứng trùng hợp. PVC có nhiều ứng dụng trong thực tế như làm ống dẫn nước, đồ giả da, vải che mưa,... Monomer dùng để tổng hợp tạo PVC là",
+        "options": {
+          "A": "CH2=CH2.",
+          "B": "CH2=CH–CH3.",
+          "C": "CH2=CH–CN.",
+          "D": "CH2=CH–Cl."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Polymer nào sau đây không phải là thành phần chính của chất dẻo?",
+        "options": {
+          "A": "Poly (vinyl chloride).",
+          "B": "Poly (methyl methacrylate).",
+          "C": "Polyacrylonitrile.",
+          "D": "Polyethylene."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d12_p2_part1_q13.png"
+      },
+      {
+        "id": 14,
+        "question": "Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Poly (vinyl chloride) được điều chế bằng phản ứng cộng HCl vào ethylene.",
+          "B": "Poly (phenol formaldehyde) được điều chế bằng phản ứng trùng hợp.",
+          "C": "Poly (methyl metacrylate) được điều chế bằng phản ứng trùng hợp.",
+          "D": "Polyethylene được điều chế bằng phản ứng trùng ngưng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Cặp oxi hoá - khử nào sau đây có giá trị thế điện cực chuẩn lớn hơn 0?",
+        "options": {
+          "A": "K+/K.",
+          "B": "Li+/Li.",
+          "C": "Ba2+/Ba.",
+          "D": "Cu2+/Cu."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Trong quá trình pin điện hoá Zn – Ag hoạt động, ta nhận thấy",
+        "options": {
+          "A": "khối lượng của điện cực Zn tăng lên.",
+          "B": "khối lượng của điện cực Ag tăng lên.",
+          "C": "nồng độ của ion Zn2+ trong dung dịch giảm.",
+          "D": "nồng độ của ion Ag+ trong dung dịch tăng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Kết quả thí nghiệm của các dung dịch X, Y, Z, T với thuốc thử được ghi ở bảng sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch I2 Có màu xanh tím Y Cu(OH)2 trong môi trường kiềm Có màu tím Z Dung dịch AgNO3 trong NH3 dư, đun nóng Kết tủa Ag trắng sáng T Nước Br2 Kết tủa trắng Dung dịch X, Y, Z, T lần lượt là:",
+        "options": {
+          "A": "Lòng trắng trứng, hồ tinh bột, glucose, aniline.",
+          "B": "Hồ tinh bột, lòng trắng trứng, aniline, glucose.",
+          "C": "Hồ tinh bột, aniline, lòng trắng trứng, glucose.",
+          "D": "Hồ tinh bột, lòng trắng trứng, glucose, anilin."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Phản ứng của 2-methylpropene với hydrogen bromide diễn ra theo cơ chế như sau: Các sản phẩm trung gian là các ion có nguyên tử carbon mang điện tích dương, được gọi là carbocation. Độ bền tương đối của carbocation tăng khi bậc của nguyên tử carbon mang điện tích dương tăng. Phát biểu nào sau đây sai?",
+        "options": {
+          "A": "Hàm lượng phần trăm sản phẩm: 1-bromo-2-methylpropane > 2-bromo-2-methylpropane.",
+          "B": "Carbocation + 3 2 2(CH ) CHCH có độ bền kém hơn carbocation + 33(CH ) C .",
+          "C": "Phản ứng trên là phản ứng cộng AE diễn ra qua hai giai đoạn.",
+          "D": "Liên kết π trong 2-methylpropene bị phá vỡ theo kiểu phân cắt dị li trong giai đoạn đầu tiên."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_187_d12_p2_part1_q18.png"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Một chất béo X là thành phần chính của một loại dầu thực vật và có công thức cấu tạo như sau:",
+        "items": {
+          "a": "Công thức phân tử của X là C55H96O6 và ở điều kiện thường X là chất lỏng.",
+          "b": "Có thể sử dụng chất béo X để cung cấp acid béo omega-9 cho cơ thể.",
+          "c": "Trong X, các gốc acid béo không no đều có cấu hình trans-.",
+          "d": "Bơ nhân tạo thường được tạo ra bằng cách hydrogen hóa dầu thực vật, làm tăng độ bão hòa của chất béo, giúp bảo quản lâu hơn. Tiến hành hydrogen hóa 427 kg X ở nhiệt độ cao, có Ni xúc tác thu được 385,2 kg chất béo no (biết hiệu suất phản ứng là 90%)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "Thiếu hình CTCT chất béo X; giả định theo các ý a–d."
+      },
+      {
+        "id": 2,
+        "question": "Sự kết hợp giữa aspartic acid và phenylalanine tạo thành peptide, peptide này có thể được chuyển đổi thành methyl ester gọi là aspartame. Công thức của aspatic acid, phenylalanine và aspartame được cho dưới đây : Aspartame có vị ngọt nên được sử dụng trong thực phẩm không đường dành cho người bị tiểu đường. Ở nhiệt độ cao aspartame bị phân hủy tạo các amino acid tự do không có vị ngọt.",
+        "items": {
+          "a": "Tên thay thế của aspartic acid là 2-aminobutane-1,4-dioic acid)",
+          "b": "Tại pH = 11, khi đặt vào một điện trường, aspatic acid di chuyển về phía cực âm.",
+          "c": "Có thể sử dụng chất tạo ngọt aspartame để thay thế đường saccharose trong làm các loại bánh nướng.",
+          "d": "Số nguyên tử hydrogen trong phân tử aspartame là 19."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d12_p3_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Poly(methyl methacrylate) (viết tắt là PMMA) là một polymer được điều chế từ methyl methacrylate. PMMA được sử dụng để chế tạo thuỷ tinh hữu cơ plexiglass. Plexiglass được dùng làm kính máy bay, ô tô, kính trong các máy móc nghiên cứu, kính xây dựng, trong y học dùng làm răng giả, xương giả,...",
+        "items": {
+          "a": "Phản ứng tổng hợp PMMA từ methyl methacrylate thuộc loại phản ứng trùng ngưng.",
+          "b": "PMMA thuộc loại polyamide.",
+          "c": "Trong một mắt xích PMMA, phần trăm khối lượng nguyên tố carbon là 60%.",
+          "d": "Để tổng hợp được 100 kg poly(methyl methacrylate) cần dùng 80 methyl methacrylate với hiệu suất phản ứng trùng hợp là 80%,"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Một nhóm học sinh làm thí nghiệm để nghiên cứu sự phụ thuộc của thế điện cực vào nồng độ của ion kim loại. Giả thuyết mà nhóm học sinh này đặt ra là: \"khi giảm nồng độ ion kim loại trong dung dịch thì thế điện cực cũng giảm\". Để kiểm chứng giả thuyết trên, nhóm học sinh tiến hành thí nghiệm như sau: ‒ Bước 1: chuẩn bị 5 cốc chứa dung dịch CuSO4 1M; 5 cốc chứa dung dịch ZnSO4 có nồng độ lần lượt là 1M; 0,5M; 0,1M; 0,05M; 0,01M; Các thanh điện cực Zn và Cu có kích thước như nhau; cầu muối; điện kế để đo sức điện động. ‒ Bước 2: Tiến hành lắp các dụng cụ theo sơ đồ như hình vẽ bên dưới. ‒ Bước 3: Lần lượt thay các cốc chứa ZnSO4 có nồng độ khác nhau, tiến hành đo sức điện động của pin. Kết quả thí nghiệm được học sinh thu thập được theo bảng sau: Nồng độ ZnSO4 1M 0,5M 0,1M 0,05M 0,01M Sức điện động (V) 1,102 1,109 1,130 1,138 1,159",
+        "items": {
+          "a": "Trong thí nghiệm trên, Zn là anode còn Cu là cathode.",
+          "b": "Cần phải đồng thời thay đổi cả nồng độ ZnSO4 và CuSO4 mới kiểm định được giả thuyết.",
+          "c": "Từ kết quả thí nghiệm, tính được thế điện cực của Zn2+/Zn khi nồng độ Zn2+ bằng 0,01M là ‒0,819V.",
+          "d": "Dựa vào kết quả thí nghiệm, có thể kết luận khi giảm nồng độ ion kim loại thì thế điện cực tăng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d12_p3_part2_q4.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Tại một cơ sở sản xuất xà phòng, người ta đun nóng 51,6 kg dầu thực vật (giả thiết chỉ chứa chất béo) với 36 lít dung dịch NaOH 6M (dùng dư 20% so với lượng cần thiết). Toàn bộ lượng muối tạo thành sản xuất được tối đa k bánh xà phòng thơm, mỗi bánh nặng 90 g và có chứa 80% khối lượng muối của acid béo. Giá trị của k là bao nhiêu?",
+        "answer": "740",
+        "image": "quizzes/images/hk1_187_d12_p4_part3_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Cho sơ đồ chuyển hoá sau: Tinh bột 2HO (1) + -> Maltose 2HO (2) + -> Glucose (3) -> Ethanol 2O (4) + -> Acetic acid Có bao nhiêu phản ứng có thể được xúc tác bởi các enzyme?",
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Peptide E mạch hở, phân tử có chứa 4 nguyên tử nitrogen. Thủy phân hoàn toàn E trong dung dịch NaOH chỉ tạo ra muối của glycine và alanine với tỉ lệ số mol tương ứng là 3 : 1. Số nguyên tử hydrogen có trong peptide E là bao nhiêu?",
+        "answer": "16"
+      },
+      {
+        "id": 4,
+        "question": "Hộp nhựa chế tạo từ polypropylene (PP) chịu được nhiệt độ lên tới 160oC nên có thể dung hâm nóng thức ăn trong lò vi sóng. Từ 1 tấn propylene, sản xuất được tối đa k.103 hộp nhựa với hiệu suất cả quá trình đạt 80% theo sơ đồ: Biết khối lượng của mỗi hộp nhựa là 50 gam và polypropylene chiếm 90% khối lượng hộp nhựa. Giá trị của k là bao nhiêu? (Làm tròn kết quả đến phần mười).",
+        "answer": "17,8",
+        "image": "quizzes/images/hk1_187_d12_p4_part3_q4.png"
+      },
+      {
+        "id": 5,
+        "question": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ 1 tới 4 dưới đây: (1) ( )3 3 3 4 3 22CH CH O 2 Ag NH OH CH COONH 2Ag 3NH H O− = + -> − + + + t (2) 3 2 3 2CH CH O 3I 4NaOH CHI H COONa 3NaI H O− = + + →  + − + + (3) enzyme 6 12 6 2 5 2C H O 2C H OH 2CO -> + (4) ( ) enzyme 6 10 5 2 6 12 6nC H O nH O nC H O+ -> Gán số thứ tự phương trình hoá học của các phản ứng theo tên gọi; Phản ứng với thuốc thử Tollens, phản ứng lên men rượu, phản ứng tạo iodoform, phản ứng thủy phân và sắp xếp theo trình tự thành dãy bốn số. (ví dụ: 1234, 4321, .. ).",
+        "answer": "1324"
+      },
+      {
+        "id": 6,
+        "question": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa - khử như sau: Cặp oxi hoá-khử 𝑀𝑔2+/𝑀𝑔 𝐶𝑢2+/𝐶𝑢 𝑍𝑛2+/𝑍𝑛 𝐴𝑔+/𝐴𝑔 𝑁𝑎+/𝑁𝑎 Thế điện cực chuẩn (V) −2,36 +0,34 −0,76 +0,8 −2,71 Trong số các kim loại có ở bảng trên có bao nhiêu kim loại có tính khử mạnh hơn Cu?",
+        "answer": "3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "lesson_id": "c2_83",
+  "section": "c2",
+  "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 4",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Tiến hành thí nghiệm sau: Cho khoảng 3 mL dung dịch glucose 2% vào ống nghiệm chứa Cu(OH)2 và lắc đều ở nhiệt độ thường. Sau khi kết thúc phản ứng, thấy có hiện tượng kết tủa tan và tạo dung dịch màu xanh lam. Thí nghiệm trên chứng tỏ glucose có tính chất của",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "aldehyde.",
+          "B": "carboxylic acid.",
+          "C": "polyalcohol.",
+          "D": "amine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Ester ethyl propionate có mùi thơm của quả dứa chín. Công thức của ethyl propionate là",
+        "table_html": null,
+        "options": {
+          "A": "C2H5COOC2H5.",
+          "B": "CH3COOC2H5.",
+          "C": "C2H5COOC6H5.",
+          "D": "C2H3COOC2H5."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Phát biểu nào sau đây về glucose không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose phản ứng được với thuốc thử Tollens.",
+          "B": "Glucose phản ứng được với nước bromine.",
+          "C": "Glucose có công thức phân tử C6H12O6.",
+          "D": "Glucose thuộc loại disaccharide."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Trong công nghiệp thực phẩm, để tạo hương dứa cho bánh kẹo người ta dùng ester X có công thức cấu tạo CH₃CH₂COOC₂H₅. Tên gọi của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ethyl propionate.",
+          "B": "propyl acetate.",
+          "C": "methyl acetate.",
+          "D": "methyl propionate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Chất nào dưới đây không tan trong nước nhưng tan được trong dung dịch Schweizer?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Maltose.",
+          "D": "Fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Công thức cấu tạo sau có trong thành phần chính của?",
+        "image": "quizzes/images/c2_83_p1_q6.png",
+        "table_html": null,
+        "options": {
+          "A": "Chất giặt rửa tổng hợp.",
+          "B": "Chất giặt rửa tự nhiên.",
+          "C": "Xà phòng.",
+          "D": "Giấm ăn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Phát biểu nào sau đây không đúng khi nói về tinh bột và cellulose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều tạo ra từ quá trình quang hợp của cây xanh.",
+          "B": "Đều được tạo từ các đơn vị α-glucose.",
+          "C": "Đều thuộc loại polysaccharide.",
+          "D": "Đều bị thủy phân trong môi trường acid khi đun nóng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Thủy phân hoàn toàn tinh bột trong môi trường acid, thu được chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Ethyl alcohol.",
+          "D": "Fructose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Để chuyển hóa dầu mỡ động thực vật thành xà phòng người ta thực hiện quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "xà phòng hóa dầu mỡ động thực vật.",
+          "B": "làm lạnh dầu mỡ động thực vật.",
+          "C": "oxi hóa dầu mỡ động thực vật ở nhiệt độ cao.",
+          "D": "hydrogen hóa dầu mỡ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Enzyme amylase chỉ có tác dụng thuỷ phân liên kết  -glycoside giữa các đơn vị glucose. Chất nào dưới đây không chịu tác động của enzyme amylase?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cellulose.",
+          "B": "Amylose.",
+          "C": "Amylopectin.",
+          "D": "Glycogen. Đề thi thử tốt nghiệp môn Hóa Học-Khóa 2k9 Trang 2"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Arachidonic acid (AA hay ARA) được ứng dụng rộng rãi, đặc biệt là trong ngành sản xuất mỹ phẩm và chăm sóc sắc đẹp. Công thức của AA như sau: Cho các nhận định sau: (a) Arachidonic acid có công thức phân tử là C20H32O2. (b) Arachidonic acid thuộc nhóm acid béo omega-6. (c) Arachidonic acid là một chất béo lỏng. (d) Một phân tử Arachidonic acid tác dụng tối đa với năm phân tử hydrogen ở điều kiện thích hợpHH. Các nhận định đúng là",
+        "image": "quizzes/images/c2_83_p2_q11.png",
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (b).",
+          "C": "(a), (b), (c).",
+          "D": "(a), (b), (d)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Cho hợp chất hữu cơ X có cấu tạo như sau: Trong các phát biểu sau đây, phát biểu nào không đúng về X?",
+        "image": "quizzes/images/c2_83_p2_q12.png",
+        "table_html": null,
+        "options": {
+          "A": "Tên gọi X là: methyl acetate.",
+          "B": "X được dùng trong tách, chiết chất hữu cơ như tách caffeine khỏi cà phê.",
+          "C": "Xà phòng hóa X bằng dung dịch NaOH luôn thu được muối có khối lượng nhỏ hơn khối lượng este phản ứng.",
+          "D": "Trong quá trình lên men rượu từ ngũ cốc có 1 phần nhỏ alcohol C2H5OH phản ứng với CH3COOH (sinh ra trong quá trình lên men) tạo ra X, góp phần làm cho rượu uống có mùi thơm nhẹ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Thủy phân 68,4 gam saccharose với hiệu suất 75%, thu được m gam glucose. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "54.",
+          "B": "27",
+          "C": "72.",
+          "D": "36."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Sắp xếp các chất sau theo giảm dần nhiệt độ sôi: CH3COOH (1), HCOOCH3 (2), CH3CH2COOH (3), CH3COOCH3 (4), CH3CH2CH2OH (5)",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(3) > (5) > (1) > (2) > (4).",
+          "B": "(3) > (1) > (5) > (4) > (2).",
+          "C": "(1 ) > (3) > (4) > (5 ) > (2).",
+          "D": "(3) > (1) > (4) > (5) > (2)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose không có nhóm -OH hemiacetal.",
+          "B": "Một phân tử saccharose gồm hai đơn vị α – glucose.",
+          "C": "Hai đơn vị glucose trong maltose liên kết với nhau bằng liên kết α – 1, 2 – glycoside.",
+          "D": "Saccharose và maltose có cùng công thức phân tử."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Cho một số tính chất: có dạng sợi (1); tan trong nước (2); dùng để sản xuất tơ nhân tạo (3); phản ứng với nitric acid đặc (xúc tác sulfuric acid đặc) (4); tham gia phản ứng tráng bạc (5); bị thuỷ phân trong dung dịch acid đun nóng (6). Các tính chất của cellulose là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(2), (3), (4) và (5).",
+          "B": "(3), (4), (5) và (6).",
+          "C": "(1), (2), (3) và (4).",
+          "D": "(1), (3), (4) và (6)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Khi nghiên cứu phản ứng điều chế ethyl acetate từ cồn 96° và acetic acid với sự có mặt của dung dịch H2SO4 đặc, một nhóm học sinh muốn khảo sát ảnh hưởng của nhiệt độ đến khối lượng ester thu được sau cùng một thời gian phản ứng. Nhóm học sinh dự định thực hiện ba thí nghiệm lần lượt ở ba nhiệt độ 50 °C, 60 °C và 70 °C. Khi xây dựng kế hoạch thí nghiệm, nhóm thảo luận về một số yếu tố sau: Đề thi thử tốt nghiệp môn Hóa Học-Khóa 2k9 Trang 3 (1) Thời gian tiến hành phản ứng. (2) Nồng độ, thể tích ban đầu của các chất phản ứng và dung dịch H2SO4 đặc. (3) Màu sắc của hỗn hợp trong quá trình phản ứng. (4) Nhiệt độ tiến hành phản ứng. Những yếu tố nào trong số các yếu tố ở trên cần được thiết lập giống nhau ở cả ba thí nghiệm?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2).",
+          "B": "(2), (3).",
+          "C": "(1), (4).",
+          "D": "(3), (4)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Nồng độ glucose trong máu là 6 mmol/L có nghĩa 1 dL máu chứa bao nhiêu mg glucose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1080,0.",
+          "B": "108,0.",
+          "C": "10800,0.",
+          "D": "10,8. Phần II. Thí sinh trả lời từ câu 1 đến 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chỉ chọn đúng hoặc sai."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cellulose và tinh bột đều có công thức chung là (C6H10O5)n. Tinh bột gồm hai thành phần là amylose và amylopectin. Thuỷ phân hoàn toàn cellulose và tinh bột trong môi trường acid đun nóng, thu được glucose theo phương trình hoá học sau: (C6H10O5)n + nH2O -> +oH , t nC6H12O6 (1)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cellulose và tinh bột đều là polymer tự nhiên (polymer thiên nhiên).",
+          "b": "Phản ứng thuỷ phân cellulose và tinh bột theo phương trình (1) là phản ứng tăng mạch polymer.",
+          "c": "Vì cellulose và tinh bột đều có công thức chung là (C6H10O5)n nên phân tử khối của cellulose và tinh bột đều bằng nhau.",
+          "d": "Cellulose và amylopectin đều cấu tạo từ các đơn vị glucose liên kết với nhau bằng các liên kết glycoside nên chúng đều có cấu tạo mạch polymer phân nhánh."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Khi nghiên cứu tốc độ phản ứng lên men glucose tạo thành ethylic alcohol với xúc tác là một loại enzyme, thu được kết quả và biều diễn thành đồ thị như sau: Nồng độ các chất trong đồ thị tính theo khối lượng chất tan (đơn vị gam) chất tan/thể tích dung dịch (đơn vị L). Giả thiết thể tích dung dịch không đổi trong quá trình thí nghiệm.",
+        "image": "quizzes/images/c2_83_p3_q2.png",
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng lên men trên là tỏa nhiệt và giải phóng khí.",
+          "b": "Trong các khoảng thời gian 0 12 h,12 24 h, 24 36 h,36 48 h− − − − và 48 60 h− , khoảng thời gian mà tốc độ chuyển hóa glucose là lớn nhất là 36-48h.",
+          "c": "Tính tốc độ chuyển hóa trung bình của glucose trong khoảng thời gian từ 0 h đến 60 h (theo đơn vị g L.h ) là 0,67 (làm tròn tới hàng phần trăm).",
+          "d": "Hiệu suất quá trình lên men khi nồng độ ethylic alcohol sinh ra lớn nhất là lớn hơn 88% Đề thi thử tốt nghiệp môn Hóa Học-Khóa 2k9 Trang 4"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 10 gam dầu ăn (98,9% là chất béo, còn lại là tạp chất không phản ứng với NaOH) và 10 mL dung dịch NaOH 30% (D = 1,33 g mL⁻¹). Bước 2: Đun sôi hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 30 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi. Để nguội hỗn hợp. Bước 3: Rót vào hỗn hợp 15–20 mL dung dịch NaCl bão hòa, nóng, khuấy nhẹ rồi để yên.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 3, thấy có lớp chất rắn màu trắng nổi lên là glycerol.",
+          "b": "Nếu chất béo trong dầu ăn có khối lượng mol trung bình là 860 (g/mol) thì lượng NaOH đã lấy dư so với lượng cần phản ứng vừa đủ là 189,1%. (Các bước tính trung gian không làm tròn, kết quả cuối cùng được làm tròn đến hàng phần mười).",
+          "c": "Ở bước 3, thêm dung dịch NaCl bão hòa để tách muối của acid béo ra khỏi hỗn hợp.",
+          "d": "Ở bước 2, việc thêm nước cất để đảm bảo phản ứng thuỷ phân xảy ra."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Hai hợp chất hữu cơ X, Y có cùng công thức phân tử C5H12O. Cho biết: −X tác dụng với acetic acid (xúc tác H2SO4 đặc, đun nóng) tạo ra isoamyl acetate (CH3COOCH2CH2CH(CH3)2) có mùi thơm tinh dầu chuối. − Y là chất dùng làm phụ gia pha vào xăng nhằm làm tăng chỉ số octane (chỉ số chống cháy, nổ) của xăng dầu. Trong công nghiệp, để điều chế Y với hiệu suất cao người ta thực hiện phản ứng cộng methanol (CH3OH) vào 2-methylpropene (CH2=C(CH3)2). Biết phản ứng này có cơ chế giống phản ứng cộng HX vào alkene theo quy tắc cộng Markovnikov.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X có tên thay thế là isoamyl alcohol.",
+          "b": "Khi đun nóng hỗn hợp gồm 16,2 gam acetic acid và 15,2 gam X với xúc tác là H2SO4 đặc, thu được 14,16 gam dầu chuối. Hiệu suất của phản ứng điều chế dầu chuối trên là 63%. (Làm tròn kết quả đến hàng đơn vị)",
+          "c": "Y là đồng phân cùng nhóm chức với X.",
+          "d": "Tổng số nhóm methyl (-CH3) trong hai phân tử X và Y là 6. Phần III. Thí sinh trả lời từ câu 1 đến câu 6."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Phân tử khối của methyl methacrylate?",
+        "image": null,
+        "table_html": null,
+        "answer": "100"
+      },
+      {
+        "id": 2,
+        "question": "Cho dãy các chất: vinyl acetate, phenyl acetate, allyl acetate, methyl acetate, ethyl formate, tripalmitin. Số chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol là bao nhiêu?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Nhà máy X sử dụng nguyên liệu mỡ động vật để sản xuất xà phòng. Thành phần của loại mỡ này chứa 80% khối lượng là (C17H35COO)3C3H5, còn lại là các tạp chất trơ và không có acid béo tự do. Để sản xuất 4002 bánh xà phòng (mỗi bánh có khối lượng 90 gam có chứa 76,5% khối lượng muối C17H35COONa), nhà máy X cần sử dụng m kg loại mỡ trên cho phản ứng xà phòng hóa với dung dịch NaOH. Biết hiệu suất của toàn bộ quá trình là 90%. Tính giá trị của m. (Làm tròn kết quả đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "371"
+      },
+      {
+        "id": 4,
+        "question": "Tín chỉ carbon (carbon credit) là chứng nhận quyền phát thải khí CO2 hoặc khí nhà kính khác quy đổi sang CO2. Mục tiêu của tín chỉ carbon là giảm phát thải khí nhà kính vào khí quyển. Cho biết 1 tín chỉ carbon tương đương với 1 tấn khí CO2 phát thải vào khí quyển. Một quả đồi có diện tích 30000 m2 trồng cây keo với mật độ 6 m2/cây, trung bình mỗi cây khai thác 243 kg gỗ (chứa 50% cellulose về khối lượng). Ứng với quá trình tạo ra lượng cellulose ở đồi keo trên thì đã tiết kiệm được bao nhiêu tín chỉ carbon? (Làm tròn kết quả đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "990"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phát biểu sau: (1) Glucose phản ứng với thuốc thử Tollens tạo ra gluconic acid. (2) Ở điều kiện thường, glucose và saccharose đều là những chất rắn, dễ tan trong nước. (3) Cellulose trinitrate là nguyên liệu để sản xuất tơ nhân tạo và chế tạo thuốc súng không khói. (4) Amylopectin trong tinh bột chỉ có các liên kết α-1,4-glycoside. (5) Saccharose bị hóa đen trong H2SO4 đặc. (6) Trong công nghiệp thực phẩm, saccharose được dùng để tạo ngọt cho bánh, kẹo, nước giải khát. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "256"
+      },
+      {
+        "id": 6,
+        "question": "Rơm rạ, bã mía, vỏ trấu ... (gọi chung là sinh khối) chứa một lượng lớn cellulose, là nguồn tài nguyên carbon tái tạo dồi dào thay thế dầu mỏ. Trong công nghiệp hoá chất xanh hiện đại, cellulose không chỉ dừng lại ở việc sản xuất giấy hay vải sợi mà được thủy phân bằng enzyme hoặc acid để tạo thành glucose. Từ glucose, người ta tiếp tục áp dụng công nghệ chuyển hoá sinh học để sản xuất các \"hoá chất nền\" như lactic acid (nguyên liệu làm nhựa phân hủy sinh học polylactic acid - PLA). Để đánh giá một quy trình sản xuất lactic acid (CH₃ – CH(OH) – COOH) từ rơm rạ, người ta tiến hành thí nghiệm sau: - Giai đoạn 1: Thủy phân 4,500 kg rơm rạ chứa a% cellulose về khối lượng (còn lại là tạp chất trơ không chứa carbohydrate) trong dung dịch H₂SO₄ loãng, đun nóng. Sau phản ứng, trung hòa acid dư, loại bỏ tạp chất thu được dung dịch X chỉ chứa glucose. Biết hiệu suất của giai đoạn thủy phân này đạt 80%. - Giai đoạn 2: Cho dung dịch X lên men lactic với sự tham gia của vi khuẩn Lactobacillus ở 40 °C theo phương trình hóa học (biết rằng vi khuẩn Lactobacillus hoạt động tối ưu trong môi trường trung tính hoặc acid yếu): C6H12O6 enzyme -> 2CH3-CH(OH)-COOH Sau đó, người ta phải bổ sung liên tục bột đá vôi (CaCO₃). Kết thúc quá trình, lọc bỏ tạp chất rắn, thu được dung dịch Y chứa muối calcium lactate [CH₃CH(OH)COO]₂Ca. - Giai đoạn 3: Cho dung dịch H₂SO₄ vừa đủ vào dung dịch Y để giải phóng lại lactic acid tự do, đồng thời thu được 2,176 kg CaSO₄ (sau khi sấy khô). Biết: • Hiệu suất gộp của quá trình lên men và thu hồi sản phẩm đạt 90%. • Quá trình quang hợp chuyển hoá CO₂ thành cellulose đạt hiệu suất 100%. Lượng lactic acid thu được từ quy trình trên đem trùng ngưng toàn bộ để sản xuất nhựa PLA theo phương trình phản ứng sau với hiệu suất đạt 95%: nCH3-CH(OH)-COOH oxt,t -> [-O -CH(CH3)-CO-]n + nH2O Gọi khối lượng (kg) PLA thu được là u (kg) và thể tích (lít) khí CO₂ (đkc) tối thiểu mà cây lúa đã phải hấp thụ qua quá trình quang hợp để tạo ra lượng cellulose trong 4,500 kg rơm rạ ở trên là v (lít). Tổng giá trị (a+u +v) là? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "table_html": null,
+        "answer": "3388"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

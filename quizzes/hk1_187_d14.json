@@ -1,0 +1,315 @@
+{
+  "lesson_id": "hk1_187_d14",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO CẦN THƠ — ¯¯¯¯¯¯¯¯¯¯",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Nhựa được làm từ chất dẻo, khi thải ra môi trường mất nhiều thời gian để phân hủy. Để giảm lượng rác thải nhựa gây ô nhiễm môi trường, không nên sử dụng giải pháp nào sau đây?",
+        "options": {
+          "A": "Phân loại rác thải nhựa tại nguồn.",
+          "B": "Tái chế và tái sử dụng đồ nhựa.",
+          "C": "Đốt cháy ngoài không khí.",
+          "D": "Sử dụng vật liệu phân hủy sinh học."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Tơ nào sau đây được sản xuất từ cellulose?",
+        "options": {
+          "A": "Tơ visco.",
+          "B": "Tơ nylon–6,6.",
+          "C": "Tơ capron.",
+          "D": "Tơ nitron."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Xà phòng có khả năng làm sạch vết dầu mỡ bám trên quần áo. Phần kị nước trong xà phòng xâm nhập và phân chia vết dầu mỡ thành những hạt rất nhỏ có phần ưa nước quay ra ngoài, các hạt này phân tán vào nước và bị rửa trôi. Phần ưa nước trong phân tử xà phòng là",
+        "options": {
+          "A": "nhóm carboxylate.",
+          "B": "nhóm sulfonate.",
+          "C": "gốc hydrocarbon.",
+          "D": "nhóm sulfate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Diazonium được sử dụng để tổng hợp phẩm nhuộm azo. Diazonium được tạo thành khi cho chất X phản ứng với hỗn hợp nitrous acid và hydrochloric acid ở nhiệt độ thấp (0 - 5 °C). X là chất nào sau đây?",
+        "options": {
+          "A": "Ethylamine.",
+          "B": "Propylamine.",
+          "C": "Methylamine.",
+          "D": "Phenylamine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Cấu tạo của maltose được thể hiện như hình sau: OH H H OHH OH CH2OH H O OH H H OHH OH CH2OH H 22 33 OH OH Trong phân tử maltose, nhóm –OH được “khoanh tròn” (như hình trên) có khả năng mở vòng tạo thành nhóm",
+        "options": {
+          "A": "ester.",
+          "B": "ketone.",
+          "C": "carboxyl.",
+          "D": "aldehyde."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Cấu tạo của các amine được thể hiện ở bảng sau: Công thức cấu tạo H2N N N H NH2 (1) (2) (3) (4) Chất thuộc loại amine bậc hai là",
+        "options": {
+          "A": "(1).",
+          "B": "(3).",
+          "C": "(2).",
+          "D": "(4)."
+        },
+        "answer": "C",
+        "key_note": "Thiếu hình bảng CTCT amine (1)–(4) trong đề gốc."
+      },
+      {
+        "id": 7,
+        "question": "Trong sợi bông, sợi đay, gỗ,… chứa nhiều cellulose. Công thức phân tử của cellulose là",
+        "options": {
+          "A": "C6H14O6.",
+          "B": "C6H12O6.",
+          "C": "C12H22O11.",
+          "D": "(C6H10O5)n."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Quá trình xử lí cao su thiên nhiên với lưu huỳnh tạo thành polymer X có cấu tạo mạch mạng không gian giúp tăng độ bền với nhiệt, độ đàn hồi, chống thấm khí,... Polymer X là",
+        "options": {
+          "A": "cao su buna.",
+          "B": "cao su buna–S.",
+          "C": "cao su lưu hóa.",
+          "D": "cao su buna–N."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Chất nào sau đây thuộc loại polysaccharide?",
+        "options": {
+          "A": "Fructose.",
+          "B": "Saccharose.",
+          "C": "Tinh bột.",
+          "D": "Glucose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Polystyrene được sử dụng phổ biến để sản xuất các vật dụng như: cốc, đĩa, hộp đựng thức ăn,…. Công thức cấu tạo của polystyrene là",
+        "options": {
+          "A": "[ n22C -HH]C .",
+          "B": "[ n2CH CH(CN)-] .",
+          "C": "[ n2C -H C Cl ]H .",
+          "D": "[ n2 6 5CH CH(C- ) ]H ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Cho peptide X có công thức cấu tạo như sau: H2N HN NH O O HN O O OH Trong phân tử peptide X, amino acid đầu N là",
+        "options": {
+          "A": "Lys.",
+          "B": "Val.",
+          "C": "Ala.",
+          "D": "Gly."
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_187_d14_p2_part1_q11.png"
+      },
+      {
+        "id": 12,
+        "question": "Khi ăn các loại thực phẩm chứa nhiều protien như thịt, cá, trứng,… hệ tiêu hóa giúp chuyển hóa protein đơn giản thành các",
+        "options": {
+          "A": "chất béo.",
+          "B": "amino acid.",
+          "C": "carbohydrate.",
+          "D": "amine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Chất X được tạo thành trong cây xanh bằng phản ứng quang hợp nhờ năng lượng ánh sáng mặt trời và chất dịp lục chlorophyll. X là chất nào sau đây?",
+        "options": {
+          "A": "Protein.",
+          "B": "Amino acid.",
+          "C": "Chất béo.",
+          "D": "Tinh bột."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Amine X có công thức là C2H5NH2. Tên gọi của X là",
+        "options": {
+          "A": "methylamine.",
+          "B": "phenylamine.",
+          "C": "propylamine.",
+          "D": "ethylamine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Chất giặt rửa tổng hợp chủ yếu được sản xuất từ nguyên liệu nào sau đây?",
+        "options": {
+          "A": "Mỡ động vật.",
+          "B": "Quả bồ kết.",
+          "C": "Dầu thực vật.",
+          "D": "Dầu mỏ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Thành phần chính của đường mía là",
+        "options": {
+          "A": "cellulose.",
+          "B": "glucose.",
+          "C": "saccharose.",
+          "D": "fructose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Trứng (gà, vịt,…) muối là một loại thực phẩm được sử dụng phổ biến. Trứng muối thường được làm bằng cách ngâm trứng trong dung dịch muối ăn bão hòa. Quá trình làm trứng muối xảy ra sự đông tụ chất nào sau đây?",
+        "options": {
+          "A": "Chất béo.",
+          "B": "Protein.",
+          "C": "Tinh bột.",
+          "D": "Amino acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho dung dịch chất X vào ống nghiệm đựng thuốc thử Tollens, đun nóng nhẹ thấy có lớp bạc kim loại bám lên thành ống nghiệm. X là chất nào sau đây?",
+        "options": {
+          "A": "Glucose.",
+          "B": "Cellulose.",
+          "C": "Saccharose.",
+          "D": "Tinh bột."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Thiết lập một pin điện hóa có cấu tạo như hình sau:",
+        "items": {
+          "a": "Sức điện động chuẩn của pin là 0,76 V.",
+          "b": "Tại anode xảy ra quá trình: 2H+ + 2e -> H2.",
+          "c": "Hai cặp oxi hóa - khử của pin là Zn2+/Zn và Pt2+/Pt.",
+          "d": "Phản ứng hóa học xảy ra trong pin là: Zn + 2H+ -> Zn2+ + H2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d14_p2_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Tơ nylon–6,6 có tính dai, bền, ống mượt nên được dùng để dệt vải, làm dây cáp, dây dù, võng, đan lưới,… Tơ nylon–6,6 được tổng hợp từ adipic acid và hexamethylenediamine theo phương trình hóa học sau: nHOOC [ 2 4CH ] 2COOH + nH N [ 2 6CH ] t° 2NH ( -> OC [ 2 4CH ] CO NH [ 2 6CH ] nNH ) 22nH O+ Adipic acid Hexamethylenediamin e Tơ nylon–6,6",
+        "items": {
+          "a": "Tơ nylon–6,6 thuộc loại tơ bán tổng hợp.",
+          "b": "Tơ nylon–6,6 được tổng hợp bằng phản ứng trùng ngưng.",
+          "c": "Vải, sợi được dệt từ tơ nylon–6,6 không nên giặt trong nước có tính kiềm cao.",
+          "d": "Trong tơ nylon–6,6 có chứa nhóm –CO–NH– nên tơ nylon–6,6 thuộc loại polypeptide."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d14_p3_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Chất béo là thành phần chính của mỡ động vật như lợn, bò,… và dầu thực vật như mè, lạc, đậu nành,… Chất béo là nguồn cung cấp và dự trữ năng lượng cho cơ thể người và động vật. Công thức cấu tạo của một chất béo X được thể hiện như sau:",
+        "items": {
+          "a": "Chất béo X khi để lâu trong không khí sẽ bị oxi hóa chậm bởi oxygen tạo ra các hợp chất có mùi khó chịu.",
+          "b": "Khi sử dụng chất béo X làm thực phẩm sẽ cung cấp cho cơ thể acid béo omega–6 có lợi cho sức khỏe tim mạch.",
+          "c": "Hydrogen hóa hoàn toàn 1 mol chất béo X (điều kiện thích hợp) thì số mol H2 phản ứng là 4 mol.",
+          "d": "Xà phòng hóa hoàn toàn 128,1 gam chất béo X bằng dung dịch NaOH, thu được glycerol và 132,3 gam muối."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d14_p3_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào ống nghiệm 2 mL dung dịch hồ tinh bột 2% và 1 mL dung dịch H2SO4 10%, lắc đều rồi ngâm ống nghiệm trong cốc nước nóng khoảng 10 phút, sau đó để nguội. Bước 2: Thêm từng giọt dung dịch NaOH 10% vào ống nghiệm cho đến khi dung dịch có môi trường kiềm (được kiểm tra bằng giấy quỳ tím). Bước 3: Thêm tiếp vào ống nghiệm vài giọt dung dịch CuSO4 5%, lắc đều, đồng thời đun nóng.",
+        "items": {
+          "a": "Ở bước 1, xảy ra phản ứng thủy phân tinh bột.",
+          "b": "Sau bước 3, kết tủa tan hoàn toàn tạo thành dung dịch màu xanh lam.",
+          "c": "Sau bước 1, nếu nhỏ dung dịch I2 vào ống nghiệm, thấy xuất hiện màu xanh tím chứng tỏ tinh bột bị thủy phân hoàn toàn.",
+          "d": "Ở bước 1, nếu thay dung dịch hồ tinh bột bằng dung dịch saccharose thì sau bước 3 có kết tủa màu đỏ gạch."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Nhiều peptide có phản ứng màu biuret với Cu(OH)2 trong môi trường kiềm tạo thành phức chất có màu tím đặc trưng. Số liên kết peptide tối thiểu trong phân tử peptide để có thể xảy ra phản ứng màu biuret là bao nhiêu?",
+        "answer": "2"
+      },
+      {
+        "id": 2,
+        "question": "Cho bảng thế điện cực chuẩn của các cặp oxi hóa – khử sau: Cặp oxi hóa – khử Fe2+/Fe Cu2+/Cu Zn2+/Zn Ag+/Ag Pb2+/Pb Thế điện cực chuẩn (V) –0,44 +0,34 –0,76 +0,8 –0,13 Có bao nhiêu cách tạo ra pin Galvani được thiết lập từ hai cặp oxi hóa – khử để sức điện động đạt tối thiểu 0,5 V?",
+        "answer": "6",
+        "image": "quizzes/images/hk1_187_d14_p4_part3_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Ester đơn chức X có vai trò quan trọng trong ngành công nghiệp thực phẩm và đồ uống với mùi hương đặc trưng. Kết quả phân tích nguyên tố cho thấy, X có phần trăm khối lượng nguyên tố carbon chiếm 48,65%, nguyên tố hydrogen chiếm 8,11%, còn lại là nguyên tố oxygen. Thủy phân X trong môi trường acid, thu được alcohol Y và carboxylic acid Z có cùng khối lượng phân tử. Có bao nhiêu nguyên tử hydrogen có trong phân tử Y?",
+        "answer": "6"
+      },
+      {
+        "id": 4,
+        "question": "Thực hiện các thí nghiệm sau: Thí nghiệm 1: Cho vài giọt nước bromine vào ống nghiệm đựng dung dịch aniline. Thí nghiệm 2: Cho dung dịch ethylamine vào ống nghiệm đựng dung dịch nitrous acid. Thí nghiệm 3: Cho dung dịch methylamine vào ống nghiệm đựng dung dịch iron(III) chloride. Thí nghiệm 4: Cho lượng dư dung dịch methylamine vào ống nghiệm đựng dung dịch copper(II) sulfate. Hãy gán số thứ tự thí nghiệm và sắp xếp thành một dãy số (ví dụ: 1234, 4231,...) theo hiện tượng quan sát được: xuất hiện khí không màu, xuất hiện kết tủa màu nâu đỏ, xuất hiện kết tủa màu trắng, tạo thành dung dịch màu xanh lam?",
+        "answer": "2314"
+      },
+      {
+        "id": 5,
+        "question": "Các dạng tồn tại của glutamic acid ứng với giá trị pH được thể hiện ở bảng sau: Dạng tồn tại NH3 OH O HO O NH3 O O HO O NH3 O O O O NH2 O O O O pH 1,5 3,22 6,96 11,5 Giá trị pH của dung dịch bằng bao nhiêu thì glutamic acid không bị dịch chuyển trong điện trường?",
+        "answer": "3,22"
+      },
+      {
+        "id": 6,
+        "question": "Trong quá trình lên men glucose thành ethanol, nấm men là chất xúc tác giúp chuyển hóa glucose thành ethanol và khí CO₂ trong điều kiện yếm khí (không có oxygen), quá trình lên men tỏa nhiệt. Từ 300 gam glucose, thực hiện quá trình lên men rượu trong phòng thí nghiệm, kết quả biểu diễn theo đồ thị hình bên: Kết quả nghiên cứu nhận thấy: - Tốc độ phản ứng tăng lên, dung dịch trở nên đặc và nhiệt độ dung dịch tăng dần. - Sau ngày thứ 10, phản ứng hầu như dừng lại mặc dù trong dung dịch vẫn còn glucose chưa bị chuyển hóa hết. Hiệu suất của quá trình lên men ngày thứ 10 là bao nhiêu?",
+        "answer": "60",
+        "image": "quizzes/images/hk1_187_d14_p4_part3_q6.png"
+      }
+    ]
+  }
+}

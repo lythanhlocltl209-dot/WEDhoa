@@ -1,0 +1,366 @@
+{
+  "lesson_id": "c2_70",
+  "section": "c2",
+  "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 01",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Glucose là một loại monosaccharide có nhiều trong quả nho chín. Công thức phân tử của glucose là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C2H4O2.",
+          "B": "(C6H10O5)n.",
+          "C": "C12H22O11.",
+          "D": "C6H12O6."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Chất nào sau đây là đồng phân của glucose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Fructose.",
+          "C": "Cellulose.",
+          "D": "Saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Chất nào sau đây không phản ứng với AgNO3/NH3?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose",
+          "B": "Glucose.",
+          "C": "Acetic aldehyde.",
+          "D": "Fructose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Một phân tử saccharose có",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "một đơn vị β-glucose và một đơn vị β-fructose.",
+          "B": "một đơn vị β-glucose và một đơn vị α-fructose.",
+          "C": "hai đơn vị α-glucose.",
+          "D": "một đơn vị α-glucose và một đơn vị β-fructose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Carbohydrate nào dưới đây không có nhóm -OH hemiacetal (hoặc hemikatal)?",
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Saccharose.",
+          "D": "Maltose"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Maltose là một loại disaccharide có nhiều trong mạch nha. Công thức phân tử của maltose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "C6H12O6.",
+          "B": "(C6H10O5)n",
+          "C": "C12H22O11.",
+          "D": "C3H6O2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Cellulose có cấu tạo mạch không phân nhánh, mỗi đơn vị C6H10O5 có 3 nhóm OH, nên có thể viết là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[C6H5O2(OH)3]n.",
+          "B": "[C6H8O2(OH)3]n.",
+          "C": "[C6H7O2(OH)3]n.",
+          "D": "[C6H7O3(OH)2]n."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Thủy phân hoàn toàn tinh bột trong môi trường acid, thu được chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Saccharose.",
+          "C": "Ethyl alcohol.",
+          "D": "Fructose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Polymer thiên nhiên X được sinh ra trong quá trình quang hợp của cây xanh. Ở nhiệt độ thường, X tạo với dung dịch iodine hợp chất có màu xanh tím. Polymer X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh bột.",
+          "B": "cellulose.",
+          "C": "saccharose.",
+          "D": "glicogen."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Cho 1,8 gam fructose (C6H12O6) tác dụng hết với lượng dư dung dịch AgNO3 trong NH3, thu được m gam Ag. Giá trị của m là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3,24.",
+          "B": "1,08.",
+          "C": "2,16.",
+          "D": "4,32."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Thủy phân 68,4 gam saccharose với hiệu suất 75%, thu được m gam glucose. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "54.",
+          "B": "27",
+          "C": "72.",
+          "D": "36."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Tinh thể chất rắn X vị ngọt, dễ tan trong nước. X có nhiều trong các bộ phận của cây đặc biệt là quả chín. Oxi hóa chất X bằng nước bromine thu được chất hữu cơ Y. Tên gọi của X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "fructose và gluconic acid.",
+          "B": "glucose và gluconic acid.",
+          "C": "glucose và ammonium gluconate.",
+          "D": "saccharose và glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Chất rắn X vô định hình, màu trắng, không tan trong nước nguội. Thủy phân X với xúc tác acid hoặc enzyme, thu được chất Y. Chất X và Y lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tinh bột và glucose.",
+          "B": "tinh bột và saccharose.",
+          "C": "cellulose và saccharose.",
+          "D": "saccharose và glucose. "
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thủy phân saccharose chỉ thu được glucose.",
+          "B": "Glucose có khả năng tham gia phản ứng tráng bạc.",
+          "C": "Cellulose và tinh bột đều thuộc loại polysaccharide.",
+          "D": "Cellulose có cấu tạo mạch không phân nhánh."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Maltose không có nhóm -OH hemiacetal.",
+          "B": "Một phân tử saccharose gồm hai đơn vị α – glucose.",
+          "C": "Hai đơn vị glucose trong maltose liên kết với nhau bằng liên kết α – 1, 2 – glycoside.",
+          "D": "Saccharose và maltose có cùng công thức phân tử."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch NH3, lắc đều cho đến khi kết tủa tan hết. Bước 3: Thêm tiếp khoảng 1 mL dung dịch glucose 1% vào ống nghiệm; đun nóng nhẹ. Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sản phẩm hữu cơ thu được sau bước 3 là ammonium gluconate.",
+          "B": "Thí nghiệm trên chứng minh glucose có tính chất của polyalcohol.",
+          "C": "Sau bước 3, có lớp bạc kim loại bám trên thành ống nghiệm.",
+          "D": "Trong phản ứng ở bước 3, glucose đóng vai trò là chất khử."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Cho các phát biểu sau: (a) Glucose và maltose đều có nhóm -OH hemiacetal. (b) Fructose và saccharose đều hòa tan được Cu(OH)2 trong môi trường kiềm ở điều kiện thường. (c) Glucose và fructose đều làm mất màu nước bromine. (d) Glucose, fructose, saccharose đều có phản ứng thủy phân. (e) Maltose và saccharose đều là các hợp chất hữu cơ tạp chức. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho sơ đồ phản ứng: (a) X + H2O oxt,t -> Y (b) Y + [Ag(NH3)2]OH → Ammonium gluconate + Ag + NH3 + H2O (c) Y enzyme -> E + Z (d) Z + H2O ¸nh s¸ng chÊt diÖp lôc -> X + G X, Y, Z lần lượt là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cellulose, fructose, carbon dioxide.",
+          "B": "Cellulose, saccharose, carbon dioxide.",
+          "C": "Tinh bột, glucose, ethanol.",
+          "D": "Tinh bột, glucose, carbon dioxide."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Xét các phát biểu về glucose và fructose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose đều có công thức phân tử là C6H12O6.",
+          "b": "Phân tử glucose và fructose đều chứa nhóm chức hydroxy và nhóm chức carbonyl.",
+          "c": "Ở dạng mạch hở, trong phân tử glucose có nhóm chức aldehyde, còn trong phân tử fructose có nhóm chức ketone.",
+          "d": "Có thể phân biệt glucose và fructose bằng thuốc thử Tollens."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Xét tính chất hóa học của saccharose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Saccharose có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam.",
+          "b": "Saccharose bị thủy phân trong môi trường acid, base hoặc xúc tác enzyme.",
+          "c": "Thủy phân hoàn toàn saccharose trong môi trường acid thu được glucose và fructose.",
+          "d": "Saccharose không có khả năng phản ứng với thuốc thử Tollens."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Tinh bột và cellulose đều thuộc loại polysaccharide.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tinh bột và cellulose đều có công thức (C6H10O5)n nên là đồng phân của nhau.",
+          "b": "Tinh bột gồm nhiều đơn vị α – glucose còn cellulose gồm nhiều đơn vị β – glucose.",
+          "c": "Amylopectin có mạch phân nhánh còn cellulose có mạch không phân nhánh.",
+          "d": "Amylose và cellulose đều có mạch không phân nhánh, xoắn lại."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cho các carbohydrate: glucose, fructose, saccharose, maltose, tinh bột, cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng của oxygen trong glucose và fructose là giống nhau.",
+          "b": "Saccharose và maltose đều có cùng công thức phân tử là C12H22O11.",
+          "c": "Maltose, tinh bột và cellulose đều gồm các gốc glucose liên kết với nhau.",
+          "d": "Tinh bột và cellulose đều thuộc loại polysaccharide."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho dãy các chất sau: glucose, fructose, saccharose, cellulose. Có bao nhiêu chất trong dãy có khả năng tham gia phản ứng tráng bạc?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 2,
+        "question": "Cho các carbohydrate sau: glucose, fructose, saccharose và maltose. Có bao nhiêu carbohydrate có khả năng mở vòng trong dung dịch với dung môi nước?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Để sản xuất 50 lít cồn y tế 70o người ta cần lên men tối thiểu m kg glucose. Biết hiệu suất của quá trình lên men là 80%, khối lượng riêng của ethanol là 0,8 g/mL. Giá trị của m bằng bao nhiêu? Kết quả làm tròn đến hàng đơn vị.",
+        "image": null,
+        "table_html": null,
+        "answer": "68"
+      },
+      {
+        "id": 4,
+        "question": "Một loại gương soi có diện tích bề mặt là 0,4 m2. Để tráng được 1080 chiếc gương trên với độ dày lớp bạc được tráng là 0,2 m thì cần dùng m gam glucose tác dụng với lượng dư dung dịch AgNO3 trong NH3. Biết hiệu suất phản ứng tráng bạc là 75% và khối lượng riêng của bạc là 10,49 g/cm3. Giá trị của m bằng bao nhiêu? Kết quả làm tròn đến hàng đơn vị.",
+        "image": null,
+        "table_html": null,
+        "answer": "1007"
+      },
+      {
+        "id": 5,
+        "question": "Cây xanh nhả khí oxygen sau khi hoàn tất quá trình quang hợp, con người và nhiều loài động vật khác cần khí oxygen để duy trì sự sống. Phản ứng quang hợp được mô tả theo phương trình sau: nCO2 + mH2O ¸nh s¸ng diÖp lôc -> Cn(H2O)m + nO2 Giả sử một cây xanh trưởng thành tiêu thụ lượng CO2 trung bình khoảng 44 kg/năm để thực hiện quá trình quang hợp và trung bình một năm mỗi người cần tối thiểu 1,2 tấn oxygen để duy trì sự sống. Để cung cấp đủ lượng oxygen cho 8 tỉ người trên Trái đất trong một năm thì cần bao nhiêu tỉ cây xanh như trên?",
+        "image": "quizzes/images/c2_70_p4_q5.png",
+        "table_html": null,
+        "answer": "300"
+      },
+      {
+        "id": 6,
+        "question": "Một người nông dân có 5 sào ruộng để cấy lúa (3 sào lấy thóc dùng làm thức ăn và 2 sào dùng nấu rượu (ethyl alcohol). Biết năng suất của mỗi sào lúa là 180 kg/sào và một năm thu hoạch 2 vụ. Hàm lượng tinh bột trong gạo là 70%, biết 1kg thóc sau khi xát sẽ thu được 0,7kg gạo, ethyl alcohol được nấu là 30o với hiệu suất đạt 75% (khối lượng riêng của ethyl alcohol D = 0,8 gam/mL). Nếu được bán với giá 20.000 (đồng/lít) thì số tiền thu được từ việc bán rượu (ethyl alcohol) trong một năm của người nông dân là a triệu (làm tròn một chữ số thập phân)",
+        "image": null,
+        "table_html": null,
+        "answer": "12,5"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

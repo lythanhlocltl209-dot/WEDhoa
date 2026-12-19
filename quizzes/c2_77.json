@@ -1,0 +1,249 @@
+{
+  "lesson_id": "c2_77",
+  "section": "c2",
+  "title": "Dạng toán chương 2-DẠNG TOÁN PHẢN ỨNG LÊN MEN GLUCOSE",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Tiến hành sản xuất rượu vang bằng phương pháp lên men rượu với nguyên liệu là 16,8 kg quả nho tươi (chứa 15% glucose về khối lượng), thu được V lít rượu vang 13,8°. Biết khối lượng riêng của ethyl alcohol là 0,8 g/ml. Giả thiết trong thành phần quả nho tươi chỉ có glucose bị lên men rượu; hiệu suất toàn bộ quá trình sản xuất là 60%. Giá trị của V là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "10,5.",
+          "B": "11,6.",
+          "C": "7,0.",
+          "D": "3,5"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Tiến hành sản xuất 1 triệu chai rượu vang 13,8° dung tích 750mL bằng phương pháp lên men rượu với nguyên liệu là m nghìn tấn quả nho tươi (chứa 15% glucose về khối lượng). Biết khối lượng riêng của ethyl alcohol là 0,8 g/ml. Giả thiết trong thành phần quả nho tươi chỉ có glucose bị lên men rượu; hiệu suất toàn bộ quá trình sản xuất là 60%. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1,5.",
+          "B": "2.",
+          "C": "1,8.",
+          "D": "3"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Muốn điều chế 100 lít rượu vang 10o (khối lượng riêng của C2H5OH là 0,8 g/mL và hiệu suất lên men là 95%). Khối lượng glucose cần dùng là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "16,476 kg",
+          "B": "15,65 kg",
+          "C": "31,3 kg",
+          "D": "20 kg"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Để sản xuất 100 lít cồn y tế 70o người ta cần lên men tối thiểu m kg dung dịch glucose 5%. Biết hiệu suất của quá trình lên men là 80%, khối lượng riêng của ethanol là 0,8 g/ml. Giá trị của m gần nhất với giá trị nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2738.",
+          "B": "2739.",
+          "C": "2750",
+          "D": "2770."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Lên men m gam glucose với hiệu suất 75%. Toàn bộ CO2 thoát ra được dẫn vào dung dịch nước vôi trong dư, thu được 40 gam kết tủa. Giá trị của m là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "36.",
+          "B": "48.",
+          "C": "27.",
+          "D": "54."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Lên men dung dịch chứa m gam glucose thu được 92 gam ethyl alcohol. Hiệu suất quá trình lên men tạo thành ethyl alcohol là 60%. Tính thể tích CO2 thoát ra (đkc) ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "26,88 lít",
+          "B": "49,58 lít",
+          "C": "24,79 lít",
+          "D": "37,19 lít"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Cho 360 g glucose lên men thành ethyl alcohol và cho toàn bộ khí CO2 sinh ra hấp thụ vào dung dịch NaOH dư được 318 g muối. Hiệu suất phản ứng lên men là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "50,0%.",
+          "B": "62,5%.",
+          "C": "75,0%.",
+          "D": "80,0%."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Lên men m gam glucose với hiệu suất 90%, lượng khí CO2 sinh ra hấp thụ hết vào dung dịch nước vôi trong, thu được 10 gam kết tủa. Khối lượng dung dịch sau phản ứng giảm 3,4 gam so với khối lượng dung dịch nước vôi trong ban đầu. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "13,5.",
+          "B": "20,0.",
+          "C": "15,0.",
+          "D": "30,0."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Lên men dung dịch chứa 60 gam glucose thu được 23 mL ethyl alcohol. Biết khối lượng riêng của ethyl alcohol nguyên chất là 0,8 g/mL. Hiệu suất quá trình lên men tạo thành ethyl alcohol là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "40%.",
+          "B": "60%.",
+          "C": "80%.",
+          "D": "30%."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Lên men 1,08 kg glucose chứa 20% tạp chất, thu được 0,368 kg ethyl alcohol. Hiệu suất của quá trình lên men là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "83,3 %.",
+          "B": "50,0 %.",
+          "C": "60,0 %.",
+          "D": "70,0 %."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Lên men m gam glucose thành ethyl alcohol với hiệu suất 50%, thu được 9,2 gam ethyl alcohol. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "32,4.",
+          "B": "36,0.",
+          "C": "18,0.",
+          "D": "16,2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Tiến hành lên men dung dịch chứa m gam glucose đựng trong một bình thủy tinh để tạo thành ethyl alcohol và khí carbonic. Toàn bộ lượng khí carbonic sinh ra được hấp thụ hết vào dung dịch Ca(OH)2 dư, thu được 6 gam kết tủa. Biết hiệu suất phản ứng lên men bằng 90%. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4,86.",
+          "B": "6,48.",
+          "C": "5,40.",
+          "D": "6,00."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Cho m gam glucose lên men thành ethyl alcohol với hiệu suất 75%. Toàn bộ khí CO2 sinh ra được hấp thụ hết vào dung dịch Ca(OH)2, tạo ra 20 gam kết tủa và dung dịch G. Đun kĩ G, được thêm 10 gam kết tủa. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "48 gam.",
+          "B": "72 gam.",
+          "C": "96 gam.",
+          "D": "54 gam."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Lên men m gam glucose với hiệu suất 72%. Lượng CO2 sinh ra được hấp thụ hoàn toàn vào 500 ml dung dịch hỗn hợp gồm NaOH 0,1M và Ba(OH)2 0,2M, sinh ra 9,85 gam kết tủa. Giá trị lớn nhất của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "25,00.",
+          "B": "18,75.",
+          "C": "6,25.",
+          "D": "13,00."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Lên men 36 gam glucose tạo thành ethyl alcohol (hiệu suất 90%). Lượng khí sinh ra hấp thụ vào 260 ml dung dịch NaOH 2M thu được dung dịch X. Cô cạn dung dịch X (chỉ có nước bay hơi) thu được m gam muối khan. Giá trị của m là?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "55,12 gam.",
+          "B": "38,16 gam.",
+          "C": "33,76 gam.",
+          "D": "30,24 gam."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Từ 180 gam glucose, bằng phương pháp lên men alcohol, thu được a gam ethyl alcohol (hiệu suất 80%). Oxi hóa 0,1a gam ethyl alcohol bằng phương pháp lên men giấm, thu được hỗn hợp X. Để trung hòa hỗn hợp X cần 720 ml dung dịch NaOH 0,2M. Hiệu suất quá trình lên men giấm là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "20%.",
+          "B": "80%.",
+          "C": "10%.",
+          "D": "90%."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Lên men m gam glucose với hiệu suất 90%, lượng khí CO2 sinh ra hấp thụ hết vào 200mL dung dịch nước vôi trong, nồng độ 0,75M. Sau phản ứng thu được 7,5 gam kết tủa trắng và khối lượng dung dịch tăng so với khối lượng dung dịch nước vôi trong ban đầu. Giá trị lớn nhất của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "7,5.",
+          "B": "15,0.",
+          "C": "22,5.",
+          "D": "30,0."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Lên men dung dịch chứa 300 gam glucose thu được 92 gam ethyl alcohol. Hiệu suất quá trình lên men tạo thành ethyl alcohol là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "60%",
+          "B": "40%",
+          "C": "80%",
+          "D": "54%"
+        },
+        "answer": "A"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

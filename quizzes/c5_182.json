@@ -11,7 +11,7 @@
       {
         "id": 10,
         "question": "Pin lithium–ion đã trở thành nguồn năng lượng chủ yếu cho các thiết bị điện tử di động ngày nay. Hơn thế nữa, nhờ những ưu điểm nổi bật so với các loại pin khác – đơn cử như mật độ lưu trữ năng lượng vượt trội – chúng đã mở đường cho sự phát triển của hàng loạt ứng dụng, vượt xa khỏi phạm vi công nghệ cốt lõi ban đầu, nổi bật là ứng dụng cho xe hybrid và xe điện. Cấu tạo của pin: Điện cực iron phosphate (FePO4), ở ngăn 1 có khối lượng mFePO4 = 4,7 kg. Khi pin được sạc đầy, điện cực ở ngăn 2 được bao phủ bởi một lớp vật liệu carbon đã lithium hóa (công thức LiC6) nặng 1,1 kg. Các điện cực này được nhúng trong chất điện li hữu cơ dạng ion có chứa ion lithium và hai ngăn được phân cách bởi một màng ngăn. - Để khởi động, chiếc xe ô tô cần điện lượng là qo = 45 Ah. - Trong quá trình phóng điện của pin, các phản ứng hóa học tại các điện cực được mô tả như sau: Giải phóng lithium tại ngăn 2 : LiC6(s) → 6C(s) + Li+(aq) + e Hình thành lithium iron phosphate có công thức LiFePO4. Li+(aq) + e + FePO4(s) → LiFePO4(s) Một học sinh vẽ lại sơ đồ pin trong quá trình phóng điện như sau : Cho biết: Điện lượng: q = ne.F. Trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, F = 96485 C/mol, 1 C = 1 As.",
-        "image": null,
+        "image": "quizzes/images/c5_182_p5_q10.png",
         "table_html": null,
         "items": {
           "a": "Từ lúc bắt đầu cho đến lúc ngừng hoạt động pin đã cung cấp một điện lượng q gấp khoảng 18,5 lần điện lượng để khởi động xe là qo (làm tròn kết quả đến hàng phần mười).",
@@ -29,7 +29,7 @@
       {
         "id": 11,
         "question": "Pin nhiên liệu hydrogen-oxygen (sơ đồ đơn giản hóa như hình bên) là một loại pin điện hóa chuyển hóa năng lượng hóa học từ phản ứng giữa hydrogen và oxygen thành điện năng. Quá trình này diễn ra trong hai điện cực được ngăn cách bởi màng trao đối H+ . Tại cực âm (anode), khí hydrogen bị oxi hóa thành ion H+ , trong khi tại cực dương (cathode), oxygen bị khử thành 2HO trong môi trường acid. Cho thế điện cực chuẩn của các quá trình: o 2 2H /HH 2H 2e;E 0,00 V+ +→ + = Trong môi trường acid: o 22O ,4H /H OO 4H 4e 2H O; E 1,23 V+ ++ + → = Trong môi trường kiềm: o 22 O ,H O/4OHO 2H O 4e 4OH ; E 0,40 V− −+ + → =",
-        "image": null,
+        "image": "quizzes/images/c5_182_p6_q11.png",
         "table_html": null,
         "items": {
           "a": "Sức điện động chuẩn của pin nhiên liệu hydrogen-oxygen là 0,83 V.",
@@ -47,7 +47,7 @@
       {
         "id": 12,
         "question": "Pin nhiên liệu hydrogen - oxygen (loại sử dụng chất điện li kiềm - AFC ) có cấu tạo gồm hai điện cực xốp (thường làm bằng than chì có chứa chất xúc tác như Ni, Pt hoặc Pd ). Hai điện cực này được nhúng vào dung dịch chất điện li là KOH nồng độ khoảng 30% . Khí 2H và 2O được bơm liên tục vào hai điện cực tương ứng. Phản ứng tổng cộng xảy ra khi pin hoạt động phát điện là: 2 2 2H ( g) O ( g) H O(l)+→ . Sơ đồ cấu tạo Pin nhiên liệu hydrogen-oxygen (AFC)",
-        "image": null,
+        "image": "quizzes/images/c5_182_p6_q12.png",
         "table_html": null,
         "items": {
           "a": "Tại cathode, quá trình khử oxygen tạo ra các ion OH− , các ion này sau đó di chuyển qua dây dẫn để đi về anode.",
@@ -83,7 +83,7 @@
       {
         "id": 14,
         "question": "Thiết bị điện tử ăn được đang là trung tâm chú ý của các nhà khoa học, những người đang tìm cách cải thiện việc thực hiện một số chẩn đoán y tế và triển khai các thiết bị y tế có thể dễ dàng ăn được và không gây nguy hiểm. Một bước tiến mới vừa được thực hiện với việc tạo ra một loại pin sạc lại được, hoàn toàn có thể ăn được và có khả năng tan trong cơ thể con người một cách an toàn. Nguyên mẫu được chế tạo bởi các nhà nghiên cứu Ý bao gồm hai điện cực: – Điện cực thứ nhất ký hiệu CA / R làm bằng vàng, được phủ than hoạt tính và 0,75 mg riboflavin (vitamin B2). – Điện cực thứ hai ký hiệu CA / Q làm bằng vàng, được phủ than hoạt tính và 0,60 mg quercetin (sắc tố thực vật có trong nụ bạch hoa hoặc hành tây đỏ). Toàn bộ được ngăn cách bởi một lớp màng tảo Nori ngâm trong dung dịch điện giải sodium hydrogen sulfate (Na+(aq); HSO4–(aq)), sau đó được bao bọc trong sáp ong (Hình 1). Hình 1. Thành phần của pin Khi hoạt động, pin có thể đạt được điện áp 0,65 V và cung cấp dòng điện có cường độ không đổi 48 µA trong khoảng thời gian Δt = 12 phút. Theo các nhà khoa học Ý, dòng điện này có thể cung cấp năng lượng cho các thiết bị y tế nhỏ. Cho biết: - Điện lượng Q = It = ne. F, F = 96500 C/mol. - Thông tin liên quan đến riboflavin và quercetin: Công thức phân tử Khối lượng phân tử (g  mol–1) Cặp oxi hóa/khử Riboflavin (R) C17H20N4O6 376 C17H18N4O6(s)/C17H20N4O6(s) Quercetin (Q) C15H10O7 302 C15H10O7(s)/C15H12O7(s)",
-        "image": null,
+        "image": "quizzes/images/c5_182_p7_q14.png",
         "table_html": null,
         "items": {
           "a": "Phương trình phản ứng điện hóa mô tả sự biến đổi của riboflavin trong quá trình hoạt động của pin là C17H20N4O6 -> C17H18N4O6 + 2H+ + 2e.",
@@ -101,7 +101,7 @@
       {
         "id": 15,
         "question": "Khử rung tim là phương pháp được sử dụng để điều chỉnh nhịp tim. Nó bao gồm việc áp dụng một \"cú sốc điện\" rất ngắn vào tim của bệnh nhân. Máy khử rung tim cấy ghép là một thiết bị nhỏ được cấy ghép vào ngực của bệnh nhân. Nó bao gồm các mạch điện được cung cấp năng lượng bởi một pin lithium, loại pin này cung cấp năng lượng cần thiết cho hoạt động của máy. Sơ đồ của pin một pin lithium được trình bày như hình bên. Cho biết: - Khối lượng của pin: 2,9 gpinm = . -Thành phần khối lượng của pin: 5%Li , 2 30%MnO - Các cặp oxi hóa khử: / ( )Li Li s+ và 22( ) / ( )MnO s MnO H s . - Nhà sản xuất công bố điện lượng thực tế là 225 mAh . - Điện lượng: eQ n F= . Trong đó: Q là điện lượng (C), en là số mol electron đi qua dây dẫn, 96500 C/molF = , 1 C 1 As= .",
-        "image": null,
+        "image": "quizzes/images/c5_182_p8_q15.png",
         "table_html": null,
         "items": {
           "a": "Nếu phản ứng trong pin xảy ra hoàn toàn, lượng lithium còn lại trong pin sau khi phản ứng kết thúc là khoảng 10,7 mmol .",
@@ -119,7 +119,7 @@
       {
         "id": 16,
         "question": "Để phát triển năng lượng tái tạo, việc lưu trữ năng lượng quy mô lớn là yếu tố then chốt để khắc phục tính chất gián đoạn của các phương thức sản xuất này. Trong các giai đoạn sản xuất cao điểm, năng lượng cần phải được lưu trữ để có thể giải phóng khi sản xuất thấp và nhu cầu cao. Hiện nay, pin dòng oxi hóa – khử hữu cơ đang ngày càng trở thành trung tâm của nhiều dự án như một giải pháp lưu trữ dung lượng lớn, an toàn, không gây ô nhiễm và tiết kiệm. Hình 1. Sơ đồ thiết bị hoạt động như một pin điện hóa Như minh họa trong Hình 1 ở trên, pin dòng oxi hóa – khử được tạo thành từ: – Hai bể chứa được trang bị máy bơm để luân chuyển dung dịch các chất hữu cơ hoặc chất điện giải qua tế bào điện hóa. – Một tế bào điện hóa hoạt động như một pin điện hóa (trong quá trình phóng điện) hoặc như một máy điện phân (trong quá trình sạc). Nó cho phép chuyển đổi năng lượng thông qua các phản ứng oxi hóa – khử. – Một màng ngăn được thiết kế đặc biệt để ngăn hai dung dịch trộn lẫn với nhau, đồng thời cho phép trao đổi các ion H+ qua nó. Một nhóm sinh viên đang nghiên cứu một loại pin dòng oxi hóa – khử hữu cơ sử dụng các chất điện giải là 1,2–benzoquinone–3,5–disulfonic acid (BQDS) và 2–anthraquinonesulfonic acid (AQS) được biểu diễn dưới đây. Các phản ứng bên trong tế bào điện hóa liên quan đến các cặp oxi hóa – khử BQDS/ H2BQDS và AQS/ H2AQS, các chất có trong dung dịch nước ở các bể chứa. Phương trình của phản ứng mô tả quá trình diễn ra trong quá trình phóng điện của pin (hoạt động ở chế độ pin) như sau: BQDS + H2AQS -> H2BQDS + AQS",
-        "image": null,
+        "image": "quizzes/images/c5_182_p9_q16.png",
         "table_html": null,
         "items": {
           "a": "Bán phản ứng của cặp oxi hóa – khử BQDS/ H2BQDS là BQDS + 2H+ + 2e   H2BQDS",
@@ -173,7 +173,7 @@
       {
         "id": 19,
         "question": "Hiện nay, xe chạy bằng pin nhiên liệu (FCV, Fuel Cell Vehicle) sử dụng hydrogen thay vì sử dụng xăng sẽ hiệu quả hơn cho các phương tiện sử dụng động cơ đốt trong, không gây ô nhiễm và giảm phát thải khí nhà kính, giúp con người ít phụ thuộc hơn vào nhiên liệu hoá thạch. Hệ thống pin nhiên liệu có cấu tạo và sơ đồ vận chuyển của nguyên liệu, sản phẩm như hình bên. Phản ứng xảy ra trong pin hydrogen – oxygen như sau: 2H2(g) + O2(g) → 2H2O(l) Pin này hoạt động trong môi trường acid đồng thời nguyên liệu liên tục được nạp vào và sản phẩm được chuyển ra khỏi hai điện cực. Biết điện lượng được tính theo công thức: q = I.t = ne.F. Trong đó t là thời gian (s), I là cường độ dòng điện (A), ne là số mol electron trao đổi ở mỗi điện cực, F = 96485 C.mol-1.",
-        "image": null,
+        "image": "quizzes/images/c5_182_p11_q19.png",
         "table_html": null,
         "items": {
           "a": "Nếu phản ứng trong pin hydrogen – oxygen trao đổi một điện lượng là 121 mAh thì khối lượng nước thu được là 0,08 gam (Không làm tròn các phép tính trung gian, kết quả cuối cùng được làm tròn đến hàng phần trăm).",
@@ -191,7 +191,7 @@
       {
         "id": 20,
         "question": "Nhiên liệu hóa thạch hiện nay đang khủng hoảng do nguồn cung dần cạn kiệt, xung đột địa chính trị và gây ô nhiễm môi trường. Bên cạnh các nguồn năng lượng tái tạo đang được phát triển mạnh (gió, mặt trời…) thì pin nhiên liệu, đặc biệt là pin hydrogen đang là hướng nghiên cứu đầy triển vọng, chuyển đổi năng lượng hóa học từ hydrogen và oxygen thành điện thông qua phản ứng điện hóa mà không cần xảy ra sự cháy. Quá trình xảy ra tại một tế bào pin hydrogen điển hình là: • Tại anode: Hydrogen được cung cấp và tiếp xúc với chất xúc tác platinum (Pt): H2 → 2H+ + 2e. • Tại cathode: Oxygen từ không khí kết hợp với proton và electron tạo thành nước: O2 + 4H+ +4e → 2H2O.",
-        "image": null,
+        "image": "quizzes/images/c5_182_p11_q20.png",
         "table_html": null,
         "items": {
           "a": "Các proton (H+) và các electron đi qua màng trao đổi proton (PEM) từ anode đến cathode.",
@@ -209,7 +209,7 @@
       {
         "id": 21,
         "question": "Pin Lithium-ion, thành tựu nhận giải Nobel hóa học năm 2019, hoạt động dựa trên sự di chuyển của các ion Li+ qua lại giữa hai điện cực qua lớp điện phân chứa muối lithium hòa tan trong các dung môi hữu cơ như ethylene carbonate (EC), diethyl carbonate (DEC) hoặc dimethyl carbonate (DMC). Khi pin hoạt động (xả pin), phản ứng ở các điện cực như sau: (1): + 22CoO + Li + e LiCoO→ (2): + 66LiC C + Li + e→",
-        "image": null,
+        "image": "quizzes/images/c5_182_p12_q21.png",
         "table_html": null,
         "items": {
           "a": "Từ 1,0 tấn rác thải chứa 60% LiCoO2, nếu thu hồi lithium dưới dạng Li2CO3 với hiệu suất toàn bộ quá trình đạt 90% thì khối lượng Li2CO3 thu được là 252 kg. (Không làm tròn kết quả các phép tính trung gian,chỉ làm tròn kết quả cuối cùng đến hàng đơn vị.)",
@@ -245,7 +245,7 @@
       {
         "id": 23,
         "question": "Pin nhiên liệu ethanol – oxygen được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng xảy ra trong pin ethanol – oxygen phóng điện ở 25°C trong dung dịch chất điện li là potassium hydroxide (KOH) như sau: C2H5OH(l) + 3O2(g) → 2CO2(g) + 3H2O(l) (1) o r 298H =-1366,8 kJ Quá trình hoạt động của pin ethanol – oxygen được mô tả ở hình bên. Biết rằng pin ethanol – oxygen chuyển hoá 60% năng lượng của phản ứng thành điện năng. (AEM: Anion Exchange Membrane: Màng trao đổi anion).",
-        "image": null,
+        "image": "quizzes/images/c5_182_p13_q23.png",
         "table_html": null,
         "items": {
           "a": "Pin ethanol – oxygen chuyển hoá mỗi gam ethanol thành 17,83 kJ điện năng (Không làm tròn các phép tính trung gian, kết quả cuối cùng được làm tròn đến hàng phần trăm).",
@@ -265,28 +265,28 @@
       {
         "id": 1,
         "question": "Pin nhiên liệu vi sinh vật (MFC) có khả năng tạo ra điện từ nước thải đô thị và nông – công nghiệp. MFC bao gồm hai buồng. Tại buồng thứ nhất, nơi diễn ra quá trình xử lý chất hữu cơ, các vi khuẩn sinh điện phát triển tạo thành một lớp màng sinh học và tiêu thụ các chất ô nhiễm có trong nước thải. Khi tiêu thụ các chất này, những vi khuẩn này tạo ra một dòng điện chạy qua vật liệu mà trên đó chúng đã hình thành lớp màng sinh học. Một dây dẫn bên ngoài cho phép dòng điện này di chuyển sang buồng thứ hai, tạo ra một phản ứng hóa học. Hình vẽ bên mô tả sơ đồ của một MFC: Các phản ứng xảy ra trong MFC: Cho các phát biểu sau: (1) Trong thực tế, một phần electron sẽ bị thất thoát. Nếu 5,9 gam ion acetate được tiêu thụ nhưng hiệu suất thu dòng điện của pin là 75% thì lúc đó dung dịch tại cathode tăng 5,4 gam (2) Có thể thay thế ion CH3COO–(aq) bằng các chất hữu cơ khác như glucose nếu có chủng vi khuẩn phù hợp. (3) Nếu thay màng trao đổi proton bằng màng chỉ cho phép ion CH3COO–(aq) đi qua thì pin sẽ ngừng hoạt động. (4) Phương trình biểu diễn phản ứng tổng quát xảy ra trong quá trình hoạt động của pin nhiên liệu vi sinh vật này là CH3COO−(aq) + H+(aq) + 2O2(g) -> 2CO2(g) + 2H2O(l). Sắp xếp theo thứ tự tăng dần số phát biểu đúng (ví dụ thứ tự 123; 1245,…).",
-        "image": null,
+        "image": "quizzes/images/c5_182_p1_q1.png",
         "table_html": null,
         "answer": "1234"
       },
       {
         "id": 2,
         "question": "Quặng phosphate là nguồn tài nguyên hữu hạn, được sử dụng chủ yếu để sản xuất phân bón phosphate. Trong khi đó, nước thải đô thị và nông nghiệp chứa nhiều ion phosphate và ammonium gây hiện tượng phú dưỡng nguồn nước. Vì vậy, thu hồi phosphorus từ nước thải vừa giúp giảm ô nhiễm môi trường vừa góp phần sử dụng bền vững nguồn tài nguyên phosphate. Phương pháp kết tủa điện hóa struvite bằng anode magnesium hy sinh (Electrochemical struvite crystallization) là phương pháp mới và hiệu quả để thu hồi phosphorus từ nước thải. Trong quá trình điện phân, Mg bị oxi hóa tạo Mg2+ kết hợp với NH4+ và HnPO4n-3 để tạo thành struvite (MgNH4PO4) ở độ pH thích hợp, theo phản ứng: Mg2+ + NH4+ + HnPO4n-3 + 6H2O → MgNH4PO4.6H2O + nH+ Cho vào bình điện phân 100 lít nước ao chứa hàm lượng nitrogen là 210 μg.lít-1 và hàm lượng phosphorus là 24 μg.lít-1, với anode gắn thanh Mg nặng 100 gam. Phải điện phân trong bao nhiêu giây với dòng điện l chiều có cường độ 5 A để thu hồi toàn bộ phosphate dưới dạng tủa struvite? Biết rằng hiệu suất điện phân đạt 85%. Cho F = 96500 C.mol-1 (kết quả làm tròn đến hàng phần mười).",
-        "image": null,
+        "image": "quizzes/images/c5_182_p1_q2.png",
         "table_html": null,
         "answer": "3,5"
       },
       {
         "id": 3,
         "question": "Phản ứng xảy ra khi sạc của một pin Li-ion là: LiCoO2(s) + C6(s) → CoO2(s) + LiC6(s) Để có được một pin điện với dung lượng là 4000 mAh với hiệu suất sử dụng 92% thì khối lượng LiCoO2 tối thiểu trước khi sạc là bao nhiêu gam? Biết rằng dung lượng của pin được xác định bởi biểu thức: q = ne.F (ne là số mol electron chuyển từ anode sang cathode khi pin hoạt động; F là 1 mol điện lượng). Cho biết: 1 mol điện lượng là 96485 C và 1 C = 1 A.s (s là thời gian tính bằng giây). (Kết quả làm tròn đến hàng phần mười, không làm tròn phép tính trung gian)",
-        "image": null,
+        "image": "quizzes/images/c5_182_p2_q3.png",
         "table_html": null,
         "answer": "15,9"
       },
       {
         "id": 4,
         "question": "Pin nhiên liệu methane – oxygen hoạt động ở 80°C, có cấu tạo và sơ đồ vận chuyển của nguyên liệu, sản phẩm như hình bên. Chất điện li là acid và các quá trình xảy ra như sau: (1) CH4(g) + 2H2O(g) → CO2(g) + 8H+(aq) + 8e (2) O2(g) + 4H+(aq) + 4e → 2H2O(g) Pin nhiên liệu hoạt động liên tục nên nguyên liệu liên tục được nạp vào và sản phẩm được chuyển ra khỏi hai điện cực. Cho các phát biểu sau: (1) Điện cực A là anode; điện cực B là cathode. (2) Trong cùng một khoảng thời gian, số mol khí đi vào anode lớn hơn số mol khí đi vào cathode. (3) Trong cùng một khoảng thời gian, số mol chất khí đi ra khỏi anode lớn hơn số mol chất khí đi ra khỏi cathode. (4) Trong quá trình pin hoạt động, ion H+ di chuyển từ anode đến cathode để trung hòa điện tích sinh ra do chuyển động electron và duy trì dòng điện ổn định trong mạch ngoài. (5) Trong pin nhiên liệu methane – oxygen xảy ra quá trình oxi hoá trực tiếp methane. (6) Trong quá trình hoạt động của pin có phản ứng cháy xảy ra: CH4(g) + 2O2(g) →CO2(g) + 2H2O(g) (7) Ưu điểm của pin nhiên liệu là rẻ tiền, ít gây ô nhiễm môi trường, lưu trữ nhiên liệu dễ dàng, an toàn. Tổng số thứ tự các phát biểu đúng?",
-        "image": null,
+        "image": "quizzes/images/c5_182_p2_q4.png",
         "table_html": null,
         "answer": "10"
       },
@@ -300,14 +300,14 @@
       {
         "id": 6,
         "question": "Pin nickel cadmium (Ni-Cd) được phát minh từ năm 1899 bởi Waldemar Jungner, người Thụy Điển. Pin sạc Ni-Cd hoạt động dựa trên phản ứng: Cd (s) + Ni2O3 (s) + 3H2O (l) phongdien tich dien -> ⎯⎯⎯⎯ Cd(OH)2 (s) + 2Ni(OH)2 (s) Pin gồm hai điện cực, một điện cực (kí hiệu điện cực (a)) làm bằng Cd phủ Cd(OH)2, điện cực còn lại ( kí hiệu là điện cực (b)) làm từ hỗn hợp Ni2O3 và Ni(OH)2 phủ trên Ni. Pin sử dụng chất điện li là dung dịch KOH 30%. Ở trạng thái ban đầu, pin không tích điện, người ta tích điện cho pin trong 1,0 h với hiệu điện thế phù hợp và cường độ dòng điện I = 0,5A. Biết điện lượng q = I.t. (I là cường độ dòng điện (A); t là thời gian điện phân (s)). (1) Khi pin tích điện điện cực (a) là cathode, xảy ra quá trình khử. (2) Khi pin phóng điện, điện cực (b) là cathode, xảy ra quá trình khử. (3) Khi pin phóng điện, khối lượng của cả anode và cathode đều giảm đi. (4) Phản ứng xảy ra tại anode là: Cd + 2OH- phongdien tich dien -> ⎯⎯⎯⎯ Cd(OH)2 + 2e. (5) Phản ứng xảy ra tại cathode khi pin phóng điện là: Ni2O3 + 3H2O + 2e → 2Ni(OH)2 + 2OH-. (6) Điện lượng đã tích cho pin là 3600 C, biết hiệu suất quá trình là 100%. Số phát biểu đúng là",
-        "image": null,
+        "image": "quizzes/images/c5_182_p3_q6.png",
         "table_html": null,
         "answer": "4"
       },
       {
         "id": 7,
         "question": "Bằng cách sử dụng điện cực làm bằng Pt biến tính và chất điện giải NaBr, ta có được một chu trình kết hợp giữa quá trình điện phân và xúc tác để thu được H2 và O2 một cách có hiệu quả. Sơ đồ thiết bị được mô tả như hình trên, biết quá trình xảy ra ở điện cực (b) như sau: 23Br 3H O BrO 6H 6e− − ++ → + + Cho các phát biểu sau: (1) Tỉ lệ sản phẩm trong pha xúc tác là Z Brn : n 3 : 2− = . (2) X là khí H2, Z là khí O2. (3) Điện cực (a) mắc vào cực âm của nguồn. (4) Phương trình phản ứng trong bình điện phân của hệ là: NaBr + 3H2O → NaBrO3 + 3H2. (5) Mục đích của việc thêm Y là bổ sung NaBr. Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ: 1345; 23; 345…).",
-        "image": null,
+        "image": "quizzes/images/c5_182_p4_q7.png",
         "table_html": null,
         "answer": "12345"
       },
@@ -321,7 +321,7 @@
       {
         "id": 9,
         "question": "Hình bên là minh họa cấu tạo của pin khô zinc-manganese. Về cơ bản, pin gồm một điện cực làm từ carbon và MnO2, một điện cực làm từ kẽm và chất điện li là NH4Cl dạng sệt,để tránh chảy ra ngoài. Cho các nhận định sau: (a) Than chì đóng vai trò điện cực âm và xảy ra quá trình khử MnO2. (b) Khi pin hoạt động, ion 4NH+ di chuyển về điện cực dương. (c) Trong quá trình pin hoạt động cho đến khi pin hết điện thì suất điện động của pin không thay đổi. (d) Kẽm đóng vai trò anode và phản ứng ở điện cực là Zn → Zn2+ + 2e. Số nhận định đúng là",
-        "image": null,
+        "image": "quizzes/images/c5_182_p5_q9.png",
         "table_html": null,
         "answer": "2"
       }

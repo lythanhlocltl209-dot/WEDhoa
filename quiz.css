@@ -13,6 +13,70 @@
   --quiz-red-border: hsl(4, 70%, 78%);
 }
 
+/* Dải nút chọn đề nhanh cho chuyên đề gộp nhiều đề (VD: HK1 18 đề & HK1 2025-2026 14 đề) */
+.section-quizzes-bar {
+  padding: 0.72rem 1.15rem 0.85rem;
+  background: hsl(213, 60%, 97.6%);
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.section-quizzes-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin-block-end: 0.55rem;
+  font-size: 0.82rem;
+  color: var(--blue-ink);
+}
+
+.section-quizzes-head span {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.section-quizzes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.section-quiz-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  min-height: 2rem;
+  padding: 0.26rem 0.64rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid hsl(214, 58%, 74%);
+  background: #ffffff;
+  color: var(--blue-ink);
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+  white-space: nowrap;
+}
+
+.section-quiz-chip small {
+  font-size: 0.71rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.section-quiz-chip:hover {
+  background: var(--blue-primary);
+  border-color: var(--blue-primary);
+  color: #ffffff;
+}
+
+.section-quiz-chip:hover small {
+  color: hsl(213, 85%, 90%);
+}
+
 /* ==========================================================================
    1. NÚT MỞ DEMO TRÊN HEADER, DÒNG BÀI HỌC & THANH MODAL VIEWER
    ========================================================================== */

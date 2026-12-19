@@ -1,0 +1,339 @@
+{
+  "lesson_id": "c4_145",
+  "section": "c4",
+  "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 02",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Giữ ảnh Kevlar đúng ở part2 câu 2 (gỡ trùng ở part1/part3); kiểm chứng tính toán p3 q4–q6 bằng Python.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Từ monomer nào sau đây có thể điều chế được poly(vinyl alcohol)?",
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH-COOCH3.",
+          "B": "CH2=CH-OCOCH3.",
+          "C": "CH2=CH-COOC2H5.",
+          "D": "CH2=CH-CH2-OH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Phân tử polymer nào sau đây chỉ chứa hai nguyên tố C và H?",
+        "table_html": null,
+        "options": {
+          "A": "Poly(vinyl chloride).",
+          "B": "Polyacrylonitrile.",
+          "C": "Poly(vinyl acetate).",
+          "D": "Polyethylene."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Phân tử polymer nào sau đây có chứa nitrogen?",
+        "table_html": null,
+        "options": {
+          "A": "Polyethylene.",
+          "B": "Poly(vinyl chloride).",
+          "C": "Poly(methyl methacrylate).",
+          "D": "Polyacrylonitrile."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Poly(vinyl chloride) được điều chế trực tiếp từ monomer nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH-CN.",
+          "B": "CH2=CH2.",
+          "C": "CH2=CH-CH=CH2.",
+          "D": "CH2=CH-Cl."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Một polymer Y có cấu tạo mạch như sau: ...−CH2−CH2−CH2−CH2−CH2−CH2−CH2−CH2−… Công thức một mắt xích trên polymer Y là",
+        "table_html": null,
+        "options": {
+          "A": "−CH2−CH2−CH2−.",
+          "B": "−CH2−CH2−CH2−CH2−.",
+          "C": "−CH2−.",
+          "D": "−CH2−CH2−."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Polymer nào sau đây có cấu trúc mạch phân nhánh?",
+        "table_html": null,
+        "options": {
+          "A": "Amylose.",
+          "B": "Cellulose.",
+          "C": "Amylopectin.",
+          "D": "Polyethylene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Polymer dùng để chế tạo thuỷ tinh hữu cơ được điều chế bằng phản ứng trùng hợp",
+        "table_html": null,
+        "options": {
+          "A": "CH2=C(CH3)COOCH3.",
+          "B": "CH2=CHCOOCH3.",
+          "C": "C6H5CH=CH2.",
+          "D": "CH3COOCH=CH2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Polystyrene (PS) là chất nhiệt dẻo thường được sử dụng để sản xuất đồ nhựa như li, chén dùng một lần hoặc hộp đựng thức ăn mang về tại các cửa hàng. Ở khoảng trên 80 °C, PS bị biến đổi trở nên mềm, dính. Do vậy, nên tránh hâm nóng thực phẩm chứa trong các loại hộp này. Monomer được dùng để điều chế PS là",
+        "table_html": null,
+        "options": {
+          "A": "C6H5CH=CH2.",
+          "B": "CH2=CHCH=CH2.",
+          "C": "CH2=CH2.",
+          "D": "CH2=CHCH3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Nhựa poly(phenol formaldehyde) được điều chế bằng cách đun nóng phenol với dung dịch",
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH trong môi trường acid.",
+          "B": "CH3CHO trong môi trường acid.",
+          "C": "HCOOH trong môi trường acid.",
+          "D": "HCHO trong môi trường acid."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Tơ polyamide là những polymer tổng hợp có nhiều nhóm",
+        "table_html": null,
+        "options": {
+          "A": "amide −CO−NH− trong phân tử.",
+          "B": "−CO− trong phân tử.",
+          "C": "−NH− trong phân tử.",
+          "D": "−CH(CN)− trong phân tử."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Sợi visco thuộc loại",
+        "table_html": null,
+        "options": {
+          "A": "polymer trùng ngưng.",
+          "B": "polymer bán tổng hợp.",
+          "C": "polymer thiên nhiên.",
+          "D": "polymer tổng hợp."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Cao su buna-N được tổng hợp bằng cách trùng hợp buta-1,3-diene với chất nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Isoprene.",
+          "B": "Sodium.",
+          "C": "Acrylonitrile.",
+          "D": "Styrene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Loại cao su nào dưới đây là sản phẩm của phản ứng đồng trùng hợp?",
+        "table_html": null,
+        "options": {
+          "A": "Cao su chloroprene.",
+          "B": "Cao su isoprene.",
+          "C": "Cao su buna.",
+          "D": "Cao su buna-N."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Cho các polymer: poly(vinyl chloride), cellulose, polycaproamide, polystyrene, cellulose triacetate, nylon-6,6. Số polymer tổng hợp là",
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Trong các polymer sau: (1) poly(methyl methacrylate); (2) polystyrene; (3) nylon-7; (4) poly(ethylene terephthalate); (5) nylon-6,6; (6) poly(vinyl acetate), các polymer là sản phẩm của phản ứng trùng ngưng là",
+        "table_html": null,
+        "options": {
+          "A": "(1), (3), (6).",
+          "B": "(1), (2), (3).",
+          "C": "(1), (3), (5).",
+          "D": "(3), (4), (5)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Phát biểu nào sau đây không đúng về vật liệu polymer?",
+        "table_html": null,
+        "options": {
+          "A": "Tơ là vật liệu được tạo thành từ polypeptide, nên không bền đối với acid hoặc base.",
+          "B": "Cao su là vật liệu polymer thiên nhiên có tính đàn hồi.",
+          "C": "Keo dán có tác dụng gắn bề mặt 2 vật liệu rắn, nhưng không làm thay đổi tính chất của các vật liệu đó.",
+          "D": "Chất dẻo là vật liệu polymer có tính dẻo, trong đó phổ biến là PE, PP, PS,..."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Phát biểu nào sau đây là sai?",
+        "table_html": null,
+        "options": {
+          "A": "Poly(methyl methacrylate) được dùng để chế tạo thủy tinh hữu cơ.",
+          "B": "Cao su buna-N thuộc loại cao su thiên nhiên.",
+          "C": "Lực base của aniline yếu hơn lực base của methylamine.",
+          "D": "Chất béo còn được gọi là triglyceride."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho các phát biểu sau: (a) Giấm ăn có thể khử được mùi tanh của cá do các amine gây ra. (b) Glucose bị oxi hóa bởi dung dịch AgNO3 trong NH3 đun nóng. (c) Đun nóng tristearin với dung dịch NaOH sẽ xảy ra phản ứng thủy phân. (d) Nhỏ vài giọt nước bromine vào dung dịch phenol (C6H5OH) xuất hiện kết tủa trắng. (e) Đồng trùng hợp buta-1,3-diene với acrylonitrile (xúc tác Na) thu được cao su buna-N. Số phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "5.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Tơ nylon-6,6 được điều chế từ adipic acid và hexamethylenediamine. Tơ nylon-6,6 có tính dai, mềm mại, óng mượt. Tơ này dùng để dệt vải, làm dây cáp, dây dù, võng, đan lưới.",
+        "table_html": null,
+        "items": {
+          "a": "Nylon-6,6 thuộc loại tơ polyamide.",
+          "b": "Tơ nylon-6,6 được điều chế từ adipic acid và hexamethylenediamine bằng phản ứng trùng ngưng.",
+          "c": "Hexamethylenediamine thuộc loại amine bậc một.",
+          "d": "Nylon-6,6 bền trong môi trường acid và base."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Kevlar là một loại sợi tổng hợp có độ bền rất cao. Loại vật liệu này được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Kevlar được điều chế từ hai chất sau:",
+        "image": "quizzes/images/c4_145_p2_q2.png",
+        "table_html": null,
+        "items": {
+          "a": "Kevlar thuộc loại polyamide.",
+          "b": "1,4-diaminebenzene thuộc loại arylamine.",
+          "c": "Phản ứng tổng hợp kevlar từ terephthalic acid và 1,4-diaminebenzene thuộc loại phản ứng trùng ngưng.",
+          "d": "1 mol terephthalic acid phản ứng với dung dịch NaHCO3 dư sinh ra tối đa 1 mol CO2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Vật liệu polymer đã và đang được sử dụng rộng rãi trong rất nhiều lĩnh cực. Với những ưu điểm vượt trội về tính chất, độ bền,… Vật liệu polymer được ứng dụng rộng rãi trong đời sống làm vật liệu cách điện và đặc biệt là vật liệu xây dựng mới như: sơn chống thấm, bê tông siêu nhẹ, gỗ công nghiệp,... Các polymer được điều chế bằng phản ứng trùng hợp hoặc trùng ngưng.",
+        "table_html": null,
+        "items": {
+          "a": "Sự khác biệt cơ bản giữa hai loại phản ứng điều chế polymer là: phản ứng trùng ngưng có tạo ra các phân tử nhỏ, còn trùng hợp thì không tạo ra phân tử nhỏ.",
+          "b": "Trùng hợp buta-1,3-diene thu được polymer có cấu trúc tương tự cao su tự nhiên.",
+          "c": "Poly(vinyl acetate) (PVA) được dùng chế tạo sơn, keo dán. Monomer dùng để trùng hợp tạo PVA là CH2=CHCOOCH3.",
+          "d": "Nylon-6,6 được sử dụng phổ biến trong ngành dệt may và được điều chế từ phản ứng trùng ngưng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cao su isoprene được tổng hợp từ isoprene. Polyisoprene tổng hợp được sử dụng chủ yếu để sản xuất lốp xe, các sản phẩm cao su, giày dép.",
+        "table_html": null,
+        "items": {
+          "a": "Cao su isoprene được tổng hợp từ isoprene bằng phản ứng đồng trùng hợp.",
+          "b": "Cao su isoprene và cao su thiên nhiên là một loại polymer có chứa các mắt xích isoprene.",
+          "c": "1 mol isoprene phản ứng tối đa được với 2 mol Br2 (trong CCl4).",
+          "d": "Tên thay thế của isoprene là: 2-methylbuta-1,3-diene."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các polymer sau: polyethylene, poly(methyl methacrylate), poly(vinyl chloride), polyacrylonitrile. Số polymer điều chế được bằng phản ứng trùng hợp là bao nhiêu?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 2,
+        "question": "Cho các polymer: poly(hexamethylene adipamide); amylose; capron; cellulose. Số polymer bị thuỷ phân trong môi trường acid là bao nhiêu?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Có bao nhiêu tơ tổng hợp trong các tơ: capron, cellulose acetate, visco, nylon-6,6?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 4,
+        "question": "Phân tử khối của một đoạn mạch tơ nylon-6,6 là 56 500. Số lượng mắt xích trong đoạn mạch nylon-6,6 nêu trên là bao nhiêu?",
+        "table_html": null,
+        "answer": "250"
+      },
+      {
+        "id": 5,
+        "question": "Chlorine hoá PVC thu được một polymer chứa 63,96% chlorine về khối lượng, trung bình 1 phân tử chlorine phản ứng với k mắt xích trong mạch PVC. Giá trị của k là bao nhiêu?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Tiến hành lưu hoá cao su thiên nhiên theo tỉ lệ khối lượng giữa polyisoprenee và sulfur (S) tương ứng là 97: 3. Giả thiết sulfur (S) thế cho hydrogen (H) trong polymer và cứ k mắt xích có một cầu nối –S– S–. Giá trị của k là bao nhiêu? (Làm tròn kết quả đến phần nguyên).",
+        "table_html": null,
+        "answer": "30"
+      }
+    ]
+  }
+}

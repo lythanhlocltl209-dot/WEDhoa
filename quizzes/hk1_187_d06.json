@@ -1,0 +1,299 @@
+{
+  "lesson_id": "hk1_187_d06",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO GIA LAI — TRƯỜNG THPT CHUYÊN HÙNG VƯƠNG",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Pin mặt trời (pin quang điện) bao gồm nhiều tế bào quang điện làm biến đổi năng lượng ánh sáng thành năng lượng điện. Pin mặt trời mang đến rất nhiều lợi ích, nó được ứng dụng khá rộng rãi trong đời sống hiện nay. Phát biểu nào sau đây không phù hợp với pin mặt trời?",
+        "options": {
+          "A": "Tạo ra được nguồn năng lượng xanh.",
+          "B": "Thân thiện với môi trường.",
+          "C": "Giá thành trang bị cao.",
+          "D": "Sản xuất đơn giản."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_187_d06_p1_part1_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Polymer nào sau đây thuộc loại polymer thiên nhiên?",
+        "options": {
+          "A": "Cellulose.",
+          "B": "Polybutadiene.",
+          "C": "Poly(vinyl chloride).",
+          "D": "Polyethylene."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Trong pin Galvani (Zn–Cu), nhận xét nào sau đây không đúng?",
+        "options": {
+          "A": "Cầu muối cho phép các electron di chuyển qua, vừa đóng kín mạch, vừa duy trì tính trung hoà điện của mỗi dung dịch.",
+          "B": "Thanh Cu đóng vai trò điện cực dương (cathode) và thực hiện quá trình khử Cu2+ thành Cu.",
+          "C": "Thanh Zn đóng vai trò điện cực âm (anode) và thực hiện quá trình oxi hoá Zn thành Zn2+.",
+          "D": "Khối lượng điện cực Cu tăng dần, nồng độ Zn²⁺ trong dung dịch tăng dần."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Một học sinh thực hiện quá trình điện phân dung dịch NaCl bão hòa bằng hệ điện phân sử dụng các điện cực than chì và có màng ngăn xốp. Sau một thời gian bạn học sinh ngắt dòng điện và thu được dung dịch X. Bán phản ứng xảy ra tại cathode là",
+        "options": {
+          "A": "2H2O +2e -> 2OH- + H2.",
+          "B": "Na -> Na+ + 1e.",
+          "C": "2H2O -> O2+ 4H+ + 4e.",
+          "D": "Na+ + 1e -> Na."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Enzyme nào sau đây được dùng trong việc điều trị bệnh thiếu enzyme lactose?",
+        "options": {
+          "A": "Amylase.",
+          "B": "Pepsin.",
+          "C": "Catalase.",
+          "D": "Lactase."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Poly(methyl methacrylate), được điều chế từ phản ứng trùng hợp chất nào sau đây?",
+        "options": {
+          "A": "CH2=C(CH3)COOCH3.",
+          "B": "CH3CH=CH2.",
+          "C": "CH2=CHCl.",
+          "D": "CH2=CHCOOCH3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Tên gọi thay thế của amine có cấu tạo như sau là gì? CH3 CH CH3 NH CH3",
+        "options": {
+          "A": "N-methylpropan-1-amine.",
+          "B": "N-methylpropan-2-amine.",
+          "C": "Methylisopropylamine.",
+          "D": "isopropylmethylamine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Polysaccharide mạch phân nhánh, có nhiều trong các loại ngũ cốc, thường được sử dụng làm lương thực là",
+        "options": {
+          "A": "cellulose.",
+          "B": "amylopectin.",
+          "C": "amylose.",
+          "D": "glycogen."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Trong cấu trúc phân tử của chất cho dưới đây thì liên kết peptide là liên kết nào?",
+        "options": {
+          "A": "liên kết (4).",
+          "B": "liên kết (3).",
+          "C": "liên kết (1).",
+          "D": "liên kết (2)."
+        },
+        "answer": "C",
+        "key_note": "Thiếu hình cấu trúc đánh số liên kết (1)-(4) trong đề gốc."
+      },
+      {
+        "id": 10,
+        "question": "Cho các cặp oxi hoá – khử với thế điện cực chuẩn sau: 2 2 2 3 2 0 0 0 0 Zn /Zn Fe /Fe Cu /Cu Fe /Fe .E –0,76 V; –0,4 E VE 4 V; 0,34 ; 0, VE 77+ + + + += = = = Nhận xét nào sau đây không đúng?",
+        "options": {
+          "A": "Fe²⁺ có tính khử mạnh hơn Cu.",
+          "B": "Cu²⁺ có tính oxi hoá mạnh hơn Fe²⁺.",
+          "C": "Zn có tính khử mạnh hơn Fe.",
+          "D": "Fe3⁺ có tính oxi hoá mạnh hơn Cu²⁺."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Khi điện phân dung dịch gồm Cu(NO3)2 0,1 M và AgNO3 0,1 M, quá trình khử đầu tiên xảy ra ở cathode là",
+        "options": {
+          "A": "2H+ + 2e -> H2.",
+          "B": "Ag+ + 1e -> Ag.",
+          "C": "Cu2+ + 2e -> Cu.",
+          "D": "2H2O + 2e -> H2 + 2OH–."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Để đảm bảo sức khỏe tim mạch ổn định, cần bổ sung hai loại chất nào sau đây là tốt nhất?",
+        "options": {
+          "A": "Palmitic acid và stearic acid.",
+          "B": "Methanol và lactic acid.",
+          "C": "Ethanol và glucose.",
+          "D": "Acid béo omega-3 và omega-6."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Điện phân nóng chảy hỗn hợp gồm aluminium oxide (Al2O3) và cryolite (Na3AlF6) với các điện cực than chì để sản xuất aluminum (Al) trong công nghiệp. Phát biểu nào đúng?",
+        "options": {
+          "A": "Tại anode xảy ra quá trình khử: Al3+ + 3e -> Al.",
+          "B": "Tại anode xảy ra quá trình oxi hoá: Al3+ + 3e -> Al.",
+          "C": "Tại anode xảy ra quá trình khử: 2O2– -> O2 + 4e.",
+          "D": "Tại anode có khí O2 tạo ra."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Trong tự nhiên saccharose tồn tại nhiều nhất trong nguồn nào sau đây?",
+        "options": {
+          "A": "Hạt ngũ cốc nảy mầm.",
+          "B": "Sữa động vật.",
+          "C": "Cây mía, củ cải đường.",
+          "D": "Quả nho chín và mật ong."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Công thức nào sau đây không phải là chất béo?",
+        "options": {
+          "A": "(C15H31COO)3C3H5.",
+          "B": "(C3H7COO)3C3H5.",
+          "C": "(C17H35COO)3C3H5.",
+          "D": "(C17H33COO)3C3H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Phát biểu nào sau đây sai?",
+        "options": {
+          "A": "Các protein dạng hình cầu có thể tan được trong nước tạo thành dung dịch keo.",
+          "B": "Albumin (có ở lòng trắng trứng) là protein dạng hình cầu nên tan được trong nước tạo dung dịch keo.",
+          "C": "Các protein hình sợi không tan trong nước cũng như các dung môi thông thường.",
+          "D": "Các protein dạng hình sợi hoặc hình cầu đều không tan được trong nước."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "question": "Chất giặt rửa tổng hợp có ưu điểm hơn xà phòng là vì",
+        "options": {
+          "A": "chất giặt rửa tổng hợp hoạt động tốt trong nước cứng, không tạo muối khó tan với Ca2+, Mg2+.",
+          "B": "chất giặt rửa tổng hợp không gây ô nhiễm môi trường, còn xà phòng gây ô nhiễm môi trường.",
+          "C": "chất giặt rửa tổng hợp có cơ chế giặt rửa khác với xà phòng, đuôi kị nước thâm nhập vào vết bẩn, đầu ưa nước của chất giặt rửa tổng hợp quay ra ngoài.",
+          "D": "chất giặt rửa tổng hợp dễ bị phân hủy sinh học, do đó không gây ô nhiễm môi trường."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Cho cấu tạo dạng vòng của  -glucose sau đây: Nhóm -OH hemiacetal là nhóm -OH ở vị trí carbon số mấy trong hình trên?",
+        "options": {
+          "A": "số 2.",
+          "B": "số 3.",
+          "C": "số 4.",
+          "D": "số 1."
+        },
+        "answer": "D",
+        "key_note": "Thiếu hình vòng α-glucose; theo đánh số chuẩn IUPAC, nhóm -OH hemiacetal ở C1."
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Tyrosine (Tyr) là một amino acid tham gia vào việc sản xuất adrenaline và noradrenaline là các hormone giúp cơ thể chống lại tình huống căng thẳng bằng cách tạo ra năng lượng. Công thức cấu tạo của phân tử tyrosine như hình sau:",
+        "items": {
+          "a": "Tyr là một amino acid.−",
+          "b": "Phân tử Tyr có nhóm chức phenol.",
+          "c": "Tyr không thể hiện tính lưỡng cực như các amino acid khác.",
+          "d": "Cho 1,81 gam tyrosine tác dụng hoàn hoàn với dung dịch NaOH dư. Khối lượng muối sodium của tyrosine thu được là 2,1 gam. (Biết hiệu suất của phản ứng 100%, kết quả làm tròn số đến hàng phần chục)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d06_p3_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "PMMA có công thức như hình bên, được sử dụng để chế tạo thủy tinh hữu cơ plexiglass. Plexiglass được dùng làm kính máy bay, ô tô, kính trong các máy móc nghiên cứu, kính xây dựng, trong y học dùng làm răng giả, xương giả, … Hãy cho biết phát biểu sau đúng hay sai?",
+        "items": {
+          "a": "Tên của PMMA là poly(methyl methacrylate).",
+          "b": "PMMA là một loại nhựa nhiệt dẻo trong suốt, cứng.",
+          "c": "PMMA không bị thủy phân trong môi trường NaOH.",
+          "d": "Phản ứng tổng hợp PMMA từ methyl methacrylate thuộc loại phản ứng trùng ngưng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d06_p3_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Tơ nylon-6,6 có công thức: 2 6 2 4 n( NH [CH ] NH CO [CH ] CO )− − − − − − −",
+        "items": {
+          "a": "Tơ nylon-6,6 thuộc loại tơ tổng hợp và được điều chế bằng phương pháp trùng hợp.",
+          "b": "Tơ nylon-6,6 thuộc loại polyamide, được điều chế từ adipic acid 24HOOC [CH ] COOH−− và hexamethylenediamine 2 2 6 2H N [CH ] NH−− .",
+          "c": "Tơ nylon-6,6 có tính dai, mềm mại, óng mượt, bền với acid và kiềm nên được dùng để dệt vải, làm dây cáp, dây dù, võng, đan lưới.",
+          "d": "Một cơ sở sản xuất dây dù sử dụng tơ nylon-6,6. Một dây dù làm từ nylon-6,6 có khối lượng 2,26 kg. Cơ sở cần sản xuất 100 dây dù như trên. Biết rằng quá trình tổng hợp nylon-6,6 từ adipic acid có hiệu suất 85%; Trong công đoạn kéo sợi và bện dây, khối lượng nylon bị hao hụt 3% so với lượng nylon đã tổng hợp. Khối lượng adipic acid cần dùng là 177 kg (kết quả làm tròn số đến hàng đơn vị)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Xét quá trình hoạt động của một pin điện hoá Cu - Ag được thiết lập ở các điều kiện như hình vẽ sau. Cho thế điện cực chuẩn của các cặp Cu2+/Cu và Ag+/Ag lần lượt là +0,340 V và +0,799 V.",
+        "items": {
+          "a": "Cu là điện cực anode, Ag là điện cực cathode.",
+          "b": "Thế điện cực chuẩn của các cặp Cu2+/Cu và Ag+/Ag cho biết tính oxi hóa của Cu2+ mạnh hơn Ag+.",
+          "c": "Sức điện động chuẩn của pin điện hoá trên là 0,459 V.",
+          "d": "Điện cực Cu tăng khối lượng, điện cực Ag giảm khối lượng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d06_p4_part2_q4.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các polymer sau: polyethylene (PE); polypropylene (PP); poly (phenolformaldehyde) (PPF); nylon-6,6; tơ nitron (hay olon). Số polymer được điều chế bằng phương pháp trùng ngưng là bao nhiêu?",
+        "answer": "2"
+      },
+      {
+        "id": 2,
+        "question": "Cho các thí nghiệm sau: (1) Cho Cu vào dung dịch FeSO4. (2) Cho Cu vào dung dịch Fe2(SO4)3. (3) Cho K vào dung dịch CuSO4. (4) Cho dung dịch AgNO3 vào dung dịch Fe(NO3)2. Số lượng phản ứng có thể thu được đơn chất kim loại là bao nhiêu?",
+        "answer": "0"
+      },
+      {
+        "id": 3,
+        "question": "Cho dung dịch X gồm: Al(NO3)3, AgNO3, Fe(NO3)2, Cu(NO3)2. Điện phân dung dịch X, tại cathode có bao nhiêu cation kim loại có thể bị khử?",
+        "answer": "3"
+      }
+    ]
+  }
+}

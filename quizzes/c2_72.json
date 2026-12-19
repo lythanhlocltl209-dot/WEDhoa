@@ -1,0 +1,364 @@
+{
+  "lesson_id": "c2_72",
+  "section": "c2",
+  "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 03",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Công thức phân tử của một số carbohydrate là C6H12O6, C12H22O11 và (C6H10O5)n. Viết lại các công thức này dưới dạng Cn(H2O)m lần lượt là",
+        "options": {
+          "A": "C6(H2O)6, C12(H2O)11, [C6(H2O)5]n.",
+          "B": "C12(H2O)11, C6(H2O)6, [C6(H2O)5]n.",
+          "C": "[C6(H2O)5]n, C6(H2O)6, C12(H2O)11.",
+          "D": "C5(H2O)11, C6(H2O)6, [C6(H2O)5]n."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Cho 6 carbohydrate sau: glucose, fructose, maltose, saccharose, tinh bột và cellulose. Có bao nhiêu carbohydrate đã cho thuộc nhóm polysaccharide ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "3",
+          "D": "4"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Hợp chất đường chiếm thành phần chủ yếu trong quả nho chín là:",
+        "image": "quizzes/images/c2_72_p1_q3.png",
+        "table_html": null,
+        "options": {
+          "A": "Glucose",
+          "B": "Fructose",
+          "C": "Saccharose",
+          "D": "Tinh bột"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Công thức cấu tạo dạng mạch vòng  - glucose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "O OH OH OH OH OH OHO OH OH OH OH",
+          "B": "6 OHOH OH OH OH O",
+          "C": "OH OH OH O OH OH",
+          "D": ""
+        },
+        "answer": "B",
+        "key_note": "Đáp án A–D trong PDF là công thức dạng ảnh không trích được chữ; đối chiếu trực tiếp PDF gốc nếu cần."
+      },
+      {
+        "id": 5,
+        "question": "Saccharose là một loại disaccharide có nhiều trong cây mía, hoa thốt nốt, củ cải đường. Cây mía Hoa thốt nốt Củ cải đường Công thức phân tử của saccharose là",
+        "image": "quizzes/images/c2_72_p1_q5.png",
+        "table_html": null,
+        "options": {
+          "A": "C6H12O6.",
+          "B": "C2H4O2.",
+          "C": "(C6H10O5)n.",
+          "D": "C12H22O11."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Gốc glucose và gốc fructose trong phân tử saccharose liên kết với nhau bởi liên kết",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": " -1,2-glycoside..",
+          "B": " -1,2-glycoside.",
+          "C": " -1,6-glycoside.",
+          "D": " -1,2-glycoside."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Số nguyên tử carbon trong phân tử saccharose là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6.",
+          "B": "5.",
+          "C": "12.",
+          "D": "10."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Phản ứng tổng hợp glucose trong cây xanh từ CO2 và H2O cần được cung cấp năng lượng là 2813 kJ. Nếu trong một phút, mỗi cm2 lá xanh nhận được khoảng 2,09 J năng lượng mặt trời thì thời gian để 10 lá cây xanh với diện tích mỗi lá là 10 cm2 tạo ra 1,8 gam glucose là a phút, biết chỉ có 10% năng lượng mặt trời được sử dụng cho phản ứng tổng hợp glucose. Trị số gần nhất của a là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1430.",
+          "B": "1488.",
+          "C": "1340.",
+          "D": "134."
+        },
+        "answer": "C",
+        "key_note": "Tính chính xác ≈ 1346 phút (chọn C: 1340 phút là giá trị gần nhất)."
+      },
+      {
+        "id": 9,
+        "question": "Tinh bột thuộc loại là một trong những chất dinh dưỡng cơ bản của người và động vật. Tinh bột thuộc loại",
+        "image": "quizzes/images/c2_72_p2_q9.png",
+        "table_html": null,
+        "options": {
+          "A": "Polysaccharide",
+          "B": "Disaccharide:",
+          "C": "lipid.",
+          "D": "Monosaccharide."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Để tráng một số lượng gương soi có diện tích bề mặt 0,45 m2 với độ dày 0,2 m người ta đun nóng dung dịch chứa 45 gam glucose với một lượng dung dịch bạc nitrat trong ammonia. Biết khối lượng riêng của bạc là 10,49 g/cm3, hiệu suất phản ứng tráng gương là 70% (tính theo glucose). Số lượng gương soi tối đa sản xuất được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "70.",
+          "B": "30.",
+          "C": "90.",
+          "D": "40."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Các gốc  -glucose trong phân tử cellulose tạo dạng mạch không phân nhánh, xoắn liên kết với nhau bởi liên kết",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": " -1,4-glycoside.",
+          "B": " -1,3-glycoside.",
+          "C": " -1,6-glycoside.",
+          "D": " -1,2-glycoside."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Nhận xét nào dưới đây là không đúng khi nói về glucose và fructose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều tạo dược dung dịch màu xanh lam khi tác dụng với Cu(OH)2 trong môi trường kiềm.",
+          "B": "Đều tạo được kết tủa đỏ gạch Cu2O khi tác dụng với Cu(OH)2, đun nóng trong môi trường kiềm.",
+          "C": "Đều làm mất màu nước bromine.",
+          "D": "Đều xảy ra phản ứng tráng bạc khi tác dụng với thuốc thử Tollens."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Chất T có các đặc điểm: (1) thuộc loại monosaccharide; (2) có nhiều trong quả nho chín; (3) tác dụng với nước bromine; (4) có phản ứng tráng gương. Chất T là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "glucose.",
+          "B": "saccharose.",
+          "C": "fructose.",
+          "D": "cellulose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Tiến hành lên men dung dịch chứa 90 gam glucose với hiệu suất 80%. Toàn bộ lượng ethanol tạo thành được oxi hóa bằng phương pháp lên men giấm trong một bình thủy tinh theo sơ đồ hình vẽ: Kết thúc thí nghiệm, để trung hòa lượng acetic acid có trong 10 dung dịch tạo thành cần vừa đủ 24 ml dung dịch NaOH 2M. Hiệu suất của quá trình lên men giấm là",
+        "image": "quizzes/images/c2_72_p2_q14.png",
+        "table_html": null,
+        "options": {
+          "A": "40%.",
+          "B": "50%.",
+          "C": "60%.",
+          "D": "80%."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Cho các carbohydrate sau: glucose, fructose, saccharose và maltose. Số carbohydrate có khả năng mở vòng trong dung dịch nước là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Thủy phân saccharose chỉ thu được glucose.",
+          "B": "Glucose có khả năng tham gia phản ứng tráng bạc.",
+          "C": "Cellulose và tinh bột đều thuộc loại polysaccharide.",
+          "D": "Cellulose có cấu tạo mạch không phân nhánh."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Cho các phát biểu sau về carbohydrate: (a) Glucose và saccharose đều là chất rắn có vị ngọt, dễ tan trong nước. (b) Tinh bột và cellulose đều là polysaccharide. (c) Trong dung dịch, glucose và saccharose đều hoà tan Cu(OH)2, tạo phức màu xanh lam. (d) Khi thuỷ phân hoàn toàn hỗn hợp gồm tinh bột và saccharose trong môi trường acid, chỉ thu được một loại monosaccharide duy nhất. (e) Khi đun nóng glucose (hoặc fructose) với dung dịch AgNO3 trong NH3 thu được Ag. (g) Glucose và saccharose đều có phản ứng với thuốc thử Tollens. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "6.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Hỗn hợp X gồm glucose và maltose. Chia X làm 2 phần bằng nhau: - Phần 1: Hoà tan vào nước, lọc lấy dung dịch rồi cho tác dụng với AgNO3/NH3 dư được 0,02 mol Ag. - Phần 2: Đun với dung dịch H2SO4 loãng. Hỗn hợp sau phản ứng được trung hoà bởi dung dịch NaOH, sau đó cho toàn bộ sản phẩm tác dụng với lượng dư dung dịch AgNO3/NH3 được 0,03 mol Ag. Số mol của glucose và maltose trong X lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "0,01 và 0,01.",
+          "B": "0,0075 và 0,0025.",
+          "C": "0,005 và 0,005.",
+          "D": "0,0035 và 0,0035."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cho các carbohydrate: glucose, fructose, saccharose, maltose, tinh bột, cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose, fructose, tinh bột, cellulose đều có 6 nguyên tử carbon trong một phân tử.",
+          "b": "Saccharose và maltose đều có cùng công thức phân tử là C12H22O11.",
+          "c": "Maltose và tinh bột đều gồm các gốc α – glucose liên kết với nhau.",
+          "d": "Tinh bột và cellulose đều thuộc loại polysaccharide."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "X, Y, Z, T là một trong các chất sau: (không theo thứ tự): Tinh bột, glucose, fructose, saccharose. Kết quả thí nghiệm của các dung dịch X, Y, Z, T là mộvới thuốc thử được ghi ở bảng sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch I2 Có màu xanh tím Y Cu(OH)2 trong môi trường kiềm Dung dịch xanh lam Z Dung dịch AgNO3 trong NH3 dư, đun nóng Kết tủa Ag trắng sáng T Nước bromine Mất màu",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X là tinh bột, Z là fructose.",
+          "b": "Chất X, T tham gia phản ứng thủy phân trong môi trường acid hoặc enzyme thích hợp.",
+          "c": "Thủy phân hoàn toàn chất Y trong môi trường acid, thu được sản phẩm có chứa Z, T.",
+          "d": "Cho 2,7 gam chất Z phản ứng với dung dịch AgNO3 trong NH3 dư, đun nóng thu được 2,16 gam Ag."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Cho các carbohydrate: glucose, fructose, saccharose, tinh bột, cellulose.",
+        "table_html": null,
+        "items": {
+          "a": "Có 3 chất có khả năng tham gia phản ứng thủy phân trong môi trường acid hoặc xúc tác enzyme.",
+          "b": "Có 2 chất có khả năng tham gia phản ứng tráng bạc.",
+          "c": "Có 3 chất có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam.",
+          "d": "Có 2 chất có khả năng làm mất màu nước bromine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Tính tan của cellulose trong nước Schweizer Chuẩn bị: + Hoá chất: cellulose (bông), dung dịch CuSO4 1 M, dung dịch NaOH 20%, dung dịch NH3 đặc. + Dụng cụ: giấy lọc, cốc thuỷ tinh 250 mL, đũa thuỷ tinh, ống hút. Tiến hành: Bước 1: Cho khoảng 50 mL dung dịch CuSO4 1 M vào cốc 250 mL. Thêm 20 mL dung dịch NaOH 20% vào, khuấy đều. Bước 2: Lọc tách kết tủa, cho vào cốc thuỷ tinh 250 mL. Thêm khoảng 50 mL dung dịch NH3 đặc, khuấy đều đến khi kết tủa tan hết thu được nước Schweizer. Bước 3: Thêm một lượng nhỏ bông vào khoảng 30 mL nước Schweizer và khuấy đều trong khoảng 3 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1, sản phẩm thu được là kết tủa Cu(OH)2 có màu xanh.",
+          "b": "Ở bước 2 xảy ra phương trình tạo nước schweizer như sau: Cu(OH)2 + 4NH3 -> [Cu(NH3)4](OH)2 : (Tetraamminecopper(II) hydroxide)",
+          "c": "Sau bước 3, dung dịch thu được có sự phân lớp.",
+          "d": "Thí nghiệm trên chứng minh trong cellulose có 3 nhóm OH tự do."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho dãy các chất sau: saccharose, glucose, fructose, cellulose, tristearin, methyl acetate. Số chất tham gia phản ứng thủy phân là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 2,
+        "question": "Cho các tính chất sau: (1) có vị ngọt, (2) dễ tan trong nước, (3) có phản ứng tráng bạc, (4) bị thủy phân trong môi trường acid, (5) hòa tan Cu(OH)2 thành dung dịch màu xanh lam. Số tính chất đúng với saccharose là",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Cho dãy các chất sau: glucose, fructose, saccharose, cellulose, tinh bột. Số chất có khả năng thủy phân trong môi trường acid, đun nóng?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Thí nghiệm: glucose bị oxi hóa bởi thuốc thử Tollens Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho khoảng 2 mL dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch dung dịch ammonia 5%, lắc đều cho đến khi kết tủa tan hết. Dung dịch thu được là thuốc thử Tollens. Bước 3: Thêm tiếp khoảng 2 mL dung dịch glucose 2% lắc đều. Sau đó, ngâm ống nghiệm vào cốc thuỷ tinh chứa nước nóng trong vài phút. Sản phẩm hữu cơ thu được sau bước 3 có bao nhiêu nguyên tử hydrogen ?",
+        "image": null,
+        "table_html": null,
+        "answer": "15"
+      },
+      {
+        "id": 5,
+        "question": "Tiến hành sản xuất 1,5 triệu chai rượu vang 13,8° dung tích 750mL bằng phương pháp lên men rượu với nguyên liệu là m tấn quả nho tươi (chứa 15% glucose về khối lượng). Biết khối lượng riêng của ethyl alcohol là 0,8 g/ml. Giả thiết trong thành phần quả nho tươi chỉ có glucose bị lên men rượu; hiệu suất toàn bộ quá trình sản xuất là 60%. Giá trị của m là",
+        "table_html": null,
+        "answer": "2700"
+      },
+      {
+        "id": 6,
+        "question": "Hỗn hợp X nặng m gam gồm maltose và tinh bột. Chia X thành hai phần bằng nhau -Phần 1: Hòa tan trong nước dư, lọc lấy kết tủa rồi cho dung dịch phản ứng hết với dung dịch AgNO3/NH3 dư thu được 0,03 mol Ag -Phần 2: Đun nóng với dung dịch H2SO4 loãng để thực hiện phản ứng thủy phân. Hỗn hợp sau phản ứng được trung hòa bởi dung dịch NaOH sau đó cho toàn bộ sản phẩm thu được tác dụng hết với AgNO3/NH3 dư thu được 0,192 mol Ag. Biết hiệu suất phản ứng thủy phân đạt 60%. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "answer": "50,76"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

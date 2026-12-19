@@ -1,0 +1,306 @@
+{
+  "lesson_id": "hk1_187_d15",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO QUẢNG NGÃI — TRƯỜNG THPT VÕ NGUYÊN GIÁP",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Cho các vật liệu polymer thuộc loại chất dẻo mô tả như hình dưới đây. Các polymer này có thể tái chế được, các kí hiệu này thường được in trên bao bì, vỏ hộp, đồ dùng để giúp nhận biết vật liệu polymer cũng như thuận lợi trong việc thu gom và tái chế. Cho các phát biểu sau: (a) Sáu polymer trên đều là polymer nhiệt dẻo. (b) Trong 6 polymer trên, có 2 polymer chứa 3 nguyên tố hóa học trong phân tử. (c) Để hạn chế tình trạng ô nhiễm môi trường khi sử dụng đồ nhựa, cần thực hiện một số biện pháp sau: tái chế và tái sử dụng đồ nhựa đã dùng; hạn chế các loại bao bì nhựa túi nylon; mang theo túi đựng khi đi mua sắm; sử dụng vật liệu phân hủy sinh học; phân loại rác thải tại nguồn. (d) Monomer dùng để tổng hợp HDPE, PP lần lượt là CH2=CH-CH3, CH2=CH2. Số phát biểu đúng là",
+        "options": {
+          "A": "4.",
+          "B": "1.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d15_p1_part1_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Ion kim loại nào sau đây có tính oxi hóa mạnh nhất?",
+        "options": {
+          "A": "Mg2+.",
+          "B": "Zn2+.",
+          "C": "Cu2+.",
+          "D": "Al3+."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Vật liệu composite là loại vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau tạo nên vật liệu mới có các tính chất vượt trội so với các vật liệu ban đầu. Vật liệu composite thường bao gồm hai thành phần chính là",
+        "options": {
+          "A": "vật liệu nền và vật liệu cốt.",
+          "B": "vật liệu nền và phụ gia.",
+          "C": "vật liệu cốt và lớp sơn.",
+          "D": "vật liệu cốt và chất độn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Ester X được tạo bởi methyl alcohol và acetic acid. Công thức cấu tạo của X là",
+        "options": {
+          "A": "HCOOCH3.",
+          "B": "CH3COOCH3.",
+          "C": "HCOOC2H5.",
+          "D": "CH3COOC2H5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Khi pin Fe−Cu hoạt động, ở cathode (cực dương) xảy ra quá trình",
+        "options": {
+          "A": "Fe → Fe2+ + 2e.",
+          "B": "Fe2+ + 2e → Fe.",
+          "C": "Cu2+ + 2e → Cu.",
+          "D": "Cu → Cu2+ + 2e."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Dung dịch nào sau đây làm hồng phenolphtalein?",
+        "options": {
+          "A": "Aniline.",
+          "B": "Valine.",
+          "C": "Lysine.",
+          "D": "Glutamic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Cellulose có cấu tạo mạch không phân nhánh, mỗi đơn vị glucose C6H10O5 có 3 nhóm OH, nên có thể viết là",
+        "options": {
+          "A": "[C6H7O2(OH)3]n.",
+          "B": "[C6H8O2(OH)3]n.",
+          "C": "[C6H5O2(OH)3]n.",
+          "D": "[C6H7O3(OH)3]n."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Điền vào chỗ trống nội dung phù hợp để hoàn thành câu sau đây: Lipid là những hợp chất …(1)… có trong tế bào sống, không hoà tan trong nước, nhưng hoà tan trong các dung môi hữu cơ ...(2)….",
+        "options": {
+          "A": "(1) hữu cơ, (2) không phân cực.",
+          "B": "(1) vô cơ, (2) phân cực.",
+          "C": "(1) vô cơ, (2) không phân cực.",
+          "D": "(1) hữu cơ, (2) phân cực."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Khẳng định nào sau đây không chính xác khi nói về tính chất vật lí của polymer?",
+        "options": {
+          "A": "Hầu hết các polymer là chất rắn, không tan trong nước.",
+          "B": "Một số polymer có tính đàn hồi, một số polymer dai và bền.",
+          "C": "Hầu hết các polymer rất bền với nhiệt.",
+          "D": "Hầu hết các polymer không có nhiệt độ nóng chảy xác định."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Hình ảnh dưới đây mô tả cấu tạo phân tử chất nào?",
+        "options": {
+          "A": "Maltose.",
+          "B": "Saccharose.",
+          "C": "Amylopectin.",
+          "D": "Amylose."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_187_d15_p2_part1_q10.png"
+      },
+      {
+        "id": 11,
+        "question": "Cho phương trình hóa học sau: X + HNO2 ⟶ C2H5OH + N2 + H2O. Chất X có tên thay thế là",
+        "options": {
+          "A": "ethanamine.",
+          "B": "propanamine.",
+          "C": "methanamine.",
+          "D": "ethylamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Cho biết: 𝐸𝐴𝑙3+/𝐴𝑙 𝑜 =−1,676 V; 𝐸𝐹𝑒2+/𝐹𝑒 𝑜 =−0,440 V; 𝐸𝐶𝑢2+/𝐶𝑢 𝑜 =+0,340 V. Cho các phản ứng sau: (1) 2Al(s) + 3Cu2+(aq) → 2Al3+(aq) + 3Cu(s) (2) Fe(s) + Cu2+(aq) → Fe2+(aq) + Cu(s) (3) 3Fe(s) + 2Al3+(aq) → 2Al(s) + 3Fes2+(aq) Ở điều kiện chuẩn, các phản ứng đúng là",
+        "options": {
+          "A": "(1) và (3).",
+          "B": "(1) và (2).",
+          "C": "(2) và (3).",
+          "D": "(1), (2) và (3)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Chất nào sau đây là thành phần chủ yếu của xà phòng?",
+        "options": {
+          "A": "CH3COONa.",
+          "B": "CH3[CH2]11OSO3Na.",
+          "C": "CH3[CH2]16COONa.",
+          "D": "CH3[CH2]4COONa."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Chất nào sau đây không có bản chất là protein?",
+        "options": {
+          "A": "Glycine.",
+          "B": "Insulin.",
+          "C": "Enzyme.",
+          "D": "Hemoglobin."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Trong dung dịch, saccharose phản ứng với Cu(OH)2 cho dung dịch màu",
+        "options": {
+          "A": "tím.",
+          "B": "vàng.",
+          "C": "nâu đỏ.",
+          "D": "xanh lam."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Ephedrine được dùng trong thuốc điều trị cảm và dị ứng, có công thức sau: Bậc của amine trong Ephedrine là",
+        "options": {
+          "A": "bậc một.",
+          "B": "bậc ba.",
+          "C": "bậc hai.",
+          "D": "bậc bốn."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d15_p2_part1_q16.png"
+      },
+      {
+        "id": 17,
+        "question": "Kí hiệu cặp oxi hoá - khử ứng với quá trình khử Fe3+ + 1e → Fe2+ là",
+        "options": {
+          "A": "Fe3+/Fe2+.",
+          "B": "Fe2+/Fe3+.",
+          "C": "Fe2+/Fe.",
+          "D": "Fe3+/Fe."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "question": "Các động vật ăn cỏ như trâu, bò, dê, cừu,.. chuyển hóa cellulose trong thức ăn thành glucose bằng enzyme cellulase để cung cấp năng lượng cho cơ thể. Phản ứng chuyển hóa cellulose thành glucose thuộc loại phản ứng nào sau đây?",
+        "options": {
+          "A": "Cắt mạch polymer.",
+          "B": "Nhân đôi mạch polymer.",
+          "C": "Giữ nguyên mạch polymer.",
+          "D": "Tăng mạch polymer."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Xét quá trình hoạt động của pin điện hóa thiết lập từ hai điện cực tạo bởi các cặp oxi hoá – khử Pb2+/Pb và Zn2+/Zn. Cho biết: 𝐸𝑃𝑏2+/𝑃𝑏 𝑜 =−0,126 V, 𝐸𝑍𝑛2+/𝑍𝑛 𝑜 =−0,762 V.",
+        "items": {
+          "a": "Cực dương là thanh Pb, cực âm là thanh Zn.",
+          "b": "Phản ứng hoá học xảy ra trong pin: Pb(s) + Zn2+(aq) → Zn(s) + Pb2+(aq).",
+          "c": "Sức điện động chuẩn của pin là 0,636 V.",
+          "d": "Quá trình oxi hoá xảy ra ở anode là: Zn → Zn2+ + 2e."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc của một loại triglyceride (X) được biểu diễn như sau:",
+        "items": {
+          "a": "(X) thuộc loại chất béo lỏng vì trong thành phần có các gốc acid béo không no chiếm ưu thế.",
+          "b": "Khi để lâu ngoài không khí, (X) bị khử chậm bởi oxygen tạo thành hợp chất có mùi khó chịu.",
+          "c": "Hydrogen hóa hoàn toàn 427 kg triglyceride X thu được 432 kg chất béo rắn.",
+          "d": "Khi thủy phân (X) trong môi trường acid thu được sản phẩm có chứa acid béo omega-6 và omega-9."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "key_note": "Thiếu hình CTCT triglyceride X; giả định theo M=854 (427 kg = 0,5 kmol)."
+      },
+      {
+        "id": 3,
+        "question": "Cao su thiên nhiên có tính đàn hồi, không dẫn điện, không thấm khí và thấm nước…Thành phần chính của cao su thiên nhiên là polyisoprene được dùng trong ngành công nghiệp cao su. Đặc biệt cao su thiên nhiên có thể lưu hóa tạo cao su lưu hóa có tính đàn hồi, chịu nhiệt, lâu mòn hơn cao su không lưu hóa.",
+        "items": {
+          "a": "Cao su thiên nhiên lấy từ mủ cây cao su. Trong quá trình thu hoạch mủ cao su thường có lẫn 10 % tạp chất. Để sản xuất được 100 chiếc đệm chứa cao su thiên nhiên (45 kg/ chiếc đệm) cần 4,5 tấn mủ cao su.",
+          "b": "Polyisoprene có thể phản ứng cộng với Cl2, HCl, ...",
+          "c": "Các mắt xích isoprene đều có cấu hình cis.",
+          "d": "Cao su thiên nhiên phản ứng với styrene tạo cao su lưu hóa."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Leucine là một -amino acid có khả năng điều hoà sự tổng hợp protein của cơ bắp. Leucine có công thức cấu tạo như sau:",
+        "items": {
+          "a": "Cho biết ở pH=6, Leucine tồn tại chủ yếu ở dạng ion lưỡng cực nên hầu như không di chuyển khi đặt trong điện trường. Nếu ở pH<6, Leucine sẽ nhận proton, trở thành cation và di chuyển về cực âm.",
+          "b": "Phần trăm khối lượng của nguyên tố nitrogen trong phân tử leucine là 10,69% (làm tròn đến hàng phần trăm).",
+          "c": "Tên theo danh pháp thay thế của leucine là 4-amino-2-methylpentanoic acid.",
+          "d": "Leucine là hợp chất hữu cơ đa chức."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d15_p3_part2_q4.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các phát biểu sau: (1) Phân tử lysine có một nguyên tử nitrogen. (2) Ở điều kiện thường, aniline là chất rắn, ít tan trong nước. (3) Phân tử Gly-Ala-Ala có 8 nguyên tử carbon. (4) Khi làm đậu phụ từ sữa đậu nành có xảy ra sự đông tụ protein. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 134; ...).",
+        "answer": "34"
+      },
+      {
+        "id": 2,
+        "question": "Cho các polymer sau: polyethylene, poly(methyl methacrylate), nylon - 6, polyisoprene, poly(phenol formaldehyde), cellulose triacetate, có bao nhiêu polymer thuộc loại chất dẻo?",
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Peptide X có công thức như sau: Trong peptide X có bao nhiêu liên kết peptide?",
+        "answer": "4",
+        "image": "quizzes/images/hk1_187_d15_p3_part3_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Hãy tính sức điện động chuẩn của pin điện hoá Al – Pb? Biết 𝐸𝐴𝑙3+/𝐴𝑙 𝑜 =−1,676 V và 𝐸𝑃𝑏2+/𝑃𝑏 𝑜 =−0,126 V PHẦN IV. (0,5 điểm) Tự luận Poly(hexamethylene adipamide) hay tơ nylon-6,6 có tính dai, mềm, ít thấm nước nên được dùng để dệt vải may mặc, vải lót lốp xe, bện dây cáp, dây dù, đan lưới,… Nylon-6,6 có công thức như sau : a) Viết phương trình phản ứng điều chế tơ nylon-6,6 từ các monome tương ứng. b) Viết phương trình phản ứng khi cho tơ nylon-6,6 tác dụng với dung dịch NaOH đặc, t0.",
+        "answer": "1,55",
+        "image": "quizzes/images/hk1_187_d15_p4_part3_q4.png",
+        "key_note": "Cuối câu có dính đề phần IV tự luận."
+      }
+    ]
+  }
+}

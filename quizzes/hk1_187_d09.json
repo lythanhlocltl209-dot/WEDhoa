@@ -1,0 +1,314 @@
+{
+  "lesson_id": "hk1_187_d09",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO CÀ MAU — THPT CHUYÊN PHAN NGỌC HIỂN",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Tên gọi của polymer có công thức cho dưới đây là CH2 C COOCH3 CH3 n",
+        "options": {
+          "A": "polyethylene.",
+          "B": "poly(methyl methacrylate).",
+          "C": "polystyrene.",
+          "D": "poly(vinyl acetate)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Chất có thể tham gia phản ứng trùng ngưng tạo ra polymer là",
+        "options": {
+          "A": "ε-aminocaproic acid.",
+          "B": "chloroprene.",
+          "C": "caprolactam.",
+          "D": "vinyl chloride."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Chất nào sau đây là thành phần chính của xà phòng?",
+        "options": {
+          "A": "CH3[CH2]3COONa.",
+          "B": "CH3[CH2]11OSO3Na.",
+          "C": "CH3[CH2]14COONa",
+          "D": "CH3[CH2]16COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Chất nào sau đây thuộc loại monosaccharide?",
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Saccharose.",
+          "C": "Glucose.",
+          "D": "Glycerol."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Ở điều kiện thích hợp, tinh bột (C6H10O5)n tham phản ứng với chất nào?",
+        "options": {
+          "A": "[Ag(NH3)2]OH.",
+          "B": "Cu(OH)2.",
+          "C": "Nước Br2.",
+          "D": "H2O (to, H+)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Hình dưới đây biểu thị cấu trúc của hợp chất carbohydrate có tên gọi là OH OH OH OH OH  hoaëc O O O OH OH OH",
+        "options": {
+          "A": "Saccharose.",
+          "B": "Maltose.",
+          "C": "Tinh bột.",
+          "D": "Cellulose."
+        },
+        "answer": "B",
+        "key_note": "Thiếu hình cấu trúc carbohydrate; text gợi ý maltose."
+      },
+      {
+        "id": 7,
+        "question": "Công thức khung phân tử của 𝛼-linolenic acid (ALA) như sau: Vậy ALA là",
+        "options": {
+          "A": "acid béo omega-3.",
+          "B": "acid béo omega-6.",
+          "C": "chất béo.",
+          "D": "acid béo no."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Một pin Galvani như hình vẽ Khi pin Galvani hoạt động thì nồng độ",
+        "options": {
+          "A": "Cu2+ tăng, Zn2+ giảm.",
+          "B": "Cu2+ tăng, Zn2+ tăng.",
+          "C": "Cu2+ giảm, Zn2+ tăng.",
+          "D": "Cu2+ giảm, Zn2+ giảm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Trong tất cả các cơ thể động vật, thực vật đều có",
+        "options": {
+          "A": "protein.",
+          "B": "glucose.",
+          "C": "saccharose",
+          "D": "chất béo."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Cho phản ứng hoá học xảy ra trong pin điện hoá: Ni2+(aq) + Mg(s) → Mg2+(aq) + Ni(s) Biết o Ni / NiE 0,25V+ =− ; o Mg /MgE 2,37V+ =− . Giá trị sức điện động chuẩn ( o pinE ) của pin điện hoá là",
+        "options": {
+          "A": "1,85 V.",
+          "B": "2,17 V.",
+          "C": "2,12 V.",
+          "D": "2,62 V."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Trong các cặp oxi hoá khử sau đây, dạng oxi hoá của cặp nào có tính oxi hoá mạnh nhất?",
+        "options": {
+          "A": "Fe2+/Fe ( o Fe /FeE 0,44V+ =− ).",
+          "B": "Li+/Li ( o Li /LiE 3,04V+ =− ).",
+          "C": "Mg2+/Mg ( o Mg /MgE 2,37V+ =− ).",
+          "D": "Na+/Na ( o Na / NaE 2,71V+ =− )."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Kim loại nào sau đây có tính khử mạnh nhất?",
+        "options": {
+          "A": "Ca.",
+          "B": "Fe.",
+          "C": "Al.",
+          "D": "Cu."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Hợp chất α-amino acid có nhóm amino gắn với nguyên tử carbon ở vị trí số",
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Kim loại chỉ được điều chế bằng phương pháp điện phân nóng chảy là A Fe. B. Cu. C. Ag. D. Al.",
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "D",
+        "key_note": "Các phương án A–D bị gộp vào nội dung câu hỏi."
+      },
+      {
+        "id": 15,
+        "question": "Trong các polymer sau, polymer nào không bị phân cắt mạch trong điều kiện thường?",
+        "options": {
+          "A": "Polyethylene",
+          "B": "Cellulose",
+          "C": "Polyester",
+          "D": "Polyamide"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Để phản ứng vừa đủ với 1,24 gam amine X (no, đơn chức, mạch hở) cần 400 mL dung dịch HCl 0,1M. Công thức phân tử của X là",
+        "options": {
+          "A": "C4H11N.",
+          "B": "C3H9N.",
+          "C": "CH5N.",
+          "D": "C2H7N."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Khi điện phân dung dịch NaCl, tại anode xảy ra quá trình nào trước?",
+        "options": {
+          "A": "+ 222H O O + 4H + 4e -> .",
+          "B": "- 22Cl Cl + 2e -> .",
+          "C": "- 22H O + 2e H + 2OH -> .",
+          "D": "+Na + 1e Na -> ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Mùi tanh của cá là mùi của hỗn hợp các amine và một số tạp chất khác. Để khử mùi tanh của cá trước khi nấu nên sử dụng cách nào sau đây?",
+        "options": {
+          "A": "Rửa cá bằng dung dịch nước vôi.",
+          "B": "Rửa cá bằng giấm ăn loãng.",
+          "C": "Rửa cá bằng dung dịch nước tro bếp.",
+          "D": "Rửa cá bằng dung dịch nước muối."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Peptide và amino acid đều có chứa nguyên tố C, H, O và N trong phân tử.",
+        "items": {
+          "a": "Liên kết của nhóm –CO– với nhóm –NH– giữa hai đơn vị α - amino acid được gọi là liên kết peptide.",
+          "b": "Dung dịch amino acid không làm giấy quỳ đổi màu.",
+          "c": "Thuỷ phân hoàn toàn 1,554 gam tripeptide Ala-Ala-Val trong dung dịch HCl dư, thu được 2,427 gam muối.",
+          "d": "Ở pH = 6, ion tồn tại chủ yếu đối với Val là cation. Vì vậy, khi đặt trong điện trường sẽ di chuyển về cực âm."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Vật liệu polymer đã và đang được sử dụng rộng rãi trong rất nhiều lĩnh vực. Với những ưu điểm vượt trội về tính chất, độ bền,..., vật liệu polymer được ứng dụng rộng rãi trong đời sống làm vật liệu cách điện và đặc biệt là vật liệu xây dựng mới như: sơn chống thấm, bê tông siêu nhẹ, gỗ công nghiệp,... Các polymer được điều chế bằng phản úng trùng hợp hoặc trùng ngưng.",
+        "items": {
+          "a": "Cao su sau khi lưu hoá có các tính chất lí, hoá nổi trội hơn cao su ban đầu.",
+          "b": "Nylon-6,6 được sử dụng phổ biến trong ngành dệt may và được điều chế từ phản ứng trùng ngưng.",
+          "c": "Không nên đốt rác thải nhựa từ vật liệu vì sẽ gây ô nhiễm môi trường.",
+          "d": "PVC được điều chế từ khí thiên nhiên theo sơ đồ: 4 2 2 2 3CH C H C H Cl PVC -> -> -> . Nếu hiệu suất của toàn bộ quá trình điều chế là 20%, muốn điều chế được 1 tấn PVC thì thể tích khí thiên nhiên (chứa 80% methane) ở điều kiện chuẩn cần dùng là 4375 m3"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d09_p3_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Một pin Galvani được thiết lập ở điều kiện chuẩn như hình vẽ bên.",
+        "items": {
+          "a": "Điện cực Cu là anode, điện cực Ag là cathode.",
+          "b": "Ion Cu2+ có tính oxi hoá mạnh ion Ag+.",
+          "c": "Phương trình hoá học của phản ứng xảy ra khi pin hoạt động là Cu + 2Ag+ → Cu2+ + 2Ag.",
+          "d": "Biết o Cu /CuE 0,34V+ =+ ; o Ag /AgE 0,799V+ =+ . Sức điện động chuẩn của pin là -0,459V"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d09_p3_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Trong công nghiệp người ta điều chế Al bằng phương pháp điện phân nóng chảy Al2O3 như sau:",
+        "items": {
+          "a": "Chất X là Al nóng chảy, chất Y là hỗn hợp Al2O3 và Na3AlF6 nóng chảy.",
+          "b": "Na3AlF6 được thêm vào oxit nhôm trong điện phân nóng chảy sẽ tạo được một hỗn hợp chất điện li nổi lên trên bảo vệ nhôm nóng chảy khỏi bị oxi hóa bởi O2 không khí.",
+          "c": "Người ta có thể thay Al2O3 bằng AlCl3 để điều chế Al.",
+          "d": "Ở anode thu được hỗn hợp khí CO và CO2 theo tỉ lệ thể tích 1:1. Điện cực than chì bị tiêu hao do phản ứng oxi hóa để sản xuất được 1 tấn Al bằng phương pháp này là 444,44 kg"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d09_p3_part2_q4.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Thuỷ phân 324 kg tinh bột với hiệu suất phản ứng tạo glucose là 75%, khối lượng glucose thu được là bao nhiêu?",
+        "answer": "270"
+      },
+      {
+        "id": 2,
+        "question": "Cho các polymer: (1) tơ tằm, (2) sợi bông, (3) sợi đay, (4) cellulose triacetate, (5) tinh bột. Số polymer thiên nhiên là Sắp xếp polymer thiên nhiên thành một dãy số theo thứ tự tăng dần. (Vd: 12345….)",
+        "answer": "1235"
+      },
+      {
+        "id": 3,
+        "question": "Cho các polymer sau: Polyethylene (PE); Polypropylene (PP); Poly(butadiene); Poly (methyl mathacrylate) (PMM); Poly styrene (PS). Có bao nhiêu polymer thuộc loại chất dẻo?",
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Cho bảng số liệu sau: Cặp oxi hóa - khử Al3+/Al Zn2+ /Zn Fe2+ /Fe Cu2+ /Cu Ag+ /Ag E0(V) -1,676 -0,763 -0,440 0,340 0,799 Dựa vào giá trị thế điện cực chuẩn của một số cặp oxi hóa – khử để so sánh tính oxi hóa và tính khử giữa các cặp oxi hóa - khử. Hãy cho biết có bao nhiêu kim loại trong bảng có tính khử mạnh hơn Cu ?",
+        "answer": "3",
+        "image": "quizzes/images/hk1_187_d09_p4_part3_q4.png"
+      },
+      {
+        "id": 5,
+        "question": "Cho các dung dịch sau: CuSO4, Cu(NO3)2, Na2SO4, AgNO3, NaOH. Số dung dịch sau khi điện phân cho môi trường acid với điện cực trơ và có màng ngăn xốp:",
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Hòa tan 6,84 gam muối MSO4 vào nước được dung dịch X. Điện phân X (với điện cực trơ, cường độ dòng điện không đổi) trong thời gian t giây, được y gam kim loại M duy nhất ở cathode và 0,0175 mol khí ở anode. Còn nếu thời gian điện phân là 2t giây thì tổng số mol khí thu được ở cả hai điện cực là 0,06225 mol. Tính giá trị của y.",
+        "answer": "2,24"
+      }
+    ]
+  }
+}

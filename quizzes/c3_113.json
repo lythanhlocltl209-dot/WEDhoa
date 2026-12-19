@@ -1,0 +1,1292 @@
+{
+  "lesson_id": "c3_113",
+  "section": "c3",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 01",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Chất nào dưới đây là một amine?",
+        "table_html": null,
+        "options": {
+          "A": "CH3NH3Cl.",
+          "B": "CH3NH2.",
+          "C": "H2NCH2COOH.",
+          "D": "H2NCH2COOCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Chất nào dưới đây không phải là amine?",
+        "table_html": null,
+        "options": {
+          "A": "C6H5NH2.",
+          "B": "(CH3)2NH",
+          "C": "CH3CONHCH3.",
+          "D": "(CH3)3N."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Nicotine là chất gây nghiện có trong thuốc lá. Nicotine là một amine và có công thức cấu tạo như hình bên. Công thức phân tử của nicotine là",
+        "image": "quizzes/images/c3_113_p1_q3.png",
+        "table_html": null,
+        "options": {
+          "A": "C10H12N2.",
+          "B": "C10H14N2.",
+          "C": "C12H14N2.",
+          "D": "C12H12N2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Cho các chất có cấu tạo sau: (1) CH3–CH2–NH2; (2) CH3–NH–CH3; (3) CH3–CO–NH2; (4) NH2–CO–NH2; (5) H2N–CH2–COOH; (6) C6H5–NH2; (7) C6H5NH3Cl; (8) C6H5 – NH – CH3; (9) CH2=CHNH2. Có bao nhiêu chất là amine?",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "5.",
+          "C": "3.",
+          "D": "6."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Cho các chất sau: C6H5NH2, CH3CONH2, (CH3)3N, CH3CN, CH2=CHNH2, CH3NH3+Cl-, CH3NO2, CH3COONH4, p-CH3C6H4NH2, (C6H5)2NH. Số chất là amine là",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "6."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Hợp chất nào sau đây là amine bậc hai?",
+        "table_html": null,
+        "options": {
+          "A": "CH3NH2.",
+          "B": "(CH3)3N.",
+          "C": "C2H5NHCH3.",
+          "D": "C2H5NH2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Amine nào sau đây là amine bậc một?",
+        "table_html": null,
+        "options": {
+          "A": "C2H5NH2.",
+          "B": "(CH3)3N.",
+          "C": "CH3NHC2H5.",
+          "D": "(CH3)2NH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Amine nào sau đây có cùng bậc với isopropyl alcohol?",
+        "table_html": null,
+        "options": {
+          "A": "CH3NHCH2CH3.",
+          "B": "CH3CH(NH2)CH3.",
+          "C": "(CH3)3N.",
+          "D": "CH3CH2CH2NH2"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Hợp chất nào sau đây là amine bậc ba?",
+        "table_html": null,
+        "options": {
+          "A": "Diethylamine.",
+          "B": "Trimethylamine.",
+          "C": "Propylamine.",
+          "D": "Methylamine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Công thức phân tử nào dưới đây có thể là một arylamine?",
+        "table_html": null,
+        "options": {
+          "A": "C2H7N.",
+          "B": "C7H9N.",
+          "C": "C5H5N.",
+          "D": "C8H13N."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Mùi tanh của cá là do hỗn hợp một số amine (nhiều nhất là trimethylamine) và một số chất khác gây nên. Công thức của trimethylamine là",
+        "table_html": null,
+        "options": {
+          "A": "C2H5NH2.",
+          "B": "CH3NH3",
+          "C": "(CH3)3N.",
+          "D": "(CH3)2NH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Dimethylamine có công thức là",
+        "table_html": null,
+        "options": {
+          "A": "C2H5NH2.",
+          "B": "CH3NH2.",
+          "C": "C6H5NH2.",
+          "D": "(CH3)2NH."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "Aniline (phenylamine) có công thức là",
+        "table_html": null,
+        "options": {
+          "A": "C2H5NH2.",
+          "B": "CH3NH2.",
+          "C": "C6H5NH2.",
+          "D": "(CH3)2NH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Hợp chất (C2H5)2NH có tên gọi là",
+        "table_html": null,
+        "options": {
+          "A": "Diethylamine.",
+          "B": "Ethylamine.",
+          "C": "Propylamine.",
+          "D": "Methylamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Hợp chất CH3NHC2H5 có tên gọi là",
+        "table_html": null,
+        "options": {
+          "A": "trimethylamine.",
+          "B": "ethylmethylamine.",
+          "C": "aniline.",
+          "D": "methylamine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Methylammonium chloride có công thức là",
+        "table_html": null,
+        "options": {
+          "A": "CH3NH3Cl.",
+          "B": "NH4Cl.",
+          "C": "C2H5NH3Cl.",
+          "D": "C6H5NH3Cl."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Methylammonium acetate có công thức là",
+        "table_html": null,
+        "options": {
+          "A": "CH3NH3Cl.",
+          "B": "CH3COONH4.",
+          "C": "C2H5NH3Cl.",
+          "D": "CH3COOH3NCH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Cho công thức cấu tạo thu gọn của một amine: CH3 CH2 CH2 CH2 N CH3 CH3 Tên thay thế của amine là",
+        "table_html": null,
+        "options": {
+          "A": "N,N-dimethylpropanamine.",
+          "B": "1,1-dimethylbutanamine.",
+          "C": "N-methylpentan-1-amine.",
+          "D": "N,N-dimethylbutan-1-amine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 19,
+        "question": "Tên thay thế của hợp chất sau là CH3 CH2 N CH2 CH3 CH3",
+        "table_html": null,
+        "options": {
+          "A": "N-methyl-N-ethylethylamine.",
+          "B": "diethylmethylamine.",
+          "C": "N-ethyl-N-methylethanamine.",
+          "D": "methyldiethylamine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "Tên thay thế của CH3 NH CH CH2 CH CH3 CH3CH3 là",
+        "table_html": null,
+        "options": {
+          "A": "N-methyl-1,3-dimethylbutan-1-amine.",
+          "B": "N-methyl-4-methylpentan-2-amine.",
+          "C": "N-methyl-3-isopropylpropanamine.",
+          "D": "methyl-4-methylpentan-2-amin."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Số đồng phân amine của hợp chất C2H7N là",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "Số đồng phân amine bậc 1 của hợp chất C3H9N là",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "question": "Số đồng phân amine bậc 3 của hợp chất C4H11N là",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Số đồng phân amine bậc 2 của hợp chất C4H11N là",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "Dung dịch methylamine trong nước làm",
+        "table_html": null,
+        "options": {
+          "A": "quì tím không đổi màu.",
+          "B": "quì tím chuyển màu xanh.",
+          "C": "phenolphthalein hoá xanh.",
+          "D": "phenolphthalein không đổi màu"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Thuốc thử dùng để phân biệt ba chất lỏng: C2H5OH, CH3COOH, CH3NH2 trong ba lọ riêng biệt là",
+        "table_html": null,
+        "options": {
+          "A": "quỳ tím.",
+          "B": "kim loại Na.",
+          "C": "dung dịch Br2.",
+          "D": "dung dịch NaOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "Cho dãy các chất: C2H5NH2, CH3NH2, CH3COOH, CH3–NH–CH3. Số chất trong dãy phản ứng với HCl trong dung dịch là",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Tất cả các amine đều làm quỳ tím ẩm chuyển màu xanh.",
+          "B": "Ở nhiệt độ thường, tất cả các amine đều tan nhiều trong nước.",
+          "C": "Để rửa sạch ống nghiệm có dính aniline, có thể dùng dung dịch HCl.",
+          "D": "Các amine đều không độc, được sử dụng trong chế biến thực phẩm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 29,
+        "question": "Khi cho vài giọt dung dịch methylamine vào dung dịch FeCl3, hiện tượng quan sát được là",
+        "table_html": null,
+        "options": {
+          "A": "dung dịch chuyển màu xanh.",
+          "B": "có kết tủa nâu đỏ.",
+          "C": "có kết tủa trắng.",
+          "D": "dung dịch chuyển màu tím."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "Phản ứng nào dưới đây không thể hiện tính base của amine ?",
+        "table_html": null,
+        "options": {
+          "A": "2 2 3RNH H O RNH OH+− -> ++⎯⎯",
+          "B": "6 5 2 6 5 3C H NH HCl C H NH Cl+ ->",
+          "C": "2 2 3 3Fe 3RNH 3H O Fe(OH) 3RNH+++ + -> +",
+          "D": "2 2 2 2RNH HNO ROH N H O+ -> + +"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "Methylamine phản ứng với HNO2 tạo thành hợp chất hữu cơ là",
+        "table_html": null,
+        "options": {
+          "A": "CH3–O–N=O.",
+          "B": "CH3–O–CH3.",
+          "C": "CH3OH.",
+          "D": "CH3CHO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 32,
+        "question": "Amine no, mạch hở, đơn chức X có phần trăm khối lượng nitrogen là 23,72%. Biết X phản ứng với HNO2 tạo thành alcohol và khí nitrogen. Số đồng phân amine X thoả mãn là",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "question": "Điều khẳng định nào sau đây không đúng ?",
+        "table_html": null,
+        "options": {
+          "A": "Phân tử khối của amine đơn chức luôn là số lẻ.",
+          "B": "Trong phân tử amine đơn chức, số nguyên tử H là số lẻ.",
+          "C": "Các amine đều có tính base yếu.",
+          "D": "Các amine đều có khả năng làm phenolphtalein chuyển sang màu hồng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 34,
+        "question": "Cho các chất: C6H5NH2, C6H5OH, CH3NH2, NH3. Dung dịch chất nào làm đổi màu quỳ tím thành xanh?",
+        "table_html": null,
+        "options": {
+          "A": "C6H5NH2, CH3NH2.",
+          "B": "C6H5OH, CH3NH2.",
+          "C": "CH3NH2, NH3.",
+          "D": "C6H5OH, NH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 35,
+        "question": "Cho vài giọt chất lỏng X tinh khiết vào ống nghiệm có sẵn 2 mL nước, lắc đều sau đó để yên một thời gian thấy xuất hiện chất lỏng phân thành hai lớp. Cho 1,0 mL dung dịch HCl vào và lắc mạnh thì thu được một dung dịch đồng nhất. Cho tiếp vài mL dung dịch NaOH vào lắc, sau đó để yên lại thấy xuất hiện chất lỏng phân thành hai lớp. X là",
+        "table_html": null,
+        "options": {
+          "A": "axetanđehit.",
+          "B": "Aniline.",
+          "C": "benzen.",
+          "D": "phenol lỏng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "Hãy cho biết aniline và methylamine có tính chất chung nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch đều làm quỳ tím chuyển sang màu xanh.",
+          "B": "Đều tan tốt trong nước và tạo dung dịch có môi trường base mạnh.",
+          "C": "Đều tạo kết tủa khi cho tác dụng với nước bromine.",
+          "D": "Đều tạo muối ammonium khi tác dụng với dung dịch HCl."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 37,
+        "question": "Cho các phát biểu sau: (a) Propan-1-amine và propan-2-amine đều là amine bậc một. (b) Nicotine trong thuốc lá là một amine rất độc. (c) Nhiệt độ sôi của methylamine cao hơn của ethylamine. (d) Aniline là chất lỏng ở điều kiện thường. Số nhận phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 38,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Aniline tham gia phản ứng thế với bromine khó hơn benzen.",
+          "B": "Methylamine làm hồng dung dịch phenolphtalein.",
+          "C": "Aniline là chất lỏng, dễ bị oxi hoá.",
+          "D": "Nhiệt độ sôi của amine tăng dần theo chiều tăng của phân tử khối."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 39,
+        "question": "Cho các phát biểu sau: (a) Aniline là chất rắn, tan nhiều trong nước. (b) Aniline tác dụng với nước bromine tạo thành kết tủa vàng. (c) Dung dịch aniline không làm đổi màu quì tím. (d) Aniline dễ bị oxi hóa khi để ngoài không khí. Số phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "Hãy chọn các phát biểu đúng về amine. (1) Amine là một hợp chất được tạo thành do nhóm –NH2 liên kết với gốc hydrocarbon R- . (2) Amine là hợp chất hữu cơ được tạo thành do thay thế một hoặc nhiều nguyên tử hydrogen của phân tử ammonia (NH3) bằng một hoặc nhiều gốc hydrocarbon. (3) Tất cà các amine tan tốt trong nước do tạo thành liên kết hydrogen với nước . (4) Tuỳ theo số nguyên tử H trong phân tử NH3 được thay thế bởi gốc hydrocarbon ta có amine bậc 1, bậc 2, bậc 3. (5) Tất cả cácc amine đều tác dụng được với nước để tạo thành muối .",
+        "table_html": null,
+        "options": {
+          "A": "1, 2, 5 ;",
+          "B": "1, 2, 3, 4, ;",
+          "C": "2, 4,",
+          "D": "1, 3, 4, ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "Phát biểu nào sau đây đúng khi nói về amine ?",
+        "table_html": null,
+        "options": {
+          "A": "Ở nhiệt độ thường, tất cả các amine đều tan nhiều trong nước.",
+          "B": "Để nhận biết aniline người ta dùng dung dịch bromine.",
+          "C": "Isopropylamine là amine bậc hai.",
+          "D": "Aniline làm quỳ tím ẩm chuyển màu xanh."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 42,
+        "question": "Amine E có các tính chất: (a) Là chất lỏng ở điều kiện thường, (b) Dễ bị oxi hoá khi để ngoài không khí, (c) Không làm đổi màu quì tím ẩm, (d) Tác dụng với nước bromine tạo kết tủa trắng. Amine nào sau đây thỏa mãn tính chất của E?",
+        "table_html": null,
+        "options": {
+          "A": "propylamine.",
+          "B": "butylamine.",
+          "C": "phenylamine.",
+          "D": "benzylamine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 43,
+        "question": "Aniline tác dụng được với những chất nào sau đây: (1) dung dịch H2SO4; (2) dung dịch NaOH; (3) dung dịch Br2; (4) Na.",
+        "table_html": null,
+        "options": {
+          "A": "(3),(4).",
+          "B": "(1),(3).",
+          "C": "(1),(2).",
+          "D": "(2),(3)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 44,
+        "question": "Cho các phát biểu sau: (1) Methylamine, dimethylamine, trimethylamine và ethylamine là những chất khí mùi khai khó chịu, độc. (2) Các amine đồng đẳng của methylamine có độ tan trong nước giảm dần theo chiều tăng của khối lượng phân tử. (3) Aniline có tính base và làm xanh quỳ tím ẩm. (4) Lực base của các amine luôn lớn hơn lực base của ammonia. Những phát biểu đúng là:",
+        "table_html": null,
+        "options": {
+          "A": "(1), (2), (4).",
+          "B": "(2), (3), (4).",
+          "C": "(1), (2), (3).",
+          "D": "(1), (2)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 45,
+        "question": "Cho aniline vào nước, lắc đều. Thêm lần lượt dung dịch HCl dư, rồi dung dịch NaOH dư, hiện tượng quan sát được là",
+        "table_html": null,
+        "options": {
+          "A": "dung dịch bị đục, sau đó trong suốt.",
+          "B": "lúc đầu trong suốt, sau đó bị đục, rồi phân lớp.",
+          "C": "dung dịch bị đục, rồi trong suốt, sau đó bị đục.",
+          "D": "lúc đầu trong suốt, sau đó phân lớp."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 46,
+        "question": "Tiến hành các thí nghiệm sau: (1) Cho 2 mL ethyl acetate vào ống nghiệm chứa 2 mL dung dịch NaOH (dư), đun nóng. (2) Cho vài giọt dung dịch aniline vào ống nghiệm chứa lượng dư dung dịch HCl, lắc đều. (3) Cho 2 mL dung dịch saccharose vào ống nghiệm chứa 2 mL dung dịch NaOH. (4) Cho 2 mL ethyl acetate vào ống nghiệm chứa 2 mL dung dịch H2SO4 loãng (dư), đun nóng. Sau khi kết thúc các phản ứng (nếu có), thí nghiệm nào vẫn còn sự phân lớp trong ống nghiệm?",
+        "table_html": null,
+        "options": {
+          "A": "(1).",
+          "B": "(3).",
+          "C": "(4).",
+          "D": "(2)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 47,
+        "question": "Hiện tượng nào sau đây mô tả không chính xác?",
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng giữa khí methylamine và khí hydrogen chloride làm xuất hiện khói trắng.",
+          "B": "Thêm vài giọt phenolphthalein vào dung dịch dimethylamine thấy xuất hiện màu xanh.",
+          "C": "Nhỏ vài giọt nước bromine vào ống nghiệm đựng dung dịch aniline thấy có kết tủa trắng.",
+          "D": "Nhúng quì tím vào dung dịch ethylamine thấy quì tím chuyển sang xanh."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Kết quả thí nghiệm của các chất X; Y; Z với các thuốc thử được ghi ở bảng Chất Thuốc thử Hiện tượng X Dung dịch I2 Có màu xanh tím Y Thuốc thử Tollens Tạo kết tủa Ag Z Nước bromine Tạo kết tủa trắng Các chất X; Y; Z lần lượt là",
+        "table_html": null,
+        "options": {
+          "A": "tinh bột; aniline; ethyl formate.",
+          "B": "ethyl formate; tinh bột; aniline.",
+          "C": "tinh bột; ethyl formate; aniline.",
+          "D": "aniline; ethyl formate; tinh bột."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 49,
+        "question": "Nhận xét nào sau đây không đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Phenol thể hiện tính acid yếu, aniline thể hiện tính base yếu.",
+          "B": "Dung dịch phenol làm quỳ tím hóa đỏ; dung dịch aniline làm quỳ tím hóa xanh.",
+          "C": "Phenol và aniline đều dễ tham gia phản ứng thế và đều tạo kết tủa với dung dịch bromine.",
+          "D": "Phenol và aniline đều khó tham gia phản ứng cộng và đều tạo hợp chất no khi cộng với hydrogen."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 50,
+        "question": "Kết quả thí nghiệm của các dung dịch X, Y, Z, T với thuốc thử được ghi ở bảng sau: Mẫu thử Thuốc thử Hiện tượng T Quỳ tím Quỳ tím chuyển màu xanh Y Thuốc thử Tollens Kết tủa Ag trắng sáng X, Y Cu(OH)2 Dung dịch xanh lam Z Nước bromine Kết tủa trắng X, Y, Z, T lần lượt là",
+        "table_html": null,
+        "options": {
+          "A": "saccharose, glucose, aniline, ethylamine.",
+          "B": "saccharose, aniline, glucose, ethylamine.",
+          "C": "aniline, ethylamine, saccharose, glucose.",
+          "D": "ethylamine, glucose, saccharose, aniline."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 51,
+        "question": "Cho các nhận xét: (1) có tính acid yếu, (2) là chất lỏng ở điều kiện thường, (3) không làm đổi màu quỳ tím ẩm, (4) tác dụng với nước bromine tạo kết tủa trắng, (5) dễ tham gia phản ứng thế H hơn benzene. Số nhận xét đúng với cả phenol (C6H5OH) và aniline là",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 52,
+        "question": "Cho các tính chất: (1) Không làm đổi màu quỳ tím ẩm, (2) Phản ứng rất kém với nước, (3) Có tính base yếu hơn ammonia, (4) Tác dụng với hydrochloric acid. Số tính chất gây nên bởi ảnh hưởng của gốc phenyl (C6H5–) đến nhóm amine (–NH2) trong phân tử aniline là",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 53,
+        "question": "Cho các phát biểu sau: (a) Aniline và methylamine đều làm đổi màu quỳ tím ẩm. (b) Phenylammonium chloride là muối dễ tan trong nước. (c) Benzylamine tác dụng với nước bromine tạo thành kết tủa trắng. (d) Dung dịch ethylamine trong nước có môi trường base. Số phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 54,
+        "question": "Aniline (tonc = -6,3oC; tos = 184,13oC, độ tan là 3,6 g/100 g nước ở 20oC) là hóa chất được sử dụng nhiều trong lĩnh vực phẩm nhuộm, dược phẩm. Trong phòng thí nghiệm, người ta khử hoàn toàn nitrobenzene (C6H5NO2) bằng kim loại zinc (Zn) trong dung dịch HCl (phản ứng (1)), thu được dung dịch X chứa muối và acid dư. Cho dung dịch NaOH dư vào dung dịch X thu được aniline. Cho các phát biểu sau: (a) Độ tan của aniline trong nước lớn hơn độ tan của aniline trong dung dịch acid và dung dịch kiềm. (b) Quá trình điều chế aniline từ nitrobenzene biểu diễn được bằng sơ đồ phản ứng sau: (c) Trong phản ứng khử nitrobenzene bằng Zn (phản ứng (1), số mol HCl phản ứng gấp 7 lần số mol nitrobenzene. (d) Phương pháp có thể sử dụng để tách aniline ra khỏi hỗn hợp sau kiềm hóa là phương pháp chiết lỏng - lỏng vì độ tan của aniline nhỏ hơn 3,6 g/100 g dung dịch. Số phát biểu đúng là",
+        "image": "quizzes/images/c3_113_p5_q54.png",
+        "table_html": null,
+        "options": {
+          "A": "2",
+          "B": "4",
+          "C": "3",
+          "D": "1"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 55,
+        "question": "Cho các phát biểu sau về tính chất của methylamine: (a) Methylamine làm giấy quỳ tím ẩm hóa đỏ. (b) Methylamine phản ứng được với HCl trong dung dịch. (c) Methylamine không phản ứng được với dung dịch FeCl3 ở điều kiện thường. (d) Dung dịch methylamine phản ứng được với Cu(OH)2. Số phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "2.",
+          "D": "1."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Amine là dẫn xuất của ammonia, trong đó nguyên tử hydrogen trong phân tử ammonia được thay thế bằng gốc hydrocarbon.",
+        "table_html": null,
+        "items": {
+          "a": "Ammonia có công thức phân tử là NH3.",
+          "b": "Trong ba nguyên tử H của NH3 thì chỉ có hai nguyên tử H có thể thay thế bằng gốc hydrocarbon để tạo thành amine.",
+          "c": "Khi thay thế một nguyên tử H trong NH3 bằng gốc -CH3 ta thu được amine có công thức CH3NH2.",
+          "d": "Khi thay thế hai nguyên tử H trong NH3 bằng hai gốc -C2H5 ta thu được amine có công thức C2H5NH2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Amine có thể được phân loại theo bậc amine.",
+        "table_html": null,
+        "items": {
+          "a": "Bậc amine bằng số gốc hydrocarbon liên kết trực tiếp với nguyên tử nitrogen.",
+          "b": "Theo bậc amine thì amine được chia thành amine bậc một, bậc hai, bậc ba, bậc bốn.",
+          "c": "CH3NH2 là một amine bậc một.",
+          "d": "CH3 – NH – C2H5 là một amine bậc ba."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Amine có thể được phân loại theo bản chất gốc hydrocarbon.",
+        "table_html": null,
+        "items": {
+          "a": "Theo bản chất gốc hydrocarbon, amine được phân thành hai loại điển hình là alkylamine và arylamine.",
+          "b": "Alkylamine là amine có nhóm amine liên kết với gốc alkyl.",
+          "c": "Arylamine là amine có nhóm amine liên kết trực tiếp với nguyên tử carbon của vòng benzene.",
+          "d": "CH3NH2, CH3 – NH – C2H5, C6H5NH2 (C6H5-: phenyl) đều là các alkylamine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Xét amine có công thức phân tử: C2H7N.",
+        "table_html": null,
+        "items": {
+          "a": "Có hai amine là đồng phân cấu tạo có cùng công thức phân tử C2H7N.",
+          "b": "Tên gốc - chức amine bậc một có công thức phân tử C2H7N là ethylamine.",
+          "c": "Công thức cấu tạo thu gọn của amine bậc hai ứng với C2H7N là CH3 – NH – C2H5.",
+          "d": "Không tồn tại amine bậc ba có công thức phân tử C2H7N."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Xét amine có công thức phân tử C3H9N.",
+        "table_html": null,
+        "items": {
+          "a": "Có ba amine là đồng phân cấu tạo có cùng công thức C3H9N.",
+          "b": "Công thức phân tử trên là của alkylamine.",
+          "c": "Có hai amine bậc hai đều có cùng công thức phân tử C3H9N.",
+          "d": "Tên gọi gốc – chức của amin bậc ba ứng với công thức C3H9N là trimethylamine."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Cho các amine: CH3NH2, C2H5NH2, C6H5NH2 (C6H5-: phenyl), CH3 – NH – CH3, (CH3)3N.",
+        "table_html": null,
+        "items": {
+          "a": "Có ba amine bậc một trong số các amine trên.",
+          "b": "Tất cả các amine trên đều thuộc loại alkylamine.",
+          "c": "Tên gọi gốc – chức của C2H5NH2 là ethylamine.",
+          "d": "Tên gọi thay thế của amine CH3 – NH – CH3 là N – methylmethanamine."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Xét các phát biểu về amine.",
+        "table_html": null,
+        "items": {
+          "a": "Aniline thuộc loại arylamine.",
+          "b": "Có ba đồng phân amine cùng công thức phân tử C3H9N.",
+          "c": "Tên gốc – chức của CH3NH2 là methanamine.",
+          "d": "N,N-dimethylethanamine là một amine bậc ba."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Cho các amine có công thức cấu tạo dưới đây:",
+        "table_html": null,
+        "items": {
+          "a": "Trong số các amine trên, có 4 amine bậc một.",
+          "b": "Trong số các amine trên, có 2 amine bậc hai.",
+          "c": "Chất (4) là amine thơm.",
+          "d": "Trong số các amine trên, có 1 amine bậc ba."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "key_note": "Đề gốc bị mất hình công thức cấu tạo các amine khi trích xuất PDF."
+      },
+      {
+        "id": 9,
+        "question": "Xét tính chất vật lí của amine ở điều kiện thường.",
+        "table_html": null,
+        "items": {
+          "a": "Có bốn amine thể khí là methylamine, ethylamine, dimethylamine, propylamine.",
+          "b": "Các amine có số carbon lớn thường tan tốt trong nước do tạo liên kết hydrogen với nước.",
+          "c": "Amine có nhiệt độ sôi cao hơn so với hydrocarbon có cùng số nguyên tử carbon.",
+          "d": "Aniline là chất lỏng, ít tan trong nước."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Xét các phát biểu về amine.",
+        "table_html": null,
+        "items": {
+          "a": "Methylamine và ethylamine là những chất khí ở điều kiện thường.",
+          "b": "Aniline là chất lỏng ở điều kiện thường.",
+          "c": "Methylamine tan tốt trong nước, còn aniline ít tan.",
+          "d": "Trimethyl amine có mùi tanh đặc trưng của cá."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Tương tự ammonia, amine thể hiện tính base yếu.",
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch methylamine, ethylamine, aniline đều làm đổi màu quỳ tím.",
+          "b": "Các amine đều tác dụng được với dung dịch HCl tạo thành muối ammonium.",
+          "c": "Khi cho methylamine tác dụng với dung dịch FeCl3 thấy xuất hiện kết tủa nâu đỏ.",
+          "d": "Tính base tăng dần theo thứ tự: methylamine, ammonia, aniline."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 12,
+        "question": "Xét 3 thí nghiệm minh họa tính base của amine. TN1: Đĩa thủy tinh TN2: Ống nghiệm (1) TN3: Ống nghiệm (2) Bước 1 Đặt vào mẩu giấy quỳ tím. Lấy 2 mL dung dịch CH3NH2 và nhỏ thêm vài giọt phenolphthalein. Lấy khoảng 1 mL dung dịch FeCl3. Bước 2 Nhỏ vài giọt dung dịch CH3NH2 vào mẩu giấy quỳ tím. Nhỏ từ từ 2 mL dung dịch HCl vào, lắc đều. Nhỏ từ từ khoảng 3 mL dung dịch CH3NH2 vào, lắc đều.",
+        "table_html": null,
+        "items": {
+          "a": "Thí nghiệm 1 thấy quỳ tím chuyển sang màu xanh.",
+          "b": "Thí nghiệm 2 thấy dung dịch từ không màu chuyển sang màu hồng.",
+          "c": "Thí nghiệm 3 thấy xuất hiện kết tủa nâu đỏ.",
+          "d": "Nếu thay CH3NH2 bằng C6H5NH2 (C6H5-: phenyl) thì hiện tượng cả ba thí nghiệm trên không đổi."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Thí nghiệm tạo phức của methylamine: - Bước 1: Cho khoảng 2 mL dung dịch CuSO4 0,1 M vào ống nghiệm. - Bước 2: Thêm từ từ dung dịch methylamine 0,1 M vào ống nghiệm, lắc đều.",
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thu được kết tủa xanh lam.",
+          "b": "Sau bước 2 thu được dung dịch trong suốt, không màu.",
+          "c": "Nếu thay methylamine bằng ethylamine thì hiện tượng quan sát được sau bước 2 không đổi.",
+          "d": "Phản ứng trên thể hiện tính base của methylamine."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Xét phản ứng của amine với nitrous acid.",
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các amine đều có khả năng phản ứng với nitrous acid để tạo alcohol và giải phóng N2.",
+          "b": "Aniline tác dụng được với nitrous acid ở nhiệt độ thấp (0 – 5oC) tạo alcohol và giải phóng N2.",
+          "c": "Phản ứng trên thể hiện tính khử của amine.",
+          "d": "Để nhận biết methylamine và dimethylamine ta có thể dùng nitrous acid."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Thí nghiệm phản ứng của aniline với nước bromine.",
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thấy xuất hiện kết tủa trắng.",
+          "b": "Sau bước 2 thấy xuất hiện kết tủa trắng, dung dịch mất màu.",
+          "c": "Sản phẩm hữu cơ tạo thành sau bước 2 có tên gọi là 2, 4, 6 – tribromoaniline.",
+          "d": "Phản ứng trên chứng tỏ ảnh hưởng của nhóm NH2 đến vòng benzene trong aniline."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Các phát biểu về tính chất hoá học của dung dịch aniline:",
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch aniline làm quỳ tím chuyển sang màu xanh.",
+          "b": "Dung dịch aniline tạo kết tủa trắng khi thêm vào nước bromine.",
+          "c": "Aniline phản ứng với HCl tạo phenylammonium chloride.",
+          "d": "Aniline phản ứng với HNO2 tạo muối phenyldiazonium."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Trong phòng thí nghiệm, aniline có thể được điều chế từ benzene theo sơ đồ gồm ba giai đoạn được đánh số (1), (2) và (3) như sau: C6H6 3 2 4HNO /H SO (1) + -> C6H5NO2 Fe/HCl (2) -> C6H5NH3Cl NaOH (3) + -> C6H5NH2 Trong một thí nghiệm tổng hợp aniline theo sơ đồ trên, từ 15,0 mL benzene (khối lượng riêng bằng 0,878 g mL⁻¹) thu được 12,25 gam aniline. Biết các chất vô cơ trong thí nghiệm được lấy dư. Hiệu suất của quá trình tổng hợp aniline từ benzene là h%.",
+        "table_html": null,
+        "items": {
+          "a": "Giá trị của h là 78,0. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười)",
+          "b": "Trong phản ứng ở giai đoạn (3), ion C6H5NH3+ là một acid theo thuyết Brønsted-Lowry.",
+          "c": "Trong phản ứng với Fe/HCl ở giai đoạn (2), C6H5NO2 đóng vai trò là chất oxi hóa.",
+          "d": "Vì mật độ electron trên vòng benzene lớn nên phản ứng giữa HNO3/H2SO4 (đặc) với benzene ở giai đoạn (1) thuộc loại phản ứng cộng electrophile vào nhân thơm."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Xét ứng dụng và điều chế amine.",
+        "table_html": null,
+        "items": {
+          "a": "Methylamine là nguyên liệu quan trọng để tổng hợp phẩm nhuộm, dược phẩm hay polymer.",
+          "b": "Một số diamine dùng làm nguyên liệu tổng hợp polymer như hexamethylenediamine (H2N – (CH2)6 – NH2) được sử dụng để tổng hợp nylon-6,6.",
+          "c": "Alkylamine được điều chế từ ammonia và dẫn xuất halogen.",
+          "d": "Aniline và các arylamine thường được điều chế bằng cách khử hợp chất nitro tương ứng bởi một số kim loại (Zn, Fe, …) trong dung dịch HCl."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Naftifine là một chất có tác dụng chống nấm. Naftifine có cấu tạo như hình dưới:",
+        "table_html": null,
+        "items": {
+          "a": "Naftifine là amine bậc ba.",
+          "b": "Naftifine thuộc loại arylamine.",
+          "c": "Tổng số nguyên tử carbon trong naftifine là 20.",
+          "d": "Naftifine có thể tác dụng với hydrochloric acid tạo thành muối."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "Cấu tạo naftifine: N(CH3)(CH2-CH=CH-C6H5)(CH2-naphthyl) (C21H21N, amine bậc 3, không phải arylamine)."
+      },
+      {
+        "id": 20,
+        "question": "Ephedrine được sử dụng với hàm lượng nhất định trong các loại thuốc điều trị cảm và dị ứng có công thức ở dưới đây: Ephedrine có mùi tanh và dễ bị oxi hoá trong không khí, do đó người ta thường hạn chế sử dụng trực tiếp. Ephedrine hydrochloride khó bị oxi hoá, không mùi và vẫn giữ được hoạt tính của hợp chất được tạo thành khi cho ephedrine tác dụng với acid tương ứng.",
+        "table_html": null,
+        "items": {
+          "a": "Ephedrine là amine bậc hai.",
+          "b": "Ephedrine có công thức phân tử là C10H15ON",
+          "c": "Ephedrine có khả năng tác dụng với dung dịch NaOH.",
+          "d": "Ephedrine hydrochloride được tạo thành khi cho Ephedrine tác dụng với dung dịch HCl."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Melamine là một hợp chất hữu cơ có hàm lượng nitrogen cao, chính vì vậy mà thường được nhà sản xuất thêm vào sữa để làm tăng hàm lượng protein biểu kiến trong sữa. Tuy nhiên, melamine xâm nhập vào cơ thể lâu ngày sẽ dẫn đến tác hại về sinh sản, sỏi bàng quang hoặc suy thận và sỏi thận, có thể gây ung thư bàng quang. Bộ Y tế đã ban hành Quyết định 38/2008/QĐ-BYT về việc quy định mức giới hạn tối đa nhiễm chéo melamine trong thực phẩm, theo đó lượng melamine có trong các chế phẩm sữa cho trẻ em dưới 36 tháng tuổi không vượt quá 1mg/kg thực phẩm (tương đương với 1 ppm). Trong công nghiệm, melamine được điều chế từ phân đạm urea như sau theo quy trình sau: (1) (NH2)2CO → HCNO + NH3 (2) 6HCNO → Melamine + 3CO2",
+        "image": "quizzes/images/c3_113_p9_q21.png",
+        "table_html": null,
+        "items": {
+          "a": "Melamine có công thức phân tử là C3H6N6.",
+          "b": "Melamine là một base hữu cơ.",
+          "c": "Melamine khi tác dụng với base trong máu tạo ra muối kết tủa là nguyên nhân gây sỏi ở thận và bàng quang.",
+          "d": "Để điều chế 1 tấn melamine (hiệu suất 50%) cần 7,14 tấn urea."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Vị tanh của cá, đặc biệt là cá mè, là do các amine gây ra, trong đó có amine X. Phân tích nguyên tố đối với X thu được kết quả: %C = 61,02%; %H = 15,25%; %N = 23,73% (về khối lượng). Từ phổ khối lượng, xác định được phân tử khối của X bằng 59. Bằng các phương pháp khác, thấy phân tử X có cấu trúc đối xứng cao.",
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của X là C3H9N.",
+          "b": "Tên của X là propylamine.",
+          "c": "Công thức cấu tạo của X là (CH3)3N.",
+          "d": "Khi cho dung dịch nitrous acid vào dung dịch X thấy có khí nitrogen thoát ra."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 23,
+        "question": "Khi nghiên cứu về tính base của amine, học sinh Minh cho rằng amine có tính base trong trong dung môi là nước, học sinh Vy lại cho rằng amine có tính base ngay cả khi không có dung môi. - Để chứng minh amine có tính base trong môi trường nước, Minh đã làm thí nghiệm sau: + Bước 1: Lấy 5 mL dung dịch CH3NH2 vào ống nghiệm, thêm tiếp vào ống nghiệm 1 giọt dung dịch phenolphthalein. + Bước 2: Thêm tiếp dung dịch HCl vào ống nghiệm đến khi dung dịch trong suốt. - Để chứng minh amine có tính base ngay cả khi không có dung môi, Vy đã làm thí nghiệm bằng cách cho 2 lọ đều mở nắp chứa dung dịch CH3NH2 đặc và HCl đặc lại gần nhau, thì thấy có khói trắng xuất hiện.",
+        "table_html": null,
+        "items": {
+          "a": "Ở thí nghiệm của bạn Minh, sau bước 1 dung dịch chuyển sang màu xanh.",
+          "b": "Ở thí nghiệm của bạn Minh, chỉ cần tới bước 1 cũng chứng minh được CH3NH2 có tính base.",
+          "c": "Khói trắng xuất hiện trong thí nghiệm của bạn Vy có công thức là CH3NH3Cl.",
+          "d": "Thí nghiệm của bạn Vy chứng minh được ngay cả không có dung môi nước CH3NH2 cũng có tính base."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Bên đây là sơ đồ để tách hỗn hợp amine béo (RNH2) và phenol (ArOH). Giả sử các chất trên không tan trong nước nhưng tan trong diethyl ether. Hỗn hợp này được tách thành các phần A, B.",
+        "image": "quizzes/images/c3_113_p9_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Chất A là phenol.",
+          "b": "Dung môi diethyl ether được thêm vào các bước cùng với dung môi nước nhằm mục đích hòa tan HCl và NaOH.",
+          "c": "Quy trình tách trên dựa trên cở sở của phương pháp kết tinh.",
+          "d": "Có thể áp dụng quy trình tách này cho hỗn hợp gồm chất béo tristearin và phenol."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Melamine là hợp chất hữu cơ tan ít trong nước, kết dính tốt được dùng trong chế tạo keo dính, nội thất. Một số cơ sở sản xuất sữa thường thêm melamine vào sản phẩm để tạo hàm lượng đạm giả trong sữa, gây nguy hại đến sức khỏe. Bê bối sữa nghiêm trọng năm 2008 đã xảy ra với người tiêu dùng Trung Quốc, khoảng 300.000 trẻ em bị đầu độc khi các nhà cung cấp bổ sung melamine vào sữa bột để tăng chỉ số hàm lượng protein trong các cuộc kiểm tra. Melamine có công thức cấu tạo như hình bên. N N N NH2NH2 NH2 Melamine",
+        "table_html": null,
+        "items": {
+          "a": "Một phân tử melamine có công thức đơn giản nhất là CH2N2 và có 15 liên kết sigma (σ).",
+          "b": "Melanine được dùng như một loại keo để sản xuất giấy trang trí phủ melamine (một loại vật liệu quan trọng trong ngành gỗ công nghiệp với ưu điểm màu sắc phong phú, bền màu, chống thấm nước,…).",
+          "c": "Melamine thuộc loại arylamine và có tính base.",
+          "d": "Muốn tăng 1 độ đạm (1 g nitrogen) cho sữa tươi thì phải thêm vào 1 lít sữa khoảng 1500 mg melamine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 26,
+        "question": "Trong phòng thí nghiệm, aniline được điều chế từ nitrobenzene qua hai giai đoạn chính được thể hiện trong sơ đồ bên dưới. Sn HCl,t NaOH 6 5 2 6 5 3 6 5 2(1) (2)C H NO C H NH Cl C H NH + + + -> -> Aniline sau khi được điều chế từ giai đoạn (2) sẽ tiếp tục được tinh chế như mô tả trong hình bên. Từ 10 mL nitrobenzene ( 1D 1,20 g mL−= ) ban đầu và các hóa chất khác lấy dư, cuối cùng thu được 5,93 g aniline. Hiệu suất cùa quá trình tồng hợp aniline là %h .",
+        "image": "quizzes/images/c3_113_p10_q26.png",
+        "table_html": null,
+        "items": {
+          "a": "Dụng cụ X trong hình bên có tên gọi là ống dẫn khí.",
+          "b": "Trong giai đoạn (1), nitrobenzene đóng vai trò là chất khử.",
+          "c": "Trong giai đoạn (2), cation 6 5 3C H NH + đóng vai trò là một acid Bronsted do chất này nhường H+ để trờ thành aniline.",
+          "d": "Giá trị cùa h là 65, 4% (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười)."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 27,
+        "question": "Paracetamol là loại thuốc giảm đau, hạ nhiệt phổ biến. Quy trình tổng hợp paracetamol trong công nghiệp từ nguyên liệu đầu phenol như sau:",
+        "table_html": null,
+        "items": {
+          "a": "Paracetamol có chứa nhóm chức amide trong phân tử",
+          "b": "Sản phẩm trung gian ở giai đoạn (2) có tính lưỡng tính.",
+          "c": "Trên phổ hồng ngoại của phenol, tín hiệu ở 1220 cm-1 đặc trưng cho liên kết O-H.",
+          "d": "Do có nhóm –OH có khả năng tạo liên kết hydrogen với nước nên paracetamol tan rất tốt trong nước ngay cả với nước lạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "Đề gốc bị mất hình sơ đồ tổng hợp paracetamol; tín hiệu 1220 cm-1 là C-O."
+      },
+      {
+        "id": 28,
+        "question": "Trong công nghiệp, một hợp chất màu azo Y dùng để nhuộm vải được sản xuất theo quy trình sau:",
+        "table_html": null,
+        "items": {
+          "a": "Sản phẩm hữu cơ tạo thành ở phản ứng (1) là hợp chất tan tốt trong nước.",
+          "b": "Phản ứng (2) chứng minh aniline có tính base mạnh hơn NaOH.",
+          "c": "Phản ứng (3) tạo thành hợp chất hữu cơ X có nhóm -OH và giải phóng khí nitrogen.",
+          "d": "Biết hiệu suất toàn bộ quá trình theo sơ đồ trên là 70%. Để sản xuất 500 kg hợp chất màu Y thì khối lượng nitrobenzene cần sử dụng là 444 kg. (Kết quả được làm tròn đến hàng đơn vị)."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "Đề gốc bị mất hình sơ đồ tổng hợp phẩm màu azo Y."
+      },
+      {
+        "id": 29,
+        "question": "Benzylamine được sử dụng làm tiền chất trong tổng hợp hữu cơ. Benzylamine được điều chế từ ammonia và CxHyBr theo phản ứng: CxHyBr + NH3 -> C6H5CH2NH2 + HBr",
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tử nitrogen trong phân tử benzylamine có cặp electron hóa trị chưa liên kết.",
+          "b": "Oxi hóa benzylamine bằng hydrogen chloride thu được benzylamine hydrochloride.",
+          "c": "CxHyBr được tổng hợp từ phản ứng của benzene với bromine có mặt FeBr3 làm xúc tác.",
+          "d": "Benzylamine phản ứng với nitrous acid ở nhiệt độ thấp (0 – 5 °C) sinh ra muối diazonium."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Khi có nhóm thế ở vị trí para, aniline phản ứng với bromine theo hướng phức tạp hơn: 4-aminobenzenesulfonic acid (sulfanilic acid) phản ứng với 2 mol bromine ở 0˚C, và với 3 mol ở 20-25˚C theo sơ đồ sau: Bromo hoá sulfanilic acid ở 0˚C: Bromo hoá sulfanilic acid ở 20-25˚C: Để xác định hàm lượng của sulfapyridine (hình dưới), một trong những kháng sinh sulfanilamide đầu tiên, người ta thêm một lượng dư potassium bromide, 10,0 mL dung dịch potassium bromate 1,00 M và acid vào dung dịch cần chuẩn trong bình dung tích đủ 100,0 mL ở 22 oC. Đậy nút kín bình bằng van, 5 phút sau lấy 10,0 mL ra và xử lí với lượng dư KI, sau đó chuẩn độ bằng dung dịch thiosulfate 0,100 M. Biết rằng sulfapyridine bị bromo hoá tương tự sulfanilic acid, và phản ứng diễn ra tuân theo tỉ lệ phản ứng. Cho sơ đồ của một số phản ứng diễn ra trong quy trình: KBrO3 + KBr + H2SO4 → Br2 + K2SO4 + H2O I2 + Na2S2O3 → NaI + Na2S4O6 Cho công thức cấu tạo của Sulfapyridine:",
+        "image": "quizzes/images/c3_113_p11_q30.png",
+        "table_html": null,
+        "items": {
+          "a": "Sulfapyridine có công thức phân tử là C11H11N3O2S",
+          "b": "Bromo hoá sulfanilic ở ở 22 oC thu được kết tủa trắng.",
+          "c": "Khi chuẩn độ bằng dung dịch thiosulfate ta nên cho chất chỉ thị hồ tinh bột từ trước khi nhỏ Na2S2O3 vào sau đó chuẩn độ cho đến khi màu xanh mất hẳn và dung dịch không màu bền trong 30 giây",
+          "d": "Nếu thể tích dung dịch thiosulfate đã dùng là 18,0 mL thì khối lượng ban đầu của sulfapyridine là 1743 mg (Kết quả được làm tròn đến hàng đơn vị)"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các amine: (1) CH3NH2, (2) CH3NH3Cl, (3) (NH2)2CO, (4) CH3NHCH3, (5) CH3CH2NH2, (6) NH2CH2NH2, (7) (CH3)3N, (8) C6H5NH2 (aniline). Hãy sắp xếp các chất là amine bậc một trong các chất trên theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "1568"
+      },
+      {
+        "id": 2,
+        "question": "Cho các amine: (1) methylamine, (2) dimethylamine, (3) phenylamine, (4) trimethylamine, (5) propylamine. Hãy sắp xếp các chất là alkylamine trong các chất trên theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "1245"
+      },
+      {
+        "id": 3,
+        "question": "Số đồng phân amine có công thức C3H9N là bao nhiêu?",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Số đồng phân amine có công thức C4H11N là bao nhiêu?",
+        "table_html": null,
+        "answer": "8"
+      },
+      {
+        "id": 5,
+        "question": "Có tổng số bao nhiêu đồng phân cấu tạo amine bậc 1 và bậc 2 ứng với công thức phân tử C4H11N?",
+        "table_html": null,
+        "answer": "7"
+      },
+      {
+        "id": 6,
+        "question": "Số đồng phân amine bậc ba có công thức C5H13N là bao nhiêu?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 7,
+        "question": "Cho các amine: (1) methylamine, (2) ethylamine, (3) propylamine, (4) dimethylamine, (5) diethylamine. Hãy sắp xếp các amine thể khí điều kiện thường trong các chất trên theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 8,
+        "question": "Cho các dung dịch amine: (1) methylamine, (2) ethylamine, (3) phenylamine, (4) dimethylamine. Hãy sắp xếp các dung dịch đổi màu quỳ tím thành xanh theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 9,
+        "question": "Nhỏ dung dịch của mỗi chất (1) methylamine, (2) ethylamine, (3) ammonia, (4) aniline vào các mẩu giấy quỳ tím riêng rẽ. Hãy sắp xếp các trường hợp mẩu giấy quỳ tím bị chuyển thành màu xanh theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "123"
+      },
+      {
+        "id": 10,
+        "question": "Cho methylamine lần lượt tác dụng với (1) dung dịch HCl, (2) dung dịch FeCl3, (3) dung dịch NaOH, (4) dung dịch Br2, (5) HNO2. Hãy sắp xếp các trường hợp xảy ra phản ứng theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "125"
+      },
+      {
+        "id": 11,
+        "question": "Cho aniline lần lượt tác dụng với (1) dung dịch HCl, (2) dung dịch NaOH, (3) dung dịch Br2, (4) HNO2/HCl. Hãy sắp xếp các trường hợp xảy ra phản ứng theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 12,
+        "question": "Cho các phát biểu sau: (1) Aniline là chất khí, ít tan trong nước. (2) Amine C3H9N là alkylamine, có đồng phân amine bậc 1, 2, 3. (3) Methylamine và ethylamine có khả năng hòa tan được Cu(OH)2 ở điều kiện thường tạo dung dịch xanh lam. (4) Aniline tác dụng với nước bromine tạo thành kết tủa trắng. (5) Methylamine và aniline đều tác dụng được với nitrous acid tạo alcohol và giải phóng khí N2. Hãy sắp xếp các phát biểu đúng trong các phát biểu trên theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "234"
+      },
+      {
+        "id": 13,
+        "question": "Nicotine là một chất gây nghiện, chất độc thần kinh có trong cây thuốc lá. Nicotine chiếm 0,6 đến 3% trọng lượng của cây thuốc lá khô. Công thức cấu tạo của nicotine cho như hình bên. Cho các phát biểu sau: (1) Nicotine có công thức phân tử là C10H14N2. (2) Nicotine có tính lưỡng tính. (3) Trong một phân tử nicotin có 3 liên kết π. (4) Nicotine có phản ứng với dung dịch HCl. (5) Nicotine thuộc loại amine thơm có chứa vòng benzene. Hãy sắp xếp các phát biểu đúng trong các phát biểu trên theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": "quizzes/images/c3_113_p12_q13.png",
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 14,
+        "question": "Ethambutol (có công thức cấu tạo như hình bên) là một loại thuốc kháng sinh, có tác dụng trong điều trị các bệnh nhiễm trùng do vi khuẩn. Ethambutol thường được sử dụng kết hợp với các loại thuốc khác để điều trị bệnh lao. 1) Ethambutol có công thức phân tử là C9H22O2N2. 2) Ethambutol có 2 chức amine bậc hai. 3) Ethambutol có phản ứng với NaOH theo tỉ lệ mol tương ứng là 1 : 2. 4) Ethambutol có phản ứng với CuO nung nóng cho sản phẩm có chứa nhóm chức aldehyde. 5) Ethambutol là hợp chất hữu cơ tạp chức. Hãy liệt kê số nhận định đúng theo thứ tự tăng dần. (ví dụ: 24, 134…)",
+        "image": "quizzes/images/c3_113_p13_q14.png",
+        "table_html": null,
+        "answer": "245"
+      },
+      {
+        "id": 15,
+        "question": "Con người không phải là loài đầu tiên sử dụng chiến tranh hóa học. Nhiều loài kiến có thể tiêm formic acid khi chúng cắn, và formic acid làm tăng đáng kể cơn đau do vết cắn (formica là từ tiếng Latin có nghĩa là kiến). Kiến lửa hung dữ, một chi kiến xâm chiếm miền Nam Hoa Kỳ từ Argentina vào những năm 1920, đã khuếch đại mức độ chiến tranh hóa học bằng cách tạo ra một hợp chất thậm chí còn độc hơn, solenopsin, là một amine vòng. Solenopsin là một phân tử kỵ nước hòa tan qua lớp biểu bì sáp (chứa chủ yếu hydrocarbon, lipid) của các loài kiến khác và là một chất độc thần kinh mạnh. Kiến lửa có thể phun solenopsin vào kiến của các loài khác và giết chúng bằng chất độc của chúng. Trung bình mỗi lần phóng độc, kiến lửa tiết ra 6.10-3 cm3 solenopsin (khối lượng riêng D=0,821 g/cm³). Kiến điên Tawny, một loài kiến xâm lược hung dữ khác từ Argentina, đã xâm chiếm miền nam Hoa Kỳ gần đây và đã chiếm giữ lãnh thổ của kiến lửa. Trong các trận chiến giữa kiến lửa và kiến điên, kiến điên bị phun chất độc thần kinh của kiến lửa, nhưng chúng rút lui và tiết ra formic acid từ đầu bụng và chải chuốt bản thân bằng formic acid. Sau đó, chúng quay trở lại chiến đấu, dường như không bị ảnh hưởng bởi việc tiếp xúc với chất độc thần kinh của kiến lửa. Formic acid ngăn chặn tác dụng của solenopsin như thế nào? Giải thích đơn giản nhất là formic acid trung hòa nhóm amine của solenopsin về mặt hóa học, tạo thành muối ion ammonium không thấm/tan trong lớp biểu bì kỵ nước của kiến. Do đó, dạng ion của solenopsin không bao giờ xâm nhập vào bên trong kiến điên và chúng có thể chiến đấu với kiến lửa mà hầu như không bị ảnh hưởng bởi chất độc thần kinh. Kiến điên thực tế đã chiếm lãnh thổ của kiến lửa ở miền Nam Hoa Kỳ, điều chưa từng được quan sát thấy trước đây. Đây là một ví dụ tuyệt vời về cách hóa học giúp làm sáng tỏ hành vi và sinh thái của động vật. Cho các phát biểu sau: (1) Solenopsin là một arylamine (2) Solenopsin là một amine bậc hai. (3) Solenopsin có 35 nguyên tử hydrogen trong phân tử. (4) Solenopsin là một phân tử kỵ nước, được giải thích là do nhóm chức amine không tạo liên kết hydrogen với nước. (5) Formic acid trung hòa nhóm amine của solenopsin về mặt hóa học, tạo thành muối ion ammonium không thấm/tan trong lớp biểu bì kỵ nước của kiến khiến cho kiến điên chống lại được nọc độc của kiến lửa. (6) Trung bình mỗi lần phóng độc, kiến lửa tiết ra khoảng 1,1725.1019 phân tử solenopsin (7) Lượng fomic acid cần để trung hòa hết lượng nọc độc solenopsin có trong một lần bị kiến lửa đốt là 0,896 mg (làm tròn tới hàng phần nghìn) Tổng số thứ tự phát biểu đúng là?",
+        "image": "quizzes/images/c3_113_p13_q15.png",
+        "table_html": null,
+        "answer": "23"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

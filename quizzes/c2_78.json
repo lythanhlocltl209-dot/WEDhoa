@@ -1,0 +1,348 @@
+{
+  "lesson_id": "c2_78",
+  "section": "c2",
+  "title": "Dạng toán chương 2-BÀI TOÁN VẬN DỤNG CAO CARBOHYDRATE",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part3": [
+      {
+        "id": "d1_1",
+        "question": "Để tráng một số lượng gương soi có diện tích bề mặt 0,35 m² với độ dày 0,1 μm người ta đun nóng dung dịch chứa 26,77 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm³, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được khoảng",
+        "image": "quizzes/images/c2_78_p5_q1.png",
+        "table_html": null,
+        "answer": "70",
+        "extra_images": [
+          "quizzes/images/c2_78_p7_q1.png"
+        ]
+      },
+      {
+        "id": "d1_2",
+        "question": "Một gương soi ở các nhà vệ sinh hình tròn có đường kính 40cm. Để tráng 200 tấm gương soi có diện tích bề mặt như trên với độ dày 0,2 μm người ta đun nóng dung dịch chứa m gam glucose 5% với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm³, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Xác định giá trị của m (làm tròn đến phần nguyên).",
+        "image": "quizzes/images/c2_78_p1_q2.png",
+        "table_html": null,
+        "answer": "1099",
+        "extra_images": [
+          "quizzes/images/c2_78_p7_q2.png"
+        ]
+      },
+      {
+        "id": "d1_3",
+        "question": "Gương chiếu hậu ô tô, gương cầu lồi kích thước 16x26cm. Để tráng một số lượng gương soi có diện tích bề mặt như trên với độ dày 0,1 μm người ta đun nóng dung dịch chứa 26,77 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm³, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được khoảng",
+        "image": "quizzes/images/c2_78_p1_q3.png",
+        "table_html": null,
+        "answer": "589",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q3.png"
+        ]
+      },
+      {
+        "id": "d1_4",
+        "question": "Một ruột phích có diện tích bề mặt là 0,35 m2. Để tráng được 2000 ruột phích như trên với độ dày lớp bạc là 0,1 m thì cần dùng m gam glucose 10% tác dụng với lượng dư dung dịch AgNO3 trong NH3. Biết hiệu suất phản ứng tráng bạc là 75% và khối lượng của bạc là 10,49 g/cm3. Giá trị của m gần nhất với giá trị nào sau đây?",
+        "image": "quizzes/images/c2_78_p1_q4.png",
+        "table_html": null,
+        "answer": "8159",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q4.png"
+        ]
+      },
+      {
+        "id": "d1_5",
+        "question": "Một ruột phích có diện tích bề mặt là 0,35 m2. Để tráng được a ruột phích như trên với độ dày lớp bạc là 0,1 m thì cần dùng 8160 gam glucose 10% tác dụng với lượng dư dung dịch AgNO3 trong NH3. Biết hiệu suất phản ứng tráng bạc là 75% và khối lượng của bạc là 10,49 g/cm3. Giá trị của a gần nhất với giá trị nào sau đây?",
+        "image": "quizzes/images/c2_78_p2_q5.png",
+        "table_html": null,
+        "answer": "2000",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q5.png"
+        ]
+      },
+      {
+        "id": "d1_6",
+        "question": "Tiến hành sản xuất rượu vang bằng phương pháp lên men rượu với nguyên liệu là 33,6 kg quả nho tươi (chứa 15% glucose về khối lượng), thu được V lít rượu vang 13,8°. Biết khối lượng riêng của ethyl alcohol là 0,8 g/ml. Giả thiết trong thành phần quả nho tươi chỉ có glucose bị lên men rượu; hiệu suất toàn bộ quá trình sản xuất là 60%. Giá trị của V là",
+        "image": "quizzes/images/c2_78_p9_q6.png",
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": "d1_7",
+        "question": "Tiến hành sản xuất 1,5 triệu chai rượu vang 13,8° dung tích 750mL bằng phương pháp lên men rượu với nguyên liệu là m tấn quả nho tươi (chứa 15% glucose về khối lượng). Biết khối lượng riêng của ethyl alcohol là 0,8 g/ml. Giả thiết trong thành phần quả nho tươi chỉ có glucose bị lên men rượu; hiệu suất toàn bộ quá trình sản xuất là 60%. Giá trị của m là Rượu vang 750mL",
+        "image": null,
+        "table_html": null,
+        "answer": "2700"
+      },
+      {
+        "id": "d1_8",
+        "question": "Một mẫu glucose có chứa 3% tạp chất được lên men alcohol với hiệu suất 45% thì thu được 2 lít alcohol 46o. Biết khối lượng riêng của alcohol nguyên chất là 0,8 g/mL, khối lượng mẫu glucose đã dùng là m kg. Hãy xác định giá trị m?",
+        "image": null,
+        "table_html": null,
+        "answer": "3,30"
+      },
+      {
+        "id": "d1_9",
+        "question": "Cho 2,5 kg glucose chứa 20% tạp chất lên men thành alcohol. Tính thể tích alcohol 40o thu được là V lít, biết alcohol nguyên chất có khối lượng riêng 0,8 g/mL và trong quá trình chế biến, alcohol bị hao hụt mất 10%. Tính giá trị V ?",
+        "image": null,
+        "table_html": null,
+        "answer": "2,87"
+      },
+      {
+        "id": "d1_10",
+        "question": "Tiến hành lên men 4,8 kg dung dịch glucose nồng độ a%, thu được 4,6 lít dung dịch alcohol ethylic 12o. Biết khối lượng riêng của ethyl alcohol là 0,8 g/mL và hiệu suất toàn bộ quá trình lên men là 90%. Giá trị của a là",
+        "image": null,
+        "table_html": null,
+        "answer": "20,0"
+      },
+      {
+        "id": "d1_11",
+        "question": "Trong y học, glucose làm thuốc tăng lực cho người bệnh, dễ hấp thu và cung cấp khá nhiều năng lượng. Dung dịch glucose 5% có khối lượng riêng là 1,02 g/ml, phản ứng oxi hóa 1 mol glucose tạo thành CO2 và H2O tỏa ra một nhiệt lượng là 2803 kJ. Một người bệnh được truyền một chai chứa 250 ml dung dịch glucose 5%. Năng lượng tối đa từ phản ứng oxi hóa hoàn toàn glucose mà bệnh nhân đó có thể nhận được là a kJ (làm tròn đến phần nguyên).",
+        "image": null,
+        "table_html": null,
+        "answer": "199"
+      },
+      {
+        "id": "d1_12",
+        "question": "Phản ứng tổng hợp glucose của cây xanh có phương trình hóa học: 6CO2 + 6H2O + 675 kcal -> C6H12O6 + 6O2 Giả sử, trong một phút, mỗi cm2 lá xanh hấp thụ 0,60 cal của năng lượng mặt trời và chỉ có 20% được dùng vào việc tổng hợp glucose. Một cây có 20 lá xanh, có diện tích trung bình của mỗi lá là 12 cm2. Thời gian cần thiết để cây tổng hợp được 0,36 gam glucose là a phút. Xác định giá trị của a?",
+        "image": null,
+        "table_html": null,
+        "answer": "46,9"
+      },
+      {
+        "id": "d1_13",
+        "question": "Cho m kg nước quả nho chứa 15% glucose lên men cho ta 100 lít rượu vang 10o. Biết hiệu suất lên men đạt 95%, ethyl alcohol nguyên chất có khối lượng riêng 0,8g/mL. Tính giá trị của m ? (làm tròn số đến phần nguyên).",
+        "image": null,
+        "table_html": null,
+        "answer": "110"
+      },
+      {
+        "id": "d1_14",
+        "question": "Giả thiết phản ứng tổng hợp glucose ở cây lương thực như sau: o 2 2 6 12 6 2 r 2986CO 6H O C H O 6O H 2800kJasmt chlorophyll+ -> +   = Trung bình mỗi phút, 1 m2 mặt đất nhận được từ Mặt Trời 60 kJ nhưng chỉ 1% được hấp thụ ở quá trình quang hợp. Khối lượng glucose tổng hợp được trong 7 giờ trên 1 sào (360 m2) trồng cây lương thực là bao nhiêu gam?",
+        "image": null,
+        "table_html": null,
+        "answer": "5832"
+      },
+      {
+        "id": "d1_15",
+        "question": "Để tạo được 1 mol glucose từ sự quang hợp của cây xanh thì cần cung cấp năng lượng là 2 813kJ 6CO2 + 6H2O + 2 813kJ asmt chlorophyll -> C6H12O6 + 6O2 Giả sử trong một phút, 1cm2 bề mặt lá xanh hấp thu năng lượng mặt trời để dùng cho sự quang hợp là 0,2J. Một cây xanh có diện tích lá xanh có thể hấp thu năng lượng mặt trời là 1m2. Cần thời gian là t (phút) để cây xanh này tạo được 36 gam glucose khi có nắng. Tính giá trị t(làm tròn đến phần nguyên).",
+        "image": null,
+        "table_html": null,
+        "answer": "281"
+      },
+      {
+        "id": "d1_16",
+        "question": "Phản ứng quang hợp glucose trong cây xanh như sau: 6CO2 + 6H2O → C6H12O6 + 6O2 ( o r 298H = 2813 kJ). Nếu trong một phút, mỗi cm2 bề mặt trái đất nhận được khoảng 2,09J năng lượng mặt trời thì cần bao nhiêu thời gian (phút) để 10 lá xanh với diện tích mỗi lá là 10 cm2 tạo ra được 1,8 gam glucose. Biết năng lượng mặt trời chỉ sử dụng 10% vào phản ứng tổng hợp glucose.",
+        "image": null,
+        "table_html": null,
+        "answer": "1346"
+      },
+      {
+        "id": "d1_17",
+        "question": "Trong y học, glucose làm thuốc tăng lực cho người bệnh, dễ hấp thu và cung cấp khá nhiều năng lượng. Phản ứng oxi hóa glucose tạo thành CO2 và H2O cung cấp năng lượng cho cơ thể. Một người bệnh được truyền hai chai chứa 250 ml dung dịch glucose 5%. Tính năng lượng tối đa bệnh nhân nhận được từ các chai truyền glucose đó. Biết nhiệt tạo thành của glucose C6H12O6, CO2 và H2O lần lượt là –1 271 kJ/mol, –393,5 kJ/mol và – 285,8 kJ/mol; dung dịch glucose 5% có khối lượng riêng là 1,019 g/ml.",
+        "image": null,
+        "table_html": null,
+        "answer": "397,0"
+      },
+      {
+        "id": "d1_18",
+        "question": "Cần dùng m kg glucose 15% cần lên men để sản xuất 100 L cồn y tế 70°, biết hiệu suất của quá trình lên men là 80%, khối lượng riêng của ethanol là 0,789 g/mL.Tính giá trị m ? (làm tròn đến phần nguyên).",
+        "image": null,
+        "table_html": null,
+        "answer": "900"
+      },
+      {
+        "id": "d1_19",
+        "question": "Phản ứng quang hợp tạo ra glucose cần được cung cấp năng lượng: 6 CO2 + 6 H2O + 673 kcal asmt chlorophyll -> C6H12O6 + 6 O2 Nếu có một cây xanh với tổng diện tích lá 100 dm2, mỗi dm2 nhận được 3000 cal năng lượng mặt trời trong 1 giờ và chỉ có 10% năng lượng đó tham gia phản ứng tổng hợp glucose, thì trong 10 giờ có bao x gam glucose được tạo thành. Xác định giá trị của x (làm tròn một chữ số thập phân). DẠNG 2: SACCHAROSE – MALTOSE",
+        "image": null,
+        "table_html": null,
+        "answer": "80,2"
+      },
+      {
+        "id": "d2_1",
+        "question": "Một nhà máy đường sử dụng 60 tấn mía nguyên liệu để ép một ngày. Biết trung bình ép 1 tạ mía thu được 68 kg nước mía với nồng độ đường saccharose là 13%. Sau khi chế biến toàn bộ lượng nước mía này với hiệu suất 90%, thu được m kg đường saccharose. Giá trị của m là",
+        "image": "quizzes/images/c2_78_p5_q1.png",
+        "table_html": null,
+        "answer": "4773,6",
+        "extra_images": [
+          "quizzes/images/c2_78_p7_q1.png"
+        ]
+      },
+      {
+        "id": "d2_2",
+        "question": "Một nhà máy đường sử dụng 80 tấn mía nguyên liệu để ép một ngày. Biết trung bình ép 1 tấn mía thu được 680 kg nước mía với nồng độ đường saccharose là 13%. Sau khi chế biến toàn bộ lượng nước mía này với hiệu suất 90%, thu được đường saccharose và sản xuất được a gói đường kính có khối lượng tịnh 500g trong đó saccharose chiếm 99,5% khối lượng. Xác định giá trị a nghìn gói (làm tròn đến hàng nghìn).",
+        "image": "quizzes/images/c2_78_p1_q2.png",
+        "table_html": null,
+        "answer": "13",
+        "extra_images": [
+          "quizzes/images/c2_78_p7_q2.png"
+        ]
+      },
+      {
+        "id": "d2_3",
+        "question": "Nước mía chiếm 70% khối lượng của cây mía. Lượng saccharose trong nước mía ép là khoảng 20%. Khối lượng saccharose thu được từ 1,0 tấn mía nguyên liệu (cho biết hiệu suất của toàn bộ quá trình là 80%) là m kg. Xác định giá trị m ?",
+        "image": "quizzes/images/c2_78_p1_q3.png",
+        "table_html": null,
+        "answer": "112",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q3.png"
+        ]
+      },
+      {
+        "id": "d2_4",
+        "question": "Thủy phân m gam hỗn hợp X gồm maltose và saccharose có tỉ lệ số mol tương ứng là 3 : 2 và hiệu suất thủy phân lần lượt là 80% và 75% thu được dung dịch Y. Cho Y tác dụng với dung dịch AgNO3 trong NH3 dư, đun nóng thu được 90,72 gam Ag. Giá trị của m là",
+        "image": "quizzes/images/c2_78_p1_q4.png",
+        "table_html": null,
+        "answer": "85,5",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q4.png"
+        ]
+      },
+      {
+        "id": "d2_5",
+        "question": "Đun nóng 34,2 gam maltose trong dung dịch sulfuric acid loãng. Trung hòa dung dịch thu được sau phản ứng bằng dung dịch NaOH rồi cho tác dụng hoàn toàn với dung dịch AgNO3/NH3 dư, đun nóng thu được 37,8 gam Ag. Hiệu suất phản ứng thủy phân maltose là H%. Xác định giá trị của H?",
+        "image": "quizzes/images/c2_78_p2_q5.png",
+        "table_html": null,
+        "answer": "75",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q5.png"
+        ]
+      },
+      {
+        "id": "d2_6",
+        "question": "Thủy phân hoàn toàn 7,02 gam hỗn hợp X gồm glucose và saccharose trong môi trường acid thu được dung dịch Y. Trung hòa acid trong Y sau đó cho thêm dung dịch AgNO3 trong NH3 dư, đun nóng thu được 8,64 gam Ag. Thành phần % khối lượng của glucose trong X là a %. Xác định giá trị a.",
+        "image": "quizzes/images/c2_78_p9_q6.png",
+        "table_html": null,
+        "answer": "51,3"
+      },
+      {
+        "id": "d2_7",
+        "question": "Thủy phân hỗn hợp gồm 0,2 mol saccharose và 0,1 mol maltose một thời gian thu được dung dịch X (hiệu suất phản ứng thủy phân mỗi chất đều là 75%). Khi cho toàn bộ X tác dụng với một lượng dư dung dịch AgNO3 trong NH3 thì lượng Ag thu được là",
+        "image": null,
+        "table_html": null,
+        "answer": "102,6"
+      },
+      {
+        "id": "d2_8",
+        "question": "Hỗn hợp X gồm saccharose và maltose có tỉ lệ về khối lượng tương ứng là 1:2. Thủy phân m gam X trong môi trường acid (hiệu suất phản ứng thủy phân đều đạt 60%), trung hòa dung dịch sau phản ứng sau đó thêm tiếp một lượng dư AgNO3 trong NH3 dư vào thì thu được 95,04 gam kết tủa. Giá trị của m là (làm tròn đến phần nguyên). DẠNG 3. TINH BỘT – CELLULOSE",
+        "image": null,
+        "table_html": null,
+        "answer": "103"
+      },
+      {
+        "id": "d3_1",
+        "question": "Từ 400 gói bột gạo có khối lượng tịnh là 400g (chứa 20% tạp chất trơ) sản xuất được m kg glucose với hiệu suất toàn bộ quá trình là 80%. Giá trị của m là (làm tròn đến phần nguyên).",
+        "image": "quizzes/images/c2_78_p5_q1.png",
+        "table_html": null,
+        "answer": "114",
+        "extra_images": [
+          "quizzes/images/c2_78_p7_q1.png"
+        ]
+      },
+      {
+        "id": "d3_2",
+        "question": "Thủy phân 1kg khoai lang (chứa 20% tinh bột) trong môi trường acid. Nếu hiệu suất phản ứng 75% thì lượng glucose thu được m kg. Xác định giá trị m ? (làm tròn 2 chữ số thập phân).",
+        "image": "quizzes/images/c2_78_p1_q2.png",
+        "table_html": null,
+        "answer": "0,17",
+        "extra_images": [
+          "quizzes/images/c2_78_p7_q2.png"
+        ]
+      },
+      {
+        "id": "d3_3",
+        "question": "Dùng m kg bột gạo chứa 80% tinh bột cần dùng trong quá trình lên men để sản xuất một nghìn bình 5 lít ethanol 70º (biết hiệu suất của cả quá trình là 72% và khối lượng riêng của ethanol nguyên chất là 0,8 g/mL) (kết quả làm tròn 1 chữ số thập phân). Bình 5 lít ethanol",
+        "image": "quizzes/images/c2_78_p1_q3.png",
+        "table_html": null,
+        "answer": "8559,8",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q3.png"
+        ]
+      },
+      {
+        "id": "d3_4",
+        "question": "Một tấn củ sắn khô chứa 38% khối lượng là tinh bột, còn lại là các chất không có khả năng lên men thành ethyl alcohol. Xăng E5 có thể tích là ethyl alcohol là 5%. Dùng toàn bộ lượng ethyl alcohol thu được ở trên để pha chế xăng E5. V lít xăng E5 thu được sau khi pha trộn, biết khối lượng riêng của ethyl alcohol là 0,8kg.L-1.Biết hiệu suất cả quá trình là 81%. Tính gái trị của V (làm tròn kết qảu đến phần nguyên). Hướng dẫn giải",
+        "image": "quizzes/images/c2_78_p1_q4.png",
+        "table_html": null,
+        "answer": "4370",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q4.png"
+        ]
+      },
+      {
+        "id": "d3_5",
+        "question": "Tại một nhà máy rượu, cứ 10 tấn tinh bột (chứa 6,85% tạp chất trơ) sẽ sản xuất được 7,21 m3 ethanol 40o (cho khối lượng riêng của ethanol nguyên chất là 0,789 g/cm3). Hiệu suất của quá trình sản xuất là H% . Xác định giá trị của H (làm tròn một chữ số thập phân). Dây chuyền sản xuất rượu (alcohol).",
+        "image": "quizzes/images/c2_78_p2_q5.png",
+        "table_html": null,
+        "answer": "43,0",
+        "extra_images": [
+          "quizzes/images/c2_78_p8_q5.png"
+        ]
+      },
+      {
+        "id": "d3_6",
+        "question": "Xăng E5 được sản xuất bằng cách phối trộn xăng khoáng RON 92 với ethanol (D = 0,8 gam/ml) theo tỉ lệ thể tích tương ứng là 95: 5. Ethanol được sản xuất từ tinh bột bằng phương pháp lên men. Tinh bột có nhiều trong sắn, ngô. Cho bảng thông tin sau: Nguyên liệu Sắn tươi (khoai mì) Ngô khô (bắp khô) Hàm lượng tinh bột 30% 75% Giá 1 kilogam nguyên liệu 1.850 đồng 6.500 đồng Biết hiệu suất của toàn bộ quá trình sản xuất từ sắn tươi đạt 79,83%, từ ngô khô đạt 84,783%. Để điều chế 50.000 lít xăng E5 từ sắn tươi cần chi x triệu đồng, từ ngô khô cần chi y triệu đồng. Tính chênh lệch tiền nguyên liệu là z (triệu đồng) khi dùng sắn tươi so với dùng ngô khô để sản xuất. Tính giá trị của z (làm tròn kết quả đến phần triệu). Sắn tươi (khoai mì) Ngô khô (bắp khô) Câu 7 (SGK12 - CD): Ethanol có thể được sản xuất từ cellulose hoặc tinh bột. Loại ethanol này được dùng để sản xuất xăng E5 (xăng chứa 5% ethanol về thế tích). Lượng ethanol thu được từ 1 tấn mùn cưa (chứa 50% cellulose, phan còn lại là chất trơ) có thể dùng để pha chế bao nhiêu lít xăng E5? Biết hiệu suất quá trình sản xuất ethanol từ cellulose là 60% và ethanol có khối lượng riêng là 0,8 g/mL.",
+        "image": "quizzes/images/c2_78_p9_q6.png",
+        "table_html": null,
+        "answer": "9",
+        "key_note": "Đề chênh lệch (y−x) = 9 triệu đồng. Câu 7 SGK12-CD bị ghép cuối câu 6: đáp án là 4259 lít xăng E5."
+      },
+      {
+        "id": "d3_8",
+        "question": "Khí carbonic chiếm tỉ lệ 0,03% thể tích không khí. Muốn tạo ra 500g tinh bột thì cần V m3 không khí (ở đkc) để cung cấp đủ CO2 cho phản ứng quang hợp. Tính giá trị của V (làm tròn đến phần nguyên).",
+        "image": null,
+        "table_html": null,
+        "answer": "1530"
+      },
+      {
+        "id": "d3_9",
+        "question": "Từ một tấn khoai chứa 20% tinh bột, bằng phương pháp lên men người ta điều chế được 100 lít ethanol tuyệt đối có khối lượng riêng là 0,8 g/mL. Hiệu suất của quá trình phản ứng là H% . Xác định giá trị của H.",
+        "image": null,
+        "table_html": null,
+        "answer": "70,4"
+      },
+      {
+        "id": "d3_10",
+        "question": "Sơ đồ điều chế ethanol từ tinh bột: Tinh bột + 2+H O/H -> glucose -> enzyme ethanol Lên men 162 gam tinh bột với hiệu suất các giai đoạn lần lượt là 80% và 90%. Thể tích ethanol 40° thu được là V lít. Biết khối lượng riêng của C2H5OH nguyên chất là 0,79 g/mL (làm tròn một chữ số thập phân).",
+        "image": null,
+        "table_html": null,
+        "answer": "0,2"
+      },
+      {
+        "id": "d3_11",
+        "question": "Từ 1 tấn tinh bột ngô có thể sản xuất được V m3 xăng E5 (chứa 5% ethanol về thể tích), biết tinh bột ngô chứa 75% tinh bột, hiệu suất chung của cả quá trình điều chế ethanol là 70%, khối lượng riêng của ethanol là 0,789 g/mL.Xác định giá trị của V (làm tròn một chữ số thập phân).",
+        "image": null,
+        "table_html": null,
+        "answer": "7,6"
+      },
+      {
+        "id": "d3_12",
+        "question": "Cao su buna có thể điều chế theo sơ đồ sau: Cellulose 80% -> glucose 90% -> C2H5OH 85% -> C4H6 95% -> cao su buna Để điều chế được một tấn cao su buna thì cần bao nhiêu tấn mùn cưa chứa 50% cellulose:",
+        "image": null,
+        "table_html": null,
+        "answer": "10,32"
+      },
+      {
+        "id": "d3_13",
+        "question": "Người ta có thể điều chế cao su Buna từ gỗ theo sơ đồ sau: Cellulose 35% -> glucose 80% -> C2H5OH 60% -> Buta-1,3-diene TH -> Cao su Buna Khối lượng cellulose cần để sản xuất 1 tấn cao su Buna là m tấn. Xác định giá trị m (làm tròn một chữ số thập phân).",
+        "image": null,
+        "table_html": null,
+        "answer": "17,9"
+      },
+      {
+        "id": "d3_14",
+        "question": "Cellulose trinitrat là chất dễ cháy và nổ mạnh, được điều chế từ cellulose và nitric acid. Từ V lít nitric acid 63% có D = 1,52g/mL cần dùng để sản xuất 594 g cellulose trinitrate, hiệu suất đạt 60% . Xác định giá trị của V (làm tròn một chữ số thập phân).",
+        "image": null,
+        "table_html": null,
+        "answer": "0,7"
+      },
+      {
+        "id": "d3_15",
+        "question": "Một người nông dân có 5 sào ruộng để cấy lúa (3 sào lấy thóc dùng làm thức ăn và 2 sào dùng nấu rượu (ethyl alcohol). Biết năng suất của mỗi sào lúa là 180 kg/sào và một năm thu hoạch 2 vụ. Hàm lượng tinh bột trong gạo là 70%, biết 1kg thóc sau khi xát sẽ thu được 0,7kg gạo, ethyl alcohol được nấu là 30o với hiệu suất đạt 75% (khối lượng riêng của ethyl alcohol D = 0,8 gam/mL). Nếu được bán với giá 20.000 (đồng/lít) thì số tiền thu được từ việc bán rượu (ethyl alcohol) trong một năm của người nông dân là a triệu (làm tròn một chữ số thập phân)",
+        "image": null,
+        "table_html": null,
+        "answer": "12,5"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

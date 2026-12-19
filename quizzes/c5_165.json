@@ -1246,7 +1246,7 @@
       {
         "id": 99,
         "question": "Một học sinh tiến hành nghiên cứu quá trình điện phân của zinc chloride theo sơ đồ như sau: Lý do nào làm quá trình điện phân không xảy ra?",
-        "image": null,
+        "image": "quizzes/images/c5_165_p10_q99.png",
         "table_html": null,
         "options": {
           "A": "Do sử dụng ZnCl2 rắn.",
@@ -1259,7 +1259,7 @@
       {
         "id": 100,
         "question": "Một học sinh tiến hành lắp sơ đồ điện phân dung dịch copper(II) sulfate như hình: Những chất nào được tạo thành ở điện cực âm (cathode) và điện cực dương (anode)? Điện cực âm Điện cực dương",
-        "image": null,
+        "image": "quizzes/images/c5_165_p10_q100.png",
         "table_html": null,
         "options": {
           "A": "Hydrogen Sulfur",
@@ -1606,7 +1606,7 @@
       {
         "id": 63,
         "question": "Pin quả chanh được thiếp lập gồm một dây Cu và dây Zn ghim vào một quả chanh và nối với bóng điện như hình bên. Bóng điện sáng đồng nghĩa với sự xuất hiện dòng điện. Bán phản ứng nào sau đây xảy ra ở cực dương? A. Cu2+(aq) + 2e → Cu(s). C. 2H+(aq) + 2e → H2(g). B. Zn(s) → Zn2+(aq) + 2e. D. Cu(s) → Cu²+(aq) + 2e.",
-        "image": null,
+        "image": "quizzes/images/c5_165_p7_q63.png",
         "table_html": null,
         "answer": "C"
       }

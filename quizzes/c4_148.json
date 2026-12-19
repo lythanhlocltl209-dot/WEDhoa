@@ -1,0 +1,890 @@
+{
+  "lesson_id": "c4_148",
+  "section": "c4",
+  "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ POLYMER",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Giữ nguyên toàn bộ 21 ảnh minh họa/công thức; kiểm chứng p1 q13/q30/q33 và tính toán p2 q54/q55/q58, p3 q62/q63/q65/q66/q67/q68 bằng Python.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Poly(vinyl chloride) được điều chế từ phản ứng trùng hợp chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CHCl.",
+          "B": "CH3COOCH=CH2.",
+          "C": "CH2=CH2.",
+          "D": "CH2=CH-CH3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Polypropylene là chất dẻo được sử dụng phổ biến thứ 2 sau polyethylene. Trùng hợp chất nào sau đây thu được Polypropylene?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH2.",
+          "B": "CH2=CH-C6H5.",
+          "C": "CH2=CH-Cl.",
+          "D": "CH2=CH-CH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "question": "Tơ nitron dai, bền với nhiệt, giữ nhiệt tốt, thường được dùng để dệt vải và may quần áo ấm. Trùng hợp chất nào sau đây tạo thành polymer dùng để sản xuất tơ nitron?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH-CH3.",
+          "B": "H2N-[CH2]6-NH2.",
+          "C": "CH2=CH-CN.",
+          "D": "H2N-[CH2]5-COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Poly(methyl methacrylate) cho ánh sáng truyền qua trên 90%, được sử dụng làm thuỷ tinh hữu cơ. Thực hiện phản ứng trùng hợp monomer nào sau đây thu được poly(methyl methacrylate) ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=C(CH3)COOCH3.",
+          "B": "CH2=CHC6H5.",
+          "C": "CH2=CHCOOCH3.",
+          "D": "CH2=CHCl."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "PE là một polymer thông dụng, dùng làm chất dẻo (chất dẻo chứa PE chiếm gần 1/3 tổng lượng chất dẻo được sản xuất hàng năm). Trong đời sống, PE được dùng làm màng bọc thực phẩm, túi nylon, bao gói, chai lọ đựng hoá mĩ phẩm,. PE được điều chế từ monomer có tên gọi là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "styrene.",
+          "B": "vinyl chloride.",
+          "C": "ethylene.",
+          "D": "propylene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "Các động vật ăn cỏ như trâu, bò, dê, cừu,... có thể chuyển hoá cellulose trong thức ăn thành glucose bằng enzyme cellulase để cung cấp năng lượng cho cơ thể. Phản ứng chuyển hoá cellulose thành glucose thuộc loại phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tăng mạch polymer.",
+          "B": "Trùng ngưng.",
+          "C": "Giữ nguyên mạch polymer.",
+          "D": "Cắt mạch polymer."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Do nhu cầu chế tạo vật liệu an toàn với môi trường, nhóm sinh viên một trường đại học đã nghiên cứu và sản xuất thành công túi giấy từ thân cây chuối. Túi giấy này là sản phẩm từ thực vật, an toàn cho sức khoẻ với nhiều tính năng vượt trội so với túi nylon làm bằng chất dẻo. Cho các phát biểu sau: (a) Thành phần chính của túi sản xuất từ thân cây chuối là cellulose. (b) Túi giấy từ thân cây chuối dễ phân huỷ sinh học nên thân thiện với môi trường. (c) Túi làm từ chất dẻo PE cũng là vật liệu dễ phân huỷ sinh học. (d) Cellulose do các gốc β-glucose liên kết với nhau bằng liên kết β-1,4-glycoside. Các phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(a), (b), (c).",
+          "B": "(a), (c), (d).",
+          "C": "(a), (b), (d).",
+          "D": "(b), (c), (d)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Những polymer nào sau đây thuộc loại polymer thiên nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ tằm, tinh bột và cellulose.",
+          "B": "Tơ capron, tinh bột, cellulose.",
+          "C": "Tơ capron, polystyrene, tinh bột và cellulose.",
+          "D": "Tơ capron, polystyrene."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Chất nào dưới đây không phải là polymer?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Protein.",
+          "B": "Cellulose.",
+          "C": "Lipid.",
+          "D": "Tinh bột."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Cây bông là cây trồng lấy sợi quan trọng ở các nước nhiệt đới. Từ xa xưa, dân gian ta có câu: \"Trên trời mây trắng như bông - Ở dưới cánh đồng bông trắng như mây\". Sợi bông là nguyên liệu chủ yếu trong công nghiệp dệt với các đặc tính tự nhiên như cách nhiệt, mềm mại, co giãn, thoáng khí. Thành phần chủ yếu của sợi bông là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Protein.",
+          "B": "Polyacrilonitrile.",
+          "C": "Cellulose.",
+          "D": "Polyisoprene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Poly(methyl methacrylate) và nylon-6 tạo thành từ các monomer tương ứng là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3-COO-CH=CH2 và H2N-[CH2]5-COOH.",
+          "B": "CH2=C(CH3)-COOCH3 và H2N-[CH2]5-COOH.",
+          "C": "CH2=CH-COOCH3 và H2N-[CH2]6-COOH.",
+          "D": "CH2=C(CH3)-COOCH3 và H2N-[CH2]6-COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Cây cao su là loại cây công nghiệp có giá trị kinh tế lớn, được đưa vào trồng ở nước ta từ cuối thế kỉ 19. Chất lỏng thu được từ cây cao su giống như nhựa cây (gọi là mủ cao su) là nguyên liệu để sản xuất cao su tự nhiên. Loại polymer là thành phần chính trong mủ cây cao su có tên gọi là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "polypropylene.",
+          "B": "polystyrene.",
+          "C": "polyisoprene.",
+          "D": "polybutadiene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Cho các polymer sau: (I) (II) (III) (IV) Polymer được điều chế bằng phản ứng trùng hợp methyl acrylate là",
+        "image": "quizzes/images/c4_148_p2_q13.png",
+        "table_html": null,
+        "options": {
+          "A": "(I).",
+          "B": "(II).",
+          "C": "(III).",
+          "D": "(IV)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Khi trùng hợp buta-1,3-diene với acrylonitrile thu được polymer có cấu tạo như sau: Polymer trên được dùng để sản xuất loại cao su nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cao su buna-N.",
+          "B": "Cao su chloroprene.",
+          "C": "Cao su buna-S.",
+          "D": "Cao su buna."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Polytetrafluoroethylene (PTFE), hay còn gọi là Teflon, là một loại polymer có tính chất chống dính rất tốt, được sử dụng rộng rãi trong các dụng cụ nhà bếp như chảo chống dính, nồi cơm điện. Tuy nhiên, do những lo ngại về an toàn sức khỏe và tác động môi trường khi PTFE bị nung nóng quá mức, việc sử dụng Teflon trong các sản phẩm này hiện nay đang dần giảm bớt. PTFE có công thức cấu tạo là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "( 22CCl CCl )− n .",
+          "B": "( 2CH CH )Cl− n .",
+          "C": "( 22CH CH )− n .",
+          "D": "( 22CF CF )− n ."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Qiana là tên thương mại của một loại tơ nylon được sử dụng để sản xuất vải lụa chống nhăn cao cấp trong những thập niên trước đây. Qiana có công thức cấu tạo sau đây: Nhận xét nào sau đây là đúng? và",
+        "image": "quizzes/images/c4_148_p2_q16.png",
+        "table_html": null,
+        "options": {
+          "A": "Các monomer dùng để tổng hợp Qiana có cấu tạo như sau:",
+          "B": "Qiana thuộc loại loại polyamide được điều chế từ phản ứng trùng hợp các monomer đa chức tương ứng.",
+          "C": "Tơ này kém bền trong môi trường acid mạnh hoặc base mạnh.",
+          "D": "Tơ nylon làm từ tơ Qiana thuộc loại tơ nhân tạo."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Biện pháp nào sau đây không giúp hạn chế sử dụng một số loại chất dẻo để giảm thiểu ô nhiễm môi trường?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sử dụng vật liệu phân hủy sinh học.",
+          "B": "Mang theo túi đựng khi đi mua sắm.",
+          "C": "Tái chế và tái sử dụng các sản phẩm làm từ nhựa.",
+          "D": "Tăng sử dụng các loại bao bì, túi nylon."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Một doanh nghiệp sản xuất găng tay bảo hộ lao động cần lựa chọn loại tơ để sản xuất sản phẩm có tính chống mài mòn cao, dai, mềm, ít thấm nước. Loại tơ nào sau đây đáp ứng tốt nhất yêu cầu trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ nilon-6,6.",
+          "B": "Tơ visco.",
+          "C": "Tơ tằm.",
+          "D": "Sợi bông."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "question": "Khi nhựa polystyrene (PS) bị cháy sẽ sinh ra nhiều khí độc. Cho các phát biểu sau về đám cháy có nhựa PS cháy: (a) Đeo mặt nạ phòng độc không thể hạn chế hít phải khí độc. (b) Không được cúi thấp người khi thoát khỏi đám cháy. (c) Khói của đám cháy nhựa PS độc hại hơn khói của đám cháy gỗ. (d) Dùng nước chữa cháy nhằm giảm sự lan rộng của đám cháy. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "question": "Chất nào sau đây không thể tham gia phản ứng trùng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ethylene.",
+          "B": "Buta-1,3-diene.",
+          "C": "Ethane.",
+          "D": "Propylene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 21,
+        "question": "Trên bao bì một số sản phẩm được làm từ polimer X có kí hiệu như sau: Cho các phát biểu sau: (a) Polimer X là Poly(vinyl chloride) (PVC) (b) Kí hiệu 3 mũi tên tạo vòng khép kín có nghĩa sản phẩm làm từ PVC có thể tái chế tái sử dụng và hạn chế sử dụng tránh ô nhiễm môi trường. (c) Poly(vinyl chloride) được điều chế bằng phản ứng trùng ngưng vinyl chloride. (d) Trong công nghiệp, PVC được sản xuất từ ethylene với hiệu suất giả định cho từng bước theo sơ đổ sau: 85% 68% 79% 2 4 2 4 2 2 H H HC H C H Cl CH CHCl PVC= = = -> -> = -> Để sản xuất 1,0 tấn PVC theo sơ đồ và hiệu suất trên thì cần dùng 1,2 tấn ethylene. Các phát biểu sai là",
+        "image": "quizzes/images/c4_148_p3_q21.png",
+        "table_html": null,
+        "options": {
+          "A": "(c), (d).",
+          "B": "(a), (c), (d).",
+          "C": "(c).",
+          "D": "(d)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "Cho polymer có cấu tạo như sau: (-HN-[CH2]6-NHCO-[CH2]4-CO-)n. Polymer trên được dùng sản xuất loại vật liệu polymer nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ.",
+          "B": "Cao su.",
+          "C": "Chất dẻo.",
+          "D": "Keo dán."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 23,
+        "question": "Cho các phát biểu sau về chất dẻo (a) Chất dẻo là những vật liệu polymer có tính dẻo. (b) Tính dẻo của vật liệu là tính bị biến dạng khi chịu tác dụng của nhiệt, áp lực bên ngoài và vẫn giữ được sự biến dạng đó khi thôi tác dụng. (c)Thành phần chất dẻo gồm polymer (chính) và phụ gia như chất hoá dẻo, chất độn, chất màu, chất ổn định,.. (d) Ước tính có khoảng hai phần ba lượng polymer tiêu thụ trên thế giới là từ các chất dẻo thông dụng như PE, PP, PVC, PS. (e) Rác thải từ chất dẻo dễ phân hủy. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 24,
+        "question": "Kevlar là một polyamide có độ bền kéo rất cao. Loại vật liệu này được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Kevlar được điều chế bằng phản ứng của hai chất sau: Nhận xét nào sau đây sai?",
+        "image": "quizzes/images/c4_148_p4_q24.png",
+        "table_html": null,
+        "options": {
+          "A": "Benzene-1,4-diamine thuộc loại arylamine.",
+          "B": "Các monomer tạo nên vật liệu Kevlar đều là hợp chất hữu cơ đa chức.",
+          "C": "Công thức cấu tạo của Kevlar là:",
+          "D": "Kevlar được điều chế bằng phản ứng trùng hợp."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 25,
+        "question": "Cho các vật liệu polymer thuộc loại chất dẻo mô tả như hình dưới đây. Các polymer này có thể tái chế được, các kí hiệu này thường được in trên bao bì, vỏ hộp, đồ dùng,. để giúp nhận biết vật liệu polymer cũng như thuận lợi trong việc thu gom và tái chế. (a) Sáu polymer trên đều là polymer nhiệt dẻo. (b) Trong 6 polymer trên, có 2 polymer chứa 3 nguyên tố hóa học trong phân tử. (c) Để hạn chế tình trạng ô nhiễm môi trường khi sử dụng đồ nhựa, cần thực hiện một số biện pháp sau: tái chế và tái sử dụng đồ nhựa đã dùng; hạn chế các loại bao bì nhựa túi nylon; mang theo túi đựng khi đi mua sắm; sử dụng vật liệu phân hủy sinh học; phân loại rác thải tại nguồn. (d) Monomer dùng để tổng hợp HDPE, PP lần lượt là CH2=CH-CH3, CH2=CH2. Các phát biểu đúng là",
+        "image": "quizzes/images/c4_148_p4_q25.png",
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (b), (d).",
+          "C": "(a), (c).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Cao su tự nhiên có tính đàn hồi, không dẫn điện, chịu mài mòn, không thấm khí và nước, không tan trong nước và một số dung môi hữu cơ như ethanol,. nhưng tan trong xăng, benzene, …Do có liên kết đôi trong phân tử polymer nên cao su tự nhiên có thể tham gia các phản ứng cộng với H2, HCl, Cl2,… Khi cho cao su tác dụng với lưu huỳnh thu được cao su lưu hóa. Cao su sau khi lưu hóa có các cầu nối disufide tạo mạng lưới không gian nên có các tính chất lý hóa nổi trội hơn so với cao su ban đầu,… Cho các phát biểu sau: (a) Cau su tự nhiên được điều chế từ phản ứng trùng hợp isoprene C5H8. (b) Cao su lưu hóa có mạch mạng lưới không gian. (c) Phản ứng lưu hóa cao su thuộc loại phản ứng tăng mạch polymer. (d) Phản ứng cộng HCl vào cao su tự nhiên thuộc loại phản ứng tăng mạch polymer. Các phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (b), (d).",
+          "C": "(b), (c).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "Phát biểu nào sau đây không đúng khi nói về vật liệu composite ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Vật liệu composite là vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau, tạo nên vật liệu mới có tính chất kém hơn so với các vật liệu ban đầu.",
+          "B": "Vật liệu nền có vai trò đảm bảo cho các thành phần cốt của composite liên kết với nhau nhằm tạo ra tính nguyên khối và thống nhất cho vật liệu composite.",
+          "C": "Thành phần vật liệu composite gồm vật liệu nền (chủ yếu là polymer) và vật liệu cốt (cốt sợi hoặc cốt hạt).",
+          "D": "Vật liệu cốt có vai trò đảm bảo cho composite có được các đặc tính cơ học cần thiết."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 28,
+        "question": "Một nhà kho chứa các đồ vật gia dụng làm từ nhựa polypropylene (PP) như hộp bảo quản thực phẩm, chai đựng nước, bình sữa trẻ nhỏ, đồ chơi trẻ em, dụng cụ học tập (vỏ bút bi, thước kẻ, hộp đựng bút), ghế nhựa, giá nhựa, tủ, bàn học, … bị bốc cháy, tạo nên khói đám cháy có nhiệt độ rất cao và chứa các khí độc như CO, CO2,. Cho các phát biểu sau: (a) PP là polymer mạch không nhánh, bền trong môi trường acid và môi trường base, khó phân hủy sinh học. (b) Trong khi di chuyển ra xa đám cháy, cần cúi thấp người (nhằm tránh khói đám cháy), đồng thời dùng khăn ướt che mũi và miệng (để hạn chế khí độc đi vào cơ thể). (c) Nguyên tắc chữa cháy là cách li chất cháy, cách li hoặc làm giảm ảnh hưởng của nhiệt độ, nồng độ oxygen. (d) Để dập tắt đám cháy trên ta có thể dùng nước và khí carbon dioxide. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 29,
+        "question": "Poly(ethylene terephthalate) (viết tắt là PET) là một polymer được điều chế từ terephtalic acid và ethylene glycol. PET được sử dụng để sản xuất tơ, chai đựng nước uống, hộp đựng thực phẩm. Để thuận lợi cho việc nhận biết, sử dụng và tái chế thì các đồ nhựa làm từ vật liệu chứa PET thường được in kí hiệu như hình bên. Cho các phát biểu sau: (a) PET thuộc loại polyester. (b) Tơ được chế tạo từ PET thuộc loại tơ tổng hợp. (c) Trong một mắt xích PET, phần trăm khối lượng carbon là 62,5%. (d) Phản ứng tổng hợp PET từ terephtalic acid và ethylene glycol thuộc loại phản ứng trùng hợp. (đ) Trong dung dịch, ethylen glycol phản ứng với Cu(OH)2 tạo dung dịch màu xanh lam. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "5.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 30,
+        "question": "Polymer X được dùng để sản xuất một loại chất dẻo an toàn thực phẩm. Chất dẻo này được sử dụng để chế tạo chai lọ đựng nước, bao bì đựng thực phẩm. Cho cấu tạo của một đoạn mạch trong phân tử polymer X : Tên của X là :",
+        "image": "quizzes/images/c4_148_p5_q30.png",
+        "table_html": null,
+        "options": {
+          "A": "polypropane.",
+          "B": "poly(2,3-dimethylbutane).",
+          "C": "polyisopentane.",
+          "D": "polypropylene."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "Phát biểu nào sau đây không đúng ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Poly(ethylene terephthalate) được điều chế bằng phản ứng trùng ngưng các monomer tương ứng.",
+          "B": "Trùng ngưng buta-1,3-diene với styrene có xúc tác, thu được cao su buna-S.",
+          "C": "Tơ cellulose acetate là tơ bán tổng hợp.",
+          "D": "Trùng hợp acrylonitrile thu được tơ olon."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 32,
+        "question": "Polymer nào sau đây có thể bị thuỷ phân hoàn toàn trong môi trường acid hoặc môi trường base thu được amino acid ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Tơ capron.",
+          "C": "Polypropylene.",
+          "D": "Poly(vinyl chloride)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "question": "Cho một polymer (X) có cấu trúc như sau : Phát biểu nào sau đây SAI ?",
+        "image": "quizzes/images/c4_148_p6_q33.png",
+        "table_html": null,
+        "options": {
+          "A": "X là polyester.",
+          "B": "Giữa các chuỗi của X có tương tác Van der Waals tương đối mạnh.",
+          "C": "X là copolymer (là loại polymer được tạo thành từ hai hay nhiều loại monomer).",
+          "D": "X được tạo thành từ phản ứng trùng hợp monomer tương ứng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 34,
+        "question": "Poly(methyl methacrylate) dùng sản xuất thuỷ tinh hữu cơ dùng làm kính máy bay, kính xây dựng, kính bảo hiểm, bể cá,...Monomer dùng để điều chế thuỷ tinh hữu cơ (plexiglass) là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=C(CH3)COOCH3.",
+          "B": "CH2 =CHCOOCH3.",
+          "C": "C6H5CH=CH2.",
+          "D": "CH3COOCH=CH2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "question": "Để hạn chế tình trạng ô nhiễm môi trường khi sử dụng đồ nhựa, có thể thực hiện một số biện pháp như hình bên dưới. Nội dung của biện pháp (1),(2),(3) này lần lượt là (1) (2) (3)",
+        "image": "quizzes/images/c4_148_p6_q35.png",
+        "table_html": null,
+        "options": {
+          "A": "Tái chế và tái sử dụng đồ nhựa đã dùng, hạn chế các loại bao bì nhựa, túi nylon, mang theo túi đựng khi đi mua sắm.",
+          "B": "Mang theo túi đựng khi đi mua sắm, sử dụng vật liệu phân hủy sinh học, phân loại rác thải tại nguồn.",
+          "C": "Sử dụng vật liệu phân hủy sinh học, hạn chế các loại bao bì nhựa, phân loại rác thải tại nguồn.",
+          "D": "Hạn chế các loại bao bì nhựa, phân loại rác thải tại nguồn, tái chế và tái sử dụng đồ nhựa đã dùng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "Hồi tháng 7/2020, Lê Diệp Kiều Trang - cựu CEO Facebook Việt Nam, Goviet, cho biết startup Arevo mà bà cùng chồng Sonny Vũ đầu tư và điều hành vừa cho ra mắt sản phẩm Superstrata, một loại xe đạp sợi carbon nguyên khối đầu tiên trên thế giới. Sản phẩm này ứng dụng công nghệ in 3D của Arevo. Sợi carbon thuộc loại vật liệu nào sau đây ?",
+        "image": "quizzes/images/c4_148_p6_q36.png",
+        "table_html": null,
+        "options": {
+          "A": "Composite cốt hạt.",
+          "B": "Composite cốt sợi.",
+          "C": "Chất dẻo.",
+          "D": "Cao su."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 38,
+        "question": "Năm 1839, Charles Goodyear đã được cấp bằng sáng chế cho phát minh về quy trình hoá học để chế tạo ra cao su lưu hoá - một loại cao su có cấu trúc đặc biệt, bền cơ học, chịu được sự ma sát, va chạm, đàn hồi tốt và có thế đúc được. Cho các phát biểu sau: a. Cao su lưu hoá còn có tên gọi là cao su buna-S. b. Bản chất của việc lưu hoá cao su là tạo ra cầu nối disulfide SS− − − giữa các mạch cao su nên cao su lưu hoá có tính chất cơ lí nổi trội hơn. c. Trong mủ cao su thiên nhiên, polymer có tính đàn hồi là polyisoprene. d. Cao su lưu hoá có cấu trúc mạng không gian nên bền hơn cao su chưa lưu hoá. Các phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (b), (d).",
+          "C": "(b), (c).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 39,
+        "question": "Polymer HDPE ký hiệu nhựa số 2. Đây là loại nhựa nhiệt dẻo mật độ cao được ứng dụng nhiều trong việc chế tạo các bình đựng như bình đựng sữa, dầu ăn, một số túi nhựa, bình đựng chất tẩy rửa, đồ chơi,...Vật liệu làm từ Y thường có thể tái chế được. Đây là loại nhựa được các chuyên gia khuyên nên sử dụng vì chúng có độ an toàn cao hơn so với các loại nhựa khác. Cho các phát biểu sau: a. HDPE là viết tắt từ chữ cái gạch chân của : High Density Polyethylene. b. Monomer để tạo loại nhựa HDPE là poly(methyl methacrylate). c. HDPE có ý nghĩa là hàm lượng polyethylene cao. d. Đây là loại nhựa an toàn nhất nên thường được dùng để làm bình đựng sữa cho trẻ sơ sinh. Các phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(b), (c), (d).",
+          "B": "(a), (c), (d).",
+          "C": "(a), (c).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 40,
+        "question": "Cho phương trình phản ứng hóa học của các polymer sau: (a) [-CH2-CH(OOCCH3)-]n + nNaOH → [-CH2-CH(OH)-]n + nCH3COONa (b) [-CH2-CH=C(CH3)-CH2-]n + nHCl → [-CH2-CH2-CCl(CH3)-CH2-]n (c) [-NH(CH2)5CO-]n + nH2O → nH2N(CH2)5COOH (d) Số phản ứng hóa học giữ nguyên mạch polymer là",
+        "image": "quizzes/images/c4_148_p7_q40.png",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "Chọn phát biểu không đúng: polymer ...",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều có phân tử khối lớn, do nhiều mắt xích liên kết với nhau.",
+          "B": "Có thể được điều chế từ phản ứng trùng hợp hay trùng ngưng.",
+          "C": "Được chia thành nhiều loại: thiên nhiên, tổng hợp, nhân tạo.",
+          "D": "Đều khá bền với nhiệt hoặc dung dịch acid hay base."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 42,
+        "question": "Không nên ủi (là) quá nóng quần áo bằng nylon; len; tơ tằm, vì:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Len, tơ tằm, tơ nylon có các nhóm trong phân tử kém bền với nhiệt.",
+          "B": "Len, tơ tằm, tơ nylon mềm mại.",
+          "C": "Len, tơ tằm, tơ nylon là những sợi thấm nước.",
+          "D": "Len, tơ tằm, tơ nylon không thể là phẳng"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 43,
+        "question": "Tơ nilon-6,6 dùng để dệt vải may mặc, vải lót săm lốp xe, dệt bít tất, bện làm dây cáp, dây dù, đan lưới,… Công thức cấu tạo của tơ nylon-6,6 được biểu diễn ở hình dưới đây: CO NH Phát biểu nào sau đây là không đúng khi nói về tơ nilon-6,6?",
+        "image": "quizzes/images/c4_148_p8_q43.png",
+        "table_html": null,
+        "options": {
+          "A": "Thuộc loại tơ polyamide.",
+          "B": "Có tên gọi khác là poly(hexamethylene adipamide).",
+          "C": "Được điều chế từ hexamethyleneidamine và adipic acid bằng phản ứng trùng ngưng.",
+          "D": "Bền với nhiệt, với acid và kiềm."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 44,
+        "question": "Trong composite thì vật liệu nền không có đặc điểm nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Liên kết vật liệu cốt với nhau.",
+          "B": "Tạo tính thống nhất cho vật liệu composite.",
+          "C": "Là nền hữu cơ (polymer: nhựa nhiệt dẻo hay nhựa nhiệt rắn), nền kim loại, nền gốm,...",
+          "D": "Quyết định tính chất của vật liệu."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 45,
+        "question": "Cho các phát biểu sau: (1) Tơ viscose, tơ acetate đều thuộc loại tơ tổng hợp. (2) Polyethylene và poly(vinyl chloride) là sản phẩm của phản ứng trùng hợp. (3) Tơ nylon-6,6 được điều chế từ hexamethylendiamine và stearic acid. (4) Cao su thiên nhiên không tan trong nước cũng như trong xăng, benzene. (5) Tơ nitron (olon) được tổng hợp từ vinyl cyanide (acrylonitrile). Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 46,
+        "question": "Keo dán là vật liệu được sử dụng rộng rãi trong đời sống. Cho các phát biểu sau về keo dán (a) Keo dán là vật liệu có khả năng kết dính bề mặt của hai vật liệu rắn với nhau mà không làm biến đổi bản chất các vật liệu được kết dính. (b) Nhựa vá săm là dung dịch dạng keo của chất dẻo trong dung môi hữu cơ như toluene, xylene, thường được dùng để vá chỗ thủng của săm xe. (c) Keo dán epoxy còn gọi là keo dán một thành phần. (d)Thành phần chính là hợp chất chứa hai nhóm epoxy ở hai đầu, Thành phần thứ hai là chất đóng rắn, thường là các amine, chẳng hạn NH2CH2CH2NHCH2CH2NH2. Các từ ở khoảng trống (1) và (2) là (e) Ưu điểm của keo epoxy là độ kết dính rất cao, chịu nhiệt, chịu nước, chịu dung môi, chịu lực tốt, rất dễ sử dụng. Keo epoxy thường được dùng để dán các kim loại, nhựa, bê tông, các vật bằng kính, sứ, gỗ, đồ gốm. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6",
+          "B": "3",
+          "C": "5.",
+          "D": "4"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 47,
+        "question": "Tơ là những vật liệu polymer hình sợi dài và mảnh với độ bền nhất định. Cho các phát biểu sau về tơ (a) Mạch phân nhánh, xếp song song với nhau. (b) Mềm, dai, không độc, tương đối bền với các dung môi thông thường và có khả năng nhuộm màu. (c) Nguyên liệu quan trọng trong ngành luyện kim. (d) Tơ tự nhiên: Là tơ có sẵn trong thiên nhiên như bông, sợi lanh, len lông cừu, tơ tằm,... (e) Tơ tổng hợp: Là tơ được chế tạo từ polymer tổng hợp như polyamide (nylon, capron,...). (f) Tơ bán tổng hợp: Là tơ xưất phát từ nguồn thiên nhiên nhưng được chế biến thêm bằng phương pháp hoá học (như tơ visco, tơ cellulose acetate,...). Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6",
+          "B": "3",
+          "C": "5.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 48,
+        "question": "Để hạn chế tình trạng ô nhiễm môi trường khi sử dụng đồ nhựa, cho các phát biểu sau (1) Tái chế và tái sử dụng đồ nhựa đã dùng. (2) Hạn chế các loại bao bì nhựa, túi nylon. (3) Mang theo túi đựng khi đi mua sắm. (4) Sử dụng vật liệu phân hủy sinh học. (5) Phân loại rác thải tại nguồn. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6",
+          "B": "3",
+          "C": "5.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 49,
+        "question": "Chất dẻo là một polymer được sử dung rộng rãi trong đời sống nhưng rác thải ra từ các loại nhựa này thì ảnh hưởng xấu đến môi trường. Cho các phát biểu nào sau (1) Thời gian phân hủy lâu (lên đến hàng trăm năm). (2) Đốt nhựa tạo ra các khí độc hại và làm tăng lượng khí gây hiệu ứng nhà kính. (3) Nhựa thải ra sông, hồ, đại dương…. Gây ô nhiễm nguồn nước, làm mất cân bằng hệ sinh thái. (4) Khi chôn lấp, rác thải nhựa sẽ làm phân bón giúp ích cho sự sinh trưởng của cây trồng. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "5.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 50,
+        "question": "Cho các phát biểu sau về ứng dụng của chất dẻo (a) PVC sản xuất túi nylon, bao gói, màng bọc thực phẩm, chai lọ, đồ chơi trẻ em,... (b) PP sản xuất bao gói, hộp đựng, ống nước, chi tiết nhựa trong công nghiệp ô tô,… (c) PE sản xuất giày ủng, rèm nhựa, khung cửa, sàn nhựa, ống nước, vỏ cáp điện, vải giả da,... (d) PS sản xuất bao gói thực phẩm, hộp xốp, vật liệu cách nhiệt,... (e) PMM sản xuất thuỷ tinh hữu cơ dùng làm kính máy bay, kính xây dựng, kính bảo hiểm, bể cá,... Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "3.",
+          "C": "5.",
+          "D": "2."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 37,
+        "question": "HDPE là chất dẻo có tính cứng, chống chịu va đập, kéo căng tốt, chịu được hoá chất nên được sử dụng làm chai lọ nhựa, hộp đựng, ống dẫn nước, đồ chơi,. Trên các sản phẩm làm từ HDPE thường được in kí kiệu như hình bên. Cho các phát biểu sau:",
+        "image": "quizzes/images/c4_148_p6_q37.png",
+        "table_html": null,
+        "items": {
+          "a": "HDPE được điều chế từ ethylene.",
+          "b": "HDPE thuộc loại polymer nhiệt dẻo.",
+          "c": "Ba mũi tên tạo thành hình tam giác trong kí hiệu của HDPE cho biết HDPE thuộc loại polymer có thể tái chế.",
+          "d": "Số 2 trong kí hiệu của HDPE có nghĩa là mỗi mắt xích HDPE có hai nguyên tử carbon. Các phát biểu đúng là A. (b), (c), (d). B. (a), (b), (d). C. (b), (c). D. (a), (b), (c)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 51,
+        "question": "Tơ capron là loại tơ có tính dai, độ đàn hồi và độ bóng cao, ít thấm nước và được sử dụng để dệt vải may mặc. Tơ capron được tổng hợp từ caprolactam theo phương trình hóa học sau:",
+        "image": "quizzes/images/c4_148_p9_q51.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong phản ứng (1), các phân tử monomer bị mở vòng.",
+          "b": "Tơ capron là tơ bán tổng hợp.",
+          "c": "Do tơ capron và tơ nylon-6,6 đều có các nhóm –CO–NH– nên hai loại tơ này đều bền với dung dịch kiềm mạnh.",
+          "d": "Do tơ capron có các nhóm –CO–NH– nên tơ capron là peptide."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 52,
+        "question": "Poly(phenol-formaldehyde) (PPF) là polymer có tính cứng, chịu nhiệt chống mài mòn và chống ẩm cao. Vì vậy, PPF được ứng dụng rộng rãi trong nhiều ngành công nghiệp như sử dụng làm chất kết dính trong sản xuất ván ép, ván MDF, giúp tăng độ bền và khả năng chống ẩm của vật liệu. PPF được điều chế từ phản ứng giữa phenol và formaldehyde ở pH và nhiệt độ thích hợp. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "PPF được điều chế từ phản ứng trùng hợp.",
+          "b": "Các mạch polymer của PPF có thể tham gia phản ứng nối mạch polyme lại với nhau tạo thành mạng không gian.",
+          "c": "Rác thải nhựa làm từ vật liệu PPF có thể xử lí bằng cách đốt.",
+          "d": "PPF là vật liệu polymer thuộc loại chất dẻo."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 53,
+        "question": "Kevlar là một polyamide có độ bền kéo rất cao. Loại vật liệu này được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Kevlar được điều chế bằng phản ứng trùng ngưng của hai chất sau: HOOC COOH H2N NH2 terephthalic acid 1,4- diaminebenzene",
+        "image": "quizzes/images/c4_148_p10_q53.png",
+        "table_html": null,
+        "items": {
+          "a": "Công thức cấu tạo của Kevlar. OC CO HN NH n",
+          "b": "Liên kết - CO – NH – là liên kết peptide.",
+          "c": "Công thức phân tử một mắt xích của Kevlar là: C14H10O2N",
+          "d": "Các monomer tạo nên vật liệu Kevlar đều là hợp chất hữu cơ tạp chức."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 54,
+        "question": "Adipic acid là hóa chất quan trọng được dùng trong sản xuất vải sợi (nylon-6,6) và nhiều sản phẩm thông dụng khác như thảm, dây thừng hay lông bàn chải đánh răng. Các nhà nghiên cứu thuộc Viện Công nghệ sinh học và Công nghệ Nano (IBN) của Singapore vừa phát hiện một sơ đồ hóa học mới có thể chuyển hóa đường glucose thành adipic acid như sau: Trong công nghiệp adipic acid được dùng để sản xuất poly(hexamethylene adipamide) qua phản ứng trùng ngưng giữa hexamethylenediamine và adipic acid với hiệu suất đạt 90%.",
+        "image": "quizzes/images/c4_148_p10_q54.png",
+        "table_html": null,
+        "items": {
+          "a": "1,0 mol mucic acid (HOOC-CH=CH-CH=CH-COOH) làm mất màu tối đa 2,0 mol Br2 tạo ra chất hữu cơ có phần trăm khối lượng bromine là 68,67% (kết quả được làm tròn đến hàng phần trăm).",
+          "b": "Hiện nay, nylon-6,6 được dùng để sản xuất chỉ nha khoa chứa 90% poly(hexamethylene adipamide). Lượng adipic acid được tạo ra từ 216 kg glucose theo sơ đồ (1) có thể sản xuất được 206 kg chỉ nha khoa (kết quả lấy đến phần nguyên).",
+          "c": "Trong y học dung dịch glucose 5% được dùng làm dịch truyền tĩnh mạch.",
+          "d": "Phân tử adipic acid có 4 nhóm methylene."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 55,
+        "question": "Khi dùng xúc tác Ziegler-Natta (Al(C2H5)3) cho phản ứng trùng hợp ethylene, người ta thấy polyethylene tạo ra có khối lượng riêng khoảng 0,94 g/cm³ (gọi là HDPE), mạch không phân nhánh và không dẫn điện được.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng điều chế HDPE được biểu diễn như sau: nCH2=CH2 (Al(C2H5)3, t°) → (-CH2-CH2-)n",
+          "b": "HDPE được dùng để sản xuất xô, chậu nhựa, ống dẫn nước, màng bọc thực phẩm, …",
+          "c": "HDPE có nhiệt độ nóng chảy xác định và có khả năng tan trong chloroform.",
+          "d": "Số mắt xích HDPE có trong 1 cm³ nhỏ hơn 2.10²² (mắt xích)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 56,
+        "question": "Nylon–6,6 là loại tơ có tính dai, bền, ít thấm nước và được sử dụng để dệt vải, may mặc. Nylon–6,6 được tổng hợp từ adipic acid và hexamethylenediamine theo phương trình sau: nHOOC–(CH2)4–COOH + nH2N–(CH2)6–NH2 ot [ -> 2 4 2 6OC (CH ) CO NH (CH ) NH ]− − − − n + 2nH2O",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Do tơ nylon–6,6 và tơ capron đều có các nhóm –CO–NH– nên hai loại tơ này đều bền với dung dịch kiềm mạnh.",
+          "b": "Tơ nylon–6,6 là tơ tổng hợp.",
+          "c": "Do tơ nylon–6,6 có các nhóm –CO–NH– nên tơ nylon–6,6 là peptide.",
+          "d": "Phản ứng giữa adipic acid và hexamethylenediamine để tạo nylon–6,6 là phản ứng trùng ngưng. Áo chống đạn"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 57,
+        "question": "Keo epoxy (epoxy resin) là vật liệu phổ biến được sử dụng làm chất kết dính và lớp phủ bề mặt trong công nghiệp. Quá trình đông keo xảy ra khi một phân tử chứa hai nhóm epoxy tác dụng với một phân tử chứa hai nhóm amine, hình thành mạng lưới polymer, làm cho hỗn hợp keo dần đông cứng lại. Phần trăm đông keo (% đông keo) được sử dụng để đánh giá mức độ hoàn thành của phản ứng đóng rắn keo epoxy. Trong thí nghiệm, Hình 1 và Hình 2 biểu diễn sự thay đổi của % đông keo theo thời gian ở 25 °C, khi cùng một lượng chất E1 hoặc E2 (hợp chất chứa hai nhóm epoxy) phản ứng với các chất A1, A2, A3 hoặc A4 (hợp chất chứa hai nhóm amine) tại 25 oC. Hình 1. % đông keo của E1 với 4 chất chứa hai nhóm amine. Hình 2. % đông keo của E2 với 4 chất chứa hai nhóm amine.",
+        "image": "quizzes/images/c4_148_p11_q57.png",
+        "table_html": null,
+        "items": {
+          "a": "Nếu để tất cả các phản ứng diễn ra hoàn toàn không giới hạn, từ hình 1 và hình 2 có thể kết luận rằng ít nhất có 3 cặp chất có % đông keo đạt 100%.",
+          "b": "Sau 80 phút, phần trăm đông keo giữa E1 và A4 là 20%.",
+          "c": "Keo epoxy hình thành từ A3 với cả E1 và E2 đều có thể đông tụ hoàn toàn tại 25 oC.",
+          "d": "Theo hình 1 và hình 2, tại thời điểm 180 phút, % đông keo giữa E2 và A1 có giá trị thấp nhất trong tất cả các cặp đã khảo sát."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 58,
+        "question": "Polycarbonate có cấu trúc tương tự như polyester, nhưng có nhóm carbonate lặp lại thay vì nhóm ester lặp lại: Carbonate có thể được hình thành từ phản ứng giữa phosgene và alcohol. Polycarbonate được hình thành theo cách tương tự, bằng cách xử lý phosgene bằng diol. Ví dụ, hãy xem xét phản ứng giữa phosgene và bisphenol A. Polyme thu được là một loại polymer ngưng tụ được bán dưới tên thương mại Lexan. Đây là một loại polymer nhẹ, trong suốt có độ bền va đập cao và được sử dụng để làm mũ bảo hiểm xe đạp, kính chống đạn và đèn giao thông. Lexan cũng được sử dụng trong sản xuất kính bảo hộ vì nó vừa nhẹ vừa chống vỡ. Polycarbonate cũng được sử dụng trong sản xuất đĩa CD, DVD và Blu-ray.",
+        "image": "quizzes/images/c4_148_p11_q58.png",
+        "table_html": null,
+        "items": {
+          "a": "Polycarbonate thuộc loại polyester vì các gốc hydrocarbon liên kết lại với nhau bằng nhóm ester.",
+          "b": "Phản ứng trùng ngưng luôn tạo sản phẩm phụ là nước",
+          "c": "Xét sơ đồ điều chế polycarbonate từ các nguyên liệu ban đầu là phenol, acetone, phosgene… Nếu hiệu suất toàn bộ quá trình là 94% thì từ 1 tấn phenol sẽ thu được 2,54 tấn polycarbonate",
+          "d": "Xét một đoạn polymer Y có cấu tạo như sau Các monomer tạo ra Y là và"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "extra_images": [
+          "quizzes/images/c4_148_p12_q58.png"
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "id": 59,
+        "question": "Cho dãy gồm các nguyên liệu: (1) acid ε-aminocaproic, (2) acrylonitrile, (3) acid ω-aminoenantoic, (4) ethylene glycol và terephatalic acid, (5) hexamethylendiamine và adipic acid. Số nguyên liệu được dùng để tiến hành phản ứng trùng ngưng tạo thành tơ là",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 60,
+        "question": "Cho dãy gồm các polymer sau: (1) poly(hexamethylene adipamide), (2) polyacrylonitrile, (3) poly(ethylene terephthalate), poly(methyl methacrylate). Số polymer có thành phần hóa học chứa nguyên tố nitrogen là",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 61,
+        "question": "Cho các tơ sau: tơ cellulose acetate, tơ capron, tơ nitron, tơ nylon-7, tơ visco, tơ nylon-6,6. Có bao nhiêu tơ thuộc loại tơ poliamide ?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 62,
+        "question": "Một đoạn polymer X (các mắt xích lặp lại một các tuần hoàn, X do hai monomer tạo nên) có cấu tạo như sau: Để sản xuất được 1 tấn X cần bao nhiêu kg monomer có phân tử khối lớn hơn. Biết hiệu suất của quá trình là 80%",
+        "image": "quizzes/images/c4_148_p12_q62.png",
+        "table_html": null,
+        "answer": "825"
+      },
+      {
+        "id": 63,
+        "question": "Nomex (poly(m-phenylene isophthalamide)) là một loại polymer đặc biệt, được biết đến với khả năng chịu nhiệt và chống cháy tuyệt vời. Nomex chủ yếu được sử dụng trong sản xuất quần áo bảo hộ cho công nhân trong các ngành công nghiệp có rủi ro cháy nổ cao, như ngành dầu khí, hóa chất, và cứu hỏa. Đặc tính chịu nhiệt của Nomex cho phép nó chịu được nhiệt độ rất cao mà không bị biến dạng hoặc cháy. Trong công nghiệp, Nomex được sản xuất từ phản ứng trùng ngưng m-phenylenediamine và isophthaloyl chloride theo phương trình sau: Số kg m-phenylenediamine cần dùng để sản xuất 1 tấn nomex với hiệu suất 76% là bao nhiêu? (Làm tròn kết quả đến hàng đơn vị)",
+        "image": "quizzes/images/c4_148_p13_q63.png",
+        "table_html": null,
+        "answer": "597"
+      },
+      {
+        "id": 64,
+        "question": "Cho các polymer: (1) polyethylene, (2) poly(methyl metacrylate), (3) polybuta-1,3-diene, (4) polystyrene, (5) poly(vinyl acetate) và (6) tơ nylon-6,6. Trong các polymer trên, có bao nhiêu polymer có thể bị thuỷ phân trong dung dịch acid và dung dịch kiềm?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 65,
+        "question": "Một loại keo được sử dụng trong quá trình tạo gỗ công nghiệp là keo dán poly (urea-formaldehyde) được sản xuất từ urea và formaldehyde; phần dư formaldehyde trong quá trình sản xuất keo là một hoá chất độc hại đối với sức khoẻ con người. Tại các nước phát triển dư lượng formaldehyde được kiểm soát rất nghiêm ngặt. Một doanh nghiệp ở nước ta đã sử dụng 6,48.10-5 gam keo dán poly (urea-formaldehyde) để tạo 300 kg gỗ (Khối lượng riêng của loại gỗ này là 800 kg/m³) và lô gỗ này đã đủ điều kiện để xuất khẩu sang các nước phát triển do dư lượng formaldehyde đạt mức cho phép (·). Tính lượng formaldehyde (μg) cần để tạo ra lượng keo dán 1m³ gỗ trên. (Kết quả làm tròn đến hàng đơn vị) Biết: Quá trình sản xuất keo dán trên theo phương trình hóa học sau có hiệu suất đạt 90% (tính theo formaldehyde), bỏ qua khối lượng các tạp chất trong keo. n(NH2)2CO + nHCHO (t°, p) → (-NH-CO-NH-CH2-)n + nH2O (·) Các nước phát triển quy định tiêu chuẩn dư lượng formaldehyde trong gỗ công nghiệp là 120 μg/m³.",
+        "image": null,
+        "table_html": null,
+        "answer": "80"
+      },
+      {
+        "id": 66,
+        "question": "PVC hay poly(vinyl chloride) là chất rắn vô định hình, cách điện tốt, bền với acid, được dùng làm vật liệu cách điện, ống dẫn nước, vải che mưa,. Phần trăm khối lượng của chlorine có trong một mắt xích của phân tử PVC là a% (kết quả làm tròn đến hàng phần chục). Giá trị của a là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "56,8"
+      },
+      {
+        "id": 67,
+        "question": "Trong công nghiệp hiện nay, để hạn chế chất thải ra môi trường và làm tăng hiệu suất của quá trình sản xuất PVC từ ethylene, người ta thực hiện quy trình sản xuất khép kín ứng với các phản ứng (1), (2), (3), (4) theo sơ đồ sau: Cho các phát biểu sau: (1) Phản ứng (1) thuộc loại phản ứng cộng, phản ứng (2) thuộc loại phản ứng tách, phản ứng (4) thuộc loại phản ứng trùng hợp. (2) Phản ứng (3) giúp tăng hiệu quả sản xuất và hạn chế gây ô nhiễm môi trường. (3) PVC thuộc loại polymer nhiệt rắn, bị phân hủy khi đun nóng. (4) từ ethylene điều chế được PE bằng phản ứng trùng hợp và PVC theo sơ đồ trên. PE, PVC thuộc loại nhựa tái chế. (5) Để sản xuất 1,0 tấn PVC theo sơ đồ trên với hiệu suất của phản ứng (1), (2), (4) lần lượt là 90%, 85%, 95% thì cần 618,44 kg ethylene. (6) Chlorinated poly (vinyl chloride) (CPVC) có tính năng tương tự PVC nhưng khả năng chịu nhiệt, chống cháy và chịu được áp suất cao hơn với PVC. Người ta điều chế CPVC bằng cách cho khí chlorine đi vào dung dịch PVC trong dung môi tetrachloroethane ở 50°C – 100°C. Từ 10,0 tấn PVC thu được 12,78 tấn CPVC chứa 68,62% chlorine theo khối lượng. Biết hiệu suất phản ứng đạt 95% (Kết quả làm tròn đến hàng phần trăm). Liệt kê theo thứ tự tăng dần các phát biểu đúng?",
+        "image": "quizzes/images/c4_148_p14_q67.png",
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 68,
+        "question": "Tơ capron là polymer có tính dai, bền, mềm óng mượt, ít thấm nước, mau khô. Bên cạnh ứng dụng trong ngành may mặc, tơ capron còn được sử dụng làm dây cáp, đan lưới, chế tạo các chi tiết máy. Một quy trình sản xuất tơ capron từ cyclohexanol được thực hiện theo sơ đồ sau : Biết hiệu suất chuyển hóa từ cyclohexanol đến tơ capton là 80%. Từ 1 tấn cyclohexanol thu được bao nhiêu tấn tơ capron? Kết quả làm tròn đến hàng phần mười.",
+        "image": "quizzes/images/c4_148_p14_q68.png",
+        "table_html": null,
+        "answer": "0,9"
+      }
+    ]
+  }
+}

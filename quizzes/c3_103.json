@@ -1,0 +1,371 @@
+{
+  "lesson_id": "c3_103",
+  "section": "c3",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 03",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Hợp chất NH có tên là thay thế là",
+        "table_html": null,
+        "options": {
+          "A": "N-methylethanamine.",
+          "B": "dimethylamine.",
+          "C": "N-ethylmethanamine.",
+          "D": "diethylamine."
+        },
+        "answer": "A",
+        "key_note": "Thiếu hình CTCT trong bản trích; giả sử CH3-NH-CH2CH3 -> N-methylethanamine (A)."
+      },
+      {
+        "id": 2,
+        "question": "Trong cây thuốc lá tự nhiên và khói thuốc lá chứa một amine rất độc, đó là nicotin với công thức cấu tạo như sau: Nicotin làm tăng huyết áp và nhịp tim, có khả năng gây sơ vữa động mạnh vành và suy giảm trí nhớ. Số nguyên tử carbon trong một phân tử nicotin là",
+        "image": "quizzes/images/c3_103_p1_q2.png",
+        "table_html": null,
+        "options": {
+          "A": "11.",
+          "B": "9.",
+          "C": "10.",
+          "D": "8."
+        },
+        "answer": "C",
+        "extra_images": [
+          "quizzes/images/c3_103_p3_q2.png"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Mô hình cấu tạo sau đây là của chất nào",
+        "image": "quizzes/images/c3_103_p1_q3.png",
+        "table_html": null,
+        "options": {
+          "A": "CH3OH",
+          "B": "C2H5NH2",
+          "C": "CH3NH2",
+          "D": "C6H5NH2"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Aniline tác dụng với (HNO2 +HCl) ở 0 – 5oC tạo muối diazonium để tổng hợp phẩm nhuộm azo và dược phẩm: C6H5NH2 + HONO + HCl o0 5 C− -> X + 2H2O. Chất X có công thức là",
+        "table_html": null,
+        "options": {
+          "A": "[C6H5N2]+Cl-",
+          "B": "[C6H5NH2]+Cl-",
+          "C": "[C6H5NH3]+Cl-",
+          "D": "[C6H5N2H]+Cl-"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Amine được ứng dụng trong nhiều lĩnh vực, như tổng hợp",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chất dẻo",
+          "B": "polyamide.",
+          "C": "poly(vinyl chloride)",
+          "D": "tơ acetate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Amino acid là hợp chất hữu cơ trong phân tử",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chứa nhóm carboxyl và nhóm amino.",
+          "B": "chỉ chứa nhóm amino.",
+          "C": "chỉ chứa nhóm carboxyl.",
+          "D": "chỉ chứa nitrogen hoặc carbon."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Có bao nhiêu amino acid thiết yếu mà cơ thể không tổng hợp được cần phải cung cấp qua thịt, cá, trứng, sữa.,…",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "9.",
+          "B": "7.",
+          "C": "6.",
+          "D": "10."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Các amino acid có nhiệt độ nóng chảy cao và thường tan tốt trong nước là do các amino acid tồn tại dạng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ion dương.",
+          "B": "Ion âm.",
+          "C": "Ion lưỡng cực.",
+          "D": "Muối acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Ở pH thấp, amino acid tồn tại chủ yếu dưới dạng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ion lưỡng cực",
+          "B": "phân tử.",
+          "C": "anion.",
+          "D": "cation."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Sản phẩm của phản ứng trùng ngưng các amino acid nào sau đây được ứng dụng để sản xuất polymer (tơ)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "các ε-amino acid hoặc ω-amino acid.",
+          "B": "các  - amino acid hoặc  -amino acid.",
+          "C": "các  - amino acid hoặc  -amino acid.",
+          "D": "các  - amino acid hoặc  -amino acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Tripeptide là hợp chất mà phân tử có",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "hai liên kết peptide, ba gốc β-amino acid.",
+          "B": "hai liên kết peptide, ba gốc α- amino acid.",
+          "C": "ba liên kết peptide, hai gốc α- amino acid.",
+          "D": "ba liên kết peptide, ba gốc α- amino acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Peptide bị thủy phân hoàn toàn nhờ xúc tác thích hợp tạo thành các",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "alcohol .",
+          "B": "α–amino acid.",
+          "C": "amine.",
+          "D": "aldehyde."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Chất có phản ứng màu biuret là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tinh bột.",
+          "B": "Sucrose.",
+          "C": "Tetrapeptide.",
+          "D": "Chất béo."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Mỗi chuỗi polypetide được tạo thành từ nhiều đơn vị",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "α- amino acid.",
+          "B": "β- amino acid.",
+          "C": "γ- amino acid.",
+          "D": "δ- amino acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Protein hình cầu tan được trong nước tạo dung dịch keo như",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "fibroin của tơ tằm, mạng nhện...",
+          "B": "Collagen (có ở da, sụn)",
+          "C": "Myosin (có ở cơ bắp).",
+          "D": "Hemoglobin (có ở máu)"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Khi nấu canh cua thì thấy các mảng \"riêu cua\" nổi lên là do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "phản ứng thủy phân của protein.",
+          "B": "sự đông tụ của protein bởi nhiệt độ.",
+          "C": "phản ứng màu của protein.",
+          "D": "sự động tụ của lipid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Valine có công thức cấu tạo như sau: 3CH CH CH COOH || CH NH Tên gọi của valine theo danh pháp thay thế là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3-methyl -2- aminobutyric acid.",
+          "B": "2-amino-3-methylbutanoic acid.",
+          "C": "2-amine-3-methylbutanoic acid.",
+          "D": "3-methyl-2-aminbutanoic acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch protein có phản ứng màu biure.",
+          "B": "Amino acid có tính chất lưỡng tính.",
+          "C": "Dung dịch valine làm quỳ tím chuyển sang màu hồng.",
+          "D": "Protein bị thuỷ phân nhờ xúc tác base."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Khói thuốc lá và thuốc lá điện tử chứa các thành phần nicotine, carbon monoxide, benzene, formaldehyde, acetaldehyde, hydrogen cyanide,... là những chất tác động trực tiếp lên não, thần kinh, tim mạch, hệ hô hấp và nguy cơ dẫn đến ung thư. Một số bạn trẻ cho rằng hút thuốc là \"sành điệu\" thuốc lá điện tử không gây hại,....",
+        "image": "quizzes/images/c3_103_p2_q1.png",
+        "table_html": null,
+        "items": {
+          "a": "Một số bạn trẻ cho rằng hút thuốc là \"sành điệu\" thuốc lá điện tử không gây hại là sai.",
+          "b": "Trong thuốc lá điện tử có chứa các chất không gây hại cho sức khỏe.",
+          "c": "Nicotine là một amine đơn chức bậc một.",
+          "d": "Công thức phân tử nicotine: C10H14N2 ▲ Thuốc lá, thuốc lá điện tử chứa nicotine và nhiều chất độc hại"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Threonine là một amino acid thiết yếu nhưng cơ thể không tự tổng hợp được mà phải lấy từ thực phẩm hoặc dược phẩm. Threonine hỗ trợ nhiều cơ quan trong cơ thể như thần kinh trung ương, tim mạch, gan và hệ miễn dịch. Đồng thời threonine cũng tổng hợp glycerin và serine, giữ vai trò sản xuất collagen, elastin và mô cơ. HO CH3 NH2 OH O Threonine",
+        "image": "quizzes/images/c3_103_p1_q2.png",
+        "table_html": null,
+        "items": {
+          "a": "Threonine là hợp chất hữu cơ tạp chức chỉ chứa nhóm COOH, NH2.",
+          "b": "Threonine có công thức phân tử C4H9NO3.",
+          "c": "Threonine có nhiều trong thịt, chế phẩm từ sữa và trứng, ngoài ra còn có trong mầm lúa mì, các loại hạt, các loại đậu, và một số loại rau nhưng với hàm lượng ít hơn.",
+          "d": "Threonine là amino acid mà cơ thể có thể tự tổng hợp được."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "extra_images": [
+          "quizzes/images/c3_103_p3_q2.png"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Đặt hỗn hợp các amino acid gồm lysine, glycine và glutamic acid ở pH = 6,0 vào trong một điện trường. Lysine glycine glutamic acid Sự di chuyển của một số amino acid dưới tác dụng của điện trường ở pH = 6",
+        "image": "quizzes/images/c3_103_p1_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Glycine hầu như không dịch chuyển.",
+          "b": "Lysine dịch chuyển về phía cực âm.",
+          "c": "Glutamic acid dịch chuyển về phía cực dương",
+          "d": "Cả 3 amino acid đều không di chuyển."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Papain là enzyme có tác dụng thuỷ phân protein, có nhiều trong quả đu đủ. Papain được tách từ nhựa đu đủ xanh, là một enzyme thực vật. Enzym papain rất tốt cho hệ tiêu hóa, giúp tiêu hóa các thức ăn giàu protein một cách dễ dàng hơn. Papain là enzyme có thể sản xuất thuốc điều trị các tác dụng phụ của xạ trị, hoặc nó có thể được sử dụng kết hợp với các liệu pháp khác để điều trị khối u,… Papain",
+        "image": "quizzes/images/c3_103_p3_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "Thịt được ướp với nước ép đu đủ thì khi nấu sẽ nhanh mềm hơn.",
+          "b": "Do enzyme có nhiều trong quả đu đủ có tác dụng phân giải protein có trong thịt nên khiến cho thịt khi nấu cùng sẽ nhanh mềm hơn.",
+          "c": "Từ quả đu đủ xanh có thể chiết xuất được Bromelain.",
+          "d": "Papain có công thức phân tử C9H15N4O3"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Số đồng phân amine bậc 2 ứng với công thức phân tử C4H11N bằng bao nhiêu?",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Cho ethylamine lần lượt vào dung dịch FeCl3; dung dịch HCl; Cu(OH)2; dung dịch NaCl; dung dịch Br2. Ethylamine phản ứng được với bao nhiêu chất?",
+        "table_html": null,
+        "answer": "3",
+        "extra_images": [
+          "quizzes/images/c3_103_p3_q2.png"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Trong các dung dịch CH3-CH2-NH2, H2N-CH2-COOH, H2N-CH2-CH(NH2)-COOH, HOOC-CH2-CH2- CH(NH2)-COOH, số dung dịch làm xanh quỳ tím là",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 4,
+        "question": "Cho các protein nào sau đây: fibroin, albumin, myosin, hemoglobin, keratin, collagen. Có bao nhiêu protein tan được trong nước.",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Cho một loại protein chứa 3,2% sulfur về khối lượng. Giả sử trong phân tử chỉ chứa 2 nguyên tử sulfur, phân tử khối của loại protein đó là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2000"
+      },
+      {
+        "id": 6,
+        "question": "Thủy phân 1250 gam protein X thu được 425 gam alanine. Nếu phân tử khối của X bằng 100.000 đvC thì số mắt xích alanine có trong X là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "382"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

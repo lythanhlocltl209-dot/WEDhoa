@@ -1,0 +1,366 @@
+{
+  "lesson_id": "c6_214",
+  "section": "c6",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 02",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Đã kiểm tra Python (p1 q17: 178,3g; p2 q2d: 5747,6 kWh; p3 q2: 19 triệu; p3 q5: 70,2g; p3 q6: 117). Đã phân loại lại Câu 16 (PHẦN I) và Câu 4 (PHẦN III) bị parser xếp nhầm vào PHẦN II; xoá ảnh gắn trùng ở PHẦN I Câu 6.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Trong mạng tinh thể kim loại, liên kết kim loại được hình thành bởi lực hút tĩnh điện giữa các cation kim loại và các",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "anion tự do.",
+          "B": "proton.",
+          "C": "notron.",
+          "D": "electron tự do."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "M là một kim loại chuyển tiếp có màu trắng sáng, dẫn nhiệt và dẫn điện tốt nhất. Trong công nghiệp điện tử, nó được sử dụng để sản xuất các đồ dùng trong điện tử như bàn phím, loa, ống kính máy ảnh và các vi mạch điện tử. M là kim loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Au.",
+          "B": "Ag.",
+          "C": "Al.",
+          "D": "Cu."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Vàng, bạc,...được sử dụng là đồ trang sức là ứng dụng của tính chất vật lí nào sau đây của kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tính cứng.",
+          "B": "Tính dẫn điện.",
+          "C": "Tính dẻo.",
+          "D": "Tính ánh kim."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Kim loại nào sau đây không tác dụng với dung dịch FeSO4?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Na.",
+          "C": "Cu.",
+          "D": "Zn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Kim loại nào sau đây tác dụng được với H2O ở điều kiện thường giải phóng khí H2?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Zn.",
+          "B": "Na.",
+          "C": "Cu.",
+          "D": "Fe."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Sắp xếp các kim loại Al, Cu, Fe, Ca theo chiều giảm dần tính khử của kim loai.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Al, Cu, Fe, Ca.",
+          "B": "Ca, Al, Fe, Cu.",
+          "C": "Cu, Fe, Al, Ca.",
+          "D": "Cu, Al, Fe, Ca."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Tiến hành các thí nghiệm sau: (1) Cho Mg vào lượng dư dung dịch FeCl3. (2) Cho Ba vào lượng dư dung dịch CuSO4. (3) Cho Zn vào dung dịch CuSO4. (4) Cho dung dịch Fe(NO3)2 vào dung dịch AgNO3. Thí nghiệm nào thu được kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(3) và (4).",
+          "B": "(1) và (2).",
+          "C": "(2) và (3).",
+          "D": "(1) và (4)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Kim loại nào sau đây tồn tại ở dạng tự do trong tự nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu.",
+          "B": "Mg.",
+          "C": "Na.",
+          "D": "Au."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Mục đích nào sau đây không đúng của việc tái chế kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tiết kiệm tài nguyên thiên nhiên.",
+          "B": "Giảm giá thành sản phẩm.",
+          "C": "Bảo vệ môi trường.",
+          "D": "Là nguồn chính để tạo ra kim loại."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Cho bột Fe vào dung dịch AgNO3 và Cu(NO3)2. Sau khi các phản ứng xảy ra hoàn toàn, thu được dung dịch X gồm hai muối và chất rắn Y gồm hai kim loại. Hai muối trong X và hai kim loại trong Y lần lượt là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu(NO3)2; Fe(NO3)2 và Cu; Fe.",
+          "B": "Cu(NO3)2; Fe(NO3)2 và Ag, Cu.",
+          "C": "Fe(NO3)2; Fe(NO3)3 và Cu, Ag.",
+          "D": "Cu(NO3)2; AgNO3 và Cu, Ag."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Cho 0,02 mol Na vào 1 000 mL dung dịch chứa CuSO4 0,05 M và H2SO4 0,005M. Hiện tượng của thí nghiệm trên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Có bọt khí bay lên và có kết tủa màu xanh lam.",
+          "B": "Chỉ có khí bay lên.",
+          "C": "Chỉ có kết tủa xanh lam.",
+          "D": "Có khí bay lên và có kết tủa sau đó kết tủa tan."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Nhận xét nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Hợp kim là vật liệu kim loại có chứa hỗn hợp các kim loại.",
+          "B": "Tính chất vật lý của hợp kim thường giống với tính chất vật lí của các đơn chất thành phần.",
+          "C": "Trong thành phần của thép không gỉ có nguyên tố Cr.",
+          "D": "Hợp kim Duralumin của nhôm được sử dụng để sản xuất dây điện."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Bản chất của ăn mòn kim loại là quá trình",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oxi hóa nguyên tử kim loại thành cation kim loại.",
+          "B": "khử nguyên tử kim loại thành cation kim loại.",
+          "C": "oxi hóa cation kim loại thành nguyên tử kim loại.",
+          "D": "khử cation kim loại thành nguyên tử kim loại."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Để bảo vệ vỏ tàu biển làm bằng thép người ta thường gắn vào vỏ tàu (phần ngâm dưới nước) những tấm kim loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu.",
+          "B": "Zn.",
+          "C": "Fe.",
+          "D": "Cr."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Tiến hành 2 thí nghiệm sau: -Thí nghiệm 1: cho m gam bột Fe (dư) vào V1 lít dung dịch Cu(NO3)2 1M. -Thí nghiệm 2: cho m gam bột Fe (dư) vào V2 lít dung dịch AgNO3 0,1M. Sau khi các phản ứng xảy ra hoàn toàn, khối lượng chất rắn thu được ở hai thí nghiệm đều bằng nhau. Giá trị của V1 so với V2 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "V1 = V2.",
+          "B": "V1 =10V2.",
+          "C": "V1 = 5V2.",
+          "D": "V1 = 2V2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Nhôm là nguyên tố phổ biến thứ ba (sau oxygen và silicon), và là kim loại phổ biến nhất trong vỏ Trái Đất. Có các nhận định sau về nhôm: (a) Al có E°(Al3+/Al) = -1,676 V < E°(2H2O/H2,2OH-) = -0,413 V nên Al phản ứng nhanh với H2O ở điều kiện thường. (b) Trong thực tế trên bề mặt nhôm có lớp màng Al2O3 mỏng, mịn, bền nên các vật dụng bằng nhôm bền. (c) Là kim loại nhẹ nên thường được sản xuất các hợp kim nhẹ, cứng, bền dùng trong công nghiệp hàng không, vũ trụ, ô tô,... (d) Khả năng dẫn điện dẫn nhiệt tốt nên nhôm và hợp kim của nhôm được sử dụng làm dây điện, vật dụng nhà bếp, vật liệu tản nhiệt... (e) Trong công nghiệp nhôm được điều chế từ quặng bauxite bằng phương pháp nhiệt luyện. Số nhận định đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Một vết nứt đường ray tàu hoả có thể tích 8,96 cm3. Người ta dùng hỗn hợp Tecmit ( Al; Fe2O3 theo tỉ lệ mol tương ứng 2:1) để hàn vết nứt trên. Biết lượng Fe cần hàn cho vết nứt bằng 79% lượng Fe sinh ra trong phản ứng nhiệt nhôm và giả thiết chỉ xảy ra phản ứng khử Fe2O3 thành Fe với hiệu suất 96%. Khối lượng riêng của sắt 7,9 g/cm3. Khối lượng của hỗn hợp Tecmit tối thiểu cần dùng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "129,600 g.",
+          "B": "106,600 g.",
+          "C": "178,300 g.",
+          "D": "102,384 g."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Thực hiện các thí nghiệm sau: (1) Ngâm lá đồng trong dung dịch AgNO3. (2) Ngâm lá kẽm trong dung dịch HCl loãng. (3) Ngâm lá sắt được cuộn dây đồng trong dung dịch HCl. (4) Đặt một vật làm bằng gang ngoài không khí ẩm trong nhiều ngày. (5) Ngâm một miếng đồng vào dung dịch Fe2(SO4)3. Số thí nghiệm xảy ra ăn mòn điện hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Thí nghiệm: Kim loại phản ứng với một số dung dịch acid Dụng cụ: ống nghiệm, kẹp ống nghiệm, đèn cồn, bông. Hoá chất: dung dịch H2SO4 0,5 M, dung dich H2SO4 98%, dung dịch NaOH 0,5 M, các kim loại Cu, Fe. Tiến hành: - Cho vào ống nghiệm (1) vài mẩu Fe, ống nghiệm (2) vài mẩu Cu, ống nghiệm (3) vài mẩu Cu. - Cho vào mỗi ống nghiệm (1) và (2) khoảng 2mL dung dịch H2SO4 0,5M; ống nghiệm (3) 2 mL dung dich H2SO4 98%, dùng bông tẩm dung dịch NaOH đậy trên miệng ống nghiệm rồi đun nóng ống nghiệm (3) trên ngọn lửa đèn cồn.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở ống nghiệm (1) và (3) kim loại tan và có bọt khí thoát ra, ống nghiệm (2) không có hiện tượng.",
+          "b": "Chỉ các kim loại đứng trước H2 trong dãy điện hóa tác dụng được với dung dịch H2SO4 loãng; còn H2SO4 đặc, nóng tác dụng với tất cả các kim loại.",
+          "c": "Trong cả hai ống nghiệm (1) và (3) đều xảy ra quá trình khử kim loại tạo thành cation kim loại.",
+          "d": "Nếu thay các dung dịch H2SO4 trên bằng các dung dịch HCl thì hiện tượng cũng xảy ra tương tự."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Trong tự nhiên quặng bauxite có thành phần chính là Al2O3. Quặng bauxite mỏ Tây Tân Rai – Lâm Đồng nói riêng và các mỏ thuộc vùng Tây nguyên của Việt Nam nói chung là loại quặng bauxite có nguồn gốc phong hóa từ các loại đá bazan, quặng thường có màu nâu sẫm, nâu đỏ, hoặc xám, xám phớt vàng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quặng bauxite là nguyên liệu dùng để sản xuất aluminium (nhôm) trong công nghiệp.",
+          "b": "Để tách được kim loại Al ra khỏi quặng người ta dùng phương pháp điện phân nóng chảy Al2O3.",
+          "c": "Bể điện phân Al2O3 nóng chảy có các điện cực làm bằng thép.",
+          "d": "Có phương trình nhiệt hóa học: 2Al2O3(s) → 4Al(s) + 3O2 (g) ΔrHo298= 1676,00 kJ. Để thu được 1 tấn Al với hiệu suất sử dụng năng lượng đạt 75% và 1 kWh = 3,6x106 J, thì cần tiêu tốn 5747,6 kWh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Tượng Nữ thần Tự do đã trở thành một biểu tượng tự do quan trọng của nước Mỹ. Tượng được đặt trên Liberty Island, cách Manhattan khoảng 2,6 dặm, và có chiều cao lên đến 305 feet (khoảng 93 mét). Với trọng lượng lên đến 225 tấn, tượng được làm bằng đồng phủ mặt ngoài và khung thép bên trong. Gần nửa khung thép của bức tượng đã bị ăn mòn vào năm 1986, kỉ niệm 100 năm khánh thành bức tượng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khung thép bên trong bức tượng bị ăn mòn chủ yếu theo kiểu ăn mòn điện hóa học.",
+          "b": "Khung thép của tượng đóng vai trò là cathode và lớp vỏ đồng đóng vai trò anode của một cục pin lớn, vì thế khung thép bị ăn mòn.",
+          "c": "Trên bề mặt khung thép, sắt bị oxi hóa thành cation Fe2+, rồi tiếp tục bị oxi hóa thành cation Fe3+ và lớp gỉ sắt có thành phần chủ yếu là Fe2O3.nH2O.",
+          "d": "Màu của bức tượng chuyển dần thành màu xanh theo năm tháng là do lớp đồng trên bề mặt cũng bị ăn mòn điện hóa tạo thành các hợp chất đồng(II) có màu xanh."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Sodium (Na) là kim loại nhóm IA và magnesium (Mg) là kim loại nhóm IIA thuộc cùng chu kì.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Số electron thuộc lớp ngoài cùng của Na là 1 và Mg là 2.",
+          "b": "Na có tính khử mạnh hơn Mg.",
+          "c": "Cả Na và Mg đều phản ứng mạnh với nước ở điều kiện thường tạo thành dung dịch kiềm.",
+          "d": "Muốn dập tắt các đám cháy kim loại Mg ta có thể dùng nước hoặc bình chữa cháy khí CO2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho một số phương pháp bảo vệ kim loại khỏi bị ăn mòn: (1) Cách li kim loại với môi trường xung quanh. (2) Dùng hợp kim chống gỉ. (3) Dùng chất kìm hãm. (4) Ngâm kim loại trong H2O. (5) Dùng phương pháp điện hoá. Số phương pháp đúng là: Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 2,
+        "question": "Một công ty tại Thái Nguyên chuyên sản xuất thép với công nghệ là lò luyện thép Martin (phản ứng luyện thép trong lò là: FexOy + C ot -> Fe + CO2). Nguyên liệu công ty trên sử dụng để luyện thép gồm sắt phế liệu (chứa 50% Fe3O4; 49% Fe; 1% C theo khối lượng) và gang (với 4% khối lượng C). Với giá thành nguyên liệu và chi phí (nhân công, điện, hao mòn thiết bị) cho theo bảng sau: Sắt phế liệu Gang (4% C) Thép thành phẩm (1% C) Chi phí/1kg thép Giá (vnđ/1kg) 8000 13000 16000 1500 Một mẻ luyện thép vừa đủ cần 5 tấn gang và m tấn sắt (iron) phế liệu. Số tiền công ty lãi là a (triệu). Tính a? (Làm tròn thành số nguyên gần nhất) Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "19"
+      },
+      {
+        "id": 3,
+        "question": "Cho các loại quặng sau: bauxite, hematite, manhetite, pyrite, calxite. Số quặng của sắt (iron) là Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Cho các thí nghiệm: (a) Cho kim loại Zn vào dung dịch AgNO3. (b) Cho kim loại Fe vào dung dịch Fe2(SO4)3. (c) Cho kim loại Na vào dung dịch CuSO4. (d) Dẫn khí CO (dư) qua bột CuO, đun nóng. (e) Cho kim loại Cu vào dung dịch FeCl3 dư. (g) Điện phân dung dịch AgNO3 (với điện cực trơ). (h) Nung nóng hỗn hợp Al và FeO (không có không khí). (i) Cho kim loại Ba vào dung dịch CuSO4 dư. (k) Điện phân Al2O3 nóng chảy. Số thí nghiệm tạo thành kim loại?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 5,
+        "question": "Hòa tan hỗn hợp bột kim loại gồm 8,4 g Fe và 6,4 g Cu vào 350 mL dung dịch AgNO3 2 M. Sau khi phản ứng xảy ra hoàn toàn thu được bao nhiêu gam chất rắn? Đáp án:…………….",
+        "image": null,
+        "table_html": null,
+        "answer": "70,2"
+      },
+      {
+        "id": 6,
+        "question": "Thép hộp mạ kẽm vuông có kích thước mặt cắt nhỏ nhất là 12x12mm và kích thước tối đa là 175x175 mm và độ dày thấp nhất đến dày nhất của thép hộp vuông là 0.7mm – 4.0mm. Chiều dài mỗi ống 6 hoặc 12m. Một nhà máy luyện kim sản xuất Zn từ 5 tấn quặng sphalerite (chứa 80% ZnS về khối lượng, còn lại là tạp chất không chứa kẽm (zinc)) với hiệu suất cả quá trình đạt 90% theo sơ đồ: 2+O +CZnS ZnO Zn -> -> Toàn bộ lượng kẽm (zinc) tạo ra được tráng cho x31 ống thép hộp 6m hình hộp chữ nhật: 40 x 80 (mm) với độ dày lớp kẽm 20 micromet. Biết khối lượng riêng của kẽm là 7,14 g/cm3. Tìm giá trị của x ( x là các số còn thiếu của một dãy số). Đáp án:…………….",
+        "image": "quizzes/images/c6_214_p5_q6.png",
+        "table_html": null,
+        "answer": "117"
+      }
+    ]
+  }
+}

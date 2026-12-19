@@ -1,0 +1,1286 @@
+{
+  "lesson_id": "c3_114",
+  "section": "c3",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 02",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "\"Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm chức... (1)... và nhóm chức... (2)...\". Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+        "table_html": null,
+        "options": {
+          "A": "carboxyl (-COOH), amino (-NH2).",
+          "B": "carboxyl (-COOH), hydroxyl (-OH).",
+          "C": "hydroxyl (-OH), amino (-NH2).",
+          "D": "carbonyl (-CO-), carboxyl (-COOH)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Chất nào dưới đây không phải là amino acid?",
+        "table_html": null,
+        "options": {
+          "A": "Lysine.",
+          "B": "Glycine.",
+          "C": "Aniline.",
+          "D": "Glutamic acid."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Amino acid có phân tử khối nhỏ nhất là",
+        "table_html": null,
+        "options": {
+          "A": "Glycine.",
+          "B": "Alanine.",
+          "C": "Valine.",
+          "D": "Lysine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Alanine có công thức là",
+        "table_html": null,
+        "options": {
+          "A": "C6H5-NH2.",
+          "B": "CH3-CH(NH2)-COOH.",
+          "C": "H2N-CH2-COOH.",
+          "D": "H2N-CH2-CH2-COOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Trong phân tử chất nào sau đây có 1 nhóm amino (NH2) và 2 nhóm carboxyl (COOH)?",
+        "table_html": null,
+        "options": {
+          "A": "Acid fomic.",
+          "B": "Glutamic acid.",
+          "C": "Alanine.",
+          "D": "Lysine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Số đồng phân amino acid có công thức phân tử C3H7O2N là",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "H2N-CH2-COOH tồn tại chính ở dạng",
+        "table_html": null,
+        "options": {
+          "A": "phân tử trung hòa.",
+          "B": "ion lưỡng cực.",
+          "C": "cation.",
+          "D": "anion"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Chất rắn không màu, dễ tan trong nước, kết tinh ở điều kiện thường là",
+        "table_html": null,
+        "options": {
+          "A": "C6H5NH2.",
+          "B": "H2NCH2COOH.",
+          "C": "CH3NH2.",
+          "D": "C2H5OH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Tính chất vật lý nào sau đây là tính chất đặc trưng của amino acid?",
+        "table_html": null,
+        "options": {
+          "A": "Nhiệt độ nóng chảy cao.",
+          "B": "Không hòa tan trong nước.",
+          "C": "Là chất khí ở nhiệt độ phòng.",
+          "D": "Có độc tính cao."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "Ở điều kiện thường, trạng thái tồn tại của amino acid là",
+        "table_html": null,
+        "options": {
+          "A": "thể lỏng.",
+          "B": "thể khí.",
+          "C": "thể rắn.",
+          "D": "thể rắn và lỏng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Ở điều kiện thường, chất nào sau đây là chất rắn?",
+        "table_html": null,
+        "options": {
+          "A": "Dimethylamine.",
+          "B": "Ethylamine.",
+          "C": "Glycine.",
+          "D": "Methylamine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Dung dịch nào sau đây là quì tím chuyển sang màu xanh?",
+        "table_html": null,
+        "options": {
+          "A": "Glycine.",
+          "B": "Methylamine.",
+          "C": "Aniline.",
+          "D": "Glucose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Tính chất hóa học nào sau đây là đặc trưng của amino acid?",
+        "table_html": null,
+        "options": {
+          "A": "Tính oxi hóa mạnh.",
+          "B": "Tính khử mạnh.",
+          "C": "Tính lưỡng tính.",
+          "D": "Tính acid mạnh"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Cho các phản ứng: H2N – CH2 – COOH + HCl → H3N+ - CH2 – COOH Cl H2N – CH2 – COOH + NaOH → H2N – CH2 – COONa + H2O. Hai phản ứng trên chứng tỏ acid aminoaxetic",
+        "table_html": null,
+        "options": {
+          "A": "chỉ có tính base.",
+          "B": "chỉ có tính acid.",
+          "C": "có tính oxi hoá và tính khử.",
+          "D": "có tính chất lưỡmg tính."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "Chất X vừa tác dụng được với acid, vừa tác dụng được với base. Chất X là",
+        "table_html": null,
+        "options": {
+          "A": "CH3COOH.",
+          "B": "H2NCH2COOH.",
+          "C": "CH3CHO.",
+          "D": "CH3NH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Aminoacetic acid (NH2-CH2-COOH) tác dụng được với dung dịch nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "NaNO3.",
+          "B": "NaCl.",
+          "C": "HCl.",
+          "D": "Na2SO4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Chất nào sau đây vừa tác dụng được với H2NCH2COOH, vừa tác dụng với CH3NH2?",
+        "table_html": null,
+        "options": {
+          "A": "NaCl.",
+          "B": "HCl.",
+          "C": "CH3OH.",
+          "D": "NaOH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": "18",
+        "question": "Chất nào sau đây vừa phản ứng được với dung dịch KOH, vừa phản ứng được với dung dịch HCl?",
+        "options": {
+          "A": "C6H5NH2",
+          "B": "CH3CH(NH2)COOH",
+          "C": "CH3COOH",
+          "D": "C2H5OH"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Aminoacetic acid (H2NCH2COOH) tác dụng được với dung dịch",
+        "table_html": null,
+        "options": {
+          "A": "Na2SO4.",
+          "B": "NaOH.",
+          "C": "NaNO3.",
+          "D": "NaCl."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "question": "Chất nào sau đây vừa phản ứng được với dung dịch KOH, vừa phản ứng được với dung dịch HCl?",
+        "table_html": null,
+        "options": {
+          "A": "C2H5OH.",
+          "B": "CH3COOH.",
+          "C": "H2N-CH2-COOH.",
+          "D": "C2H6."
+        },
+        "answer": "C",
+        "extra_images": [
+          "quizzes/images/c3_114_p16_q20.png"
+        ]
+      },
+      {
+        "id": 21,
+        "question": "Quá trình di chuyển của các amino acid trong điện trường được gọi là",
+        "table_html": null,
+        "options": {
+          "A": "Sự điện di.",
+          "B": "Sự điện li.",
+          "C": "Sự điện phân.",
+          "D": "Sự thủy phân."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 22,
+        "question": "Amino acid không có loại phản ứng nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "phản ứng với acid và base.",
+          "B": "phản ứng ester hoá.",
+          "C": "phản ứng trùng ngưng",
+          "D": "phản ứng thủy phân."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 23,
+        "question": "Tính lưỡng tính của amino acid thể hiện qua phản ứng với",
+        "table_html": null,
+        "options": {
+          "A": "acid mạnh, base mạnh.",
+          "B": "acid, kim lọai kiềm.",
+          "C": "alcohol trong môi truong acid mạnh.",
+          "D": "Cu(OH), loai phản ứng màu biuret."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Cho các chất có công thức cấu tạo dưới đây: Những hợp chất nào trong số các chất trên thuộc loại α-amino acid?",
+        "image": "quizzes/images/c3_114_p2_q24.png",
+        "table_html": null,
+        "options": {
+          "A": "Chất (2), chất (3) và chất (4).",
+          "B": "Chất (1 và chất (2).",
+          "C": "Chất (1) và chất (3).",
+          "D": "Chất (1), chất (2) và chất (4)."
+        },
+        "answer": "D",
+        "extra_images": [
+          "quizzes/images/c3_114_p12_q24.png"
+        ]
+      },
+      {
+        "id": 25,
+        "question": "Leucine có công thức cấu tạo HOOCCH(NH2)CH2CH(CH3)2, là α-amino acid có khả năng điều hòa sự tổng hợp protein của cơ. Tên theo danh pháp thay thế của leucine là",
+        "table_html": null,
+        "options": {
+          "A": "2-aminoisohexanoic acid.",
+          "B": "2-amino-4-methylpentaoic acid.",
+          "C": "4-amino-2-methylpentanoic acid.",
+          "D": "2-amino-isohexanoic acid."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Amino acid thiết yếu là các amino acid",
+        "table_html": null,
+        "options": {
+          "A": "Có thể tổng hợp bởi cơ thể con người",
+          "B": "Phải được lấy thông qua chế độ ăn uống",
+          "C": "Không cần thiết cho sức khỏe con người.",
+          "D": "Chỉ được tìm thấy trong thực phẩm có nguồn gốc thực vật."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 27,
+        "question": "Nguyên nhân chủ yếu dẫn đến tính tan của amino acid trong nước là do",
+        "table_html": null,
+        "options": {
+          "A": "phân tử phân cực mạnh nên dễ tan trong nước.",
+          "B": "cấu tạo lưỡng cực của phân tử, có tính kị nước nên ít tan trong nước.",
+          "C": "năng lượng liên két của phân tử lớn, khó phá vỡ nên it tan trong nuớc.",
+          "D": "hình thành liên kết hydrogen với nước nên dễ tan trong nước."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 28,
+        "question": "Các amino acid tồn tại ở trạng thái ion lưỡng cực, do đó chúng",
+        "table_html": null,
+        "options": {
+          "A": "có nhiệt độ nóng chảy cao và tan tốt trong nước.",
+          "B": "có nhiệt độ nóng chảy cao và ít tan trong nước.",
+          "C": "dễ nóng chảy và tan tốt trong nước.",
+          "D": "dễ nóng chảy và ít tan trong nước."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 29,
+        "question": "Phát biểu nào sau đây là sai?",
+        "table_html": null,
+        "options": {
+          "A": "Glycine là amino acid có công thức H2N – CH2 – COOH.",
+          "B": "Amino acid là hợp chất hữu cơ tạp chức.",
+          "C": "Glutamic acid có tính lưỡng tính.",
+          "D": "Aniline tác dụng với nước bromine tạo thành kết tủa vàng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 30,
+        "question": "Phát biểu nào sau đây là đúng khi nói về tính điện di của amino acid?",
+        "table_html": null,
+        "options": {
+          "A": "Trong dung dịch, dạng tồn tại chủ yếu của amino acid chỉ phụ thuộc vào pH của dung dịch.",
+          "B": "Ở pH thấp, amino acid tồn tại chủ yếu ở dạng anion (tích điện âm), di chuyển về điện cực dương trong điện trường.",
+          "C": "Ở pH cao, amino acid tồn tại chủ yếu ở dạng cation (tích điện dương), di chuyển về điện cực âm trong điện trường.",
+          "D": "Tính điện di của amino acid là khả năng di chuyển khác nhau trong điện trường tùy thuộc và pH của môi trường."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "Cho dãy các chất: H2, H2NCH2COOH, C6H5NH2, C2H5NH2, CH3COOH. Số chất trong dãy phản ứng với NaOH trong dung dịch là",
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "1.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "Cho dãy các chất: CH3COOCH3, C2H5OH, H2NCH2COOH, CH3NH2. Số chất trong dãy phản ứng được với dung dịch NaOH là",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "question": "Cho dãy các chất: C2H5OH, H2NCH2COOH, CH3COOH, CH3COOC2H5. Số chất trong dãy phản ứng được với dung dịch NaOH là",
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "1.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "Cho các chất: aniline; saccharose; glycine; glutamic acid. Số chất tác dụng được với NaOH trong dung dịch là:",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 35,
+        "question": "Công thức của Tyrosine (Tyr) như hình sau Phát biểu nào sau đây đúng?",
+        "image": "quizzes/images/c3_114_p3_q35.png",
+        "table_html": null,
+        "options": {
+          "A": "Tyr tác dụng được với dung dịch NaOH nhưng không tác dụng với dung dịch HCl.",
+          "B": "Tyr không tác dụng với dung dịch nước bromine.",
+          "C": "Tyr có 1 nhóm chức -OH phenol.",
+          "D": "Số nguyên tử carbon trong phân tử Tyr là 10."
+        },
+        "answer": "C"
+      },
+      {
+        "id": "36",
+        "question": "Kết quả thí nghiệm của các chất X, Y, Z với các thuốc thử được ghi ở bảng sau: X làm quỳ tím chuyển màu hồng; Y tác dụng với dung dịch AgNO3 trong NH3 tạo kết tủa Ag; Z tác dụng với nước bromine tạo kết tủa trắng. Các chất X, Y, Z lần lượt là:",
+        "options": {
+          "A": "Ethyl formate, glutamic acid, aniline.",
+          "B": "Glutamic acid, ethyl formate, aniline.",
+          "C": "Aniline, ethyl formate, glutamic acid.",
+          "D": "Glutamic acid, aniline, ethyl formate."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 37,
+        "question": "Cho sơ đồ chuyển hóa sau: ooo 3 2 5CH OH/ HCl, t C H OH/ HCl, t NaOH d­, tX Y Z T ++ + -> -> -> . Biết X là glutamic acid, Y, Z, T là các chất hữu cơ chứa nitrogen. Công thức phân tử của Y và T lần lượt là",
+        "image": "quizzes/images/c3_114_p4_q37.png",
+        "table_html": null,
+        "options": {
+          "A": "C6H12O4NCl và C5H7O4Na2N.",
+          "B": "C6H12O4N và C5H7O4Na2N.",
+          "C": "C7H14O4NCl và C5H7O4Na2N.",
+          "D": "C7H15O4NCl và C5H8O4Na2NCl. Dựa vào dữ kiện sau trả lời các câu hỏi từ 38 – 41 Bảng 20 amino acid chuẩn được tìm thấy trong protein (ion được biểu diễn ở dạng chủ yếu tại điểm đẳng điện) Mạch bên không phân cực Tên (viết tắt, kí hiệu) Cấu trúc pI Tên (viết tắt, kí hiệu) Cấu trúc pI Alanine (Ala, A) 6,11 *Phenylalanine 5,91 Glycine (Gly, G) 6,06 Proline (pro, P) 6,03 *Isoleucine (lle, l) 6,04 *tryptophan (Trp, W) 5,88 *Leucine (Leu, L) 6,04 *valine (Val, V) 6,00 *Methionine (Met, M) 5,74 Mạch bên phân cực Asparagine (Asn, N) 5,41 Serine (Ser, S) 5,68 Glutamine (Gln, Q) 5,65 *Threonine (Thr, T) 5,60 Mạch bên có tính acid Mạch bên có tính base Aspartic (Asp, D) 2,98 *Arginine (Arg, R) 10,76 Glutamic acid (Glu, E) 3,08 *Histidine (His, H) 7,64 Cysteine (Cys, C) 5,02 *Lysinen (Lys, K) 9,74 Tyrosine (Tyr, Y) 5,63 *amino acid thiết yếu"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 38,
+        "question": "Cơ thể người mã hoá được loại amino acid nào sau đây trong tổng hợp protein cho cơ thể?",
+        "image": "quizzes/images/c3_114_p5_q38.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "B"
+      },
+      {
+        "id": 39,
+        "question": "Có bao nhiêu amino acid cần thiết phài cung cấp cho cơ thể thông qua thực phẩm, dinh dưỡng?",
+        "table_html": null,
+        "options": {
+          "A": "9",
+          "B": "20",
+          "C": "10.",
+          "D": "18."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "Dung dịch của chất nào sau đây có môi trưong base?",
+        "image": "quizzes/images/c3_114_p5_q40.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "A"
+      },
+      {
+        "id": 41,
+        "question": "Dạng ion chu yếu nào của amino acid có. trong môi trưong acid mạnh (pH thấp)?",
+        "image": "quizzes/images/c3_114_p5_q41.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "D"
+      },
+      {
+        "id": 42,
+        "question": "Histidine là một trong những amino acid thiết yếu đối với cơ thể con người. Với mỗi môi trường có giá trị pH bằng 4,0 ; 7,6 ; 12,0, coi histidine chỉ tồn tại ở dạng cho dưới đây: Trong quá trình điện di, ion sẽ di chuyển về phía điện cực trái dấu với ion. Cho các nhận định sau về quá trình điện di của histidine: (a) Với môi trường pH = 7,6 thì dạng (II) hầu như không dịch chuyển về các điện cực. (b) Với môi trường pH = 4,0 thì dạng (I) di chuyển về phía cực âm. (c) Với môi trường pH = 12,0 thì dạng (III) di chuyển về phía cực dương. (d) Với môi trường pH = 7,6 thì dạng (II) di chuyển về phía cực âm. Các nhận định đúng là",
+        "image": "quizzes/images/c3_114_p5_q42.png",
+        "table_html": null,
+        "options": {
+          "A": "(a), (b), (d).",
+          "B": "(a), (c), (d).",
+          "C": "(b), (c), (d).",
+          "D": "(a), (b), (c)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 43,
+        "question": "Hình bên biểu diễn sự phụ thuộc của tổng tỉ lệ phần trăm các dạng mang điện (cation và anion) của glycine vào giá trị pH của môi trường. Phát biểu nào sau đây đúng?",
+        "image": "quizzes/images/c3_114_p5_q43.png",
+        "table_html": null,
+        "options": {
+          "A": "Tại điểm A trên đồ thị, glycine bị proton hóa và tồn tại chủ yếu ở dạng cation HOOC-CH2-NH3+.",
+          "B": "Tại điểm B trên đồ thị, dạng tồn tại chủ yếu của glycine là ion lưỡng cực có tổng điện tích bằng 0.",
+          "C": "Khi pH của môi trường tăng dần từ 2 đến 12, điện tích thực của dạng tồn tại ưu thế trong dung dịch chuyển dần từ âm sang dương.",
+          "D": "Tại điểm cực tiểu của đồ thị (pH = 6), nồng độ các dạng mang điện của glycine trong dung dịch đạt giá trị cực đại."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 44,
+        "question": "Quan sát hình ảnh sau đây: Thực hiện thí nghiệm, đặt các amino acid trong điện trường, môi trường có pH bằng 6, phát biểu nào sau đây là đúng?",
+        "image": "quizzes/images/c3_114_p6_q44.png",
+        "table_html": null,
+        "options": {
+          "A": "Lysine dịch chuyển về phía cực âm nên lysine tồn tại chủ yếu ở dạng anion.",
+          "B": "Các amino acid tồn tại chủ yếu ở dạng ion lưỡng cực nên sẽ di chuyển về hai đầu điện cực.",
+          "C": "Glutamic acid dịch chuyển về phía cực dương nên glutamic acid tồn tại chủ yếu ở dạng cation.",
+          "D": "Glycine hầu như không dịch chuyển nên glycine tồn tại chủ yếu ở dạng ion lưỡng cực."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 45,
+        "question": "Glutamic acid có các dạng tồn tại và giá trị pH mà dạng tồn tại đó là chủ yếu (≈ 100%) như sau: Cho các phát biểu sau đây về quá trình điện di của glutamic acid: (a) Với môi trường pH = 1,50 thì dạng (I) di chuyển về cực dương. (b) Với môi trường pH = 3,22 thì dạng (II) hầu như không di chuyển. (c) Với môi trường pH = 6,96 thì dạng (III) hầu như không di chuyển. (d) Với môi trường pH = 11,50 thì dạng (IV) di chuyển về cực dương. Số phát biểu đúng là",
+        "image": "quizzes/images/c3_114_p6_q45.png",
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 46,
+        "question": "Trong dung dịch, dạng tồn tại của mỗi amino acid tùy thuộc vào giá trị pH của dung dịch đó. Giá trị pH mà khi đó amino acid tồn tại chủ yếu ở dạng ion lưỡng cực (nồng độ ion lưỡng cực là cực đại) được gọi là điểm đẳng điện (pI). Khi pH > pI thì amino acid tồn tại chủ yếu ở dạng anion, pH < pI thì amino acid tồn tại chủ yếu ở dạng cation. Khi đặt dung dịch amino acid trong một điện trường thì dạng lưỡng cực không di chuyển về phía điện cực nào cả (nằm giữa hai điện cực), dạng anion sẽ di chuyển về phía cực dương còn dạng cation sẽ di chuyển về phía cực âm. Cho hai amino acid sau: H2N(CH2)4CH(NH2)COOH (Lysine); HOOC(CH2)2CH(NH2)COOH (Glutamic acid). Một nhóm học sinh nghiên cứu về tính điện di của glutamic acid (pI = 3,2) và lysine (pI = 9,7) rồi đưa ra kết luận: (a) Khi pH = 1 thì glutamic acid và lysine đều di chuyển về cực âm. (b) Khi pH = 13 thì glutamic acid tồn tại chủ yếu dạng anion -OOC-CH2-CH2-CH(NH2)-COO- và di chuyển về phía cực dương. (c) Khi pH = 6 thì glutamic acid di chuyển về phía cực âm còn lysine di chuyển về phía cực dương. (d) Có thể tách được glutamic acid và lysine ra khỏi hỗn hợp trong dung dịch ở pH = 6 bằng phương pháp điện di. Số kết luận đúng là",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "1.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 47,
+        "question": "Cho các hợp chất có công thức cấu tạo dưới đây: (1) OH O NH2 (2) OH O NH2 (3) OH O NH2 NH2 (4) OH ONH2 Những hợp chất nào trong số các chất trên thuộc loại α-amino acid?",
+        "table_html": null,
+        "options": {
+          "A": "Chất (1) và chất (3).",
+          "B": "Chất (2), chất (3) và chất (4).",
+          "C": "Chất (1) và chất (2).",
+          "D": "Chất (1), chất (2) và chất (3)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 48,
+        "question": "Trong dung dịch, tồn tại cân bằng hóa học giữa ion lưỡng cực với các dạng ion của amino acid đó. Câu: H3N+ – CH2 – COOH H3N+ – CH2 – COO– H2N – CH2 – COO– Dạng cation Dạng ion lưỡng cực Dạng anion Các amino acid có khả năng di chuyển khác nhau trong điện trường tùy thuộc vào pH của môi trường (tính chất điện di). Cho các nhận định sau: (a) Trong môi trường acid mạnh (pH khoảng 1 – 2), glycine tồn tại chủ yếu ở dạng cation, bị di chuyển về phía điện cực âm của điện trường. (b) Ở pH khoảng 6, glycine tồn tại chủ yếu ở dạng ion lưỡng cực, không bị di chuyển trong điện trường. (c) Ở pH lớn hơn 10, glycine tồn tại chủ yếu ở dạng anion, bị di chuyển về phía điện cực dương của điện trường. (d) Ở pH = 6, ion tồn tại chủ yếu đối với Ala là cation. Vì vậy, khi đặt trong điện trường sẽ di chuyển về cực âm. Các nhận định đúng là",
+        "table_html": null,
+        "options": {
+          "A": "(a), (b), (c).",
+          "B": "(a), (c), (d).",
+          "C": "(b), (c), (d).",
+          "D": "(a), (b), (d)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 49,
+        "question": "Cho các phát biểu sau: (1) Các amino acid là chất rắn ở điều kiện thường. (2) 1 mol glutamic acid tác dụng tối đa được với 2 mol HCl. (3) Ở pH = 3, alanine dịch chuyển về phía cực âm dưới tác dụng của điện trường. (4) Cho methylamine dư vào dung dịch FeCl3 thu được kết tủa màu nâu đỏ. (5) Methylamine có tính base yếu hơn aniline. Các phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "(1), (3) và (4).",
+          "B": "(1), (3) và (5).",
+          "C": "(1), (2) và (5).",
+          "D": "(2), (3) và (4)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 50,
+        "question": "Giá trị pH mà khi đó amino acid có nồng độ ion lưỡng cực là cực đại được gọi là điểm đẳng điện (kí hiệu là pI). Khi pH < pI thì amino acid đó tồn tại ở dạng cation, còn khi pH > pI thì amino acid đó tồn tại ở dạng anion. Khi đặt trong một điện trường dạng anion sẽ di chuyển về cực (+) còn dạng cation sẽ di chuyển về cực (-). Tính chất này được gọi là tính điện di và được dùng để tách, tinh chế amino acid ra khỏi hỗn hợp của chúng. Cho các giá trị pI của các chất sau: Chất H2NCH2COOH glycine HOOCCH2CH2CH(NH2)-COOH glutamic acid H2N[CH2 ]3CH(NH2)COOH lysine pI 6,0 3,2 9,7 Cho các phát biểu sau (1) Với môi trường pH = 2,5 thì có hai chất di chuyển về phía cực âm, một chất di chuyển về phía cực dương. (2) Với môi trường pH = 5,0 thì có hai chất di chuyển về phía cực âm, một chất di chuyển về phía cực dương. (3) Với môi trường pH = 6,0 có thể tách riêng biệt 3 chất trên ra khỏi nhau. (4) Với môi trường pH = 8,5 thì có hai chất di chuyển về phía cực dương, một chất di chuyển về phía cực âm. Số phát biểu đúng là",
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "1."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Xét khái niệm về amino acid.",
+        "table_html": null,
+        "items": {
+          "a": "Amino acid thuộc loại hợp chất hữu cơ tạp chức.",
+          "b": "Trong phân tử amino acid chỉ chứa 1 nhóm -NH2 và 1 nhóm -COOH.",
+          "c": "Các amino acid thiên nhiên hầu hết là các α – amino acid (R – CH(NH2) – COOH).",
+          "d": "Có khoảng 10 loại amino acid tiêu chuẩn được chia thành amino acid thiết yếu và không thiết yếu."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Xét các phát biểu về amino acid.",
+        "table_html": null,
+        "items": {
+          "a": "Khi thay nguyên tử H trong phân tử hydrocarbon bằng nhóm amino và nhóm carboxyl, thu được hợp chất amino acid.",
+          "b": "Trong phân tử amino acid có đồng thời nhóm amino và nhóm carboxyl.",
+          "c": "Ứng với công thức phân tử C4H9NO2 có 2 α-amino acid là đồng phân cấu tạo của nhau.",
+          "d": "Alanine và glycine là các amino acid thiên nhiên."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Các phát biểu về cấu tạo của amino acid",
+        "table_html": null,
+        "items": {
+          "a": "Chúng luôn chứa đồng thời nhóm amino và carboxyl",
+          "b": "Số nhóm carboxyl luôn nhiều hơn amino",
+          "c": "Luôn tồn tại chủ yếu dạng ion lưỡng cực",
+          "d": "Trong Glu, số nhóm carboxyl nhiều hơn số nhóm amino"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Xét đặc điểm cấu tạo và tính chất vật lí của amino acid.",
+        "table_html": null,
+        "items": {
+          "a": "Trong phân tử amino acid, các nhóm -COOH và -NH2 tương tác với nhau làm cho chúng tồn tại chủ yếu ở dạng ion lưỡng cực.",
+          "b": "Ở điều kiện thường, amino acid là chất lỏng hoặc rắn.",
+          "c": "Ở dạng kết tinh, amino acid có màu trắng.",
+          "d": "Amino acid có nhiệt độ nóng chảy cao và thường tan tốt trong nước vì chúng tồn tại ở dạng ion lưỡng cực."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Xét các phát biểu về amino acid.",
+        "image": "quizzes/images/c3_114_p8_q5.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong dung dịch, các amino acid tồn tại theo cân bằng:",
+          "b": "Đa số các amino acid tinh khiết tồn tại ở trạng thái rắn.",
+          "c": "Các amino acid thường tan kém trong nước.",
+          "d": "Các amino acid có nhiệt độ nóng chảy cao hơn các chất hữu cơ có khối lượng mol phân tử tương đương."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Cho amino acid X có công thức: H2N – CH2 – COOH.",
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của X là C2H5O2N.",
+          "b": "X có tên thay thế là glycine.",
+          "c": "Ở điều kiện thường, X là chất rắn, tan tốt trong nước.",
+          "d": "X tác dụng được với dung dịch NaOH không tác dụng được với dung dịch HCl."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Cho amino acid X có công thức: CH3 – CH(NH2) – COOH.",
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng của nguyên tố O trong X là 35,96%.",
+          "b": "Tên bán hệ thống của X là α – aminopropionic acid.",
+          "c": "Ở điều kiện thường, X tồn tại chủ yếu ở dạng phân tử.",
+          "d": "X có nhiệt độ nóng chảy cao và tan tốt trong nước."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Xét phân tử valine.",
+        "table_html": null,
+        "items": {
+          "a": "Công thức cấu tạo thu gọn của valine là (CH3)2CH – CH(NH2)COOH.",
+          "b": "Ở điều kiện thường, valine tồn tại chủ yếu ở dạng ion lưỡng cực.",
+          "c": "Ở điều kiện thường, valine là chất rắn, khi ở dạng kết tinh thì có màu trắng.",
+          "d": "Valine có tính lưỡng tính."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Xét phân tử glutamic acid.",
+        "table_html": null,
+        "items": {
+          "a": "Công thức cấu tạo thu gọn của glutamic acid là HOOC – (CH2)2 – CH(NH2) – COOH.",
+          "b": "Tên gọi bán hệ thống của glutamic acid là , -diamino caproic acid.",
+          "c": "Glutamic acid có nhiệt độ nóng chảy cao và tan tốt trong nước vì tồn tại ở dạng ion lưỡng cực.",
+          "d": "Glutamic acid có 1 nhóm -NH2 và 2 nhóm -COOH nên có tính acid, không có tính base."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Cho amino acid X có công thức H2N – (CH2)4 – CH(NH2) – COOH.",
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng của nguyên tố nitrogen trong X là 19,18%.",
+          "b": "Tên gọi thông thường của X là valine.",
+          "c": "Ở điều kiện thường, X là chất rắn, khi ở dạng kết tinh không có màu.",
+          "d": "X thể hiện tính base khi tác dụng với dung dịch NaOH."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 11,
+        "question": "Xét tính chất điện di của amino acid.",
+        "table_html": null,
+        "items": {
+          "a": "Trong dung dịch, dạng tồn tại chủ yếu của amino acid phụ thuộc vào pH của dung dịch và bản chất của amino acid.",
+          "b": "Ở pH thấp, amino acid tồn tại chủ yếu ở dạng anion (tích điện âm), di chuyển về điện cực dương trong điện trường.",
+          "c": "Ở pH cao, amino acid tồn tại chủ yếu ở dạng cation (tích điện dương), di chuyển về điện cực âm trong điện trường.",
+          "d": "Tính điện di của amino acid là khả năng di chuyển khác nhau trong điện trường tùy thuộc và pH của môi trường."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Xét phản ứng ester hóa của amino acid.",
+        "table_html": null,
+        "items": {
+          "a": "Các amino acid có khả năng phản ứng với alcohol tạo ester khi có mặt acid mạnh.",
+          "b": "Phản ứng ester hóa giữa glycine và ethyl alcohol cần xúc tác là dung dịch HCl loãng hoặc H2SO4 loãng.",
+          "c": "H2N – CH2 – COOC2H5 thuộc loại hợp chất hữu cơ đơn chức.",
+          "d": "Sản phẩm hữu cơ tạo thành khi cho glycine tác dụng với methyl alcohol có mặt HCl khan, dư là ClH3N – CH2 – COOCH3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Xét phản ứng trùng ngưng của amino acid.",
+        "table_html": null,
+        "items": {
+          "a": "Các ε – amino acid hoặc ω – amino acid có khả năng tham gia phản ứng trùng ngưng.",
+          "b": "Sản phẩm của phản ứng trùng ngưng ε – amino acid hoặc ω – amino acid là polymer và nước.",
+          "c": "Polymer tạo thành trong phản ứng trùng ngưng amino acid thuộc loại polyester.",
+          "d": "Nhóm chức amide là nhóm - CO – NH -."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Xét các phát biểu về amino acid.",
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các amino acid đều có thể tham gia phản ứng trùng ngưng tạo ra polypeptide.",
+          "b": "Dung dịch của glycine không làm đổi màu quỳ tím.",
+          "c": "Ở trạng thái tinh khiết, các amino acid tồn tại ở dạng muối 3H N RCOO+− .",
+          "d": "Khi đặt dung dịch glycine trong một điện trường, glycine chuyển dịch về phía cực âm."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Các phát biểu về tính chất của amino acid",
+        "table_html": null,
+        "items": {
+          "a": "Đều là chất rắn ở điều kiện thường",
+          "b": "Thường tan tốt trong nước",
+          "c": "Vừa phản ứng với acid mạnh vừa phản ứng với base mạnh",
+          "d": "Có thể phản ứng với carboxylic acid tạo thành ester"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 16,
+        "question": "Một học sinh viết các phương trình hóa học minh họa tính chất của các amino acid.",
+        "table_html": null,
+        "items": {
+          "a": "H2NCH2COOH + CH3CH2OH o 24H SO ,t -> H2NCH2CH2COOCH3 + H2O",
+          "b": "HCl + H2NCH(CH3)COOH → ClH3NCH(CH3)COOH",
+          "c": "H2NCH(CH3)COOH + NaOH → H2NCH(CH3)COONa + H2O",
+          "d": "nH2N[CH2]5COOH oxt,t ,p -> -(-NH – [CH2]5 – CO -)n- + nH2O"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Hợp chất A là một amino acid. Phổ MS của ester B (được điều chế từ A và methanol) xuất hiện peak của ion phân tử [M]+ có giá trị m/z = 89.",
+        "table_html": null,
+        "items": {
+          "a": "Phân tử khối của B là 89.",
+          "b": "A có tên thông thường là alanine.",
+          "c": "Phản ứng điều chế B từ A là do tính chất của nhóm -COOH trong A gây nên.",
+          "d": "Công thức cấu tạo thu gọn của B là H2N – CH2 – COOC2H5."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Glutamic acid có vai trò quan trọng trong quá trình xây dựng cấu trúc tế bào của con người. Ngoài ra, muối monosodium glutamate còn được dùng để chế biến gia vị thức ăn (bột ngọt hay mì chính). Glutamic acid có cấu tạo như sau: HOOC – CH2 – CH2 – CH(NH2) - COOH và có điểm đẳng điện pI = 3,2 (pI là giá trị pH mà khi đó amino acid có nồng độ ion lưỡng cực là cực đại. Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, còn khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion).",
+        "table_html": null,
+        "items": {
+          "a": "Glutamic acid thuộc loại hợp chất hữu cơ tạp chức, trong phân tử chứa hai loại nhóm chức.",
+          "b": "Tên thay thế của glutamic acid là 2 – aminopentane – 1,5 – dioic acid.",
+          "c": "Trong dung dịch pH = 3,2, glutamic acid tồn tại chủ yếu ở dạng: HOOC – CH2 – CH2 – CH(NH2) – COO-.",
+          "d": "Trong dung dịch pH = 6, có thể tách hỗn hợp gồm glutamic acid và lysine (pI = 9,7) bằng phương pháp điện di."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Người ta có thể thực hiện tổng hợp chất hữu cơ Y từ chất hữu cơ X và ethyl alcohol theo phương trình hóa học sau: (NH2)aR-COOH + C2H5OH khí HCl -> ⎯⎯⎯⎯ (NH2)aR-COOC2H5 + H2O Phổ MS của Y xuất hiện peak cực đại có giá trị m/z bằng 145. Theo các nghiên cứu khoa học thì X có thể giúp giảm nguy cơ rối loạn tâm thần điều trị chứng chán ăn và tăng cường lưu thông máu lên não. Ngoài ra, X còn giúp tăng cường chức năng gan và túi mật, hỗ trợ quá trình thải độc, bảo vệ hệ miễn dịch và não bộ. Một người trưởng thành nặng 70 kg thực hiện ăn uống khoa học theo khuyến nghị của một chuyên gia dinh dưỡng. Một ngày người đó chỉ sử dụng 60 gam thịt bò, 30 gam thịt ức gà, 40 gam đậu nành, 30 gam cá ngừ, 100 gam sữa chua trắng, 100 gam rau xanh. Biết rằng, theo chuyên gia dinh dưỡng thì lượng amino acid thiết yếu khuyến nghị hằng ngày cho người trưởng thành được liệt kê trong bảng sau: Amino acid Công thức mg/1 kg trọng lượng cơ thể Histidine NH2-C5H6N2-COOH 10 Isoleucine NH2-C5H10-COOH 20 Leucine NH2-C5H10-COOH 39 Lysine (NH2)2C5H9-COOH 30 Threonine NH2-C3H6O-COOH 15 Tryptophan NH2-C10H9N-COOH 4 Valine NH2-C4H8-COOH 26 … … … Trung bình hàm lượng chất X có trong thực phẩm mà người trưởng thành trên sử dụng là Thực phẩm Hàm lượng X trong 100 gam thực phẩm Thịt bò 1,4 gam Thịt ức gà 1,2 gam Đậu nành 0,32 gam Cá ngừ 1,3 gam Sữa chua trắng 0,47 gam Rau xanh 0,4 gam",
+        "image": "quizzes/images/c3_114_p16_q19.png",
+        "table_html": null,
+        "items": {
+          "a": "Người trưởng thành trên sử dụng thực phẩm chưa đủ để cung cấp lượng chất X hàng ngày cho cơ thể.",
+          "b": "Cả X và Y đều tác dụng được với acid mạnh và base mạnh vì chúng có tính lưỡng tính.",
+          "c": "X là lysine (một trong những amino acid thiết yếu mà cơ thể không tự tổng hợp được).",
+          "d": "X là hợp chất tạp chức chứa đồng thời nhóm amino và carboxyl."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Thuỷ phân hoàn toàn peptide X (Gly-Glu-Arg) thu được các amino acid sau : Cho biết: Điểm đẳng điện (kí hiệu pI) là giá trị pH của dung dịch mà tại đó amino acid tồn tại ở dạng ion lưỡng cực và tổng điện tích dương bằng tổng điện tích âm. Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion. Giá trị pI tương ứng của glutamic acid, glycine, arginine là 3,08; 6,06; 10,76. Cho các phát biểu sau :",
+        "image": "quizzes/images/c3_114_p11_q20.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong phân tử X, nhóm -COOH số (2) của Glu đã tham gia tạo liên kết peptide với nhóm -NH2 số (2) của Arg.",
+          "b": "Tại pH = 6,06 thì Glu tồn tại chủ yếu ở dạng cation.",
+          "c": "Tại pH = 12, khi đặt trong điện trường cả ba amino acid cùng di chuyển về cực dương.",
+          "d": "Cho glutamic acid tác dụng với NaOH trong dung dịch theo tỉ lệ mol 1 : 1 thu được chất hữu cơ Y, khi đặt trong điện trường chất Y sẽ di chuyển về phía cực dương."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "extra_images": [
+          "quizzes/images/c3_114_p16_q20.png"
+        ]
+      },
+      {
+        "id": 21,
+        "question": "Tyrosine (Tyr) là một amino acid không thiết yếu nhưng đóng vai trò tiền thân quan trọng để tổng hợp các chất dẫn truyền thần kinh như dopamine và adrenaline. Cho công thức cấu tạo của Tyrosine như hình bên: Tại pH  5,7, tyrosine tồn tại chủ yếu ở dạng ion lưỡng cực có tổng điện tích bằng không.",
+        "image": "quizzes/images/c3_114_p11_q21.png",
+        "table_html": null,
+        "items": {
+          "a": "Khi đặt trong điện trường tại pH = 2, tyrosine sẽ di chuyển về phía cực âm.",
+          "b": "Tyrosine thuộc loại hợp chất hữu cơ tạp chức, phân tử chứa hai loại nhóm chức khác nhau.",
+          "c": "01 mol tyrosine có thể phản ứng tối đa với 01 mol NaOH trong dung dịch.",
+          "d": "Khối lượng mol phân tử của tyrosine là 179."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Amino acid X có công thức khung phân tử như hình dưới:",
+        "image": "quizzes/images/c3_114_p11_q22.png",
+        "table_html": null,
+        "items": {
+          "a": "X vừa tác dụng với dung dịch HCl vừa tác dụng với dung dịch NaOH.",
+          "b": "Ở môi trường pH = 1, X tồn tại chủ yếu ở dạng anion và X sẽ di chuyển về cực dương trong điện trường.",
+          "c": "X thuộc loại α-amino acid.",
+          "d": "Công thức phân tử của X là C9H11O2N."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Benzocain là chất gây tê cục bộ. Nó là thành phần hoạt chất trong nhiều loại thuốc mỡ gây tê không kê đơn như các sản phẩm trị loét miệng thương hiệu Orajel. Benzocain được tổng hợp từ nguyên liệu ban đầu là toluidin (H2N-C6H4-CH3) qua nhiều phản ứng, đơn giản hoá quá trình theo sơ đồ sau: Cho các phát biểu sau về các chất trong dãy chuyển hóa trên:",
+        "image": "quizzes/images/c3_114_p11_q23.png",
+        "table_html": null,
+        "items": {
+          "a": "Toluidin không tạo được liên kết hydrogen với nước.",
+          "b": "p-amino benzoic acid và benzocain đều là hợp chất mang tính chất lưỡng tính.",
+          "c": "Để sản xuất một lô thuốc benzocain gồm 2500 lọ (mỗi lọ chứa 25 gam benzocain) thì cần dùng 72,1 kg toluidin. Biết hiệu suất mỗi quá trình là 75%. (các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến phần mười).",
+          "d": "Toluidin tác dụng với nitrous acid ở nhiệt độ thường tạo ra alcohol và giải phóng khí nitrogen."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 24,
+        "question": "Isoleucine cần thiết cho việc hình thành huyết sắc tố. Bên cạnh đó, isoleucine còn có ảnh hưởng tới quá trình đông máu, bảo vệ cơ thể chống lại các nguy cơ nhiễm trùng vết thương sau khi tập luyện thể thao, quá trình này rất có ích để hỗ trợ cơ bắp. Đây là amino acid rất thiết yếu dành cho những vận động viên và cả những người thường luyện tập thể dục.",
+        "image": "quizzes/images/c3_114_p2_q24.png",
+        "table_html": null,
+        "items": {
+          "a": "Isoleucine là một α - amino acid.",
+          "b": "Phần trăm khối lượng nguyên tố carbon trong isoleucine là 54,692%(làm tròn đến hàng phần nghìn)",
+          "c": "Trong dung dịch pH = 9, isoleucine tồn tại chủ yếu ở dạng cation, di chuyển về phía cực âm dưới tác dụng của điện trường.",
+          "d": "Tên thay thế của Isoleucine là 2-amino-3-methylpentanoic acid"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "extra_images": [
+          "quizzes/images/c3_114_p12_q24.png"
+        ]
+      },
+      {
+        "id": 25,
+        "question": "Giá trị pH mà khi đó amino acid có nồng độ ion lưỡng cực là cực đại được gọi là điểm đẳng điện (kí hiệu là pI). Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, còn khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion. Khi đặt trong một điện trường, dạng anion sẽ di chuyển về cực dương còn dạng cation sẽ di chuyển về cực âm. Tính chất này được gọi là tính điện di và được dùng để tách, tinh chế amino acid ra khỏi hỗn hợp của chúng. Cho các giá trị pI của glycine, glutamic acid và lysine như sau : H2NCH2COOH (glycine) có pI = 6,0 HOOCCH2CH2CH(NH2)COOH (glutamic acid) có pI = 3,2 H2N[CH2]4CH(NH2)COOH (lysine) có pI = 9,74",
+        "table_html": null,
+        "items": {
+          "a": "Ở pH = 9,74 thì glycine và glutamic acid đều di chuyển về cực dương, trong khi lysine không bị di chuyển về các điện cực. Điều này cho phép tách riêng lysine ra khỏi hỗn hợp.",
+          "b": "Trong dung dịch chứa ba chất, ở pH = 3,2 thì glycine di chuyển nhanh nhất về cực dương.",
+          "c": "pH = 6 là tối ưu để tách ba chất trên ra khỏi hỗn hợp.",
+          "d": "Khi pH thay đổi từ 9,74 đến 2,0 thì dạng ion lưỡng cực của lysine có thể nhận tối đa hai proton."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 26,
+        "question": "Glycine là một loại amino acid chứa 1 nhóm COOH và 1 nhóm NH2. Biết điểm đẳng điện (pI) là giá trị pH của dung dịch mà tại đó amino acid tồn tại ion lưỡng cực và tổng điện tích dương bằng tổng điện tích âm. Hình dưới đây cho thấy tỉ lệ phần trăm các dạng điện tích của glycine ở các giá trị pH khác nhau:",
+        "image": "quizzes/images/c3_114_p12_q26.png",
+        "table_html": null,
+        "items": {
+          "a": "Dạng tồn tại chủ yếu của glycine tại điểm B có tổng điện tích là 0.",
+          "b": "Từ đồ thị điểm đẳng điện gần đúng của glycine là trong khoảng pH từ 6 đến 8.",
+          "c": "Khi pH tăng, điện tích của dạng tồn tại sẽ có điện tích chuyển từ dương sang âm.",
+          "d": "Tại điểm A trên đồ thị, glycine chủ yếu ở dạng acid HOOCCH2NH3+."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 27,
+        "question": "Tyrosine là một trong 20 amino acid tiêu chuẩn được sử dụng bởi các tế bào để tổng hợp protein. Đây là một amino acid không thiết yếu. Trong cơ thể người, tyrosine được chuyển hóa từ Phenylalanine. Phenylalanine là một amino acid thiết yếu, phenylalanine được tìm thấy trong sữa của động vật có vú. Nó được cho thêm vào thức ăn, đồ uống và thực phẩm bổ sung do nó có tính giảm đau và chống trầm cảm. Nó là tiền chất của chất điều biến thần kinh (neuromodulator) phenylethylamin, một chất thường được cho vào thực phẩm bổ sung. Công thức cấu tạo của Phenylalanine và tyrosine như hình dưới",
+        "image": "quizzes/images/c3_114_p13_q27.png",
+        "table_html": null,
+        "items": {
+          "a": "Phenylalanine và tyrosine đều tác dụng tối đa với dung dịch HCl theo tỉ lệ mol 1:1.",
+          "b": "Phenylalanine và tyrosine là đồng đẳng của nhau.",
+          "c": "Tyrosine có khả năng tạo kết tủa với dung dịch bromine.",
+          "d": "Khi tác dụng với lượng dư dung dịch KOH, tyrosine tạo ra muối có công thức C9H9O3NK2."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 28,
+        "question": "Hầu hết các amino acid cấu tạo nên protein trong cơ thể sống đều là α-amino acid. Trong dung dịch, các amino acid chủ yếu tồn tại dạng ion lưỡng cực nhờ phản ứng acid–base nội phân tử giữa nhóm –COOH và – NH2: ( ) ( )23H N–CH R –COOH H N –CH R –COO + −   (*)",
+        "table_html": null,
+        "items": {
+          "a": "H2N–CH2–CH2–COOH là α-amino acid.",
+          "b": "Xét chiều thuận của cân bằng (*), nhóm carboxyl đã nhường proton (H+) cho nhóm amino.",
+          "c": "Các α-amino acid kết hợp với nhau tạo thành peptide nhờ phản ứng trùng hợp.",
+          "d": "Ở điều kiện thường, các amino acid là chất rắn do tồn tại ở dạng ion lưỡng cực."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Điểm đẳng điện pI là giá trị pH mà tại đó tổng điện tích của một phân từ amino acid bằng 0. Các giá trị pI của amino acid được cung cấp trong bảng như sau: Amino acid Gly His Arg pI 5,97 7,59 10,76 Một học sinh tiến hành thực nghiệm thí nghiệm điện di. Có các giả thuyết như sau:",
+        "image": "quizzes/images/c3_114_p13_q29.png",
+        "table_html": null,
+        "items": {
+          "a": "Nếu tiến hành điện di hỗn hợp 3 amino acid trong môi trường có pH = 8,0 thì sẽ có hai amino acid di chuyển về phía cực dương.",
+          "b": "Nếu điện di ở pH =6,5 sẽ thấy Gly di chuyển về phía cực dương còn His và Arg di chuyển về phía cực âm.",
+          "c": "Điểm đẳng điện (pI) của amino acid là pH mà tại đó phân tử không di chuyển trong điện trường.",
+          "d": "Không có giá trị pH nào để cả 3 amino acid cùng di chuyển về phía cực dương."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Lysine là một thành phần quan trọng của tất cả các protein trong cơ thể. Nó đóng vai trò quan trọng trong việc hấp thu canxi, tạo cơ bắp, phục hồi sau chấn thương hay sau phẫu thuật, sự tổng hợp các hormone, enzym, và các kháng thể. Lysine có công thức cấu tạo như sau:",
+        "image": "quizzes/images/c3_114_p13_q30.png",
+        "table_html": null,
+        "items": {
+          "a": "Lysine là hợp chất hữu cơ đa chức và có công thức phân tử là C6H14O2N2",
+          "b": "1 mol lysine có thể phản ứng tối đa với 2 mol HCl.",
+          "c": "Dung dịch lysine không làm đổi màu quỳ tím.",
+          "d": "Điểm đẳng điện của lysine pI = 9,74 (hay tại pH = 9,74 lysine tồn tại dạng ion lưỡng cực có tổng điện tích bằng 0). Đặt lysine ở pH = 6,0 vào trong một điện trường, lysine sẽ dịch chuyển về phía cực dương."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Phân tử khối của glycine bằng bao nhiêu?",
+        "table_html": null,
+        "answer": "75"
+      },
+      {
+        "id": 2,
+        "question": "Phân tử khối của alanine bằng bao nhiêu?",
+        "table_html": null,
+        "answer": "89"
+      },
+      {
+        "id": 3,
+        "question": "Phân tử khối của valine bằng bao nhiêu?",
+        "table_html": null,
+        "answer": "117"
+      },
+      {
+        "id": 4,
+        "question": "Phân tử khối của lysine bằng bao nhiêu?",
+        "table_html": null,
+        "answer": "146"
+      },
+      {
+        "id": 5,
+        "question": "Phân tử khối của gluctamic acid bằng bao nhiêu?",
+        "table_html": null,
+        "answer": "147"
+      },
+      {
+        "id": 6,
+        "question": "Số nhóm -COOH trong phân tử glycine là bao nhiêu?",
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 7,
+        "question": "Số nhóm -NH2 trong phân tử lysine là bao nhiêu?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 8,
+        "question": "Số nguyên tử hydrogen trong phân tử valine là bao nhiêu?",
+        "table_html": null,
+        "answer": "11"
+      },
+      {
+        "id": 9,
+        "question": "Phần trăm khối lượng của nguyên tố nitrogen trong lysine bằng bao nhiêu? (Kết quả làm tròn đến hàng phần mười).",
+        "table_html": null,
+        "answer": "19,2"
+      },
+      {
+        "id": 10,
+        "question": "Cho các dạng tồn tại của Histidine ở các giá trị pH khác nhau: Hãy sắp xếp bốn dạng trên thành một bộ bốn số theo thứ tự dạng tồn tại ứng với pH =0; pH =4; pH =8; pH =12.",
+        "image": "quizzes/images/c3_114_p14_q10.png",
+        "table_html": null,
+        "answer": "2413"
+      },
+      {
+        "id": 11,
+        "question": "Có bao nhiêu amino acid có cùng công thức phân tử C3H7O2N?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 12,
+        "question": "Có bao nhiêu amino acid có cùng công thức phân tử C4H9O2N?",
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 13,
+        "question": "Cho các chất: (1) methylamine, (2) glycine, (3) alanine, (4) acetic acid, (5) glutamic acid. Hãy sắp xếp các chất phản ứng với dung dịch HCl tạo muối theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "1235"
+      },
+      {
+        "id": 14,
+        "question": "Cho các chất: (1) methylamine, (2) glycine, (3) aniline, (4) acetic acid, (5) lysine, (6) valine. Hãy sắp xếp các chất phản ứng với dung dịch NaOH tạo muối theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "2456"
+      },
+      {
+        "id": 15,
+        "question": "Hợp chất hữu cơ X (C5H11NO2) tác dụng với dung dịch NaOH dư, đun nóng, thu được muối sodium của α-amino acid và alcohol. X có bao nhiêu công thức cấu tạo thỏa mãn?",
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 16,
+        "question": "Hợp chất hữu cơ X (C8H15O4N) tác dụng với dung dịch NaOH dư, đun nóng, thu được sản phẩm hữu cơ gồm muối disodium glutamate và alcohol. X có bao nhiêu công thức cấu tạo thỏa mãn?",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 17,
+        "question": "Cho các phát biểu sau: (1) Phản ứng thế bromine vào vòng thơm của aniline dễ hơn benzene. (2) Trong phân tử, các amino acid đều chỉ có một nhóm NH2 và một nhóm COOH. (3) Hợp chất H2N-CH2-COO-CH3 tác dụng được với dung dịch NaOH và dung dịch HC1. (4) Thủy phân hoàn toàn tinh bột và cellulose đều thu được glucose. (5) Mỡ động vật và dầu thực vật chứa nhiều chất béo. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "1345"
+      },
+      {
+        "id": 18,
+        "question": "Cho các phát biểu sau: (1) Các aminoacid là chất rắn, kết tinh ở điều kiện thường. (2) Collagen là protein dạng hình sợi, dễ tan trong nước. (3) Dung dịch methylamine phản ứng được với Cu(OH)2. (4) Để rửa sạch lọ đựng aniline sau khi làm thí nghiệm thì có thể tráng bằng dung dịch NaOH loãng rồi rửa lại bằng nước. (5) Cho dung dịch HNO3 đặc vào lòng trắng trứng xuất hiện kết tủa màu vàng. Sắp xếp các phát biểu đúng theo thứ tự từ bé đến lớn, ví dụ: 12; 123, 1234...",
+        "table_html": null,
+        "answer": "135"
+      },
+      {
+        "id": 19,
+        "question": "Thuỷ phân hoàn toàn peptide X (Gly-Glu-Arg) thu được các amino acid sau : Cho biết: Điểm đẳng điện (kí hiệu pI) là giá trị pH của dung dịch mà tại đó amino acid tồn tại ở dạng ion lưỡng cực và tổng điện tích dương bằng tổng điện tích âm. Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion. Giá trị pI tương ứng của glutamic acid, glycine, arginine là 3,08; 6,06; 10,76. Cho các phát biểu sau : (1) X có amino acid đầu N là Arg, amino acid đầu C là Gly. (2) Trong phân tử X, nhóm -COOH số (2) của Glu đã tham gia tạo liên kết peptide với nhóm -NH2 số (2) của Arg. (3) Tại pH = 6,06 thì Glu tồn tại chủ yếu ở dạng cation. (4) Tại pH = 12, khi đặt trong điện trường cả ba amino acid cùng di chuyển về cực dương. (5) Cho glutamic acid tác dụng với NaOH trong dung dịch theo tỉ lệ mol 1 : 1 thu được chất hữu cơ Y, khi đặt trong điện trường chất Y sẽ di chuyển về phía cực dương. Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ: 123, 124,…)",
+        "image": "quizzes/images/c3_114_p16_q19.png",
+        "table_html": null,
+        "answer": "245"
+      },
+      {
+        "id": 20,
+        "question": "Trong dung dịch, glycine có cân bằng sau: Trong dung dịch có pH = 2 nồng độ ion dạng (G+) chiếm x% so với tổng nồng độ các dạng (G), (G+) và (G-). Giá trị của x là (Kết quả làm tròn đến hàng phần trăm)",
+        "image": "quizzes/images/c3_114_p16_q20.png",
+        "table_html": null,
+        "answer": "68,63",
+        "extra_images": [
+          "quizzes/images/c3_114_p16_q20.png"
+        ]
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

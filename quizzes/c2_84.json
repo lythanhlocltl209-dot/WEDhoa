@@ -1,0 +1,379 @@
+{
+  "lesson_id": "c2_84",
+  "section": "c2",
+  "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 5",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 42,
+        "question": "Thực hiện các thí nghiệm: (1) Nhỏ vài giọt dung dịch methanal vào ống nghiệm chứa thuốc thử Tollens, lắc đều rồi đặt ống nghiệm vào cốc nước nóng (70– 80oC), để yên 5 phút; (2) Cho Na kim loại vào ống nghiệm chứa 2,0 mL ethanol; (3) Cho vài giọt nước bromine bão hòa vào ống nghiệm chứa 1,0 mL dung dịch phenol 5%; (4) Đưa bình chứa hỗn hợp khí chlorine và benzene ra ngoài ánh nắng; (5) Cho vào ống nghiệm 1,0 mL dung dịch CuSO4 5% và 1,0 mL dung dịch NaOH 10%, lắc nhẹ; nhỏ tiếp 5 giọt glycerol vào, lắc đều. Sau khi kết thúc các thí nghiệm, gán số thứ tự của thí nghiệm trên lần lượt theo các hiện tượng:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "dung dịch màu xanh lam;",
+          "b": "mất màu vàng cam;",
+          "c": "khói trắng và chất bột trắng;",
+          "d": "lớp kim loại sáng bóng bám vào thành ống nghiệm. "
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "key_note": "Câu ghép cặp: (a) dung dịch xanh lam=(5); (b) mất màu vàng cam=(3); (c) khói trắng & bột trắng=(4); (d) lớp kim loại sáng bóng=(1) → dãy 5341."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Glucose là một monosaccharide có nhiều trong các loại hoa quả chín. Phân tử khối của glucose bằng bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "180"
+      },
+      {
+        "id": 2,
+        "question": "Maltose là một disaccharide có nhiều trong mầm lúa mạch. Trong phân tử maltose có bao nhiêu nguyên tử hydrogen? ",
+        "image": null,
+        "table_html": null,
+        "answer": "22"
+      },
+      {
+        "id": 3,
+        "question": "Việc sử dụng ethanol để phối trộn với xăng thông thường theo một tỉ lệ nhất định tạo ra xăng sinh học như xăng E5 RON 92 (gồm 5% ethanol và 95% xăng RON 92 về thể tích) góp phần bảo vệ môi trường. Ethanol được dùng để sản xuất xăng E5 RON 92 được sản xuất từ cellulose theo sơ đồ sau: Cellulose 𝐻=90% → Glucose 𝐻=85% → Ethanol Để tạo ra lượng ethanol đủ sản xuất được 20000 lít xăng E5 RON 92 thì cần m kg mùn cưa (chứa 60% cellulose, còn lại là các chất không tạo ra được ethanol). Biết khối lượng riêng của ethanol là 0,8 g/mL. Tính giá trị của m (làm tròn kết quả về số nguyên). ",
+        "image": null,
+        "table_html": null,
+        "answer": "3069"
+      },
+      {
+        "id": 4,
+        "question": "Một cơ sở sản xuất xà phòng thủ công sử dụng 10,0 kg chất béo (chứa 89% khối lượng là tristearin, còn lại là tạp chất trơ) để phản ứng với dung dịch NaOH dư. Sau phản ứng, thu được hỗn hợp chứa muối sodium stearate và glycerol. Biết hiệu suất của quá trình xà phòng hóa đạt 80% và xà phòng thành phẩm thu được chứa 60% khối lượng là muối sodium stearate (còn lại là các phụ gia và nước). Khối lượng xà phòng thành phẩm mà cơ sở này thu được là bao nhiêu kg? (làm tròn kết quả về hàng phần mười) ",
+        "image": null,
+        "table_html": null,
+        "answer": "12,2"
+      },
+      {
+        "id": 5,
+        "question": "Phần trăm khối lượng carbon trong saccharose là a%. Giá trị của a bằng bao nhiêu? (Làm tròn kết quả đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "42"
+      },
+      {
+        "id": 6,
+        "question": "Thủy phân hoàn toàn 1 mol maltose trong môi trường acid thu được tối đa x mol monosaccharide. Giá trị của x bằng bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 7,
+        "question": "Cho các phân tử: tinh bột, cellulose, saccharose, maltose, fructose và glucose. Số phân tử có chứa liên kết glycoside là bao nhiêu ? ",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 8,
+        "question": "Cho các phát biểu sau đây: (a) Glucose được gọi là đường nho do có nhiều trong quả nho chín. (b) Chất béo là diester của glycerol với acid béo. (c) Phân tử amylopectin có cấu trúc mạch phân nhánh. (d) Ở nhiệt độ thường, triolein ở trạng thái rắn. (e) Fructose có nhiều trong mật ong. (f) Tinh bột là một trong những lương thực cơ bản của con người. Số phát biểu đúng là ",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 9,
+        "question": "Cho các chất: (1) acetylene, (2) ethyl alcohol, (3) phenol, (4) vinyl acetate, (5) glucose, (6) fructose. Liệt kê thứ tự các chất làm mất màu nước bromine ở điều kiện thường theo thứ tự tăng dần ",
+        "image": null,
+        "table_html": null,
+        "answer": "1345"
+      },
+      {
+        "id": 10,
+        "question": "Cho các phát biểu sau: (1) Glucose phản ứng với thuốc thử Tollens tạo ra gluconic acid. (2) Ở điều kiện thường, glucose và saccharose đều là những chất rắn, dễ tan trong nước. (3) Cellulose trinitrate là nguyên liệu để sản xuất tơ nhân tạo và chế tạo thuốc súng không khói. (4) Amylopectin trong tinh bột chỉ có các liên kết α-1,4-glycoside. (5) Saccharose bị hóa đen trong H2SO4 đặc. (6) Trong công nghiệp thực phẩm, saccharose được dùng để tạo ngọt cho bánh, kẹo, nước giải khát. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 134, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "256"
+      },
+      {
+        "id": 11,
+        "question": "Cho các chất: (1) methanol, (2) glycerol, (3) glucose, (4) maltose, (5) acetic acid, (6) fructose, (7) cellulose. Sắp xếp các chất thuộc loại carbohydrate theo số thứ tự tăng dần (ví dụ 12, 134, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "3467"
+      },
+      {
+        "id": 12,
+        "question": "Tripalmitin có phân tử khối là? ",
+        "image": null,
+        "table_html": null,
+        "answer": "806"
+      },
+      {
+        "id": 13,
+        "question": "Số ester có công thức phân tử C4H8O2 mà khi thủy phân trong môi trường acid thu được formic acid là ",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 14,
+        "question": "Một nhà máy mía đường sử dụng 7 000 tấn mía nguyên liệu mỗi ngày để sản xuất ra các loại đường thành phẩm. Biết: - Trung bình ép 1 tấn mía thu được 680 kg nước mía có nồng độ saccharose là 13%. - Hiệu suất chế biến đường saccharose thành phẩm từ nước mía đạt 90%. - Giá mía nguyên liệu là 1,3 triệu đồng/tấn và giá đường thành phẩm là 18 triệu đồng/tấn. Mỗi ngày, số tiền trị giá của đường thành phẩm nhiều hơn số tiền mua mía nguyên liệu là x triệu đồng. Tìm giá trị của x. (làm tròn đến hàng đơn vị) ",
+        "image": null,
+        "table_html": null,
+        "answer": "925"
+      },
+      {
+        "id": 15,
+        "question": "Poly(ethylene terephthalate) (PET) là một polymer được ứng dụng rộng rãi làm hộp đựng, chai nhựa, sợi polyester,… PET được sản xuất từ ethylene glycol. Để giảm sự phụ thuộc vào nguồn nguyên liệu dầu mỏ, hiện nay ethylene glycol được nghiên cứu sản xuất từ cellulose có trong phụ phẩm nông nghiệp. Sau đó, cho ethylene glycol tác dụng với terephthalic acid theo sơ đồ các phản ứng từ (1) đến (5): Xác định dãy số tương ứng với các phản ứng theo thứ tự: phản ứng trùng ngưng; phản ứng thủy phân; phản ứng tách nước; phản ứng lên men. ",
+        "image": "quizzes/images/c2_84_p3_q15.png",
+        "table_html": null,
+        "answer": "5132"
+      },
+      {
+        "id": 16,
+        "question": "Số nhóm OH trong một mắt xích của cellulose là bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 17,
+        "question": "Cho các thông tin sau đây về tinh bột: (1) Là một polysaccharide. (2) Chứa liên kết 1, 4− -glycoside. (3) Thủy phân đến cùng trong môi trường acid, thu được glucose. (4) Phản ứng được với thuốc thử tollens. (5) Hồ tinh bột phản ứng với dung dịch iodine tạo hợp chất màu xanh tím. (6) Trong cơ thể, enzyme  -amylase thúc đẩy quá trình thủy phân tinh bột. Số phát biểu đúng là bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 18,
+        "question": "Một nhóm học sinh tạo ra nước giặt từ quả bồ hòn theo quy trình sau: - Cho 10 quả bồ hòn và 1 lít nước vào nồi rồi đun sôi với lửa nhỏ khoảng 60 phút. - Ủ nóng nồi nước qua đêm. - Vò nát quả bồ hòn, rồi lọc bỏ phần bã, lấy phần nước sẽ thu được nước giặt. Trong thành phần của nước giặt từ quả bồ hòn có chất saponin, khi tiếp xúc với nước tạo ra lớp bọt nhẹ nên có khả năng giặt rửa. Công thức cấu tạo của saponin như hình bên. Cho các nhận định sau: (a) Trong phân tử saponin có chứa một đơn vị β-glucose. (b) Quá trình tách chất hữu cơ từ quả bồ hòn ở trên được thực hiện theo phương pháp chiết lỏng – lỏng. (c) Trong phân tử saponin, A là phần kị nước, B là phần ưa nước. (d) Nước giặt từ quả bồ hòn ở trên bền vững, khó bị phân hủy khi thải ra ngoài môi trường. Số nhận định đúng là ",
+        "image": "quizzes/images/c2_84_p3_q18.png",
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 19,
+        "question": "Quan sát cấu tạo đoạn mạch tinh bột hình dưới và cho các phát biểu: (a) Đoạn mạch trên là của amylose. (b) Cấu tạo trên có các liên kết α-1,4-glycoside và α-1,6-glycoside. (c) Tinh bột có thể bị thủy phân thành glucose với xúc tác kiềm. (d) Tinh bột có thể bị thủy phân thành maltose với xúc tác acid. (đ) Đoạn mạch trên có 5 gốc glucose. Số phát biểu đúng là ",
+        "image": "quizzes/images/c2_84_p4_q19.png",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 20,
+        "question": "Cho bảng thông tin sau: Cột A Cột B (1) Tinh bột (a) Mono saccharide có phản ứng làm mất màu nước bromine (b) Tạo phức màu xanh tím với iodine (c) Dung dịch nước hòa tan được Cu(OH)2 ở điều kiện thường nhưng không có phản ứng tráng bạc. (d) Điều chế tơ visco, tơ acetate (2) Glucose (3) Cellulose (4) Fructose (5) Saccharose (6) Maltose Ghép chất ở cột A phù hợp với thông tin ở cột B và ghi số thứ tự ở cột A ứng với thứ tự abcd (ví dụ: theo thứ tự thông tin abcd thì chất ở cột A là: 1234, 5146,..) ",
+        "image": null,
+        "table_html": null,
+        "answer": "2153"
+      },
+      {
+        "id": 21,
+        "question": "Trong công nghiệp sản xuất gương soi và ruột phích, thay vì dùng dung dịch aldehyde độc hại, người ta thường sử dụng phản ứng tráng bạc từ nguồn nguyên liệu an toàn hơn là saccharose. Để sản xuất một lô gồm 100 chiếc gương để bàn trang điểm (kích thước 60 cm × 120 cm), người ta cần phủ lên mặt 1 chiếc gương với lớp bạc có khối lượng 0,864 gam. Quy trình được thực hiện bằng cách thủy phân m gam saccharose trong môi trường acid, sau đó trung hòa rồi cho toàn bộ sản phẩm tác dụng với lượng dư dung dịch AgNO3 trong NH3, đun nóng nhẹ. Giả thiết hiệu suất của toàn bộ quá trình đạt 80%. Tính giá trị của m. (Không làm tròn kết quả ở các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười). ",
+        "image": null,
+        "table_html": null,
+        "answer": "85,5"
+      },
+      {
+        "id": 22,
+        "question": "Ethyl propionate là một hợp chất hữu cơ có mùi như mùi quả dứa, một số quả như quả kiwi và quả dâu tây tự nhiên có chứa ethyl propionate với một lượng nhỏ. Để điều chế ethyl propionate trong phòng thí nghiệm, một học sinh đã thực hiện các bước sau: Bước 1: Cho vào ống nghiệm 2 mL dung dịch ethyl alcohol và 2 mL propionic acid. Sau đó, lắc đều ống nghiệm, sau đó cho thêm từ 5 đến 10 giọt dung dịch sulfuric acid đặc vào. Bước 2: Lắc đều ống nghiệm trên rồi tiến hành đun cách thủy khoảng 10 phút ở 65°C. Bước 3: Làm lạnh, sau đó cho thêm khoảng 2 mL dung dịch sodium chloride bão hòa vào ống nghiệm. Cho các nhận định sau: (a) Ở bước 3, có thể thay dung dịch sodium chloride bão hòa bằng dung dịch sodium hydroxide bão hòa. (b) Ở bước 2, xảy ra phản ứng ester hóa. (c) Kết thúc thí nghiệm, thu được dung dịch đồng nhất. (d) Thí nghiệm trên có thể dùng điều chế ethyl fomate từ ethyl alcohol và formic acid. Số nhận định đúng là ",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 23,
+        "question": "Khi xà phòng hóa 1 mol triglyceride X bằng dung dịch NaOH dư, đun nóng, thu được sản phẩm gồm glycerol, 2 mol sodium oleate và 1 mol sodium palmitate. Hydrogen hóa hoàn toàn 1 mol X cần tối đa a mol H2 (Ni, to). Tính giá trị của a? (kết quả làm tròn đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 24,
+        "question": "Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, sau đó thêm 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ ống nghiệm thấy xuất hiện kết tủa màu xanh. Tiếp 3 mL dung dịch glucose 2% vào ống nghiệm, lắc đều, kết tủa màu xanh bị hòa tan và dung dịch có màu …(1)…, chứng tỏ glucose có tính chất của một …(2)… Đun nóng ống nghiệm thấy xuất hiện kết tủa màu …(3)…, chứng tỏ glucose có tính chất của một …(4)… Gắn các số thứ tự trên theo thứ tự các cụm từ sau: đỏ gạch, polyalcohol, aldehyde, xanh lam và sắp xếp theo trình tự thành dãy số (ví dụ: 1234, 4321,…). ",
+        "image": null,
+        "table_html": null,
+        "answer": "4213"
+      },
+      {
+        "id": 25,
+        "question": "Tiến hành định lượng glucose trong mẫu phân tích X bằng phương pháp Bertrand: Bước 1: Oxi hóa toàn bộ glucose trong 5 mL X theo phương trình hóa học sau: CH2OH[CHOH]4CH=O + 2Cu(OH)2 + NaOH t° -> CH2OH[CHOH]4COONa + Cu2O + 3H2O Bước 2: Lọc lấy kết tủa Cu2O, hòa tan hoàn toàn bằng dung dịch Fe2(SO4)3 trong môi trường acid theo phương trình hóa học sau: Cu2O + Fe2(SO4)3 + H2SO4 -> 2CuSO4 + 2FeSO4 + H2O Bước 3: Chuẩn độ FeSO4 sinh ra bằng dung dịch KMnO4 0,01 M theo phương trình hóa học sau: 10FeSO4 + 2KMnO4 + 8H2SO4 -> 5Fe2(SO4)3 + K2SO4 + 2MnSO4 + 8H2O Thể tích trung bình của dung dịch KMnO4 sau 3 lần chuẩn độ là 3,52 mL. Nồng độ glucose trong X là a×10−3 M. Giá trị của a là bao nhiêu? (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười). ",
+        "image": null,
+        "table_html": null,
+        "answer": "17,6"
+      },
+      {
+        "id": 26,
+        "question": "Cho các chất sau: glucose, fructose, saccharose, maltose. Có bao nhiêu chất là monosaccharide? ",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 27,
+        "question": "Cho các phản ứng sau: (a) 6 12 6 2 6 11 6 2 22 C H O + Cu(OH) Cu(C H O ) + 2H O -> (b) ( ) °t 2 4 3 2 4 4 3 22CH OH(CHOH) CHO + 2 Ag NH OH CH OH(CHOH) COONH + 2Ag + 3NH +H O ->  (c) 2 4 2 2 2 4CH OH(CHOH) CHO + Br + H O CH OH(CHOH) COOH + 2HBr -> (d) °t 2 4 2 2 4 2 2CH OH(CHOH) CHO + 2Cu(OH) + NaOH CH OH(CHOH) COONa + Cu O + 3H O -> Có bao nhiêu phản ứng mà trong đó glucose thể thiện tính khử? ",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 28,
+        "question": "Thực hiện phản ứng của glucose với thuốc thử Tollens qua các bước sau: • Bước 1: Nhỏ từ từ đến dư dung dịch NH3 vào ống nghiệm chứa 2 mL dung dịch AgNO3 đến khi kết tủa tan hết. • Bước 2: Nhỏ tiếp vào ống nghiệm 2 mL dung dịch glucose và lắc đều. • Bước 3: Ngâm ống nghiệm trong cốc nước nóng ở nhiệt độ khoảng 70°C – 80°C vài phút. Cho các phát biểu sau: (a) Sau bước 3 quan sát thấy thành ống nghiệm sáng bóng như gương. (b) Ở bước 3 xảy ra phản ứng oxi hóa – khử trong đó glucose là chất oxi hóa. (c) Trong bước 3, để kết tủa bạc nhanh bám vào thành ống nghiệm ta phải luôn lắc đều và liên tục hỗn hợp phản ứng. (d) Ở bước 1 có thể thay dung dịch NH3 bằng dung dịch NaOH. (e) Ở bước 3 nếu thay glucose bằng saccharose vào ống nghiệm thì thu được hiện tượng tương tự. Số phát biểu đúng là bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 29,
+        "question": "Phản ứng tráng bạc (phản ứng Tollens) là nền tảng của ngành công nghiệp sản xuất gương soi và phích nước suốt hàng thế kỷ qua. Để tạo ra những tấm gương nghệ thuật có độ phản chiếu hoàn hảo, một cơ sở chế tác cần phủ một lớp bạc tinh khiết dày 0,2 µm lên bề mặt của 800 tấm kính chuyên dụng. Biết mỗi tấm kính có diện tích bề mặt là 0,5 m². Quy trình kỹ thuật được thiết lập như sau: Thủy phân saccharose để thu được hỗn hợp các monosaccharide, sau đó thực hiện phản ứng tráng gương để giải phóng bạc kim loại bám chặt vào bề mặt kính. Giả thiết khối lượng riêng của bạc là 10,49 g/cm³, hiệu suất của toàn bộ dây chuyền sản xuất đạt 80%. Để hoàn tất công việc trên, cơ sở này cần chuẩn bị tối thiểu m kg dung dịch saccharose nồng độ 10%. Tính giá trị của m (làm tròn kết quả đến hàng phần mười). ",
+        "image": null,
+        "table_html": null,
+        "answer": "8,3"
+      },
+      {
+        "id": 30,
+        "question": "Cho các chất: (1) methanol, (2) ethylene glycol, (3) formic aldehyde, (4) glucose, (5) acetic acid, (6) triolein, (7) fructose. Hãy sắp xếp các chất tác dụng với Cu(OH)2 trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch theo số thứ tự tăng dần (ví dụ 12, 134, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "347"
+      },
+      {
+        "id": 31,
+        "question": "Saccharose monolaurate là một trong những chất phụ gia có chức năng kép do khả năng nhũ hóa và hoạt tính kháng khuẩn của nó. Saccharose monolaurate là hợp chất thu được khi cho saccharose tác dụng với lauric acid, saccharose monolaurate có công thức như sau: Từ 100 gam saccharose và 40 gam lauric acid, với hiệu suất phản ứng đạt 52% thì điều chế được bao nhiêu gam saccharose monolaurate? (làm tròn kết quả đến hàng phần mười). ",
+        "image": "quizzes/images/c2_84_p7_q31.png",
+        "table_html": null,
+        "answer": "54,5"
+      },
+      {
+        "id": 32,
+        "question": "Mật rỉ đường là sản phẩm phụ thu được trong quá trình sản xuất đường mía. Một cơ sở sản xuất ốp lưng điện thoại dùng mật rỉ đường tráng bạc cho ốp lưng điện thoại. Giả sử khối lượng bạc tráng lên mỗi ốp lưng điện thoại là 0,27 g. Khi dùng 171 kg mật rỉ có chứa 40% saccharose sẽ tráng bạc được tối đa bao nhiêu nghìn ốp lưng điện thoại? Biết cả glucose và fructose đều tham gia tráng bạc, quá trình thủy phân saccharose xảy ra hoàn toàn và phản ứng tráng bạc có hiệu suất 40%. (Làm tròn kết quả đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "128"
+      },
+      {
+        "id": 33,
+        "question": "Cho các chất: (1) ethyl alcohol, (2) glycerol, (3) glucose, (4) dimethyl ether và (5) formic acid. Hãy sắp xếp các chất tác dụng được với Cu(OH)2 theo số thứ tự tăng dần (ví dụ 12, 134, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 34,
+        "question": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ 1 tới 4 dưới đây: (1) ( )6 10 5 nC H O (tinh bột) , 2 6 12 6nH O nC H O + + -> Ht (glucose) (2) 6 12 6C H O (glucose) enzyme 2 5 22C H OH 2CO -> + (3) 6 12 6C H O (glucose) enzyme 32CH CH(OH)COOH -> (4) 6 12 6C H O (glucose) + 2[Ag(NH3)2]OH ot -> CH2OH(CHOH)4COONH4 + 2Ag + 3NH3 + H2O Gán số thứ tự phương trình hoá học của các phản ứng theo tên gọi: lên men rượu, thủy phân, lên men lactic, tráng gương và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234,4321, ….). ",
+        "image": null,
+        "table_html": null,
+        "answer": "2134"
+      },
+      {
+        "id": 35,
+        "question": "Cho các phát biểu sau đây: (1) Dung dịch glucose không màu, có vị ngọt. (2) Dung dịch glucose làm mất màu nước Br2 ở ngay nhiệt độ thường. (3) Lên men glucose có thể thu được ethanol hoặc lactic acid tùy enzyme sử dụng. (4) Trong tự nhiên, glucose có nhiều trong quả chín, fructose có nhiều trong mật ong. (5) Độ ngọt của mật ong chủ yếu do glucose gây ra. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 134, ...) ",
+        "image": null,
+        "table_html": null,
+        "answer": "1234"
+      },
+      {
+        "id": 36,
+        "question": "Fructose có công thức phân tử C6H12O6. Tương tự glucose, fructose tồn tại đồng thời ở dạng mạch hở và dạng mạch vòng (α-fructose và β-fructose) chuyển hóa qua lại lẫn nhau như hình dưới: Cho các phát biểu sau: (1) Ở dạng mạch hở, phân tử fructose có năm nhóm hydroxy và một nhóm aldehyde. (2) Nhóm –OH ở vị trí số 2 trong fructose dạng mạch vòng gọi là –OH hemiketal. (3) Từ công thức cấu tạo ta thấy, fructose có tính chất của polyalcohol và ketone. (4) Fructose không có nhóm –CH=O, vì vậy fructose không bị oxi hóa bởi thuốc thử Tollens và bởi Cu(OH)2 trong môi trường kiềm. (5) Dạng mạch hở của fructose phản ứng trực tiếp với thuốc thử Tollens, dung dịch bromine Số phát biểu đúng là ",
+        "image": "quizzes/images/c2_84_p8_q36.png",
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 37,
+        "question": "Một nhóm học sinh tìm hiểu về quá trình tạo acid lactic từ đường glucose thông qua lên men lactic, với giả thuyết: “Nhiệt độ càng cao thì lượng lactic acid thu được càng nhiều”. Nhóm đã thực hiện thí nghiệm như sau: -Chuẩn bị: dung dịch glucose 5%, chế phẩm vi sinh vật lên men lactic (lactobacillus), 5 ống nghiệm có nắp, bếp điều nhiệt. -Cách làm: Lấy 200 mL dung dịch glucose cho vào mỗi ống nghiệm. Thêm một ít chế phẩm vi sinh vào mỗi ống nghiệm. Đậy nắp và ủ ở các nhiệt độ: 20°C (mẫu 1), 30°C (mẫu 2), 37°C (mẫu 3), 45°C (mẫu 4), mẫu không thêm vi sinh vật (mẫu trắng). Sau 3 ngày, lấy các mẫu đem lọc sạch, để ổn định ở nhiệt độ môi trường thì thấy thể tích dung dịch trong các mẫu hầu như không thay đổi là 200 mL. Lần lượt lấy 5 mL các mẫu: mẫu trắng; các mẫu 1; 2; 3; 4 rồi pha loãng thành 100 mL và tiến hành chuẩn độ bằng dung dịch NaOH 0,1 M với chỉ thị phenolphthalein. Kết quả thu được như bảng sau: Mẫu Mẫu trắng Mẫu 1 Mẫu 2 Mẫu 3 Mẫu 4 VddNaOH (mL) 0,0 5,6 8,2 10,5 7,0 Biết rằng trong các mẫu chỉ có chứa C6H12O6, CH3CH(OH)COOH (lactic acid) và H2O Cho các phát biểu sau: (1) Trong thí nghiệm trên, lượng acid lactic được tạo thành nhiều nhất trong một mẫu (200 mL) là 3,78 gam. (2) Từ kết quả thí nghiệm, kết luận giả thuyết của nhóm học sinh trên là đúng. (3) Nếu thay dung dịch NaOH 0,1 M bằng dung dịch NaOH 0,2 M thì thể tích NaOH dùng để chuẩn độ mẫu 3 sẽ nhỏ hơn 6 mL. (4) Nhiệt độ tối ưu cho thí nghiệm lên men tạo lactic acid này là 37°C. Liệt kê phát biểu đúng theo thứ tự tăng dần ",
+        "image": null,
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 38,
+        "question": "Cho các phát biểu sau: (1) Ester có nhiệt độ sôi thấp hơn so với carboxylic acid có cùng số nguyên tử carbon. (2) Khi thủy phân ester no, đơn chức, mạch hở trong dung dịch kiềm luôn thu được muối và alcohol. (3) Chất béo nặng hơn nước, không tan trong nước nhưng tan nhiều trong dung môi hữu cơ. (4) Phản ứng thủy phân chất béo trong môi trường acid là phản ứng thuận nghịch. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 123, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 39,
+        "question": "Cho các phát biểu sau: (1) Các phân tử ester ethyl acetate không có khả năng tạo liên kết hydrogen với nhau. (2) Phản ứng giữa alcohol với carboxylic acid được gọi là phản ứng xà phòng hóa. (3) Dầu thực vật là một loại chất béo trong đó có chứa chủ yếu các gốc acid béo không no. (4) Số nguyên tử carbon trong một phân tử chất béo là một số chẵn. (5) Tripalmitin và triolein đều tồn tại trạng thái rắn ở điều kiện thường. Hãy sắp xếp các phát biểu sai theo số thứ tự tăng dần (ví dụ 12, 123, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "25"
+      },
+      {
+        "id": 40,
+        "question": "Cho các phát biểu: (1) Maltose được tạo ra chủ yếu do quá trình lên men glucose. (2) Saccharose chỉ có cấu tạo dạng mạch vòng. (3) Mỗi phân tử maltose gồm 2 đơn vị fructose. (4) Hai đơn vị glucose trong phân tử maltose liên kết với nhau bằng liên kết α – 1,2 – glycoside. (5) Phân tử maltose không có nhóm -OH hemiacetal. Có bao nhiêu phát biểu không đúng? ",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 41,
+        "question": "Cho các chất: (1) saccharose, (2) glucose, (3) fructose, (4) ethyl formate, (5) formic acid và (6) acetaldehyde. Hãy sắp xếp các chất vừa có khả năng tham gia phản ứng tráng bạc vừa có khả năng phản ứng với Cu(OH)2 ở điều kiện thường theo số thứ tự tăng dần (ví dụ 12, 134, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "235"
+      },
+      {
+        "id": 43,
+        "question": "Biodiesel (diesel sinh học) là một loại nhiên liệu lỏng, thân thiện hơn với môi trường so với diesel truyền thống. Biodiesel được sản xuất thông qua phản ứng giữa chất béo trong dầu đã qua sử dụng (dầu thải) với các alcohol mạch ngắn (thường là methanol), với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol. Phương trình phản ứng tổng quát như sau: (RCOO)3C3H5 + 3CH3OH 3NaOCH -> 3RCOOCH3 + C3H5(OH)3 Để đảm bảo phản ứng chuyển hóa triglyceride trong dầu hướng dương xảy ra hoàn toàn, người ta thường dùng lượng methanol gấp 6 lần lượng triglyceride (tỷ lệ mol methanol : triglyceride = 6: 1). Nếu cần sản xuất 500 kg biodiesel từ dầu hướng dương (giả sử khối lượng mol trung bình của triglyceride trong dầu là 878 g/mol, các ester sinh ra có khối lượng mol trung bình là 294 g/mol), hiệu suất phản ứng đạt 95%. Tính khối lượng methanol thực tế cần đưa vào hệ thống phản ứng. (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "115"
+      },
+      {
+        "id": 44,
+        "question": "Hexogen (còn được gọi là RDX, cyclotrimethylenetrinitramine, cyclonite, T4) là một loại thuốc nổ được sử dụng rộng rãi trong quân sự và ngành công nghiệp ứng dụng. Khi nổ hexogen đồng thời phân huỷ theo 2 sơ đồ sau: 2 2 298( ) CO( ) H O( ) N ( ) (1) 1123,9rRDX s x g y g z g H kJ→ + +  =− 2 2 2 298( ) CO ( ) H ( ) N ( ) (2) 1247,5rRDX s u g p g q g H kJ→ + +  =− (Biết các hệ số cân bằng x, y, z và u, p, q của hai phản ứng trên là tối giản) Khi cho nổ hoàn toàn 1,776 kg thuốc nổ RDX tỏa ra 9238,4 kJ. Gọi a (lít) là tổng thể tích khí thoát ra khi nổ hoàn toàn 1,776 kg thuốc nổ RDX (đo ở đkc). Gọi b (%) là phần trăm RDX phân hủy theo sơ đồ (1). Giá trị (a+b) là? (làm tròn tới hàng đơn vị) ",
+        "image": "quizzes/images/c2_84_p10_q44.png",
+        "table_html": null,
+        "answer": "1860"
+      },
+      {
+        "id": 45,
+        "question": "Xà phòng là hỗn hợp muối sodium hoặc potassium của các acid béo và các chất phụ gia. Chất béo X gồm triester của acid béo với glycerol (công thức có dạng: (RCOO)₃C₃H₅) và một lượng nhỏ các acid béo tự do (RCOOH). Xà phòng hoá hoàn toàn 1063,2 kg chất béo X có chỉ số acid bằng 7 (Chỉ số acid là số miligam KOH cần dùng để trung hoà hết lượng acid béo tự do có trong 1 gam chất béo) cần vừa đủ dung dịch chứa 149,316 kg NaOH, kết thúc phản ứng thu được a kg glycerol và b kg muối. Lấy toàn bộ b kg muối trên trộn cùng với phụ gia sản xuất được x bánh xà phòng (mỗi bánh xà phòng đều nặng 100 gam và chứa 72% khối lượng muối sodium của các acid béo). Trong quá trình sản xuất xà phòng lượng muối hao hụt 2%. Trinitroglycerol (TNG) đã được Alfred Nobel sử dụng làm thuốc nổ thương mại. TNG được sản xuất từ glycerol theo sơ đồ: C₃H₅(OH)₃ HNO3/H2SO4 → C₃H₅(ONO₂)₃ Lấy toàn bộ a kg glycerol sản xuất được y kg thuốc nổ. Biết trong thuốc nổ chứa 90% TNG và hiệu suất cả quá trình sản xuất là 81%. Tính tổng giá trị (0,1x + y). (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "1742"
+      },
+      {
+        "id": 46,
+        "question": "Vitamin C tự nhiên rất kém bền với nhiệt và ánh sáng, dễ bị oxy hóa. Việc ester hóa với palmitic acid giúp cấu trúc phân tử ổn định hơn, tăng độ bền nhiệt, giúp nó không bị phân hủy khi chiên, sấy snack. Ascorbyl palmitate (còn được gọi là Vitamin C ester) là một chất phụ gia thực phẩm (mã số E304) mang đặc tính chống oxy hóa mạnh, được sử dụng rộng rãi để kéo dài thời hạn sử dụng của dầu thực vật, sữa bột trẻ em và các loại snack. Ascorbyl palmitate được tổng hợp bằng phản ứng ester hóa giữa ascorbic acid (Vitamin C, có 4 nhóm -OH) và một acid béo chuỗi dài là palmitic acid. Phản ứng xảy ra chủ yếu ở nhóm -OH bậc 1 (ở vị trí C-6) của ascorbic acid. Cho các phát biểu sau: (1) Khi thủy phân ascorbyl palmitate trong dung dịch NaOH thấy tạo bọt. (2) Trong một phân tử ascorbyl palmitate có 66 liên kết sigma  (3) Từ 100 gam ascorbic acid và 200 gam palmitic acid, với hiệu suất của quá trình sản xuất là 65% có thể điều chế được 152,9 gam ascorbyl palmitate. (Kết quả làm tròn đến hàng phần chục) (4) Do được tạo ra từ Vitamin C, trong một phân tử ascorbyl palmitate có chứa 3 nhóm hydroxy (-OH) tạo liên kết hydrogen với nước nên ascorbyl palmitate là một hợp chất rất dễ tan trong nước. Để hòa tan hoàn toàn ascorbyl palmitate làm dung dịch đồng nhất, người ta thường dùng dung môi là nước thay vì hexane. Liệt kê phát biểu đúng theo thứ tự tăng dần ",
+        "image": "quizzes/images/c2_84_p11_q46.png",
+        "table_html": null,
+        "answer": "13"
+      },
+      {
+        "id": 47,
+        "question": "Aspirin là thuốc giảm đau, hạ sốt và chống viêm. Trong môi trường nước, Aspirin là một acid và phân li proton theo phản ứng: Tại 25oC biến thiên năng lượng Gibbs chuẩn của phản ứng là +19,9 kJ. Giả sử có phản ứng xảy ra, hãy tính pH của dung dịch Aspirin 0,1 M tại 298K. Cho biết công thức liên hệ giữa năng lượng Gibbs và hằng số acid như sau: TaΔG = - RTlnK (Hằng số R = 8,314 J/mol.K) (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm). ",
+        "image": null,
+        "table_html": null,
+        "answer": "2,26"
+      },
+      {
+        "id": 48,
+        "question": "Phản ứng lên men lactic là quá trình chuyển hóa đường glucose thành lactic acid (C3H6O3) nhờ vi khuẩn lactic trong điều kiện kỵ khí, thường gặp trong thực phẩm lên men và cơ bắp khi thiếu oxygen. Lên men lactic gồm hai dạng chính: đồng hình, chỉ tạo lactic acid và dị hình, tạo lactic acid cùng một số sản phẩm khác, được mô tả trong hai sơ đồ sau với đúng tỉ lệ mol: - Lên men lactic đồng hình: C6H12O6 (aq) 2C3H6O3 (aq) H0 = -115kJ. - Lên men lactic dị hình: C6H12O6 (aq) C3H6O3 (aq) + C2H5OH (aq) + CO2(g) H0 = -91,5kJ. Khi vận động mạnh cơ thể không đủ cung cấp oxygen, thì cơ thể sẽ chuyển hoá glucose thành lactic acid từ các tế bào để cung cấp năng lượng cho cơ thể. Biết rằng cơ thể chỉ cung cấp 98% năng lượng nhờ oxygen, năng lượng còn lại nhờ vào sự chuyển hoá glucose thành lactic acid. Giả sử một người chạy bộ trong một thời gian tiêu tốn 400 kcal và glucose lên men đồng hình và dị hình theo tỷ lệ mol 1 : 1. Tính khối lượng glucose tham gia vào quá trình chuyển hóa đó (biết 1 cal = 4,184 J). (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười). ",
+        "image": null,
+        "table_html": null,
+        "answer": "58,4"
+      },
+      {
+        "id": 49,
+        "question": "Trong một nhà máy sản xuất đường saccharose, sau một số giai đoạn xử lí thu được đường ẩm (chỉ gồm saccharose và 1,40% nước theo khối lượng). Đường ẩm được đưa vào thiết bị sấy cho tiếp xúc với dòng không khí nóng (chứa 0,80 % nước theo khối lượng). Tỉ lệ khối lượng không khí nóng : đường ẩm là 3 : 1. Trong quá trình sấy, chỉ xảy ra sự bay hơi của nước từ đường ẩm vào dòng không khí nóng. Sau khi sấy, dòng không khí nóng thoát ra khỏi thiết bị chứa 1,25% nước theo khối lượng và thu được đường chứa a.10-2 % nước theo khối lượng. Xác định giá trị của a (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng tới hàng phần trăm). ",
+        "image": null,
+        "table_html": null,
+        "answer": "3,34"
+      },
+      {
+        "id": 50,
+        "question": "Ascorbic acid (hay còn gọi là vitamin C) là chất dinh dưỡng thiết yếu có thể tan nhiều trong nước, đóng vai trò quan trọng trong việc tổng hợp collagen, tăng cường miễn dịch và là chất chống oxi hóa mạnh… được ứng dụng nhiều trong lĩnh vực thực phẩm và dược phẩm. Để xác định hàm lượng ascorbic acid trong một mẫu nước uống đóng chai (gọi là mẫu X), tiến hành phép chuẩn độ ngược như sau: Bước 1: Chuẩn bị dung dịch chuẩn Na2S2O3 0,025 M. Bước 2: Chuẩn độ. – Hút chính xác 10,00 mL mẫu X cho vào Erlenmeyer; thêm 5 mL dung dịch đệm acetate (pH = 5) rồi thêm chính xác 10,00 mL dung dịch I3– nồng độ 0,0400 M, lắc để phản ứng xảy ra hoàn toàn. (Dung dịch I3– được tạo ra khi hòa tan các tinh thể iodine (𝐼2) vào dung dịch có chứa lượng dư muối KI) – Chuẩn độ lượng dư I3– bằng dung dịch Na2S2O3 0,0250 M (dùng chỉ thị hồ tinh bột), kết quả chuẩn độ như sau: V dd Na2S2O3 0,0250 M Lần 1 Lần 2 Lần 3 V2 (mL) 12,05 11,95 12,00 Biết + Phản ứng của ascorbic acid với I3– xảy ra như sau: C6H8O6 + I3– → C6H6O6 + I– + H+ + Phản ứng chuẩn độ lượng dư I3– bằng dung dịch Na2S2O3 I3- + S2O32- -> I- + S4O62- Cho các phát biểu sau: (1) Khối lượng tinh thể Na2S2O3.5H2O (M = 248 gam mol–1) cần dùng để pha được 100,0 mL dung dịch Na2S2O3 0,0250 M ở Bước 1 là 0,62 gam. (2) Chấp nhận sai số chuẩn độ là không đáng kể, các thành phần khác của nước uống không ảnh hưởng đến kết quả chuẩn độ. Nồng độ của ascorbic acid trong mẫu nước nói trên là 2,5.10–2 . (3) Trong các dụng cụ: pipette 10 mL, pipette 20 mL, ống đong 10 mL. Dụng cụ trong thực tế nên được dùng để lấy 10,00 mL mẫu X và lấy 5 mL dung dịch đệm acetate trong Bước 2 lần lượt là ống đong 10 mL và pipette 10 mL. (4) Tại điểm cuối của phép chuẩn độ ở Bước 2, dung dịch trong bình Erlenmeyer chuyển từ màu xanh sang không màu. (5) Dung dịch đệm acetate (pH = 5) được thêm vào nhằm duy trì môi trường acid nhẹ, tránh sự chuyển hóa I3- thành I- và IO- như khi ở trong môi trường kiềm. (6) Ở Bước 2, chỉ thị hồ tinh bột phải được cho vào bình Erlenmeyer ngay từ đầu trước khi nhỏ dung dịch Na2S2O3 từ buret xuống. Liệt kê phát biểu đúng theo thứ tự tăng dần ",
+        "image": null,
+        "table_html": null,
+        "answer": "1245"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

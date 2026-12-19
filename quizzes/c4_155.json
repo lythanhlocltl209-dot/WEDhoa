@@ -1,0 +1,298 @@
+{
+  "lesson_id": "c4_155",
+  "section": "c4",
+  "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 9 (TRẢ LỜI NGẮN)",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part2": [],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Nung nóng 1 mol triglyceride X cần dùng tối đa 4 mol H2 (xúc tác Ni). Số liên kết pi (π) trong phân tử của X là ",
+        "image": null,
+        "table_html": null,
+        "answer": "7"
+      },
+      {
+        "id": 2,
+        "question": "Cho các dung dịch: (1) fructose, (2) saccharose, (3) glucose, (4) ethanol. Số dung dịch có khả năng hòa tan Cu(OH)2 là ",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Trong 7 loại tơ sau: sợi bông, tơ cellulose acetate, tơ capron (nylon-6), tơ visco, tơ tằm, tơ olon, tơ nylon-6,6. Số tơ thuộc loại tơ tổng hợp là bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Polyisoprene là một loại polymer tự nhiên hoặc tổng hợp, được biết đến rộng rãi vì có các tính chất giống cao su tự nhiên. Nó được sử dụng trong nhiều ứng dụng khác nhau nhờ vào tính đàn hồi, khả năng chống mài mòn, và khả năng chống tác động môi trường. Khối lượng một mắt xích của polyisoprene bằng bao nhiêu amu ? ",
+        "image": null,
+        "table_html": null,
+        "answer": "68"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phản ứng hóa học được đánh số như sau: (1) nCH2=CH – CN -> oxt,t ,p (– CH2 – CH(CN) –)n (2) CH2 = CH2 + Br2 → CH2Br – CH2Br (3) C12H22O11 (saccharose) + H2O + -> oH ,t C6H12O6 (glucose) + C6H12O6 (fructose) (4) nH2N – [CH2]5 – COOH ot -> (–NH – [CH2]5 – CO–)n + nH2O Sắp xếp số tương ứng của mỗi phản ứng theo thứ tự: phản ứng thủy phân, phản ứng trùng ngưng, phản ứng trùng hợp và phản ứng cộng, thành bộ bốn số (ví dụ: 1234, 4321, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "3412"
+      },
+      {
+        "id": 6,
+        "question": "Cho các chất được đánh số như sau: (1) methyl acetate (2) propyl acetate (3) sodium formate (4) sodium palmitate (5) methyl methacrylate (6) methyl formate Liệt kê theo trình tự từ nhỏ đến lớn các số ứng với tất cả các chất là ester (ví dụ: 56, 124, 3456, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "1256"
+      },
+      {
+        "id": 7,
+        "question": "Khối lượng (theo amu) của một mắt xích trong tinh bột là bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "162"
+      },
+      {
+        "id": 8,
+        "question": "Tùy thuộc vào pH của môi trường mà glutamic acid tồn tại chủ yếu ở các dạng sau: Hãy sắp xếp theo thứ tự tăng dần pH của các dạng tồn tại đó. ",
+        "image": "quizzes/images/c4_155_p2_q8.png",
+        "table_html": null,
+        "answer": "3142"
+      },
+      {
+        "id": 9,
+        "question": "Cho bảng nhiệt độ sôi và nhiệt độ nóng chảy của các chất được đánh số từ (1) đến (4) Chất (1) (2) (3) (4) Nhiệt độ sôi (oC) 77,1 -42,1 -6,5 181 Nhiệt độ nóng chảy (oC) -84 -187,7 -93 41 Liệt kê các chất tồn tại trạng thái lỏng ở điều kiện thường (25oC) theo số thứ tự tăng dần. ",
+        "image": null,
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 10,
+        "question": "Các loại nước uống được đánh số thứ tự và thành phần như sau: Số thứ tự Tên nước uống Năng lượng và thành phần trong 100ml Năng lượng (kCal) Chất đạm/protein (gam) Chất béo/Fat (gam) Carbohydrate (gam) (1) Nước tăng lực Rockstar 170 0 0 44,5 + 42,5 (2) Sữa đậu nành Fami 50,2 2,5 1,4 6,9 (3) Trà bí đao Wonderfarm 34 0 0 8,5 (4) Sữa protein / whey protein 60 8 1 4 Hãy liệt kê theo thứ tự tăng dần những loại đồ uống cho kết quả dương tính (tức là có phản ứng tạo màu tím) với thuốc thử biuret? Ví dụ 134; 14… ",
+        "image": null,
+        "table_html": null,
+        "answer": "24"
+      },
+      {
+        "id": 11,
+        "question": "Trong dung dịch, glucose và fructose đều tồn tại cả dạng mạch hở và mạch vòng. Quá trình chuyển từ mạch vòng sang mạch hở là do trong phân tử hai chất này có nhóm –OH hemiacetal hoặc –OH hemiketal. Hình vẽ dưới đây mô tả cấu tạo của α−glucose, β−fructose và saccharose, trong đó các nhóm –OH được khoanh tròn là nhóm –OH hemiacetal của α−glucose và nhóm –OH hemiketal của β−fructose: (1) (3) (2) (4) Cho các phát biểu sau: (1) Đơn vị α−glucose và đơn vị β−fructose trong saccharose liên kết với nhau qua liên kết α−1,4−glycoside. (2) Do cả glucose và fructose đều không bị thuỷ phân nên chúng thuộc loại monosaccharide. (3) Khác với glucose và fructose, saccharose không có dạng mở vòng vì trong phân tử saccharose không chứa nhóm –OH hemiacetal và –OH hemiketal. (4) Dung dịch saccharose hoà tan được Cu(OH)₂ trong môi trường kiềm tạo dung dịch màu xanh lam là do trong phân tử có chứa nhiều nhóm –OH liền kề. Liệt kê các phát biểu đúng theo thứ tự tăng dần: ",
+        "image": "quizzes/images/c4_155_p2_q11.png",
+        "table_html": null,
+        "answer": "234"
+      },
+      {
+        "id": 12,
+        "question": "Các phát biểu về tính chất của amino acid: a) Đều là chất rắn ở điều kiện thường b) Thường tan tốt trong nước c) Vừa phản ứng với acid mạnh vừa phản ứng với base mạnh d) Có thể phản ứng với carboxylic acid tạo thành ester e. Chứa đồng thời nhóm amino và carboxyl f. Số nhóm carboxyl luôn nhiều hơn amino g. Trong dung dịch có pH bằng 6, Glycine chủ yếu tồn tại ở dạng ion lưỡng cực h. Trong Glu, số nhóm carboxyl nhiều hơn số nhóm amino Số phát biểu đúng là? ",
+        "answer": "6",
+        "key_note": "Đúng: a, b, c, e, g, h (d sai vì tạo ester với alcohol; f sai vì tùy amino acid)."
+      },
+      {
+        "id": 13,
+        "question": "Thực hiện phản ứng trùng hợp hỗn hợp hai hydrocarbon X và Y (có mặt xúc tác, đun nóng) thu được polymer T. Một đoạn mạch polymer T có công thức cấu tạo như sau: Tổng số nguyên tử hydrogen có trong một phân tử X và một phân tử Y là bao nhiêu? ",
+        "image": "quizzes/images/c4_155_p3_q13.png",
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 14,
+        "question": "Trong các polymer sau: tinh bột, cellulose, protein, polyethylene, poly(vinyl chloride) có bao nhiêu chất có thể bị phân hủy sinh học trong điều kiện tự nhiên? ",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 15,
+        "question": "Trong tetrapeptide Ala-Gly-Val-Glu, amino acid đầu C có phân tử khối là ",
+        "image": null,
+        "table_html": null,
+        "answer": "147"
+      },
+      {
+        "id": 16,
+        "question": "Cho dãy gồm các polymer sau: Tơ capron, polyacrylonitrile, poly(methyl methacrylate), nylon-6,6, tơ tằm, bông. Số polymer có thành phần hóa học chứa nguyên tố nitrogen là bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 17,
+        "question": "Cho các chất: glucose, fructose, glycerol, saccharose, tripalmitin, có bao nhiêu chất phản ứng với Cu(OH)2 trong môi trường kiềm tạo phức màu xanh lam? ",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 18,
+        "question": "Công thức cấu tạo của peptide X như sau: Trong một phân tử X có bao nhiêu liên kết peptide? ",
+        "image": "quizzes/images/c4_155_p4_q18.png",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 19,
+        "question": "Cho biết cấu tạo của một đoạn mạch polymer X như sau: Phân tử khối của monomer tương ứng tạo nên polymer X là ",
+        "image": "quizzes/images/c4_155_p4_q19.png",
+        "table_html": null,
+        "answer": "42"
+      },
+      {
+        "id": 20,
+        "question": "Cho các phản ứng thủy phân ester sau: (1) O O + H2O H+,to (2) O O + NaOH to (3) O O + H2O H+,to (4) O O + NaOH to Cho các phát biểu sau: (1) Oxi hóa alcohol sinh ra ở phản ứng (2) và (3) bằng CuO đun nóng thì đều thu được ketone. (2) Phản ứng (2) là quá trình bất thuận nghịch, sản phẩm gồm muối sodium acetate và alcohol bậc I. (3) Hợp chất carbonyl thu được ở phản ứng (4) có nhiệt độ sôi thấp hơn alcohol sinh ra ở phản ứng (1) do không tạo được liên kết hydrogen liên phân tử. (4) Sản phẩm thu được ở phản ứng (4) làm nhạt màu nước bromine. Liệt kê các phát biểu đúng theo thứ tự tăng dần: ",
+        "image": "quizzes/images/c4_155_p4_q20.png",
+        "table_html": null,
+        "answer": "13"
+      },
+      {
+        "id": 21,
+        "question": "Cho các phản ứng hóa học của ethylamine như sau: (1) CH3CH2NH2 + HNO3 -> CH3CH2NH3NO3. (2) CH3CH2NH2 + Cu(OH)2 -> [Cu(NH2CH2CH3)4](OH)2. (3) 2CH3CH2NH2 + FeCl2 + 2H2O -> Fe(OH)2 + 2CH3CH2NH3Cl. (4) CH3CH2NH2 + HNO2 -> CH3CH2OH + N2 + H2O (5) CH3CH2NH2 + HCOOH -> HCOOH3NCH2CH3. Sắp xếp các phản ứng hóa học thể hiện tính base của ethylamine thành dãy số tăng dần? (Ví dụ: 123, 234,…). ",
+        "image": null,
+        "table_html": null,
+        "answer": "135"
+      },
+      {
+        "id": 22,
+        "question": "Cho các phát biểu sau: (1) Sợi bông và tơ tằm có thể phân biệt bằng cách đốt nóng. (2) Dùng nước Br2 có thể phân biệt benzene và aniline. (3) Amylose có cấu tạo mạch không phân nhánh. (4) Nhỏ dung dịch iodine vào mặt cắt quả chuối xanh, thấy xuất hiện màu tím đặc trưng. (5) Dầu thực vật và dầu bôi trơn máy đều có cùng thành phần nguyên tố. (6) Cellulose trinitrate là nguyên liệu để sản xuất thuốc súng không khói. Liệt kê các phát biểu đúng theo thứ tự tăng dần: ",
+        "image": null,
+        "table_html": null,
+        "answer": "12346"
+      },
+      {
+        "id": 23,
+        "question": "Có tổng số bao nhiêu đồng phân cấu tạo amine ứng với công thức phân tử C2H7N và C3H9N? ",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 24,
+        "question": "Trong công nghiệp, cao su buna-N được sản xuất bằng phản ứng đồng trùng hợp giữa buta-1,3-diene và acrylonitrile. Nhờ có hàm lượng nhóm cyano (-CN) phân cực phù hợp, mác cao su này đạt được sự cân bằng lý tưởng giữa khả năng kháng dầu mỡ và độ đàn hồi ở nhiệt độ thấp, thường được ứng dụng làm ống dẫn nhiên liệu trong ô tô. Biết hàm lượng nitrogen chiếm 8,6956% về khối lượng cao su buna-N; phân tử khối trung bình của mẫu cao su này là 257600 (giả thiết bỏ qua khối lượng của nhóm khơi mào ở hai đầu mạch). Tổng số lượng phân tử buta-1,3-diene và acrylonitrile đã tham gia cấu tạo nên một phân tử cao su buna-N nói trên là ? (Làm tròn tới hàng đơn vị) ",
+        "image": null,
+        "table_html": null,
+        "answer": "4800"
+      },
+      {
+        "id": 25,
+        "question": "Nhiều enzyme tham gia có chọn lọc với các liên kết peptide nhất định. Chẳng hạn trypsin là một enzyme tiêu hóa xúc tác quá trình thủy phân liên kết peptide ở phía carboxyl của các amino acid arginine (Arg) và lysine (Lys). Thủy phân peptide sau: Ala-Phe-Lys-Val-Met-Tyr-Gly-Arg-Ser-Trp-Leu-His bằng enzyme trypsin thu được tối đa bao nhiêu peptide có mạch ngắn hơn? ",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 26,
+        "question": "Cho các chất sau: polybuta-1,3-diene, poly(methyl methacrylate), polyethylene, len lông cừu, polyacrylonitrile, cellulose, polyisoprene. Trong số các chất trên, có bao nhiêu chất được dùng để chế tạo cao su? ",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 27,
+        "question": "Limonene là một monoterpene lỏng không màu, là thành phần chính (chiếm khoảng 67 – 80%) trong tinh dầu bưởi. Limonene có tác dụng giảm đau đầu, tăng cường hệ miễn dịch, khử trùng, bảo quản thực phẩm, ... Một nhóm học sinh thực hiện thí nghiệm tách tinh dầu bưởi theo các bước sau: Bước 1: Lấy 300 gam phần màu xanh của vỏ quả bưởi, cắt nhỏ, cho vào bình cầu có nhánh (không quá 2/3 dung tích bình). Cho nước vào bình cấp hơi nước rồi lắp bộ dụng cụ như hình dưới: Bước 2: Thực hiện chưng cất lôi cuốn hơi nước trong 2,5 giờ bằng cách đun sôi bình cấp hơi nước để hơi nước đi qua bình chứa vỏ bưởi, cuốn theo tinh dầu và ngưng tụ ở sinh hàn. Bước 3: Cho toàn bộ chất lỏng trong bình tam giác vào phễu chiết, thêm dung dịch NaCl bão hòa vào phễu chiết, lắc đều. Đặt phễu chiết lên giá đỡ 10 phút, tách lấy lớp tinh dầu ở phía trên vào bình tam giác khô. Bước 4: Cho vào bình tam giác chứa tinh dầu một lượng vừa đủ MgSO₄ khan, lắc đều đến khi chất lỏng trong suốt, gạn lấy tinh dầu bưởi. Cho các phát biểu sau: (1) Phương pháp chưng cất lôi cuốn hơi nước được áp dụng trong quy trình trên dựa vào đặc tính tinh dầu bưởi không tan trong nước và có khả năng bay hơi cùng hơi nước. (2) Ở bước 3, lớp chất lỏng thu được ở phía trên là lớp tinh dầu bưởi do tinh dầu bưởi có khối lượng riêng lớn hơn khối lượng riêng của nước và dung dịch muối. (3) Việc thêm dung dịch NaCl bão hòa ở bước 3 làm tăng lực ion của pha nước, làm giảm độ tan của tinh dầu bưởi trong nước và làm tăng sự chênh lệch khối lượng riêng giữa hai lớp chất lỏng. (4) Ở bước 4, MgSO₄ khan đóng vai trò chất hút ẩm bằng cách ngậm nước tạo thành muối hydrate rắn (ví dụ MgSO₄.7H₂O), giúp loại bỏ vết nước lỏng còn sót lại. (5) Ở bước 4, có thể thay thế MgSO4 khan bằng CaCl2 khan hoặc CaO để làm khô tinh dầu bưởi vì đều là các chất có khả năng hút nước mạnh. (6) Khi tiến hành chưng cất ở bước 2, hỗn hợp tinh dầu bưởi và nước sẽ bắt đầu sôi ở nhiệt độ thấp hơn 100 oC (ở áp suất khí quyển 1 atm), giúp tinh dầu bưởi ngưng tụ mà không bị phân hủy bởi nhiệt độ cao. Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ 1234, …) ",
+        "image": "quizzes/images/c4_155_p5_q27.png",
+        "table_html": null,
+        "answer": "1346",
+        "extra_images": [
+          "quizzes/images/c4_155_p6_q27.png"
+        ]
+      },
+      {
+        "id": 28,
+        "question": "Cellulose acetate là sản phẩm của phản ứng giữa cellulose và acetic anhydride (xúc tác H2SO4 đặc). Tùy thuộc vào số gốc acetate trung bình (x) thế vào mỗi mắt xích cellulose mà cellulose acetate có các ứng dụng khác nhau như: chế tạo tơ acetate, chất dẻo, hoặc làm màng lọc, đầu lọc thuốc lá, … Trong một loại cellulose acetate được sử dụng để sản xuất đầu lọc thuốc lá, phần trăm khối lượng carbon đo được là 49,38%. Loại vật liệu này có giá trị của x là? (Làm tròn tới hàng phần trăm) ",
+        "image": null,
+        "table_html": null,
+        "answer": "2,45"
+      },
+      {
+        "id": 29,
+        "question": "Cho các thực phẩm: thịt bò, trứng, cơm, bánh mì, kẹo (đường mía), dầu ăn, mỡ heo, rau xà lách, dưa leo, chuối chín tự nhiên. Hỏi khi ăn riêng lẻ, có bao nhiêu thực phẩm nêu trên không làm tăng nhanh và rõ rệt nồng độ đường trong máu trong thời gian ngắn sau khi ăn? ",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 30,
+        "question": "Cho các loại chất sau: (1) amine, (2) protein, (3) enzyme (có bản chất là protein), (4) carboxylic acid, (5) α-amino acid, (6) peptide. Trong cấu tạo phân tử của những loại chất nào luôn có liên kết CO–NH– giữa các đơn vị α-amino acid? Hãy ghi lại số thứ tự của các loại chất đã chọn theo thứ tự tăng dần (ví dụ: 1234). ",
+        "image": null,
+        "table_html": null,
+        "answer": "236"
+      },
+      {
+        "id": 31,
+        "question": "Aspirin là loại thuốc dùng để trị các chứng đau đầu, đau cơ, hạ sốt. Một viên nén thường chứa 325 mg aspirin và các tá dược khác. Biết công thức aspirin như hình bên. Khối lượng NaOH cần để tác dụng hết với aspirin có trong 5 viên nén là bao nhiêu g?(Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần trăm). ",
+        "image": "quizzes/images/c4_155_p7_q31.png",
+        "table_html": null,
+        "answer": "1,08"
+      },
+      {
+        "id": 32,
+        "question": "Glucosamine hydrochloride được sản xuất từ chitin trong vỏ tôm. Glucosamine hydrochloride là sản phẩm hỗ trợ giảm các triệu chứng viêm, đau thoái hóa khớp, mạnh gân cốt, tăng tiết chất nhờn khớp, giúp bảo vệ sụn khớp. Glucosamine hydrochloride được chuyển hóa từ chitin trong vỏ tôm theo sơ đồ sau: Nếu tận dụng vỏ tôm bóc từ các nhà máy chế biến thủy, hải sản để sản xuất 1000 hộp thuốc. Mỗi hộp có chứa 10 vỉ thuốc, mỗi vỉ chứa 12 viên, với hàm lượng glucosamine hydrochloride là 1500 mg/viên, thì cần sử dụng m kg vỏ tôm? (Biết vỏ tôm chứa 28% chitin, hiệu suất điều chế glucosamine hydrochloride từ chitin đạt 40%).Giá trị của m là? (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "1514"
+      },
+      {
+        "id": 33,
+        "question": "Trong thực tiễn, công nghiệp sản xuất giấm ăn từ gạo có thể được thực hiện theo sơ đồ chuyển hóa sau: Tinh bột Glucose (2) -> Ethanol Acetic acid Tiến hành sản xuất giấm ăn từ 100 kg gạo nếp chứa 81% tinh bột về khối lượng (phần còn lại là tạp chất trơ không bị thủy phân). Cho biết hiệu suất của các giai đoạn (1), (2), (3) lần lượt là 90%; 85%; 80%. Toàn bộ lượng acetic acid sinh ra ở trên được pha thành dung dịch giấm ăn có nồng độ 4,5% (khối lượng riêng d = 1,0 gam/mL). Thể tích (lít) dung dịch giấm ăn 4,5% thu được thực tế là?(không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "816"
+      },
+      {
+        "id": 34,
+        "question": "Dextrose monohydrate (C6H12O6.H2O) là nguồn dinh dưỡng thiết yếu được dùng làm dịch truyền tĩnh mạch hoặc pha chế các dung dịch bổ sung năng lượng cấp tốc cho bệnh nhân suy nhược cơ thể hoặc gặp khó khăn trong việc hấp thu thức ăn qua đường tiêu hóa. Để sản xuất dextrose monohydrate dùng trong y tế, một nhà máy dược phẩm tiến hành kết tinh làm lạnh dung dịch glucose thu được từ quá trình thủy phân tinh bột. Ban đầu, dung dịch glucose ở 80°C có khối lượng 1500 kg với nồng độ 72,0% về khối lượng. Dung dịch được đưa vào thiết bị kết tinh và hạ nhiệt độ xuống 20°C, làm cho dextrose monohydrate tách ra dưới dạng tinh thể. Nước cái (dung dịch sau kết tinh) thu được ở 20°C có nồng độ glucose là 42,0%. Trong quá trình tách lọc và rửa tinh thể để đạt độ tinh khiết chuẩn dược phẩm, khối lượng tinh thể C6H12O6.H2O bị hao hụt 5,00% so với lượng tinh thể tách ra lý thuyết trên sơ đồ kết tinh. Giả thiết lượng nước bay hơi trong quá trình kết tinh là không đáng kể. Khối lượng tinh thể dextrose monohydrate nhà máy thu được là bao nhiêu kg? (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng đơn vị) ",
+        "image": null,
+        "table_html": null,
+        "answer": "874"
+      },
+      {
+        "id": 35,
+        "question": "Hiệu suất nguyên tử (Atom Economy, viết tắt là AE) là một khái niệm trong hóa học xanh (Green Chemistry). Hiệu suất nguyên tử là một giá trị lí thuyết và cố định cho một phương trình phản ứng tổng cộng điều chế một chất từ các nguyên liệu (chất phản ứng) và được xác định bởi công thức: 𝐴𝐸 (%) = M(𝐬ả𝐧 𝐩𝐡ẩ𝐦) ΣM(𝐜𝐡ấ𝐭 𝐩𝐡ả𝐧 ứ𝐧𝐠) × 100% Ví dụ: Quá trình điều chế acetic acid bằng phương pháp lên men ethyl alcohol như sau: Sắp xếp theo trình tự tăng dần hiệu suất nguyên tử các phương pháp đó thành bộ bốn số liên tiếp nhau. (VD: 1234, 4321,...). ",
+        "image": "quizzes/images/c4_155_p8_q35.png",
+        "table_html": null,
+        "answer": "3412"
+      },
+      {
+        "id": 36,
+        "question": "Trong ngành công nghiệp giặt là cao cấp, phương pháp \"giặt khô\" sử dụng các dung môi hữu cơ thay vì nước để làm sạch các loại trang phục làm từ lụa tơ tằm, len nguyên chất hoặc da thuộc nhằm tránh làm co rút hay hỏng phom dáng sợi vải. Nguyên tắc cốt lõi để loại bỏ các vết bẩn cứng đầu (như vết bã kẹo cao su, vết son môi, vết dầu mỡ máy, vết mủ/nhựa cây, hay vết nến paraffin bám trên bề mặt) là lựa chọn dung môi có độ phân cực tương đồng với bản chất của vết bẩn đó. Cho các chất và dung dịch sau: (1) Cồn công nghiệp (thành phần chính là C₂H₅OH chiếm 96% về thể tích). (2) Nước giếng khoan giàu ion kiềm. (3) Dung dịch giấm ăn (CH₃COOH 5%). (4) Xăng công nghiệp trắng (thành phần chính là các alkane mạch thẳng từ C₇ đến C₁₁). (5) Dung dịch soda bão hòa (Na₂CO₃). (6) Tetrachloroethylene (kí hiệu là PERC, công thức CCl₂=CCl₂). Có bao nhiêu chất hoặc dung dịch trong số các chất trên là dung môi thích hợp nhất được ưu tiên sử dụng để hòa tan và tẩy sạch các vết bẩn không phân cực như mỡ động vật, bã kẹo cao su và nhựa thông bám trên bề mặt sợi vải? ",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 37,
+        "question": "Cho hằng số cân bằng base (Kb) của hai amine đơn chức trong nước ở 25°C: Methylamine (CH₃NH₂): Kb = 4,2.10⁻⁴ Ethylamine (C₂H₅NH₂): Kb = 5,6.10⁻⁴ Biết hai dung dịch methylamine và ethylamine có cùng giá trị pH. Tỉ lệ nồng độ mol ở trạng thái cân bằng của methylamine và ethylamine là ℎ = [CH₃NH₂]cb [C₂H₅NH₂]cb. Giá trị của h là bao nhiêu (Làm tròn kết quả đến hàng phần trăm)? ",
+        "image": null,
+        "table_html": null,
+        "answer": "1,33"
+      },
+      {
+        "id": 38,
+        "question": "Uganda là một trong những quốc gia có nguồn nguyên liệu dầu cọ dồi dào để sản xuất xà phòng. Tại một xưởng sản xuất, người ta xà phòng hóa hoàn toàn một hỗn hợp chất béo (gồm tripalmitin và triolein theo tỉ lệ mol 2 : 1) bằng dung dịch NaOH vừa đủ. Sản phẩm thu được là một mẻ xà phòng ướt nặng 180,0 kg với độ ẩm ban đầu là 32,0%. Đưa mẻ này vào máy sấy Mix-kneader vận hành trong 16,5 phút với tốc độ hóa hơi nước đạt 2,00 kg/phút. Toàn bộ khối lượng xà phòng sấy khô sau đó được ép thành các bánh xà phòng giặt nặng 150,0 gam/bánh. Một người dân sử dụng 1 bánh xà phòng trên để giặt đồ trong chậu chứa 40,0 lít nước cứng (gồm các ion Ca²⁺(aq) và Mg²⁺(aq) với tổng nồng độ 2,50 mmol/L). Phương trình hóa học làm suy giảm chất lượng xà phòng khi gặp nước cứng như sau: 2RCOONa(aq) + M²⁺(aq) → (RCOO)₂M(s) (với M²⁺ là Ca²⁺, Mg²⁺) Phần trăm số mol thành phần xà phòng nguyên chất trong bánh xà phòng trên đã bị chuyển thành kết tủa là a%. Giá trị của a là bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần mười). ",
+        "image": null,
+        "table_html": null,
+        "answer": "45,9"
+      },
+      {
+        "id": 39,
+        "question": "Trong công nghiệp thực phẩm, \"hàm lượng đạm amine\" là một chỉ số cốt lõi để đánh giá chất lượng nước mắm. Hàm lượng này được xác định bằng phương pháp chuẩn độ Sorenson (chuẩn độ formol): Cho amino acid tác dụng với formaldehyde dư để che lấp nhóm -NH₂ mạch thẳng thành dẫn xuất methylene-amino kém base hơn, từ đó có thể chuẩn độ chính xác nhóm -COOH tự do bằng dung dịch kiềm chuẩn. Một kỹ sư tiến hành kiểm nghiệm chất lượng một mẻ nước mắm cá cơm truyền thống. Đầu tiên, lấy 10,0 mL nước mắm đem thủy phân hoàn toàn protein và peptide thành các amino acid đơn giản (giả thiết dịch thủy phân chỉ chứa các amino acid no, mạch hở, có 1 nhóm -NH₂ và 1 nhóm -COOH, cùng tạp chất trơ). Tiến hành quy trình phân tích như sau: Giai đoạn 1: Thêm dung dịch formaldehyde dư vào dịch thủy phân, lắc đều. Giai đoạn 2: Pha loãng toàn bộ hỗn hợp sau phản ứng thành đúng 100,0 mL dung dịch mẫu Y. Giai đoạn 3: Rút ra 20,0 mL dung dịch Y và tiến hành chuẩn độ bằng dung dịch NaOH 0,15 M (dùng chỉ thị phenolphthalein). Thể tích dung dịch kiềm trung bình sau ba lần chuẩn độ là 16,0 mL. Biết rằng tiêu chuẩn nước mắm \"Đạm cao cấp\" yêu cầu nồng độ khối lượng của nitrogen tổng dạng amine phải đạt tối thiểu 14,0 gam/lít. Hỏi nồng độ nitrogen amine của mẻ nước mắm trên vượt quá mức tối thiểu của tiêu chuẩn \"Đạm cao cấp\" là bao nhiêu phần trăm? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "20"
+      },
+      {
+        "id": 40,
+        "question": "Trong thí nghiệm thu hồi caffeine từ dịch trà, một nhóm học sinh pha trà bằng nước nóng, lọc bỏ bã trà thu được 100 mL dịch trà. Chuyển toàn bộ dịch trà vào phễu chiết, thêm 60 mL ethyl acetate, lắc đều khoảng 2 phút rồi để yên. Mở khoá phễu chiết để tách hai lớp chất lỏng. Giả sử khi chất lỏng tách thành hai lớp, nồng độ của caffeine trong ethyl acetate luôn gấp 4 lần nồng độ của caffeine trong nước. * Gọi a là phần trăm caffeine được chuyển sang dung môi ethyl acetate. * Nếu thực hiện 3 lần chiết với 100 mL dịch trà, mỗi lần sử dụng 20 mL ethyl acetate. Gọi b là phần trăm caffeine được chuyển sang dung môi hữu cơ sau cả 3 lần chiết. Tính giá trị của thương số b/a ? (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần trăm). ",
+        "image": null,
+        "table_html": null,
+        "answer": "1,17"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

@@ -1,0 +1,297 @@
+{
+  "lesson_id": "c3_116",
+  "section": "c3",
+  "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 7",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part3": [
+      {
+        "id": 1,
+        "question": "Bậc của nhóm chức amine trong cocaine? ",
+        "image": "quizzes/images/c3_116_p1_q1.png",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Phân tử khối của N-ethyl-6-methylheptan-3-amine ",
+        "image": null,
+        "table_html": null,
+        "answer": "157"
+      },
+      {
+        "id": 3,
+        "question": "Phân tử khối của Gly-Ala-Ala ",
+        "image": null,
+        "table_html": null,
+        "answer": "217"
+      },
+      {
+        "id": 4,
+        "question": "Trong quá trình chuyển hóa lipid trong cơ thể (thành phần chính là triglyceride), các triglyceride được thủy phân thành các chất nhỏ hơn là glycerol và các acid béo, sau đó các chất này được sử dụng cho nhiều mục đích khác nhau trong cơ thể. Triglyceride X có công thức cấu tạo như hình sau: Cho các phát biểu sau: (a) Acid béo có gốc kí hiệu (2) thuộc loại acid béo omega-3. (b) Công thức phân tử của X là C55H98O6. (c) Trong điều kiện thích hợp, X có thể phản ứng với hydrogen tạo thành chất béo chứa gốc acid béo no. (d) Đun nóng X với dung dịch NaOH đặc hoặc KOH đặc, là phương pháp sản xuất chất giặt rửa tổng hợp. (e) X có gốc hydrocarbon lớn, do đó khi để lâu ngoài không khí không bị oxi hóa bởi oxygen. (g) Các gốc acid béo trong phân tử X đều có cấu hình dạng cis-. Số phát biểu đúng là ",
+        "image": "quizzes/images/c3_116_p1_q4.png",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Tiến hành thí nghiệm theo các bước sau: • Bước 1: Nhỏ 3 giọt aniline vào ống nghiệm chứa 2 mL nước cất, lắc đều, sau đó để yên. • Bước 2: Nhúng giấy quỳ tím vào dung dịch trong ống nghiệm, sau đó nhấc giấy quỳ ra. • Bước 3: Nhỏ tiếp 1 mL dung dịch HCl đặc vào ống nghiệm, lắc đều, sau đó để yên. • Bước 4: Nhỏ tiếp 1 mL dung dịch NaOH đặc vào ống nghiệm, lắc đều, sau đó để yên. Cho các phát biểu sau: (1) Kết thúc bước 1, aniline hầu như không tan và lắng xuống đáy ống nghiệm. (2) Kết thúc bước 2, giấy quỳ tím chuyển thành màu xanh do aniline có tính base. (3) Kết thúc bước 3, thu được dung dịch trong suốt do dung dịch có chứa muối phenylammonium chloride tan tốt trong nước. (4) Kết thúc bước 4, trong ống nghiệm có aniline được tạo thành. (5) Kết thúc bước 4, trong ống nghiệm chứa hai muối. (6) Ở thí nghiệm trên, nếu thay aniline bằng methylamine thì thu được kết quả tương tự. (7) Ở bước 3, nếu thay HCl bằng Br2 thì sẽ thấy xuất hiện kết tủa màu vàng. Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": null,
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 6,
+        "question": "Thuỷ phân không hoàn toàn một đoạn phân tử insulin, thu được peptide X (Glu–Arg–Gly). Cho công thức cấu tạo và kí hiệu một số nhóm chức của các amino acid: Cho các phát biểu sau: (1) Trong phân tử X còn nhóm carboxyl số (1) của Glu. (2) Trong phân tử X, nhóm –NH2 số (1) của Arg đã tham gia tạo liên kết peptide. (3) Có thể tách biệt được hỗn hợp Glu, Arg, Gly bằng phương pháp điện di ở pH thích hợp. (4) X có amino acid đầu N là Glu, amino acid đầu C là Gly. (5) Tổng số nguyên tử nitrogen và oxygen trong một phân tử X là 12. Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": "quizzes/images/c3_116_p2_q6.png",
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 7,
+        "question": "Amylose chiếm khoảng (0 - 30%) khối lượng tinh bột, hàm lượng amylose trong gạo ảnh hưởng đến độ dẻo và mềm của hạt cơm, hàm lượng amylose càng cao thì hạt cơm càng khô và cứng. Một phân tử amylose có cấu tạo như sau: Phân tử khối của amylose trên là 16abcd. Ghi lại bộ bốn số abcd? ",
+        "image": "quizzes/images/c3_116_p2_q7.png",
+        "table_html": null,
+        "answer": "2000",
+        "key_note": "Cần xác nhận số mắt xích từ ảnh amylose."
+      },
+      {
+        "id": 8,
+        "question": "Poly(butylene terephthalate) (PBT) là một polymer kị nước được sử dụng rộng rãi trong hệ thống đánh lửa của động cơ ô tô. Polymer này có công thức cấu tạo như sau: Cho các phát biểu: (1) PBT thuộc loại polyester được điều chế từ phản ứng trùng ngưng các monomer tương ứng. (2) Hai monomer dùng để điều chế PBT là p-HOC6H4COOH (-C6H4- chứa vòng benzene) và HO[CH2]4OH. (3) Số mắt xích có trong 26,4 gam PBT là 7,224.10²². (4) Phần trăm khối lượng nguyên tố oxygen trong một mắt xích của PBT là 29,2 (làm tròn kết quả đến hàng phần mười). Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": "quizzes/images/c3_116_p3_q8.png",
+        "table_html": null,
+        "answer": "13"
+      },
+      {
+        "id": 9,
+        "question": "Saccharose monolaurate là một trong những chất phụ gia có chức năng kép do khả năng nhũ hóa và hoạt tính kháng khuẩn của nó. Saccharose monolaurate là hợp chất thu được khi cho saccharose tác dụng với lauric acid, saccharose monolaurate có công thức như sau: Từ 171 gam saccharose và 200 gam lauric acid, với hiệu suất phản ứng đạt 52% thì điều chế được bao nhiêu gam saccharose monolaurate ? (Làm tròn tới hàng đơn vị) ",
+        "image": "quizzes/images/c3_116_p3_q9.png",
+        "table_html": null,
+        "answer": "136"
+      },
+      {
+        "id": 10,
+        "question": "Trong dung dịch, glucose và fructose đều tồn tại cả dạng mạch hở và mạch vòng. Quá trình chuyển từ mạch vòng sang mạch hở là do trong phân tử hai chất này có nhóm –OH hemiacetal hoặc –OH hemiketal. Hình vẽ dưới đây mô tả cấu tạo của α−glucose, β−fructose và saccharose, trong đó các nhóm –OH được khoanh tròn là nhóm –OH hemiacetal của α−glucose và nhóm –OH hemiketal của β−fructose: Cho các phát biểu: (1) Đơn vị α−glucose và đơn vị β−fructose trong saccharose liên kết với nhau qua liên kết α−1,4−glycoside. (2) Do cả glucose và fructose đều không bị thuỷ phân nên chúng thuộc loại monosaccharide. (3) Khác với glucose và fructose, saccharose không có dạng mở vòng vì trong phân tử saccharose không chứa nhóm –OH hemiacetal và –OH hemiketal. (4) Dung dịch saccharose hoà tan được Cu(OH)₂ trong môi trường kiềm tạo dung dịch màu xanh lam là do trong phân tử có chứa nhiều nhóm –OH liền kề. Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": "quizzes/images/c3_116_p3_q10.png",
+        "table_html": null,
+        "answer": "234"
+      },
+      {
+        "id": 11,
+        "question": "Trùng hợp acrylonitrile thu được polymer X theo phương trình hoá học ở hình bên. Trong điều kiện thích hợp, trùng hợp vinyl chloride thu được polymer Y. Cho các phát biểu: (1) Polymer X được ứng dụng làm tơ tổng hợp còn polymer Y được ứng dụng làm chất dẻo. (2) Tên gọi của polymer X là polyacrylonitrile. (3) Số liên kết π (pi) trong một mắt xích polymer X nhiều hơn trong một phân tử acrylonitrile. (4) Tương tự acrylonitrile, vinyl chloride tham gia được phản ứng trùng hợp vì trong cấu tạo cùng có nhóm CH₂=CH–. Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 12,
+        "question": "Cellulose nitrate là sản phẩm của phản ứng giữa cellulose với nitric acid đặc (xúc tác H₂SO₄ đặc) và có nhiều ứng dụng trong thực tế. Tùy thuộc vào số gốc nitrate trung bình (ntb) trên mỗi mắt xích cellulose mà cellulose nitrate có những ứng dụng khác nhau như: sản xuất sơn, mực in, màng phim, chất dẻo (ntb < 2,2); sản xuất thuốc súng đen, pháo (2,2 ≤ ntb ≤ 2,5); sản xuất thuốc nổ, thuốc súng không khói (ntb > 2,5). Trong một loại cellulose nitrate được sử dụng làm thuốc nổ có phần trăm khối lượng nitrogen là 13,95%. Xác định giá trị ntb của loại cellulose nitrate này (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần trăm). ",
+        "image": null,
+        "table_html": null,
+        "answer": "2,93"
+      },
+      {
+        "id": 13,
+        "question": "Cho các chất sau: (1) methyl propionate, (2) ethyl butyrate, (3) methyl acetate, (4) ethyl propionate. Biết rằng độ tan trong nước (ở 25 °C) của các ester này giảm khi số nguyên tử carbon trong phân tử tăng. Sắp xếp các ester trong dãy trên theo chiều tăng độ tan trong nước thành bộ bốn số (ví dụ: 1234, 2341). ",
+        "image": null,
+        "table_html": null,
+        "answer": "2413"
+      },
+      {
+        "id": 14,
+        "question": "Cho các chất sau: (1) ethylene, (2) ethanol, (3) ethyl chloride, (4) acetaldehyde, (5) benzene, (6) acetic acid. Liệt kê theo trình tự từ nhỏ đến lớn các số ứng với các chất là dẫn xuất hydrocarbon (ví dụ: 56, 124, 3456). ",
+        "image": null,
+        "table_html": null,
+        "answer": "2346"
+      },
+      {
+        "id": 15,
+        "question": "Melibiose là một disaccharide có vị ngọt gấp 30 lần saccharose có công thức cấu tạo như sau : Cho các phát biểu sau về melibiose : (1) Melibiose được cấu tạo nên từ hai đơn vị monosaccharide liên kết với nhau qua liên kết α-1,4-glycoside. (2) Melibiose được cấu tạo nên từ một đơn vị glucose và một đơn vị fructose. (3) Melibiose tham gia phản ứng với Cu(OH)2 cho dung dịch có màu xanh lam. (4) Melibiose có tham gia phản ứng với thuốc thử Tollens. (5) Để phân biệt melibiose và maltose ta dùng dung dịch bromine. Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": "quizzes/images/c3_116_p5_q15.png",
+        "table_html": null,
+        "answer": "34"
+      },
+      {
+        "id": 16,
+        "question": "Insulin (C257H383N65O77S6) là một loại hormone từ các tế bào đảo tụy ở tuyến tụy tiết ra. Chúng có tác dụng chuyển hóa carbohydrate trong cơ thể điều tiết lượng đường trong máu. Một protein đơn (monomer) của insulin người chứa 51 amino acid gồm hai chuỗi peptide liên kết với nhau bởi các cầu nối disulfur. Hình vẽ dưới đây mô tả đơn giản cấu tạo của insulin. Thủy phân một phần insulin thu được heptapeptide (X). Khi thủy phân không hoàn toàn X thu được hỗn hợp các peptide trong đó có các peptide sau: Ser-His-Leu; Val-Glu-Ala; His-Leu-Val; Gly-Ser-His. Cho các phát biểu sau: (1) Có 50 liên kết peptide trong một phân tử insulin. (2) Insulin thuộc loại protein đơn giản. (3) Một protein đơn của insulin người có khối lượng phân tử là 5808 amu. (4) Insulin thúc đẩy sự hấp thu glucose của các tế bào và dự trữ glucose dư thừa trong gan và cơ. (5) Nếu đánh số amino acid đầu N trong X là số 1 thì amino acid ở vị trí số 2 và số 6 lần lượt là Ser và Glu. Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": "quizzes/images/c3_116_p5_q16.png",
+        "table_html": null,
+        "answer": "345"
+      },
+      {
+        "id": 17,
+        "question": "Chó được cảnh sát và nhân viên cứu hộ sử dụng để phát hiện nhiều thứ, bao gồm ma túy, chất nổ và con người (cả người mất tích và người đã chết). Những chú chó được huấn luyện để phát hiện hài cốt người (hay còn gọi là chó xác chết) có thể được huấn luyện bằng cách sử dụng mùi hương tổng hợp đặc trưng của mùi do quá trình phân hủy tạo ra. Những hợp chất sau đây là sản phẩm phụ đặc trưng của quá trình phân hủy và đã được sử dụng trong quá trình huấn luyện chó xác chết: (Biết rằng alkane không nhánh có 13 carbon được gọi là tridecane) Cho các phát biểu sau: (1) Trong ba chất trên có một chất lưỡng tính. (2) Cả ba hợp chất đều chứa nhóm chức amine cùng bậc. (3) Cả ba chất đều tác dụng với HCl tạo muối. (4) Trong ba chất trên có hai chất làm qùy tím hóa xanh. (5) Đặt hỗn hợp ba chất trên trong điện trường có pH =1 thì cả ba chất đều di chuyển về cực âm. (6) Tên thay thế tương ứng với (a), (b), (c) là tridecanamine, -aminobutanoic acid và pentane-1,5- diamine Số phát biểu đúng là? ",
+        "image": "quizzes/images/c3_116_p6_q17.png",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 18,
+        "question": "Trong các chất và dung dịch thường có ở nhà bếp: (1) muối ăn, (2) đường, (3) giấm, (4) soda (thành phần chính là Na2CO3), (5) cồn, (6) nước vôi trong. Chất hoặc dung dịch nào có khả năng xà phòng hoá chất béo (triglyceride) bám dính trong đường ống dẫn nước thải? Hãy ghi các số thứ tự của những chất (hoặc dung dịch) đã chọn theo thứ tự tăng dần. ",
+        "image": null,
+        "table_html": null,
+        "answer": "46"
+      },
+      {
+        "id": 19,
+        "question": "Cho các chất và dung dịch kèm số thứ tự như sau: (1) giấm ăn, (2) dung dịch soda (Na2CO3), (3) nước máy, (4) nước rửa móng tay (thành phần chính là acetone), (5) xăng, (6) nước muối sinh lí, (7) phèn nhôm. Chất hoặc dung dịch nào là dung môi thích hợp để hòa tan các vết nhựa cây, băng dính và sơn dầu bám trên bề mặt kim loại? Hãy ghi các số thứ tự của những chất, dung dịch đã chọn theo thứ tự tăng dần. ",
+        "image": null,
+        "table_html": null,
+        "answer": "45"
+      },
+      {
+        "id": 20,
+        "question": "Cho các amine: (1) methylamine, (2) ethylamine, (3) propylamine, (4) dimethylamine, (5) diethylamine. Hãy sắp xếp các amine ở thể khí tại điều kiện thường trong các chất trên theo số thứ tự tăng dần (ví dụ 12, 134, …) ",
+        "image": null,
+        "table_html": null,
+        "answer": "124"
+      },
+      {
+        "id": 21,
+        "question": "Có bao nhiêu công thức cấu tạo của amine bậc 3 ứng với công thức phân tử C5H13N? ",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 22,
+        "question": "Rỉ đường là sản phẩm phụ trong quá trình sản xuất và tinh luyện đường mía. Thành phần chính của dung dịch rỉ đường là saccharose, glucose và fructose. Giả thiết dung dịch rỉ đường có chứa 34,2% saccharose, 9% glucose và 9% fructose, tiến hành lên men để chuyển hoá đường thành lactic acid theo sơ đồ các phản ứng sau: C12H22O11+H2O enzyme → C3H6O3 (1) C6H12O6 enzyme → C3H6O3 (2) Coi khối lượng dung dịch không thay đổi. Hiệu suất phản ứng chuyển hoá saccharose thành lactic acid là 80%, hiệu suất chuyển hoá glucose và fructose thành lactic acid đều là 90%. Tính hàm lượng (%) lactic acid trong dung dịch rỉ đường sau khi lên men. (Làm tròn kết quả đến hàng đơn vị) ",
+        "image": null,
+        "table_html": null,
+        "answer": "45"
+      },
+      {
+        "id": 23,
+        "question": "Peptide X có cấu trúc sau đây được tạo nên từ sự kết hợp của các đơn vị α-amino acid, trong đó α- amino acid Y có phân tử khối lớn nhất so với các đơn vị α-amino acid khác trong X: Phân tử khối của Y là bao nhiêu? ",
+        "image": null,
+        "table_html": null,
+        "answer": "147",
+        "key_note": "Thiếu ảnh CTCT peptide X; tạm ghi Glu (147)."
+      },
+      {
+        "id": 24,
+        "question": "Mẻ là một loại gia vị truyền thống tạo nên hương vị đặc trưng cho nhiều món ăn của ẩm thực Việt Nam. Người ta thường làm mẻ bằng cách lên men bún hoặc cơm nát để nguội. Quá trình lên men diễn ra nhờ vi khuẩn kị khí, biến tinh bột và đường thành lactic acid 3CH CH(OH)COOH . Chính acid này đã tạo nên vị chua của mẻ, sữa chua,... Một học sinh tiến hành thử nghiệm làm ba lọ mẻ theo các cách sau: - Lọ (1): Cho 100 gam cơm nát để nguội vào lọ thủy tinh sạch có sẵn nước cơm (là phần nước được chắt ra khi cơm đã sôi), rồi đậy kín. - Lọ (2): Cho 100 gam cơm nát để nguội vào lọ thủy tinh sạch có sẵn một ít nước đường glucose, rồi đậy kín. - Lọ (3): Cho 100 gam cơm nát để nguội vào lọ thủy tinh sạch có sẵn một ít mẻ, rồi đậy kín. Giả sử các điều kiện thực hiện phản ứng lên men đều giống nhau và các lọ trên đều sinh ra mẻ. Sắp xếp thời gian tạo mẻ theo thứ tự nhanh nhất đến chậm nhất ứng với ba lọ trên thành bộ ba số (ví dụ: 231, 132…) ",
+        "image": null,
+        "table_html": null,
+        "answer": "321"
+      },
+      {
+        "id": 25,
+        "question": "Cho bảng thông số về sự điện di của alanine pH của dung dịch chứa alanine x y z Dung dịch tồn tại của alanine (1) (2) (3) Chuyển động của alanine Hầu như không di chuyển về 2 điện cực. Di chuyển về cực dương của điện trường. Di chuyển về cực âm của điện trường. Hãy sắp xếp số kí hiệu các dạng tồn tại của alanine (thành bộ 3 số tự nhiên) theo chiều tăng dần giá trị pH tương ứng của dung dịch. ",
+        "image": null,
+        "table_html": null,
+        "answer": "312"
+      },
+      {
+        "id": 26,
+        "question": "Aspirin (acetylsalicylic acid - C₉H₈O₄) là thuốc giảm đau phổ biến, được tổng hợp từ salicylic acid (C₇H₆O₃) và acetic anhydride (C₄H₆O₃) theo sơ đồ phản ứng sau: Sau khi tổng hợp, mẫu aspirin thường lẫn salicylic acid chưa phản ứng hết. Để kiểm tra độ tinh khiết của một mẫu thuốc aspirin, người ta sử dụng phương pháp chuẩn độ acid - base bằng dung dịch NaOH. Lấy 0,5 gam mẫu aspirin hoà tan trong ethanol, sau đó chuẩn độ bằng dung dịch NaOH 0,1 M. Nếu thể tích NaOH tiêu tốn là 28,5 mL, tính phần trăm khối lượng aspirin có trong mẫu (Làm tròn kết quả đến hàng phần mười). Biết rằng nhóm -OH (phenol) có tính acid yếu, không phản ứng với NaOH tại điểm tương đương ở điều kiện chuẩn độ này. ",
+        "image": "quizzes/images/c3_116_p8_q26.png",
+        "table_html": null,
+        "answer": "91,5"
+      },
+      {
+        "id": 27,
+        "question": "Theo Thông tư 50/2025/TT-BCT của bộ Công Thương, xăng sinh học E10 bắt buộc sử dụng cho động cơ đốt trong trên toàn quốc từ ngày 1/6/2026 và xăng E5 RON92 vẫn tiếp tục duy trì đến hết ngày 31/12/2030. Biết rằng, xăng E5 chứa 5% thể tích ethanol và 95% thể tích xăng khoáng (giả sử là hỗn hợp các đồng phân của C₈H₁₈). Tương tự, xăng E10 chứa 10% thể tích ethanol. Khối lượng riêng của ethanol là 0,789 g/mL và của xăng khoáng là 0,703 g/mL. Giả thiết quá trình pha trộn không làm thay đổi thể tích hỗn hợp. Ở điều kiện chuẩn, nhiệt lượng tỏa ra khi đốt cháy hoàn toàn 1 mol ethanol và 1 mol hỗn hợp đồng phân C₈H₁₈ lần lượt là 1276 kJ và 5144 kJ; Gọi V(CO₂–E5) và V(CO₂–E10) lần lượt là thể tích khí CO₂ thu được ở điều kiện chuẩn khi đốt cháy hai loại nhiên liệu trên sao cho chúng toả ra cùng một lượng nhiệt. Đặt k = 𝑉(𝐶𝑂2−𝐸10) 𝑉(𝐶𝑂2−𝐸5) giá trị của k bằng bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị). ",
+        "image": null,
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 28,
+        "question": "Tyrosine (Tyr) là một amino acid tiêu chuẩn, có nhiều vai trò quan trọng đối với cơ thể. Công thức của Tyrosine như hình sau: • Trong phân tử tyrosine có x loại nhóm chức. • 1 mol tyrosine có thể phản ứng tối đa với y mol NaOH trong dung dịch. • Khối lượng phân tử của tyrosine là z amu. Giá trị của tổng (x + y + z) bằng bao nhiêu? ",
+        "image": "quizzes/images/c3_116_p8_q28.png",
+        "table_html": null,
+        "answer": "186"
+      },
+      {
+        "id": 29,
+        "question": "Tùy thuộc vào pH của môi trường mà glutamic acid tồn tại chủ yếu ở các dạng sau: (1) (2) (3) (4) Hãy sắp xếp theo chiều tăng dần pH của các dạng tồn tại đó? ",
+        "image": "quizzes/images/c3_116_p9_q29.png",
+        "table_html": null,
+        "answer": "3142"
+      },
+      {
+        "id": 30,
+        "question": "Tùy thuộc vào pH của dung dịch mà các amino acid tồn tại ở các dạng khác nhau. Điều này được thể hiện qua sơ đồ chuyển hóa giữa các dạng của glycine trong dung dịch như sau: Biết rằng: Hằng số cân bằng KC của (1) là + 2,34 C [(II)][H ]K (1) = 10[(I)] −= ; với [(I)], [(II)] là nồng độ cân bằng của dạng (I) và (II). Hằng số cân bằng KC của (2) là + 9,60 C [(III)][H ]K (2) = 10[(II)] −= ; với [(II)], [(III)] là nồng độ cân bằng của dạng (II) và (III). Điểm đẳng điện (pI) là giá trị pH mà tại đó cân bằng của dạng cation (dạng (I)) bằng nồng độ cân bằng của dạng anion (dạng (III))? Xác định điểm đẳng điện của glycine. (Làm tròn kết quả đến hàng phần trăm). ",
+        "image": "quizzes/images/c3_116_p9_q30.png",
+        "table_html": null,
+        "answer": "5,97"
+      },
+      {
+        "id": 31,
+        "question": "Số nguyên tử hydrogen trong phân tử isoamyl acetate là ",
+        "image": null,
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 32,
+        "question": "Trong số 6 carbohydrate sau: glucose, fructose, saccharose, maltose, tinh bột và cellulose, số carbohydrate cho được phản ứng thuỷ phân là ",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 33,
+        "question": "Cho các tính chất sau: (1) tác dụng với nước (xt HCl, t°), (2) tác dụng HNO3đ/H2SO4(đ, t°), (3) tác dụng với nước schweitzer, (4) tác dụng với H2 (xt Ni, t°), (5) tác dụng với O2 (t°), (6) tác dụng Cu(OH)2/OH- (ở điều kiện thường). Số tính chất đúng với cellulose là ",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 34,
+        "question": "Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, sau đó thêm 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ ống nghiệm thấy xuất hiện kết tủa màu xanh. Cho tiếp 3 mL dung dịch glucose 2% vào ống nghiệm, lắc đều, kết tủa màu xanh bị hòa tan và dung dịch có màu (1) ..., chứng tỏ glucose có tính chất của một (2) ... Đun nóng ống nghiệm thấy xuất hiện kết tủa màu (3) ..., chứng tỏ glucose có tính chất của một (4) ... Gắn các số thứ tự ở trên theo thứ tự các cụm từ sau: đỏ gạch, polyalcohol, aldehyde, xanh lam và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321,...). ",
+        "image": null,
+        "table_html": null,
+        "answer": "4213"
+      },
+      {
+        "id": 35,
+        "question": "Cho các phát biểu sau: (1) Saccharose, amylose và cellulose đều tham gia phản ứng thủy phân trong môi trường acid đun nóng. (2) Tinh bột và cellulose đều có công thức là (C6H10O5)n và là đồng phân của nhau. (3) Cellulose được tạo bởi các gốc β-glucose liên kết với nhau bởi liên kết β-1,4-glycoside. (4) Có thể phân biệt glucose và fructose bằng thuốc thử Tollens. (5) Khi lên men 1 tấn ngô chứa 65% tinh bột thu được thể tích ethyl alcohol 46o là 802 L. Biết khối lượng riêng của ethyl alcohol là 0,8 g/mL, hiệu suất cả quá trình là 80% (làm tròn kết quả đến hàng đơn vị). Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": null,
+        "table_html": null,
+        "answer": "135"
+      },
+      {
+        "id": 36,
+        "question": "Một loại chất béo có thành phần % về khối lượng các chất như sau: Thành phần Tristearin Stearic acid Tạp chất % khối lượng 88,68% 1,5% 9,82% (cho biết trong quá trình sản xuất tạp chất không tạo ra muối của acid béo) Một nhà máy cần sản xuất 100000 bánh xà phòng loại 100 gam/bánh (chứa 70% khối lượng muối sodium của acid béo, phần còn lại là chất độn, chất màu, ...) bằng cách xà phòng hóa hoàn toàn m tấn chất béo nói trên với dung dịch NaOH dư. Biết rằng trong quá trình sản xuất lượng muối bị thất thoát 5%. Giá trị của m bằng bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười). ",
+        "image": null,
+        "table_html": null,
+        "answer": "7,9"
+      },
+      {
+        "id": 37,
+        "question": "Trong vận tải đường biển quốc tế, việc xuất khẩu chuối xanh tươi sang các thị trường xa đòi hỏi phải kiểm soát nghiêm ngặt lượng khí ethylene sinh ra bên trong container lạnh. Chỉ cần một lượng nhỏ ethylene tích tụ cũng đủ kích thích lô hàng chín đồng loạt và hư hỏng trước khi cập cảng đích. Để giải quyết vấn đề này, các công ty logistics thường treo các túi \"hút ethylene\" bên trong container. Thành phần hoạt tính của các túi này là thuốc tím được tẩm trên vật liệu xốp (như zeolite hoặc alumina). Một công ty xuất khẩu đóng 20 tấn chuối xanh vào một container lạnh để vận chuyển sang châu Âu. Thực nghiệm cho thấy, ở nhiệt độ bảo quản tiêu chuẩn (13°C), trung bình cứ 1 tấn chuối xanh sẽ tiết ra 2,8 mg khí ethylene trong mỗi giờ. Thời gian dự kiến của chuyến hải trình là 21 ngày. Biết các túi hút khí sử dụng trong thực tế chỉ chứa 5% KMnO4 về khối lượng, do cản trở động học của màng xốp nên hiệu suất hấp thụ khí của thuốc tím chỉ đạt 80%. Tính tổng khối lượng tối thiểu (theo đơn vị gam) của các túi hút ethylene mà công ty logistics cần trang bị cho container này để đảm bảo hấp thụ toàn bộ lượng khí sinh ra trong suốt chuyến đi. (làm tròn kết quả đến hàng đơn vị) ",
+        "image": null,
+        "table_html": null,
+        "answer": "2654"
+      },
+      {
+        "id": 38,
+        "question": "Chuẩn độ là phương pháp xác định nồng độ của một chất bằng một dung dịch chuẩn đã biết nồng độ. Chuẩn độ acid – base là phương pháp dùng dung dịch acid đã biết nồng độ để xác định nồng độ của dung dịch base khi có chất chỉ thị màu hoặc ngược lại. Để xác định nồng độ acetic acid có trong một mẫu giấm ăn, một nhóm học sinh tiến hành thí nghiệm chuẩn độ theo các bước sau: - Bước 1: Pha loãng 25 mL giấm ăn (biết khối lượng riêng của giấm ăn là 1 g/mL) bằng nước cất trong bình định mức được 250 mL dung dịch X. Dùng pipette lấy 25 mL dung dịch X cho vào bình tam giác rồi thêm vài giọt chỉ thị. - Bước 2: Tráng sạch burette theo đúng yêu cầu kĩ thuật. Lắp dụng cụ như hình bên. Cho dung dịch NaOH 0,1 M vào cốc thủy tinh, sau đó rót từ từ vào burette (đã khóa) và điều chỉnh về vạch 0. - Bước 3: Vặn khóa burette để dung dịch NaOH trong burette nhỏ từ từ từng giọt vào bình tam giác đồng thời lắc đều bình tam giác. Quan sát đến khi dung dịch trong bình tam giác thay đổi màu và bền trong khoảng 20 giây thì dừng lại. - Bước 4: Ghi lại thể tích dung dịch NaOH đã dùng. Tiến hành chuẩn độ 3 lần. Thể tích dung dịch NaOH 0,10 M trong 3 lần chuẩn độ được nhóm học sinh ghi lại trong bảng sau: Thí nghiệm Lần 1 Lần 2 Lần 3 VNaOH (mL) 18,5 18,6 18,4 Biết dung dịch sau phản ứng có môi trường base; khoảng pH chuyển màu của phenolphthalein và methyl da cam được cho trong bảng sau: Phenolphthalein pH < 8,3 Không màu ≥ 8,3 Màu hồng Methyl da cam pH < 3,1 Màu đỏ cam 3,1 ≤ pH ≤ 4,4 Màu cam pH > 4,4 Màu vàng Cho các phát biểu sau: (1) Phương trình hóa học của phản ứng chuẩn độ xảy ra trong thí nghiệm là: CH3COOH + NaOH → CH3COONa + H2O (2) Trong bước 1 phải tráng lại bình tam giác bằng dung dịch giấm ăn sau khi đã rửa sạch bằng nước cất. (3) Trong thí nghiệm trên, dùng chất chỉ thị là phenolphthalein hay methyl da cam đều cho kết quả chính xác như nhau. (4) Nồng độ phần trăm của giấm ăn là 4,44% (Làm tròn kết quả đến hàng phần trăm) (5) Nếu học sinh không tiến hành tráng lại burette bằng dung dịch NaOH 0,1 M ở bước 2 mà rót trực tiếp dung dịch NaOH vào sau khi rửa bằng nước cất thì kết quả nồng độ acetic acid tính được sẽ nhỏ hơn thực tế. (6) Nếu trong bước 1, khi sử dụng pipette hút 25 mL dung dịch X, học sinh chạm nhẹ đầu pipette vào thành bình tam giác để giọt dung dịch cuối cùng chuyển hết vào bình trước khi bắt đầu chuẩn độ, kết quả tính nồng độ giấm ăn sẽ chính xác. Liệt kê phát biểu đúng theo thứ tự tăng dần (Ví dụ: 12; 234…) ",
+        "image": "quizzes/images/c3_116_p11_q38.png",
+        "table_html": null,
+        "answer": "146"
+      },
+      {
+        "id": 39,
+        "question": "Để xác định hàm lượng Vitamin C (ascorbic acid C6H8O6, 𝑀 = 176 g/mol) trong một viên nén thực phẩm chức năng, một nhóm học sinh tiến hành thí nghiệm chuẩn độ oxy hóa – khử qua các bước sau: • Bước 1: Hòa tan hoàn toàn 1 viên nén Vitamin C vào nước cất, sau đó chuyển toàn bộ vào bình định mức và thêm nước đến vạch 250 mL (thu được dung dịch A). • Bước 2: Dùng pipette lấy chính xác 25,0 mL dung dịch A cho vào bình tam giác. Thêm tiếp vào bình 10 mL dung dịch KI dư và 10 mL dung dịch H2SO4 loãng. • Bước 3: Thêm chính xác 25,0 mL dung dịch KIO3 0,010 M vào bình tam giác. Phản ứng giữa IO3 − và I− trong môi trường acid giải phóng lượng I2 tự do. • Bước 4: Lượng I2 vừa sinh ra lập tức oxy hóa một phần Vitamin C theo phương trình hóa học: C6H8O6 + I2 → C6H6O6 + 2H+ + 2I− • Bước 5: Lượng I2 còn dư sau phản ứng với Vitamin C được chuẩn độ bằng dung dịch chuẩn Na2S2O3 0,050 M với chất chỉ thị là hồ tinh bột. Thể tích dung dịch Na2S2O3 trung bình tiêu tốn ở điểm tương đương là 12,0 mL. Biết phản ứng chuẩn độ I2 bằng Na2S2O3: I2 + 2S2O3 2− → 2I− + S4O6 2− Tính khối lượng Vitamin C (theo đơn vị mg) có trong 1 viên nén ban đầu. (Làm tròn kết quả đến hàng đơn vị) ",
+        "image": null,
+        "table_html": null,
+        "answer": "792"
+      },
+      {
+        "id": 40,
+        "question": "Nồng độ CO₂ tăng cao là một vấn đề đáng lo ngại vì nó có liên quan đến nhiều biến đổi khí hậu. Trong nhiều năm qua, các nhà khoa học coi quá trình quang hợp tăng cường là một trong những mặt sáng duy nhất của việc gia tăng mức độ carbon dioxide (CO₂) trong khí quyển - vì thực vật sử dụng CO₂ để quang hợp. Dưới ánh sáng Mặt Trời, CO₂ phản ứng với nước để tạo thành glucose (C₆H₁₂O₆) đồng thời giải phóng O₂. • Ý tưởng đằng sau việc hấp thụ carbon bằng thực vật là trồng đủ cây để khí carbon dioxide thải ra từ quá trình đốt nhiên liệu hoá thạch được hấp thụ an toàn, tạo ra sinh khối thực vật (glucose, C₆H₁₂O₆). Giả thiết carbon từ 1 tấn than đá bitum (than mỡ, chứa 70% carbon theo khối lượng) được hấp thụ hết trong thực vật. Gọi khối lượng sinh khối thực vật (kg) được tạo ra là a (làm tròn đến hàng đơn vị). • Nhiệt lượng toả ra khi đốt than bitum là 21 MJ/kg. Hiệu suất chuyển đổi nhiệt năng thành điện năng của một nhà máy điện than tiêu chuẩn là 30%. Một nhà máy nhiệt điện có công suất 500 MW hoạt động trong 8000 giờ mỗi năm. Ước tính lạc quan nhất về tốc độ tăng trưởng sinh khối là 50 tấn sinh khối mỗi hecta mỗi năm. Gọi b (đơn vị nghìn hecta, làm tròn đến hàng đơn vị) là số nghìn hecta đất trồng cây để hấp thụ hết khí carbon dioxide thải ra từ một nhà máy điện 500 MW trên? Biết rằng: 1 kWh = 3,6 ⋅ 106J. Tính tổng a+b? ",
+        "image": "quizzes/images/c3_116_p12_q40.png",
+        "table_html": null,
+        "answer": "1830"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

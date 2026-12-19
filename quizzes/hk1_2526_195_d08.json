@@ -1,0 +1,319 @@
+{
+  "lesson_id": "hk1_2526_195_d08",
+  "title": "ĐỀ 08-ĐỀ THI HỌC KỲ I-THPT NGUYỄN CHÍ THANH — PHẦN I. Câu trắc nghiệm nhiều phương án lựa ",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Glucose không có được tính chất nào dưới đây?",
+        "options": {
+          "A": "Tham gia phản ứng thủy phân.",
+          "B": "Lên men tạo ethyl alcohol.",
+          "C": "Tính chất của nhóm aldehyde.",
+          "D": "Tính chất polyalcohol."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Hợp chất H2NCH(CH3)COOH có tên là:",
+        "options": {
+          "A": "alanine.",
+          "B": "glycine.",
+          "C": "valine.",
+          "D": "lysine."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d08_p1_part1_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Chất nào sau đây là amine?",
+        "options": {
+          "A": "C3H7O",
+          "B": "CH3COOCH3.",
+          "C": "C3H7NH2.",
+          "D": "C2H5COOH"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Amine C2H5NH2 tác dụng được với chất nào sau đây trong dung dịch?",
+        "options": {
+          "A": "HCl.",
+          "B": "KCl.",
+          "C": "K2SO4.",
+          "D": "NaOH."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Hợp chất nào dưới đây thuộc loại hợp chất ester?",
+        "options": {
+          "A": "CH3CH2OH.",
+          "B": "CH3COOCH3",
+          "C": "CH3CH2CHƠ",
+          "D": "CH3CH2COOH"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Cho m gam aniline (C6H5NH2) tác dụng hết với dung dịch Br2 thu được 49,5 gam kết tủa. Giá trị m đã dùng là: (cho biết khối lượng mol nguyên tử: C:12, H:1, N:14, Br:80)",
+        "options": {
+          "A": "27,9 gam",
+          "B": "9,3 gam",
+          "C": "13,95 gam",
+          "D": "4,56 gam"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Carbohydrate nào sau đây thuộc loại polysaccharide?",
+        "options": {
+          "A": "Fructose.",
+          "B": "Glucose.",
+          "C": "Saccharose.",
+          "D": "Cellulose."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Hợp chất nào sau đây thuộc loại dipeptide?",
+        "options": {
+          "A": "H2NCH2CH2CONHCH2CH2COOH.",
+          "B": "H2NCH2CH2CONHCH2COOH.",
+          "C": "H2NCH2CONHCH2CONHCH2COOH.",
+          "D": "H2NCH2CONHCH(CH3)COOH."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Hợp chất amino acid không tham gia phản ứng nào sau đây?",
+        "options": {
+          "A": "Phản ứng trùng ngưng.",
+          "B": "Phản ứng thuỷ phân.",
+          "C": "Phản ứng với acid và base.",
+          "D": "Phản ứng ester hoá."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Hợp chất nào dưới đây dùng làm thành phần chính của xà phòng?",
+        "options": {
+          "A": "C13H27COOCH3 (có mạch carbon không phân nhánh)",
+          "B": "CH3(CH2)5O(CH2)5CH3.",
+          "C": "CH3COONa.",
+          "D": "C17H35COOK (có mạch carbon không phân nhánh)"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Với m gam Glycine (H2NCH2COOH) phản ứng vừa đủ với 100 ml dung dịch NaOH 0,02M. Giá trị m là: (cho biết khối lượng mol nguyên tử: C:12, H:1, N:14, Na:23, O:16)",
+        "options": {
+          "A": "0,30 gam",
+          "B": "0,356 gam",
+          "C": "0,15 gam",
+          "D": "0,178 gam"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Chất nào sau đây bị thủy phân khi đun nóng trong môi trường acid?",
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Saccharose.",
+          "D": "Glycerol."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Tên gọi của ester CH3COOC2H5 là:",
+        "options": {
+          "A": "ethyl acetate.",
+          "B": "ethyl formate.",
+          "C": "methyl acetate.",
+          "D": "methyl propionate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Poly(vinyl chloride) được điều chế trực tiếp từ monomer nào sau đây?",
+        "options": {
+          "A": "CH2=CH-CH=CH2.",
+          "B": "CH2=CH-Cl.",
+          "C": "CH2=CH-CN.",
+          "D": "CH2=CH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Polymer nào sau đây được tổng hợp bằng phản ứng trùng hợp?",
+        "options": {
+          "A": "Poly(etylen terephatalat).",
+          "B": "Nylon-6,6.",
+          "C": "Polysaccharide.",
+          "D": "Poly(vinyl chloride)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Chất X có công thức CH3NH2. Tên gọi của X là",
+        "options": {
+          "A": "methylamine.",
+          "B": "dimethylamine.",
+          "C": "trimethylamine.",
+          "D": "ethylamine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Thủy phân tristearin (C17H35COO)3C3H5 trong dung dịch NaOH đun nóng, thu được muối có công thức cấu tạo thu gọn là:",
+        "options": {
+          "A": "C17H33COONa.",
+          "B": "C17H35COONa.",
+          "C": "C2H3COONa.",
+          "D": "HCOONa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Carbohydrate là những hợp chất hữu cơ tạp chức và có công thức chung là:",
+        "options": {
+          "A": "CxHyOz.",
+          "B": "R(OH)x(CHO)y.",
+          "C": "Cn(H2O)m.",
+          "D": "C.nH2O."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_2526_195_d08_p2_part1_q18.png"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Poly(methyl methacraylate) (viết tắt là PMMA) là một polymer được điều chế từ methyl methacrylate. PMMA được sử dụng để chế tạo thủy tinh hữu cơ plexiglass. Plexiglass được dùng làm kính máy bay, ô tô, kính trong các máy móc nghiên cứu, kính xây dựng, trong y học dùng làm răng giả, xương giả, … A. Monomer methyl metacrylate thuộc loại hợp chất ester, khi thủy phân trong môi trường kiềm thu được sản phẩm muối có thể dùng làm thành phần chính của xà phòng. B. PMMA khi phản ứng với dung dịch NaOH đun nóng thì polymer này vẫn giữ được mạch polymer C. PMMA là chất dẻo, PMMA được tổng hợp từ methyl methacrylate bằng phương pháp trùng hợp. D. Monomer methyl metacrylate không tham gia được phản ứng cộng Br2",
+        "items": {
+          "a": "",
+          "b": "",
+          "c": "",
+          "d": ""
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "key_note": "Các ý A/B/C/D bị parser gộp vào câu dẫn; ánh xạ lần lượt sang a/b/c/d."
+      },
+      {
+        "id": 2,
+        "question": "Phát biểu nào sau đúng, phát biểu nào sau sai: A. Dạng amylopectin có cấu tạo mạch không phân nhánh B. Dẫn khí methylamine cho đến dư vào dung dịch CuSO4 thu được kết tủa màu xanh. C. Những polymer có tính đàn hồi được gọi là cao su. D. Hầu hết các amino acid có trong tự nhiên thuộc loại  -amino acid",
+        "items": {
+          "a": "",
+          "b": "",
+          "c": "",
+          "d": ""
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "key_note": "Các ý A/B/C/D bị parser gộp vào câu dẫn; ánh xạ sang a/b/c/d. Với CH3NH2 dư vào CuSO4 thu được phức xanh lam đậm (kết tủa tan)."
+      },
+      {
+        "id": 3,
+        "question": "Cho hợp chất amine X có công thức cấu tạo thu gọn là C2H5NH2 A. Ở điều kiện thường X tan tốt trong nước tạo thành dung dịch làm quì tím hóa xanh B. X có nhiệt độ sôi thấp hơn C2H6 C. X là amine bậc 2 D. Ở điều kiện thường X ở trạng thái khí.",
+        "items": {
+          "a": "",
+          "b": "",
+          "c": "",
+          "d": ""
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "Các ý A/B/C/D bị parser gộp vào câu dẫn; ánh xạ sang a/b/c/d."
+      },
+      {
+        "id": 4,
+        "question": "Hợp chất L-Threonine (A) rất cần thiết cho hoạt động sống của con người. Threonine là một trong các hoạt chất giúp cơ thể tổng hợp các loại protein (B) dưới dạng collagen và myosin làm cho làn da mịn đẹp và hệ cơ rắn chắn, cơ thể người không thể tự tổng hợp được hoạt chất này, mà được cung cấp vào cơ thể qua các loại thức ăn như: thịt, cá, trứng, sữa và các hạt ngủ cốc. Thông tin về threonine và một số hợp chất khác như bảng bên dưới: Hợp chất Công thức cấu tạo pH trung hòa điện tích Threonine 6,5 Lysine 9,8 Glutamic acid 3,2 A. Khi đặt dung dịch hỗn hợp gồm threonine và glutamic acid có pH = 4,8 vào điện trường thì cả threonine và glutamic acid đều có xu hướng di chuyển về điện cực dương (anode) B. Protein (B) có dạng hình cầu và tan tốt trong nước tạo thành dung dịch keo. C. Chất (A) có thức phân tử là C4H9NO3 D. Chất (A) là một amino acid thiết yếu thuộc loại  -amino acid",
+        "items": {
+          "a": "",
+          "b": "",
+          "c": "",
+          "d": ""
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d08_p2_part2_q4.png",
+        "key_note": "Các ý A/B/C/D bị parser gộp vào câu dẫn; ánh xạ sang a/b/c/d. Ở pH 4,8: Thr (pI 6,5) -> cation về cực (-), Glu (pI 3,2) -> anion về cực (+)."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Protein là một trong những nguồn thức ăn chính bổ sung các amino acid thiết yếu và năng lượng cho cơ thể con người. - Đối với người trưởng thành, sức khỏe bình thường, không thường xuyên tập thể dục thể thao thì mỗi ngày cần khoản 1,1 – 1,15gam protein/kg trọng lượng cơ thể - Đối với người trưởng thành có tập thể dục thể thao (3 đến 4 buổi/tuần) thì cần khoản 1,7 – 2,2 gam protein/kg trọng lượng cơ thể - Đối với người thường xuyên tập gym hằng ngày: + Nếu bạn là nữ thì nên bổ sung cho cơ thể từ 2,2 – 2,6g protein/kg trọng lượng cơ thể + Nếu bạn là nam thì nên bổ sung cho cơ thể từ 2,2 – 3,3g protein/kg trọng lượng cơ thể Bạn có thể bổ sung protein qua các loại thực phẩm như: thịt, cá, trứng, sữa, rau, củ,… dưới đây là hàm lượng protein trong các loại thực phẩm Tên thực phẩm Số gam protein cung cấp Ức gà (đã nấu chín) 31g protein/ 100g ức gà Thịt cá ngừ (chưa chế biến) 29g protein/ 100g thịt cá ngừ Trứng cỡ vừa (đã luộc chín) 6,3g protein/ 50 gam trứng Thịt bò nạc (đã nấu chín) 28,6g protein /100g thịt bò nạc Chuối 1,09g protein/100g chuối Bắp 2,23g protein/100g bắp Một người có trọng lượng 60 kg, ít vận động, để đảm bảo lượng protein tối thiểu cho người này cần sử dụng bao nhiêu gam thịt bò nạc mỗi ngày (nguồn cung cấp protein chủ yếu từ thịt bò nạc đã nấu chín)? (đáp án lấy 3 kí tự, và được làm tròn theo qui tắc toán học, ví dụ 455)",
+        "answer": "231",
+        "image": "quizzes/images/hk1_2526_195_d08_p3_part3_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Enzyme amylase là một protein có khả năng xúc tác cho phản ứng thủy phân tinh bột. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân tinh bột diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ. Một nhóm học sinh dự đoán \" pH càng tăng thì hoạt tính xúc tác của enzyme amylase càng cao\". Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra, sau khi thực hiện thí nghiệm, học sinh thu được các số liệu và tổng hợp lại bằng cách vẽ đồ thị thể hiện khả năng xúc tác của enzyme amylase cho phản ứng thủy phân tinh bột như sau: Nhìn vào đồ thị các em hãy cho biết hoạt tính xúc tác của enzyme amylase mạnh nhất ở giá trị pH bao nhiêu?",
+        "answer": "7",
+        "image": "quizzes/images/hk1_2526_195_d08_p3_part3_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Caprolactam được tổng hợp từ cuối thế kỉ XIX. Hiện nay, nhu cầu sản xuất caprolactam trên thế giới khoảng 10 triệu tấn/năm, 90% trong đó dùng để tồng hợp tơ capron. Trong công nghiệp, caprolactam được điều chế theo sơ đồ sau: O NH2OH N OH H2SO4 N O H cyclohexanone cyclohexanoxime caprolactam Một nhà máy A sản xuất caprolactam có công suất tối đa là 3 triệu tấn/năm. Vậy để đạt được công suất tối đa của nhà máy thì nhà máy này cần sử dụng bao nhiêu triệu tấn cyclohexanone làm nguyên liệu trong một tháng, biết hiệu suất của cả quá trình sản xuất là 64 %, và công suất sản xuất của một năm chia đều cho mỗi tháng. Cho biết khối lượng mol C:12, H:1, O:16, N:14 (đáp án được làm tròn theo qui tắc toán học, lấy 4 kí tự ví dụ 4,54)",
+        "answer": "0,34",
+        "image": "quizzes/images/hk1_2526_195_d08_p4_part3_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Cho các chất sau: saccharose, glucose, albumin, aniline, gly – ala – ala, glycerol, . Thực hiện thí nghiệm cho dung dịch các chất trên vào ống nghiệm chứa Cu(OH)2 ở điều kiện thường . Có bao nhiêu chất hòa tan được Cu(OH)2 tạo thành dung dịch màu xanh lam?",
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Hợp chất bên dưới được tạo thành từ bao nhiêu gốc  -amino acid ?",
+        "answer": "3",
+        "image": "quizzes/images/hk1_2526_195_d08_p4_part3_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Cho 1 mol hợp chất Lysine phản ứng tối đa được bao nhiêu mol HCl ?",
+        "answer": "2"
+      }
+    ]
+  }
+}

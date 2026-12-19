@@ -1,0 +1,1341 @@
+{
+  "lesson_id": "c7_240",
+  "section": "c7",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ KIM LOẠI NHÓM IA VÀ IIA PHẦN 02",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã chuyển 6 câu trắc nghiệm (25, 39, 46, 47, 48, 55) từ part3 về đúng part1; p2 q25 lưu ý ký hiệu đề hơi rối; kiểm chứng p3 q1–q15.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Cho dãy các nguyên tố: Mg, K, Ba, Na, Al, Sr. Số nguyên tố thuộc nhóm IIA là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Ở trạng thái cơ bản, cấu hình electron lớp ngoài cùng của các kim loại nhóm IIA có dạng chung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ns1.",
+          "B": "ns2.",
+          "C": "ns2np3.",
+          "D": "ns2np5."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Nhận định nào không đúng về cấu tạo và tính chất vật lí của các kim loại nhóm IIA?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khối lượng riêng tương đối nhỏ, là những kim loại nhẹ hơn nhôm (trừ Ba).",
+          "B": "Độ cứng cao hơn kim loại nhóm IA, nhưng mềm hơn kim loại nhôm.",
+          "C": "Mạng tinh thể của chúng đều có kiểu lập phương tâm khối.",
+          "D": "Nhiệt độ nóng chảy và nhiệt độ sôi tương đối thấp (trừ Be)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Kim loại nhóm IIA có nhiệt độ nóng chảy, nhiệt độ sôi, khối lượng riêng biến đổi không theo quy luật như kim loại kiềm, do các kim loại nhóm IIA có",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "điện tích hạt nhân khác nhau.",
+          "B": "cấu hình electron khác nhau.",
+          "C": "bán kính nguyên tử khác nhau.",
+          "D": "kiểu mạng tinh thể khác nhau."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Kim loại nhóm IIA có tính khử mạnh, nguyên nhân nào sau đây là không phù hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kim loại nhóm IIA có thế điện cực chuẩn rất nhỏ.",
+          "B": "Kim loại nhóm IIA có bán kính nguyên tử lớn.",
+          "C": "Tương tác giữa electron hoá trị của với hạt nhân nguyên tử là yếu.",
+          "D": "Mạng tinh thể nguyên tử có liên kết kim loại bền vững."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Kim loại nào sau đây thuộc nhóm IIA và có khả năng phát sáng màu đỏ khi cháy?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Beryllium (Be).",
+          "B": "Magnesium (Mg).",
+          "C": "Strontium (Sr).",
+          "D": "Barium (Ba)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Ở nhiệt độ thường, kim loại nào sau đây phản ứng chậm với nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Ca.",
+          "C": "Sr.",
+          "D": "Ba."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Kim loại không phản ứng được với nước ở nhiệt độ thường là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Be.",
+          "B": "Ca.",
+          "C": "Li.",
+          "D": "K."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Cho dãy các kim loại: Cu, Na, K, Ca, Ga. Số kim loại trong dãy tác dụng được với nước ở nhiệt độ thường là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "1.",
+          "C": "2.",
+          "D": "3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Lần lượt cho một mẫu Ba và các dung dịch K2SO4, NaHCO3, HNO3 và NH4Cl. Số trường hợp xuất hiện kết tủa là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "2.",
+          "D": "1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Barium phản ứng với nước dễ dàng hơn so với magnesium ở điều kiện thường là do các nguyên nhân nào sau đây? (1) Barium có tính khử mạnh hơn magnesium. (2) Độ tan của barium hydroxide trong nước cao hơn nhiều so với magnesium hydroxide. (3) Bọt khí hydrogen sinh ra bám trên bề mặt magnesium nhiều hơn, cản trở phản ứng tiếp diễn.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1).",
+          "B": "(1), (2) và (3).",
+          "C": "(1) và (3).",
+          "D": "(1) và (2)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Khi thực hiện thí nghiệm phản ứng của oxygen với kim loại nhóm IIA, hiện tượng nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ở điều kiện thường, beryllium bền trong không khí.",
+          "B": "Magnesium không phản ứng với oxygen ở điều kiện thường.",
+          "C": "Khi đốt nóng, các kim loại nhóm IIA đều cháy trong không khí.",
+          "D": "Kim loại nhóm IIA khi cháy đều cho ngọn lửa có màu đặc trưng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Cho mỗi mảnh nhỏ kim loại Mg, Ca, Sr và Ba vào mỗi ống nghiệm chứa 5 mL nước. Quan sát hiện tượng thí nghiệm để dự đoán phản ứng với nước của kim loại nhóm IIA, nhận xét nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khí thoát ra trên bề mặt kim loại là khí hydrogen.",
+          "B": "Barium có khối lượng riêng nhỏ nhất nên nổi trên mặt nước và tan nhanh.",
+          "C": "Khả năng phản ứng với nước xếp theo thứ tự Mg < Ca < Sr < Ba.",
+          "D": "Magnesium phản ứng chậm nhất do Mg(OH)2 có độ tan nhỏ nhất."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Calcium là nguyên tố kim loại đóng vai trò thiết yếu cho việc phát triển cơ thể động vật, đồng thời góp phần duy trì hoạt động của cơ bắp, truyền dẫn thần kinh, tăng cường khả năng miễn dịch,... Trong cơ thể người, phần lớn lượng calcium tập trung ở",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "xương, răng.",
+          "B": "máu.",
+          "C": "cơ bắp.",
+          "D": "tóc, móng."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Những mô tả về ứng dụng hợp chất của calcium nào sau đây không chính xác?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đá vôi dùng để sản xuất xi măng, vôi sống, vôi tôi,…",
+          "B": "Apatite dùng để sản xuất phân bón.",
+          "C": "Vôi sống làm vật liệu xây dựng, khử chua đất, làm chất hút ẩm,…",
+          "D": "Thạch cao dùng để làm vật liệu xây dựng, làm mềm nước cứng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Nguyên tố nhóm IIA được tìm thấy trong tự nhiên dưới dạng nào? (1) Các cation M2+ trong nước ao hồ, nước ngầm. (2) Các khoáng vật ít tan như carbonate, sulfate, silicate. (3) Các hợp chất ít tan trong răng, xương động vật.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) và (2).",
+          "B": "(1) và (3).",
+          "C": "(1), (2) và (3).",
+          "D": "(2) và (3)."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Khi đốt nóng tinh thể BaCl2 trong ngọn lửa đèn khí không màu thì tạo ra ngọn lửa có màu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tím nhạt.",
+          "B": "đỏ son.",
+          "C": "đỏ cam.",
+          "D": "lục vàng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Độ tan trong dãy muối sulfate từ MgSO4 đến BaSO4 biến đổi như thế nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tăng dần.",
+          "B": "Giảm dần.",
+          "C": "Không có quy luật.",
+          "D": "Không đổi."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "Ở nhiệt độ phòng, hydroxide nào sau đây có độ tan lớn nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg(OH)2.",
+          "B": "Sr(OH)2.",
+          "C": "Ba(OH)2.",
+          "D": "Ca(OH)2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Chuẩn bị hai ống nghiệm, ống (1) chứa 2 mL dung dịch CaCl2, ống (2) chứa 2 mL dung dịch BaCl2 1M. Bước 2: Nhỏ đồng thời vào mỗi ống nghiệm 3 giọt dung dịch CuSO4 1 M, thấy ống (1) xuất hiện kết tủa chậm hơn và ít hơn so với ống (2). Nhận định nào sau đây đúng khi so sánh CaSO4 với BaSO4?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Khó nhiệt phân hơn.",
+          "B": "Khó thuỷ phân hơn.",
+          "C": "Dễ kết tủa hơn.",
+          "D": "Dễ tan hơn."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 21,
+        "question": "Muối nào sau đây chỉ tồn tại trong dung dịch và bị phân huỷ khi đun nóng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca(NO3)2.",
+          "B": "CaSO4.",
+          "C": "CaCl2.",
+          "D": "Ca(HCO3)2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Xét phản ứng phân huỷ muối carbonate của kim loại nhóm IIA: MCO3(s) ot -> MO(s) + CO2(g); o r 298H Từ MgCO3 đến BaCO3, biến thiên enthalpy chuẩn của phản ứng biến đổi như thế nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Không đổi.",
+          "B": "Giảm dần.",
+          "C": "Tăng dần.",
+          "D": "Không có quy luật."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "question": "Trong dãy muối carbonate của kim loại nhóm IIA từ MgCO3 đến BaCO3, muối nào có nhiệt độ bắt đầu phần hủy cao nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "BaCO3.",
+          "B": "CaCO3.",
+          "C": "MgCO3.",
+          "D": "SrCO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "question": "Cho dung dịch Ca(OH)2 vào dung dịch Ca(HCO3)2 sẽ",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "có kết tủa trắng.",
+          "B": "có bọt khí thoát ra.",
+          "C": "có kết tủa trắng và bọt khí.",
+          "D": "không có hiện tượng gì."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "question": "Cho dung dịch HCl vào dung dịch X thấy sủi bọt khí, nếu cho dung dịch Ca(OH)2 vào dung dịch X sinh ra kết tủa. Dung dịch X là",
+        "options": {
+          "A": "Na2SO4.",
+          "B": "KNO3.",
+          "C": "Ca(HCO3)2.",
+          "D": "BaCl2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 26,
+        "question": "Chất nào sau đây không bị phân huỷ khi đun nóng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg(NO3)2",
+          "B": "CaCO3.",
+          "C": "Na2CO3.",
+          "D": "Mg(OH)2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 27,
+        "question": "Trường hợp nào không xảy ra phản ứng đối với dung dịch Ca(HCO3)2 khi",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "đun nóng.",
+          "B": "trộn với dung dịch Ca(OH)2.",
+          "C": "trộn với dung dịch HCl.",
+          "D": "cho NaCl vào."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 28,
+        "question": "Phản ứng nào sau đây được gọi là phản ứng tôi vôi?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CaCO3 ot -> CaO + CO2.",
+          "B": "2Ca + O2 -> 2CaO.",
+          "C": "Ca + 2H2O -> Ca(OH)2 + H2.",
+          "D": "CaO + H2O -> Ca(OH)2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "Hiện tượng “nước chảy đá mòn” và hiện tượng “xâm thực” của nước mưa vào các phiến đá vôi là do trong nước có hoà tan khí nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "O2.",
+          "B": "N2.",
+          "C": "CO2.",
+          "D": "CH4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 30,
+        "question": "Trong đời sống, người ta dùng sữa vôi để quét lên tường, tạo lớp rắn, mịn, màu trắng trên bức tường. Hiện tượng này được giải thích bằng phản ứng nào dưới đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca(OH)2 + CO2 -> CaCO3 + H2O.",
+          "B": "CaO + CO2 -> CaCO3.",
+          "C": "Ca(OH)2 + 2CO2 -> Ca(HCO3)2.",
+          "D": "CaO + H2O -> Ca(OH)2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "Hang Sơn Đoòng tại tỉnh Quảng Bình, Việt Nam là hang động tự nhiên lớn nhất và có thạch nhũ đẹp nhất thế giới,… Thạch nhũ tăng kích thước với tốc độ 0,13 – 3 mm mỗi năm. Thạch nhũ trong hang động được tạo thành bởi phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca(HCO3)2   CaCO3 + CO2 + H2O.",
+          "B": "Ca(OH)2 + CO2 -> CaCO3 + H2O.",
+          "C": "CaCO3 + CO2 + H2O   Ca(HCO3)2.",
+          "D": "CaCl2 + Na2CO3 -> CaCO3 + 2NaCl."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "Có thể phân biệt 3 dung dịch: KOH, HCl, H2SO4 (loãng) bằng một thuốc thử là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "giấy quỳ tím.",
+          "B": "Zn.",
+          "C": "Al.",
+          "D": "BaCO3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 33,
+        "question": "Khi đun nóng đến 160 °C, thạch cao sống mất một phần nước trở thành thạch cao nung, được dùng để đúc khuôn trong điêu khắc, bó bột trong y học. Thành phần hoá học của thạch cao nung là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CaSO4.0,5H2O.",
+          "B": "Ca(H2PO4)2.",
+          "C": "CaCO3.",
+          "D": "Ca(OH)2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 34,
+        "question": "Các hợp chất dễ tan của kim loại kiềm, kiềm thổ là thành phần cung cấp dinh dưỡng của nhiều loại phân bón hoá học phổ biến. Hợp chất nào sau đây dễ tan, là thành phần dinh dưỡng chính trong phân bón superphosphate?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "KCl.",
+          "B": "CaSO4.2H2O.",
+          "C": "NaNO3.",
+          "D": "Ca(H2PO4)2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 35,
+        "question": "Nước thải công nghiệp thường chứa các ion kim loại nặng như Hg2+, Pb2+, Fe3+. Để xử lí sơ bộ và làm giảm nồng độ các ion kim loại nặng với chi phí thấp, người ta sử dụng dung dịch chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCl.",
+          "B": "NaCl.",
+          "C": "Ca(OH)2.",
+          "D": "K2SO4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 36,
+        "question": "Các dung dịch muối ăn, phèn chua, nước vôi trong được kí hiệu ngẫu nhiên là X, Y, Z. Một số kết quả thí nghiệm được ghi ở bảng dưới đây. Mẫu thử Thuốc thử Hiện tượng X Dung dịch phenolphthalein Chuyển màu hồng Z Dung dịch BaCl2 Có kết tủa trắng Các dung dịch ban đầu tương ứng với các kí hiệu là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Y, Z, X.",
+          "B": "Z, X, Y.",
+          "C": "X, Y, Z.",
+          "D": "Y, X, Z."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 37,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Các hydroxide của kim loại nhóm IIA đều dễ tan trong nước.",
+          "B": "Đung sôi dung dịch CaCl2 và NaHCO3 có xuất hiện kết tuả.",
+          "C": "Điện phân dung dịch NaCl (điện cực graphite) có bọt khí ở cả hai điện cực.",
+          "D": "Sodium là kim loại phổ biến nhất trong nước biển."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 38,
+        "question": "Thực hiện các sơ đồ phản ứng hoá học sau: (1) X1 + H2O mn -> ®pdd X2 + X3↑ + H2↑ (2) X2 + X4 -> BaCO3↓ + Na2CO3 + H2O (3) X4 + X5 -> BaSO4↓ + K2SO4 + CO2↑ + H2O Nhận định nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "X2 là KOH.",
+          "B": "X5 là KHSO4.",
+          "C": "X4 là NaHCO3.",
+          "D": "X1 là KCl."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 39,
+        "question": "Cho các sơ đồ phản ứng sau: (1) X1 + H2O (đpdd có mn) -> X2 + X3↑ + H2↑; (2) X2 + X4 -> BaCO3↓ + Na2CO3 + H2O; (3) X2 + X3 -> X1 + X5 + H2O; (4) X4 + X6 -> BaSO4↓ + K2SO4 + CO2↑ + H2O. Các chất X2, X5, X6 lần lượt là",
+        "options": {
+          "A": "KOH, KClO3, H2SO4.",
+          "B": "NaOH, NaClO, KHSO4.",
+          "C": "NaHCO3, NaClO, KHSO4.",
+          "D": "NaOH, NaClO, H2SO4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 40,
+        "question": "Cho sơ đồ các phản ứng sau: (1) X + Ba(OH)2 Y + Z; (2) X + T MgCl2 + Z; (3) MgCl2 + Ba(OH)2 Y + T Các chất X, T thỏa mãn sơ đồ trên lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "MgSO4, NaCl.",
+          "B": "MgSO4, BaCl2.",
+          "C": "MgSO4, HCl.",
+          "D": "MgO, HCl."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 41,
+        "question": "Cho dãy chuyển hoá sau: X 22CO H O++ -> Y NaOH+ -> X. Công thức của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaHCO3.",
+          "B": "Na2O.",
+          "C": "NaOH.",
+          "D": "Na2CO3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 42,
+        "question": "Cho sơ đồ chuyển hoá sau: CaO X+ -> CaCl2 Y+ -> Ca(NO3)2 Z+ -> CaCO3 Công thức của X, Y, Z lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCl, HNO3, Na2CO3.",
+          "B": "Cl2, HNO3, CO2.",
+          "C": "HCl, AgNO3, (NH4)2CO3.",
+          "D": "Cl2, AgNO3, MgCO3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 43,
+        "question": "Thực hiện bốn phản ứng hoá học theo sơ đồ: NaOH 2CO+ -> X NaOH+ -> Y 2Ca(OH)+ -> T ot -> Z. Biết X, Y, Z, T là các hợp chất của kim loại. Công thức hoá học của T là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaOH.",
+          "B": "CaCO3.",
+          "C": "Na2CO3.",
+          "D": "CaO."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 44,
+        "question": "Cho sơ đồ chuyển hoá sau: CaO X+ -> Y Z+ -> CaCO3 XZ++ -> T E+ -> CaSO4. Biết: X, Y, Z, T, E là các hợp chất khác nhau; mỗi mũi tên ứng với một phương trình hoá học. Các chất Z, E thoả mãn sơ đồ trên lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na2CO3, H2SO4.",
+          "B": "CO2, KHSO4.",
+          "C": "NaHCO3, Na2SO4.",
+          "D": "CO2, BaSO4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 45,
+        "question": "Nước cứng gây nhiều tác hại trong đời sống và sản xuất như đóng cặn đường ống dẫn nước, làm cho xà phòng có ít bọt khi giặt quần áo, làm giảm mùi vị thực phẩm khi nấu ăn. Nước cứng là nước có chứa nhiều các ion",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg2+ và Ca2+.",
+          "B": "Na+ và K+.",
+          "C": "F– và Cl–.",
+          "D": "SO42– và CO32–."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 46,
+        "question": "Một mẫu nước tự nhiên có chứa lượng lớn các ion: Ca2+, Mg2+, HCO3–, Cl–. Mẫu nước trên thuộc loại",
+        "options": {
+          "A": "nước có tính cứng toàn phần.",
+          "B": "nước có tính cứng vĩnh cửu.",
+          "C": "nước có tính cứng tạm thời.",
+          "D": "nước mềm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 47,
+        "question": "Một mẫu nước sinh hoạt chứa một lượng nhiều các ion: Ca2+, Mg2+, Cl–, SO42–. Nước trong cốc trên thuộc loại gì?",
+        "options": {
+          "A": "Nước mềm.",
+          "B": "Nước có tính cứng vĩnh cửu.",
+          "C": "Nước có tính cứng tạm thời.",
+          "D": "Nước có tính cứng toàn phần."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Một mẫu nước cứng khi đun nóng thấy xuất hiện kết tủa. Mẫu nước đó thuộc loại nước cứng",
+        "options": {
+          "A": "tạm thời.",
+          "B": "vĩnh cửu.",
+          "C": "toàn phần.",
+          "D": "tạm thời hoặc toàn phần."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 49,
+        "question": "Một loại nước cứng khi đun sôi thì chỉ giảm bớt một phần tính cứng. Trong loại nước này có hoà tan những hợp chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "MgCl2 và CaCl2.",
+          "B": "Ca(HCO3)2 và Mg(HCO3)2.",
+          "C": "CaSO4 và MgCl2.",
+          "D": "Ca(HCO3)2 và MgSO4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 50,
+        "question": "Một loại nước cứng khi đun sôi thì trở thành nước mềm. Trong loại nước này có hoà tan những hợp chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca(HCO3)2 và Mg(HCO3)2.",
+          "B": "Ca(HCO3)2 và MgSO4.",
+          "C": "CaSO4 và MgCl2.",
+          "D": "MgCl2 và CaCl2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 51,
+        "question": "Nhận định nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nước chứa ít hoặc không có các ion Ca2+, Mg2+ gọi là nước mềm.",
+          "B": "Nước cứng có chứa anion HCO3– là nước cứng tạm thời, còn chứa anion Cl– hoặc SO42– hoặc cả hai là nước cứng vĩnh cửu.",
+          "C": "Nước có nhiều Ca2+ và Mg2+ gọi là nước cứng vĩnh cửu.",
+          "D": "Nước tự nhiên (nước mưa, tuyết, băng tan,...) thuộc loại nước mềm."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 52,
+        "question": "Bình thuỷ dùng để đun nước lâu ngày bị đóng cặn, có thể dùng dung dịch nào sau đây để hoà tan lớp cặn?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nước vôi.",
+          "B": "Rượu uống.",
+          "C": "Giấm ăn.",
+          "D": "Muối ăn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 53,
+        "question": "Khi đun nóng nước tự nhiên, muối nào sau đây bị phân huỷ tạo thành cặn đá vôi trong phích nước, ấm đun nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca3(PO4)2.",
+          "B": "CaCl2.",
+          "C": "CaSO4.",
+          "D": "Ca(HCO3)2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 54,
+        "question": "Cho các nhận định sau về tác hại của nước cứng: (1) làm giảm bọt khi giặt quần áo bằng xà phòng; (2) làm đường ống dẫn nước đóng cặn, giảm lưu lượng nước; (3) làm thức ăn lâu chín và giảm mùi vị; (4) làm nồi hơi phủ cặn, gây tốn nhiên liệu và có nguy cơ gây nổ. Số nhận định đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "1.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 55,
+        "question": "Cách nào sau đây không sử dụng để làm mềm nước có tính cứng vĩnh cửu?",
+        "options": {
+          "A": "Dùng dung dịch Na2CO3.",
+          "B": "Đun sôi nước.",
+          "C": "Dùng dung dịch Na3PO4.",
+          "D": "Dùng phương pháp trao đổi ion."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 56,
+        "question": "Hai chất nào sau đây được dùng để làm mềm nước có tính cứng vĩnh cửu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "NaCl và Ca(OH)2.",
+          "B": "Na2CO3 và Na3PO4.",
+          "C": "Na2CO3 và Ca(OH)2.",
+          "D": "Na2CO3 và HCl."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 57,
+        "question": "Phân tích một mẫu nước tự nhiên thấy chứa nhiều các ion: Na+, Ca2+, HCO3–, Cl– và SO42–. Chất nào sau đây có thể làm mềm mẫu nước trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na2CO3.",
+          "B": "Ca(OH)2.",
+          "C": "NaOH.",
+          "D": "HCl."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 58,
+        "question": "Trong cốc nước chứa 0,01 mol Na+; 0,02 mol Ca2+, 0,01 mol Mg2+; 0,05 mol HCO3– và 0,02 mol Cl–. Đun sôi cốc nước hồi lâu, nước thu được là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nước cứng tạm thời.",
+          "B": "nước cứng vĩnh cửu.",
+          "C": "nước mềm.",
+          "D": "nước cứng toàn phần."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 59,
+        "question": "Đặc điểm nào sau đây là điểm chung của nước có tính cứng vĩnh cửu và nước có tính cứng toàn phần?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều có thể làm mềm bằng Na3PO4.",
+          "B": "Đều không chứa anion HCO3–.",
+          "C": "Đều bị mất một phần tính cứng khi đun sôi nước.",
+          "D": "Thành phần anion giống nhau."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 60,
+        "question": "Cho các phương pháp sau: (1) dùng nhiệt, (2) dùng dung dịch K2CO3, (3) dùng nhựa trao đổi ion, (4) dùng dung dịch Ca(OH)2. Số phương pháp có khả năng làm mềm nước có tính cứng tạm thời là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Kim loại ở nhóm IA và IIA đều thuộc nguyên tố s, ở vị trí đứng đầu mỗi chu kì trong bảng tuần hoàn các nguyên tố hoá học và đều có màu trắng ánh kim. Về tính chất, chúng cũng có một số điểm tương đối giống nhau.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại nhóm IA và IIA đều có khối lượng riêng thấp và thuộc loại kim loại nhẹ.",
+          "b": "Tính khử của kim loại nhóm IA mạnh hơn nhóm IIA ở cùng chu kì.",
+          "c": "Một số kim loại nhóm IIA có tính chất vật lí biến đổi không theo xu hướng là do chúng không có cùng kiểu mạng tinh thể.",
+          "d": "Trong tự nhiên, các nguyên tố nhóm IA và IIA chỉ tồn tại dưới dạng đơn chất."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Thực hiện thí nghiệm đốt cháy kim loại nhóm IIA (R) trong khí oxygen: Cho mỗi mẩu kim loại Mg, Ca và Ba vào các muôi sắt, hơ nóng trên ngọn lửa đèn cồn, sau đó đưa nhanh vào các bình tam giác chịu nhiệt chứa khí oxygen.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại bốc cháy với mức độ tăng dần: Mg, Ca và Ba.",
+          "b": "Các kim loại đều cháy mạnh tạo ngọn lửa màu vàng.",
+          "c": "Các phản ứng trên xảy ra theo phương trình hoá học: 2M + O2 -> 2MO.",
+          "d": "Lấy các chất rắn thu được sau khi đốt, cho vào mỗi cốc nước và khuấy lên, thấy các chất rắn đều tan hoàn toàn trong nước."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thạch cao sống có công thức CaSO4.2H2O.",
+          "b": "Dùng dung dịch HCl có thể làm mềm nước cứng tạm thời.",
+          "c": "Dùng giấm ăn đặc có thể làm sạch cặn ở đáy ấm đun nước.",
+          "d": "Phản ứng giữa NaHCO3 và Ba(OH)2 tạo kết tủa và khí."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cho độ tan của các hydroxide kim loại nhóm IIA ở 20 °C như sau: Hydroxide Mg(OH)2 Ca(OH)2 Sr(OH)2 Ba(OH)2 Độ tan (g/100 gam nước) 0,00125 0,173 1,77 3,89",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Độ tan của các hydroxide giảm dần từ Mg(OH)2 đến Ba(OH)2.",
+          "b": "Mức độ phản ứng với nước tăng dần từ Mg đến Ba.",
+          "c": "Ở 20 °C, nồng độ dung dịch Ba(OH)2 bão hoà là 3,89%.",
+          "d": "Mg(OH)2 là chất không tan, Ca(OH)2 là chất ít tan."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Cho 2 mL dung dịch CaCl2 0,1 M vào ống nghiệm (1) và 2 mL dung dịch BaCl2 0,1 M vào ống nghiệm (2). Thêm từng giọt dung dịch CuSO4 5% vào mỗi ống, lắc đều và quan sát hiện tượng xảy ra.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có thể dùng thí nghiệm để so sánh khả năng tạo kết tủa của CaSO4 và BaSO4.",
+          "b": "Kết tủa ở ống (2) xuất hiện sớm hơn ống (1).",
+          "c": "Độ tan của CaSO4 kém hơn BaSO4.",
+          "d": "Cả CaSO4 và BaSO4 đều là chất không tan."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 6,
+        "question": "Tiến hành thí nghiệm sau: Bước 1. Cho lần lượt 2 mL mỗi dung dịch CaCl2 1 M; BaCl2 1 M và Na2SO4 1 M vào các ống nghiệm tương ứng (1), (2) và (3). Bước 2. Thêm từ từ từng giọt 2 mL dung dịch Na2SO4 1 M vào ống (1) và (2). Bước 3. Thêm từ từ từng giọt 2 mL dung dịch BaCl2 1 M vào ống (3).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thí nghiệm ở bước (3) nhằm kiểm tra sự có mặt của ion SO42– trong dung dịch.",
+          "b": "Kết tủa ở ống (2) xuất hiện sớm hơn và nhiều hơn ống (1).",
+          "c": "Cả ba ống nghiệm đều có kết tủa màu trắng.",
+          "d": "Kết tủa ở ống (3) nhiều hơn ống (2)."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Thực hiện thí nghiệm của kim loại nhóm IIA (M) với nước, độ tan (g/100 g H2O ở 20 °C. của các hydroxide M(OH)2 tương ứng được ghi dưới bảng sau: Kim loại M Be Mg Ca Sr Ba Độ tan M(OH)2 2,4.10–7 1,2.10–3 1,7.10–1 1,77 3,89",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Qua độ tan của các hydroxide M(OH)2 có thể dự đoán mức độ phản ứng với nước của kim loại nhóm IIA có xu hướng tăng dần từ Be tới Ba.",
+          "b": "Giá trị pH của các dung dịch Ca(OH)2 0,01 M, Sr(OH)2 0,01 M và Ba(OH)2 0,01 M xếp theo thứ tự tương ứng tăng dần.",
+          "c": "Phản ứng tổng quát như sau: M + 2H2O -> M(OH)2 + H2.",
+          "d": "Be(OH)2 có độ tan nhỏ nhất nên dễ tách khỏi bề mặt kim loại, do đó Be sẽ phản ứng với nước ngay điều kiện thường."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Độ tan trong nước của các hydroxide nhóm IIA ở 20 °C được cho ở bảng sau: Hydroxide Be(OH)2 Mg(OH)2 Ca(OH)2 Sr(OH)2 Ba(OH)2 Độ tan (g/100 gam nước) 2,4.10–7 1,2.10–3 1,7.10–1 1,77 3,89",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Độ tan của các hydroxide nhóm IIA tăng dần từ Mg(OH)2 tới Ba(OH)2.",
+          "b": "Độ tan của các hydroxide càng lớn thì mức độ phản ứng của các kim loại nhóm IIA với nước càng thuận lợi.",
+          "c": "Các kim loại nhóm IIA đều phản ứng mãnh liệt với nước ở 20 °C và tạo thành dung dịch base.",
+          "d": "Các kim loại nhóm IIA đều dễ dàng phản ứng với nước để tạo hydroxide kim loại."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Độ tan (g/100 g nước của một số muối trong nước ở 20 °C: NO3– SO42– CO32– Be2+ 108,00 39,10 phân hủy Mg2+ 69,50 33,70 1,00.10–2 Ca2+ 130,95 0,24 1,30.10–3 Sr2+ 69,55 1,30.10–2 1,10.10–3 Ba2+ 9,02 1,04.10–5 5,08.10–5",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Muối nitrate của kim loại nhóm IIA có độ tan lớn hơn muối sulfate của kim loại nhóm IIA.",
+          "b": "Nhỏ dung dịch Ba(NO3)2 bão hoà vào dung dịch MgSO4 bão hoà, xuất hiện kết tủa BaSO4.",
+          "c": "Nhỏ dung dịch CaCO3 bão hoà vào dung dịch BaSO4 bão hoà, xuất hiện kết tủa CaSO4.",
+          "d": "Nhỏ từ từ dung dịch H2SO4 loãng vào dung dịch chứa Ba2+ và Ca2+ cùng nồng độ mol, kết tủa BaSO4 xuất hiện trước."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Ở nhiệt độ cao, calcium carbonate bị nhiệt phân theo phản ứng: CaCO3(s) ot -> CaO(s) + CO2(g). Cho biết: Chất CaCO3(s) CaO(s) CO2(g) o1 f 298H (kJ.mol )− –1 207,6 –634,9 –393,5",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong công nghiệp, phản ứng trên xảy ra ở quá trình nung vôi.",
+          "b": "Thực hiện phản ứng trên ở lò nung vôi thủ công gây ô nhiễm môi trường.",
+          "c": "Biến thiên enthalpy chuẩn của phản ứng trên là –179,2 kJ.",
+          "d": "Quá trình Solvay thường sử dụng carbon dioxide sinh ra ở phản ứng trên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Các muối carbonate của kim loại nhóm IIA đều bị phân huỷ bởi nhiệt. Xét phản ứng nhiệt phân: MCO3(s) ot -> MO(s) + CO2(g); o r 298H Muối MgCO3(s) CaCO3(s) SrCO3(s) BaCO3(s) o r 298H (kJ) 100,7 179,2 234,6 271,5 Nhiệt độ bắt đầu xảy ra phản ứng nhiệt phân (sắp xếp ngẫu nhiên) các muối carbonate là 882 °C; 1 360 °C; 542 °C; 1 155 °C.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Độ bền nhiệt của các muối tăng dần từ MgCO3 đến BaCO3.",
+          "b": "Các phản ứng nhiệt phân ở trên đều là phản ứng toả nhiệt.",
+          "c": "Ở nhiệt độ 1 155 °C, phản ứng nhiệt phân SrCO3 bắt đầu xảy ra.",
+          "d": "Trong quá trình nung vôi xảy ra phản ứng nhiệt phân CaCO3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Xét các phản ứng phân huỷ sau: CaCO3(s)   CaO(s) + CO2(g) (1) BaCO3(s)   BaO(s) + CO2(g) (2) Biến thiên enthalpy chuẩn ( o r 298H ) của phản ứng thuận ở mỗi cân bằng (1) và (2) khi phân huỷ 1 mol mỗi chất lần lượt có giá trị là 108,7 kJ và 271,5 kJ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhiệt lượng toả ra khi phân huỷ 1 mol BaCO3 lớn hơn nhiệt lượng toả ra khi phân huỷ 1 mol CaCO3.",
+          "b": "BaCO3 bị phân huỷ ở nhiệt độ cao hơn CaCO3.",
+          "c": "Khi tăng nhiệt độ, cả hai phản ứng đều dịch chuyển theo chiều thuận.",
+          "d": "CO2 cần được lấy ra khỏi lò nung để tăng hiệu suất của phản ứng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Giá trị biến thiên enthalpy chuẩn của phản ứng nhiệt phân muối carbonate của kim loại nhóm IIA (R) (RCO3(s) ot -> RO(s) + CO2(g)) theo bảng sau: Muối RCO3(s) MgCO3 CaCO3 SrCO3 BaCO3 o r 298H (kJ) 100,7 179,2 234,6 271,5",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong các muối carbonate của kim loại nhóm IIA, BaCO3 có độ bền nhiệt nhất.",
+          "b": "Phản ứng nhiệt phân muối carbonate của kim loại nhóm IIA theo phương trình tổng quát: RCO3(s) -> RO(s) + CO2 (g).",
+          "c": "Sản phẩm ở dạng rắn thu được sau phản ứng nhiệt phân đều tan tốt trong nước tạo dung dịch hydroxide.",
+          "d": "Giá trị o r 298H tăng dần từ MgCO3 tới BaCO3 nên nhiệt độ phân huỷ giảm dần từ MgCO3 tới BaCO3."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Giá trị biến thiên enthalpy chuẩn của phản ứng nhiệt phân muối nitrate của kim loại nhóm IIA (R) (R(NO3)2(s) ot -> RO(s) + 2NO2(g) + ½O2(g)) theo bảng sau: Muối R(NO3)2(s) Mg(NO3)2 Ca(NO3)2 Sr(NO3)2 Ba(NO3)2 o r 298H (kJ) 255,2 369,5 452,4 506,2",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Độ bền nhiệt của các muối nitrate của kim loại nhóm IIA có xu hướng tăng dần từ Mg(NO3)2 tới Ba(NO3)2.",
+          "b": "Dựa vào bảng giá trị biến thiên enthalpy chuẩn ở trên có thể dự đoán xu hướng biến đổi độ bền nhiệt của R(NO3)2.",
+          "c": "Phản ứng nhiệt phân muối nitrate của kim loại nhóm IIA (R(NO3)2) là phản ứng oxi hoá – khử, trong đó vai trò chất oxi hoá là R2+.",
+          "d": "Nhiệt độ phân huỷ theo thứ tự sau: Mg(NO3)2 < Ca(NO3)2 < Sr(NO3)2 < Ba(NO3)2."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Để nhận biết bốn hợp chất không màu: NaCl, CaCl2, SrCl2 và BaCl2, người ta đốt từng mẫu hợp chất trên ngọn lửa đèn khí (không màu), dựa vào màu ngọn lửa để nhận biết mỗi hợp chất.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "NaCl cháy cho ngọn lửa màu vàng.",
+          "b": "CaCl2 cháy cho ngọn lửa màu đỏ cam.",
+          "c": "SrCl2 cháy cho ngọn lửa màu tím.",
+          "d": "BaCl2 cháy cho ngọn lửa màu lục."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Một học sinh thực hiện các thí nghiệm để nhận biết hai dung dịch chất X và chất Y, thu được một số kết quả như sau: - Dung dịch chất X và chất Y đều làm dung dịch phenolphthalein chuyển sang màu hồng. - Trộn X và Y thu được kết tủa màu trắng. Chất X cháy với ngọn lửa màu lục trên đèn khí, trong khi chất Y cháy với ngọn lửa màu tím. Mỗi kết luận sau đây của học sinh đó về chất X và chất Y là đúng hay sai? Biết mỗi chất X, Y đều chỉ chứa một loại cation và một loại anion.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chất X có chứa cation Ba2+, chất Y chứa cation K+.",
+          "b": "Chất X không thể là barium chloride.",
+          "c": "Chất Y phải là potassium carbonate.",
+          "d": "Kết tủa màu trắng phải là hợp chất của barium."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Các dung dịch không màu: sodium carbonate, nước vôi trong và ammonium sulfate được kí hiệu ngẫu nhiên là X, Y, Z. Một số kết quả thí nghiệm được ghi ở bảng sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch Ba(OH)2 dư Có kết tủa trắng và có khí mùi khai Z Sục khí CO2 tới dư Có kết tủa trắng rồi tan hoàn toàn",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trộn Y với Z tạo thành kết tủa trắng.",
+          "b": "Cho dung dịch Ba(OH)2 vào X hoặc Y đều thu được kết tủa trắng.",
+          "c": "X và Y đều có môi trường trung tính.",
+          "d": "Sục khí CO2 dư vào Y hoặc Z đều thu được muối hydrogencarbonate."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đun sôi nước cứng chỉ làm mềm nước cứng tạm thời.",
+          "b": "Dùng dung dịch Na2CO3 làm mềm nước cứng tạm thời, nước cứng vĩnh cửu.",
+          "c": "Dùng dung dịch NH4Cl làm mềm nước cứng.",
+          "d": "Dùng dung dịch Ca(OH)2 vừa đủ, làm mềm nước cứng tạm thời."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Nước cứng là nguyên nhân gây ra nhiều tác hại trong các ngành công nghiệp. Do vậy, độ cứng của nước công nghiệp cần được kiểm soát chặt chẽ nhằm tránh những tổn hại cho các thiết bị sử dụng nước như lò hơi, tháp giải nhiệt,…",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nước chứa nhiều ion HCO3– là nước cứng tạm thời.",
+          "b": "Phân loại nước cứng dựa vào thành phần anion trong nước.",
+          "c": "Dung dịch Na2CO3 được dùng để làm mềm nước cứng tạm thời và vĩnh cữu.",
+          "d": "Phương pháp trao đổi ion dùng sự thay thế cation Ca2+, Mg2+ bằng ion khác để làm mềm nước cứng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Làm mềm nước cứng bằng phương pháp trao đổi ion là một quá trình tách những ion Ca2+, Mg2+ ra khỏi dung dịch và được diễn ra trên các thiết bị chuyên dụng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Quá trình này giữ lại các ion Mg2+, Ca2+ trên vật liệu.",
+          "b": "Quá trình này hấp phụ các ion Ca2+, Mg2+ và tạo kết tủa, sau đó chúng bị giữ lại trong cột trao đổi ion.",
+          "c": "Quá trình này hấp phụ các ion Ca2+, Mg2+ trong nước và thế vào đó là K+, Na+,…",
+          "d": "Quá trình này sử dụng dòng điện để hút các ion vào cột nhựa."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Nước cứng là loại nước tự nhiên chứa nhiều cation M2+, các ion này đi vào nguồn cung cấp nước từ quá trình rửa trôi từ các khoáng chất trong tầng nước ngầm.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nước cứng là tác nhân gây ô nhiễm nguồn nước hiện nay.",
+          "b": "Nước tự nhiên thường có cả tính cứng tạm thời và tính cứng vĩnh cửu.",
+          "c": "Chất giặt rửa tổng hợp dùng được với nước cứng vì chúng ít bị kết tủa bởi ion M2+.",
+          "d": "Nước cứng là nước chứa nhiều ion HCO3– và SO42–."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Cho các loại nước được đánh dấu X, Y, Z, T có chứa các ion theo bảng sau: X Y Z T Ca2+, Mg2+ (nhiều), Cl–, SO42– Ca2+, Mg2+ (nhiều), HCO3– Na+, K+, HCO3– Ca2+, Mg2+ (nhiều), Cl–, SO42–, HCO3–",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nước X và Y đều là nước có tính cứng vĩnh cửu.",
+          "b": "Có thể loại bỏ tính cứng của nước T bằng cách đun nóng.",
+          "c": "Có thể loại bỏ tính cứng của nước Y bằng dung dịch Na2CO3 dư.",
+          "d": "Có thể phân biệt X, Y, Z và T bằng cách đun nóng nhẹ và dung dịch NaOH."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Beryllium carbonate (BeCO3) khan là chất bột màu trắng, dễ phân huỷ ngay trong điều kiện thường, tạo thành beryllium oxide. Do đó, BeCO3 thường được bảo quản trong khí quyển tạo bởi chất X. Giống như các muối carbonate của các kim loại nhóm IIA khác, BeCO3 ít tan trong nước; tuy nhiên, điểm khác biệt là chất này dễ bị thuỷ phân tạo thành các dạng tồn tại khác của beryllium như Be(OH)3–, Be(OH)42–. Điều này chủ yếu là do cation Be2+ có bán kính nhỏ hơn nhiều so với các cation kim loại cùng nhóm IIA. Việc thường xuyên hít phải BeCO3 hay BeO đều có thể dẫn tới ung thư phổi. Nếu đi vào cơ thể, các cation Be2+ có thể vô hiệu hoá chức năng của các enzyme, đặc biệt là các enzyme chứa phức chất có nguyên tử trung tâm được hình thành từ cation Mg2+.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần trăm khối lượng của beryllium trong beryllium carbonate tinh khiết khan là 6,25%.",
+          "b": "Khí X là carbon dioxide.",
+          "c": "Mật độ điện tích của ion bằng điện tích của ion chia cho thể tích của ion đó. Ion được coi có dạng cầu nên thể tích của ion tỉ lệ với luỹ thừa 3 của bán kính ion.",
+          "d": "Cation Be2+ dễ bị thuỷ phân hơn so với cation Ca2+ là do mật độ điện tích trên cation Be2+ nhỏ hơn so với cation Ca2+."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 24,
+        "question": "Cho các phản ứng xảy ra theo sơ đồ sau: (1) X + H2O mn -> ®pdd X2 + X3 + H2 (2) X2 + X4 -> BaCO3 + K2CO3 + H2O (3) X4 + X5 1:1 -> BaSO4 + CO2 + H2O",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X2 là KOH.",
+          "b": "X3 là khí có màu lục nhạt.",
+          "c": "X là muối acid.",
+          "d": "Đun nóng dung dịch X thu được kết tủa trắng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Cho sơ đồ chuyển hoá: NaOH X (1) + -> Z Y (2) + -> NaOH X (3) + -> E Y (4) + -> CaCO3 Biết: X, Y, Z, E là các hợp chất khác nhau và khác CaCO3; mỗi mũi tên ứng với một phương trình hoá học của phản ứng giữa hai chất tương ứng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng (1), (2) thuộc loại phản ứng oxi hoá – khử.",
+          "b": "X là Ca(HCO3)2; Y là Ca(OH)2.",
+          "c": "Z là NaHCO3; E là NaOH.",
+          "d": "Phản ứng xảy ra ở: (3) 2NaOH + Ca(HCO3)2 -> Na2CO3 + CaCO3 + 2H2O (4) Na2CO3 + Ca(OH)2 -> CaCO3 + 2NaOH"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các nhận định sau về kim loại thuộc nhóm IA và IIA: (a) Là các nguyên tố họ s. (b) Có tính khử mạnh. (c) Các nguyên tử kim loại nhóm IIA có bán kính lớn hơn nhóm IA. (d) Các nguyên tử nhóm IIA có nhiệt nóng chảy và khối lượng riêng biến đổi không theo xu hướng rõ rệt như nhóm IA. Có bao nhiêu nhận định đúng khi nhận xét nguyên tử kim loại nhóm IIA với IA (ở cùng chu kì)?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Tiến hành các thí nghiệm sau: (1) Cho mẩu nhỏ Na vào cốc đựng nước dư. (2) Điện phân dung dịch KCl bão hoà, có màng ngăn điện cực. (3) Cho dung dịch H2SO4 vào dung dịch Ba(HCO3)2. (4) Đun sôi dung dịch gồm CaCl2 và NaHCO3. Số thí nghiệm tạo ra chất khí là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành các thí nghiệm sau: (1) Sục khí CO2 dư vào dung dịch Ca(OH)2. (2) Cho dung dịch NaOH dư vào dung dịch Ba(HCO3)2. (3) Đun sôi một mẫu nước có tính cứng tạm thời. (4) Cho dung dịch KHSO4 vào dung dịch Ba(OH)2. Khi kết thúc phản ứng, số thí nghiệm thu được kết tủa là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Cho các phát biểu sau: (a) Tất cả các kim loại kiềm thổ đều tan trong nước. (b) Các kim loại kiềm có thể đẩy được kim loại yếu hơn ra khỏi dung dịch muối của chúng. (c) Các ion Na+, Mg2+, Al3+ có cùng cấu hình electron ở trạng thái cơ bản và đều có tính oxi hoá yếu. (d) Các kim loại kiềm K, Rb, Cs tự bốc cháy khi tiếp xúc với nước. (e) Kim loại magnesium có cấu trúc mạng tinh thể lục phương. Trong các phát biểu trên số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phát biểu sau: (a) Số oxi hoá của các nguyên tố kim loại nhóm IIA trong hợp chất là +1 hoặc +2. (b) Beryllium là kim loại nhẹ nhất trong các kim loại nhóm IIA. (c) Magnesium là kim loại có nhiệt độ nóng chảy thấp nhất trong nhóm IIA. (d) Các kim loại nhóm IIA đều có cấu trúc mạng tinh thể lập phương tâm khối. (e) Các kim loại nhóm IIA đều dẫn điện. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 6,
+        "question": "Thực hiện phản ứng giữa các dung dịch sau: (a) Potassium carbonate và calcium hydroxide. (b) Sodium phosphate và barium chloride. (c) Magnesium hydrogencarbonate và sulfuric acid. (d) Sodium hydrogencarbonate và barium hydroxide. (e) Barium hydroxide và nitric acid. Số phản ứng thu được kết tủa là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 7,
+        "question": "Cho các phát biểu sau về ứng dụng của một số hợp chất của calcium: (a) Vôi tôi và vôi sống đều có thể dùng để khử chua đất trong nông nghiệp. (b) Đá vôi và thạch cao đều được dùng trong sản xuất vật liệu xây dựng. (c) Khoáng vật apatite được khai thác để sản xuất phân đạm. (d) Vôi tôi có thể được dùng để làm mềm nước cứng. (e) Thạch cao còn được dùng trong y tế như bó bột cố định xương. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 8,
+        "question": "Những loại nước nào sau đây không phải là nước cứng? (a) Nước có chứa nhiều ion Ca2+. (b) Nước có chứa nhiều ion Ca2+, Mg2+, HCO3–. (c) Nước có chứa ít ion Ca2+, Mg2+. (d) Nước có chứa ít ion Ca2+ nhưng chứa nhiều ion Mg2+ và Cl–. (e) Nước chỉ chứa nhiều ion Na+, Cu2+, HCO3–.",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 9,
+        "question": "Cho phát biểu sau về nước có tính cứng tạm thời: (a) Chứa nhiều ion HCO3–. (b) Chỉ chứa 2 loại cation Mg2+ và Ca2+. (c) Có thể loại bỏ tính cứng tạm thời của nước bằng cách dùng lượng vừa đủ Ca(OH)2 hoặc Na2CO3. (d) Không gây nhiều tác hại như nước có tính cứng vĩnh cửu hay nước cứng toàn phần. (e) Có thể được làm mềm bằng phương pháp trao đổi ion. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 10,
+        "question": "Cho các phát biểu sau: (a) Nước có chứa nhiều ion HCO3– được gọi là nước có tính cứng tạm thời. (b) Có thể làm mềm nước có tính cứng tạm thời bằng cách đun sôi nước. (c) Có thể loại bỏ một phần tính cứng của nước có tính cứng vĩnh cửu bằng cách dùng một lượng vừa đủ Ca(OH)2. (d) Không thể dùng cách đun sôi để loại bỏ hoàn toàn tính cứng của nước có chứa nhiều các ion sau: Mg2+, Ca2+, Cl–, HCO3–, SO42–. (e) Nước cứng có thể là nguyên nhân gây nổ nồi hơi. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 11,
+        "question": "Cho các dung dịch: HNO3, NaCl, Na2SO4, Ca(OH)2, KHSO4 và Mg(NO3)2. Số chất trong dãy đều tác dụng được với dung dịch Ba(HCO3)2 là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 12,
+        "question": "Cho dãy các chất: KOH, Ca(NO3)2, SO3, NaHSO4, Na2SO3, K2SO4. Số chất trong dãy tạo thành kết tủa khi phản ứng với dung dịch BaCl2 là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 13,
+        "question": "Cho dung dịch Ba(HCO3)2 lần lượt vào các dung dịch: CaCl2, Ca(NO3)2, NaOH, Na2CO3, KHSO4, Na2SO4, Ca(OH)2, H2SO4, HCl. Số trường hợp có tạo ra kết tủa là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 14,
+        "question": "Cho dung dịch Ba(HCO3)2 lần lượt vào các dung dịch sau: HNO3, Na2SO4, Ba(OH)2, NaHSO4. Số trường hợp có phản ứng xảy ra là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 15,
+        "question": "Cho các chất sau: Ca(OH)2, NaCl, Na2CO3, CaCl2, K3PO4. Có bao nhiêu chất có thể dùng để làm mềm nước có tính cứng tạm thời?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      }
+    ]
+  }
+}

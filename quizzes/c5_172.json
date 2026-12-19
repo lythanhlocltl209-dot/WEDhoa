@@ -47,7 +47,7 @@
       {
         "id": 3,
         "question": "Dựa vào bảng sau, xét tính đúng sai của các phát biểu dưới đây.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p1_q3.png",
         "table_html": null,
         "items": {
           "a": "Cu2+ có tính oxi hóa mạnh hơn Fe3+ và Cu có tính khử mạnh hơn Fe2+.",
@@ -155,7 +155,7 @@
       {
         "id": 9,
         "question": "Nhúng thanh kim loại X và thanh kim loại Y (cùng hoá trị II) vào các dung dịch muối sulfate nồng độ 1 M của chúng ở 25°C. Quá trình thí nghiệm được mô tả bởi hình vẽ sau:",
-        "image": null,
+        "image": "quizzes/images/c5_172_p2_q9.png",
         "table_html": null,
         "items": {
           "a": "Bề mặt thanh kim loại X mang điện tích âm và bề mặt thanh kim loại Y mang điện tích dương.",
@@ -173,7 +173,7 @@
       {
         "id": 10,
         "question": "Cho biết: 2+ 2+ Ni /Ni Cu /CuE 0, 257 V; E 0,340 V=− =+ . Một pin điện có cấu tạo như hình sau. Biết rằng cầu muối chứa KCl. Các dung dịch muối là CuSO4 và NiSO4.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p3_q10.png",
         "table_html": null,
         "items": {
           "a": "Thanh Cu là cực dương và thanh Ni là cực âm của pin điện.",
@@ -191,7 +191,7 @@
       {
         "id": 11,
         "question": "Pin Galvani được coi là nguồn điện hoá học đầu tiên mà con người phát minh ra) Pin Galvani Zn-Cu được biểu diễn ở hình bên.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p3_q11.png",
         "table_html": null,
         "items": {
           "a": "Cực âm (anode) là kim loại Cu đươc nhúng vào dung dịch muối CuSO4.",
@@ -245,7 +245,7 @@
       {
         "id": 14,
         "question": "Pin Galvani Zn-Cu gồm một điện cực zinc và một điện cực copper được nối với nhau bởi cầu muối (thường là ống thuỷ tinh chứa thạch được tẩm dung dịch muối KCl bão hoà) như hình bên. Biết Cu /Cu Zn /ZnE = 0,340 V; E = -0,763 V++",
-        "image": null,
+        "image": "quizzes/images/c5_172_p3_q14.png",
         "table_html": null,
         "items": {
           "a": "Zn có tính khử mạnh hơn Cu.",
@@ -335,7 +335,7 @@
       {
         "id": 19,
         "question": "Pin Galvani được coi là nguồn điện hoá học đầu tiên mà con người phát minh ra. Pin Galvani Zn-Cu được biểu diễn ở hình bên.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p4_q19.png",
         "table_html": null,
         "items": {
           "a": "Khi pin hoạt động, khối lượng thanh Zn giảm dần.",
@@ -425,7 +425,7 @@
       {
         "id": 24,
         "question": "Cho Pin Galvani Zn-Cu gồm điện cực kẽm và điện cực đồng được nối với nhau bởi cầu muối như hình.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p5_q24.png",
         "table_html": null,
         "items": {
           "a": "Tại anode xảy ra quá trình oxi hoá Zn, tại cathode xảy ra quá trình khử Cu.",
@@ -461,7 +461,7 @@
       {
         "id": 26,
         "question": "Acquy là loại pin có thể được tái sử dụng nhiều lần bằng cách sạc điện. Acquy thường được phân loại dựa theo bản chất vật liệu làm điện cực)",
-        "image": null,
+        "image": "quizzes/images/c5_172_p5_q26.png",
         "table_html": null,
         "items": {
           "a": "Các loại acquy này được sử dụng rộng rãi trong ô tô, xe máy trong giai đoạn khởi động ban đầu hoặc làm nguồn cung cấp năng lượng trực tiếp để chạy động cơ trong xe máy điện, ô tô điện.",
@@ -479,7 +479,7 @@
       {
         "id": 27,
         "question": "Pin nhiên liệu là loại pin biến đổi trực tiếp năng lượng hoá học thành điện năng nhờ quá trình oxi hoá gián tiếp nhiên liệu diễn ra trong pin. Trong pin nhiên liệu hydrogen, các quá trình xảy ra ở hai điện cực như sau:",
-        "image": null,
+        "image": "quizzes/images/c5_172_p5_q27.png",
         "table_html": null,
         "items": {
           "a": "Anode xảy ra quá trình khử: H2 → 2H+ +2e; cathode xảy ra quá trình oxi hoá: O2 + 4e → 2O2-.",
@@ -497,7 +497,7 @@
       {
         "id": 28,
         "question": "Pin mặt trời là pin chuyển đổi trực tiếp quang năng thành điện năng, pin mặt trời phổ biến hiện nay là pin silicon.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p6_q28.png",
         "table_html": null,
         "items": {
           "a": "Pin năng lượng mặt trời sử dụng nguồn năng lượng vô tận là ánh sáng mặt trời và không tạo ra sản phẩm hoá học nên thân thiện với môi trường.",
@@ -515,7 +515,7 @@
       {
         "id": 29,
         "question": "Năm 1786, trong khi thực hiện Câu giảng, giáo sư Luigi Galvani đã dùng hai thanh kim loại khác nhau được kết nối và sau đó cả hai cùng chạm vào hai phần khác nhau của dây thần kinh của 1 con ếch thì chân con ếch co rút. Sau đó, Alessando Volta đã thử lại thí nghiệm của Galvani và phát hiện ra rằng cơ thể con ếch chỉ là “một chất dẫn điện”. Năm 1800, Volta đã thực hiện một loạt các thí nghiệm dùng Zinc làm anode; copper làm cathode. Sau đó ông xếp các tấm trái cực xen kẽ nhau, ngăn cách bởi miếng giấy xóp tẩm dung dịch muối ăn. Cuối cùng ông nối điểm đầu và điểm cuối với một sợi dây dẫn thì nhận thấy có một dòng điện chạy qua) Những khám phá này đã mở đường cho pin điện sau này.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p6_q29.png",
         "table_html": null,
         "items": {
           "a": "Trong thí nghiệm của Volta thì dung dịch muối ăn có vai trò như dung dịch điện li.",
@@ -551,7 +551,7 @@
       {
         "id": 31,
         "question": "Xét pin Galvani tạo bởi hai điện cực kim loại:",
-        "image": null,
+        "image": "quizzes/images/c5_172_p7_q31.png",
         "table_html": null,
         "items": {
           "a": "A là anode, E là cathode, C là cầu muối.",
@@ -569,7 +569,7 @@
       {
         "id": 32,
         "question": "Một pin điện hoá Zn - H2 được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có điện trở rất lớn).",
-        "image": null,
+        "image": "quizzes/images/c5_172_p7_q32.png",
         "table_html": null,
         "items": {
           "a": "Giá trị thế điện cực chuẩn của cặp oxi hoá/ khử Zn2+/Zn là 0,762V.",
@@ -605,7 +605,7 @@
       {
         "id": 34,
         "question": "Hình dưới đây mô phỏng quá trình điện phân nóng chảy lead bromide.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p7_q34.png",
         "table_html": null,
         "items": {
           "a": "Các cation lead di chuyển về anode.",
@@ -623,7 +623,7 @@
       {
         "id": 35,
         "question": "Mạ điện là một trong những ứng dụng quan trọng của điện phân, hình dưới đây mô tả quá trình mạ silver lên một chiếc bình bằng thép.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p8_q35.png",
         "table_html": null,
         "items": {
           "a": "Bình thép đóng vai trò là cathode, sliver đóng vai trò là anode.",
@@ -641,7 +641,7 @@
       {
         "id": 36,
         "question": "Sáu chất từ A đến F được hòa tan trong nước và lần lượt nối vào mạch điện bên dưới. A đại diện cho một ampe kế, được sử dụng để đo dòng điện. Bảng hiển thị kết quả được cho dưới đây. Hiệu điện thế Cathode Anode A 0,8 Copper Chlorine B 1,0 hydrogen Chlorine C 0 − − D 0,8 Copper Oxygen E 1,2 Hydrogen Oxygen F 0,7 Silver Oxygen",
-        "image": null,
+        "image": "quizzes/images/c5_172_p8_q36.png",
         "table_html": null,
         "items": {
           "a": "Dung dịch chất C là chất không điện li.",
@@ -731,7 +731,7 @@
       {
         "id": 41,
         "question": "Quá trình điện phân NaCl nóng chảy được tiến hành theo hai bước như sau: Bước 1: Nung NaCl trong bình đến nóng chảy, thu được chất lỏng có khả năng dẫn điện. Bước 2: Nhúng hai điện cực than chì vào bình đựng NaCl nóng chảy rồi nối chúng với hai cực của nguồn điện một chiều (khoảng 7 V). Cho các phát biểu sau liên quan đến quá trình trên:",
-        "image": null,
+        "image": "quizzes/images/c5_172_p9_q41.png",
         "table_html": null,
         "items": {
           "a": "Ở anode xảy ra quá trình khử, tại cathode xảy ra quá trình oxi hóa) Cathode là điện cực âm, anode là cực dương.",
@@ -749,7 +749,7 @@
       {
         "id": 42,
         "question": "Trong công nghiệp, nhôm được sản xuất từ quặng bauxite theo hai giai đoạn chính: Giai đoạn 1: Tinh chế quặng bauxite. Giai đoạn 2: Điện phân Al2O3 nóng chảy.",
-        "image": null,
+        "image": "quizzes/images/c5_172_p9_q42.png",
         "table_html": null,
         "items": {
           "a": "Tại cathode xảy ra quá trình khử Al3+, tại anode xảy ra quá trình oxi hóa ion 2-O .",
@@ -767,7 +767,7 @@
       {
         "id": 43,
         "question": "Điện phân dung dịch NaCl có màng bán thẩm ngăn giữa anode với cathode (các điện cực đều là các điện cực trơ). Màng bán thẩm chỉ cho ion Na+ đi qua. Sơ đồ bình điện phân như hình sau:",
-        "image": null,
+        "image": "quizzes/images/c5_172_p9_q43.png",
         "table_html": null,
         "items": {
           "a": "Tại cực dương xảy ra bán phản ứng khử ion Cl-(aq) thành khí Cl2.",
@@ -785,7 +785,7 @@
       {
         "id": 44,
         "question": "Điện phân dung dịch CuSO4 với hai cực đều làm bằng than chì (hình bên).",
-        "image": null,
+        "image": "quizzes/images/c5_172_p10_q44.png",
         "table_html": null,
         "items": {
           "a": "Tại anode xảy ra phản ứng oxi hoá ion 4SO − (aq) và tạo thành khí O2",
@@ -803,7 +803,7 @@
       {
         "id": 45,
         "question": "Trong công nghiệp, sản xuất aluminium từ quặng bauxite theo sơ đồ sau:",
-        "image": null,
+        "image": "quizzes/images/c5_172_p10_q45.png",
         "table_html": null,
         "items": {
           "a": "Thu được aluminium tại điện cực dương.",

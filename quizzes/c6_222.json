@@ -1,0 +1,1403 @@
+{
+  "lesson_id": "c6_222",
+  "section": "c6",
+  "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ĐẠI CƯƠNG KIM LOẠI PHẦN 01",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã kiểm tra Python (p2 q32: m_Ag=12,96g; p3 q14: -851 kJ). Đã chuyển Câu 21 (Hg lỏng) về PHẦN I và Câu 12, 13 (đếm phản ứng) về PHẦN III; giải đủ 100/100 câu.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Ở trạng thái cơ bản, cấu hình electron của nguyên tử Mg (Z = 12) là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1s22s22p63s1.",
+          "B": "1s22s22p63s2.",
+          "C": "1s22s22p53s2.",
+          "D": "1s22s22p73s1."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Ở trạng thái cơ bản, cấu hình electron lớp ngoài cùng của nguyên tử X là 3s1. Số hiệu nguyên tử của nguyên tố X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "11.",
+          "B": "12.",
+          "C": "13.",
+          "D": "14."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Cho biết số thứ tự của Mg trong bảng tuần hoàn là 12. Vị trí của Mg trong bảng tuần hoàn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chu kì 3, nhóm IIIA.",
+          "B": "chu kì 3, nhóm IIB.",
+          "C": "chu kì 3, nhóm IIA.",
+          "D": "chu kì 2, nhóm IIA."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Cấu hình electron của ion R+ là 1s22s22p63s23p6. Trong bảng tuần hoàn các nguyên tố hóa học, nguyên tố R thuộc",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhóm IIA, chu kì 4.",
+          "B": "nhóm IA, chu kì 4.",
+          "C": "nhóm IIIA, chu kì 2.",
+          "D": "nhóm IIA, chu kì 6."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 5,
+        "question": "Trong bảng tuần hoàn, các nguyên tố",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "khối s, d, f thường là phi kim.",
+          "B": "khối s, d, f thường là kim loại.",
+          "C": "khối s, p thường là kim loại.",
+          "D": "khối s, p thường là phi kim."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Nguyên tố X ở chu kì 3, nhóm IIA của bảng tuần hoàn. Cấu hình electron của nguyên tử nguyên tố X:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1s22s22p6.",
+          "B": "1s22s22p63s23p1.",
+          "C": "1s22s22p63s3.",
+          "D": "1s22s22p63s2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Cho cấu hình electron nguyên tử của các nguyên tố sau: X (1s22s22p63s1); Y (1s22s22p63s2) và Z (1s22s22p63s23p1). Dãy các nguyên tố xếp theo chiều tăng dần tính kim loại từ trái sang phải là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Z, Y, X.",
+          "B": "X, Y, Z.",
+          "C": "Y, Z, X.",
+          "D": "Z, X, Y."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Trong định nghĩa về liên kết kim loại: “Liên kết kim loại là liên kết hình thành do lực hút tĩnh điện giữa các electron...(1)... với các ion...(2)... kim loại ở các nút mạng. Các từ cần điền vào vị trí (1), (2) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ngoài cùng, dương.",
+          "B": "tự do, dương.",
+          "C": "hoá trị, lưỡng cực.",
+          "D": "hoá trị, âm."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Liên kết trong mạng tinh thể kim loại là loại liên kết nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ion.",
+          "B": "Cộng hoá trị.",
+          "C": "van der Waals.",
+          "D": "Kim loại."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Trong tinh thể kim loại Ca (Z = 20), cation kim loại ở nút mạng có điện tích là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "+2.",
+          "B": "+1.",
+          "C": "+3.",
+          "D": "+4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Trong tinh thể kim loại Na (Z = 11), mỗi nguyên tử kim loại đóng góp bao nhiêu electron để tham gia liên kết kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1 electron.",
+          "B": "2 electron.",
+          "C": "3 electron.",
+          "D": "4 electron."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Các kim loại nhóm IA (Li, Na, K, Rb) đều có cùng kiểu cấu trúc tinh thể. Trong số các kim loại trên, tinh thể kim loại nào có liên kết kim loại mạnh nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Rb.",
+          "B": "Na.",
+          "C": "Li.",
+          "D": "K."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Trong mạng tinh thể kim loại chứa các cation kim loại được sắp xếp theo một trật tự nhất định cùng với các electron chuyển động",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "theo một quỹ đạo xác định.",
+          "B": "xung quanh một vị trí xác định.",
+          "C": "tự do trong toàn bộ mạng tinh thể.",
+          "D": "trong một khu vực không gian nhất định."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Phát biểu nào sau đây về liên kết kim loại là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Liên kết kim loại là liên kết được hình thành từ lực hút tĩnh điện giữa các cation kim loại và các electron hoá trị tự do. Vì vậy, liên kết kim loại cũng chính là liên kết ion.",
+          "B": "Liên kết kim loại được hình thành do giữa các nguyên tử kim loại có sự dùng chung các electron hoá trị tự do. Vì vậy, liên kết kim loại cũng chính là liên kết cộng hoá trị.",
+          "C": "Liên kết kim loại là liên kết được hình thành từ lực hút tĩnh điện giữa các cation kim loại và các electron hoá trị tự do trong tinh thể kim loại.",
+          "D": "Liên kết kim loại là liên kết được hình thành do sự xen phủ các orbital chứa electron hoá trị tự do của các nguyên tử kim loại."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Cho các phát biểu sau đây về vị trí và cấu tạo của kim loại: (1) Hầu hết các kim loại chỉ có từ 1 electron đến 3 electron lớp ngoài cùng. (2) Tất các các nguyên tố phân nhóm B (phân nhóm phụ) đều là kim loại. (3) Ở trạng thái rắn, đơn chất kim loại có cấu tạo tinh thể. (4) Các kim loại đều có bán kính nhỏ hơn các phi kim thuộc cùng một chu kì. (5) Liên kết kim loại là liên kết được hình thành giữa các nguyên tử và ion dương kim loại trong mạng tinh thể do sự tham gia của các electron tự do. Những phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1), (2), (3), (5).",
+          "B": "(1), (2), (3), (4), (5).",
+          "C": "(1), (2), (3).",
+          "D": "(1), (3), (5)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Kim loại có những tính chất vật lí chung nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tính dẻo, tính dẫn điện, nhiệt độ nóng chảy cao.",
+          "B": "Tính dẫn điện, tính dẫn nhiệt, có khối lượng riêng lớn và có ánh kim.",
+          "C": "Tính dẻo, tính dẫn điện, tính dẫn nhiệt và ánh kim.",
+          "D": "Tính dẻo, có ánh kim, rất cứng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Người ta có thể sử dụng kim loại làm trang sức nhờ vào tính chất nào của chúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tính dẻo.",
+          "B": "Ánh kim.",
+          "C": "Tính dẫn điện.",
+          "D": "Tính dẫn nhiệt."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Chromium được sử dụng để cắt thuỷ tinh có thể được giải thích dựa vào tính chất vật lí nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tính cứng.",
+          "B": "Tính dẫn điện.",
+          "C": "Tính dẻo.",
+          "D": "Tính dẫn nhiệt."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "question": "Những tính chất vật lí chung của kim loại (dẫn điện, dẫn nhiệt, dẻo, ánh kim) gây nên chủ yếu bởi",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "các electron tự do trong tinh thể kim loại.",
+          "B": "kiểu cấu tạo mạng tinh thể của kim loại.",
+          "C": "khối lượng riêng của kim loại.",
+          "D": "tính chất của kim loại."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "question": "Kim loại có khả năng dẫn điện vì",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chúng có cấu tạo tinh thể.",
+          "B": "trong tinh thể kim loại, các electron liên kết yếu với hạt nhân, chuyển động tự do trong toàn bộ mạng tinh thể.",
+          "C": "trong mạng tinh thể kim loại, các anion chuyển động tự do.",
+          "D": "trong mạng tinh thể kim loại có các cation kim loại."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "Ở điều kiện thường, kim loại nào sau đây ở trạng thái lỏng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Au.",
+          "B": "Cu.",
+          "C": "Na.",
+          "D": "Hg."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "question": "Kim loại có độ cứng lớn nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cr.",
+          "B": "Al.",
+          "C": "Mg.",
+          "D": "Na."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 23,
+        "question": "Kim loại có nhiệt độ nóng chảy cao nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na.",
+          "B": "Pb.",
+          "C": "Hg.",
+          "D": "W."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 24,
+        "question": "Kim loại có khối lượng riêng nhỏ nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na.",
+          "B": "Li.",
+          "C": "Fe.",
+          "D": "Al."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 25,
+        "question": "Kim loại nào sau đây có nhiệt độ nóng chảy thấp nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na.",
+          "B": "Hg.",
+          "C": "Al.",
+          "D": "Fe."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 26,
+        "question": "Kim loại dẫn điện tốt nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Au.",
+          "B": "Ag.",
+          "C": "Al.",
+          "D": "Cu."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 27,
+        "question": "Kim loại tungsten (W) được dùng làm dây tóc bóng đèn sợi đốt. Ứng dụng này dựa trên tính chất nào của kim loại W?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nhiệt độ nóng chảy cao.",
+          "B": "Tính dẻo cao.",
+          "C": "Khả năng dẫn điện tốt.",
+          "D": "Độ cứng cao."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "question": "Các kim loại Cu, Al thường được sử dụng sản xuất dây dẫn điện. Ứng dụng này dựa trên tính chất nào sau đây của chúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Có nhiệt độ nóng chảy cao.",
+          "B": "Tính dẫn nhiệt.",
+          "C": "Tính dẫn điện.",
+          "D": "Có ánh kim."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 29,
+        "question": "Cầu chì là một phần tử hay thiết bị bảo vệ mạch điện bằng cách làm đứt mạch điện. Cầu chì được sử dụng nhằm phòng tránh các hiện tượng quá tải trên đường dây. Dây cầu chì thường được làm kim loại chì (Pb), thiếc trắng (Sn) hoặc cadmium (Cd). Ứng dụng này dựa trên tính chất nào của các kim loại trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Có tính dẻo cao.",
+          "B": "Có nhiệt độ nóng chảy tương đối thấp.",
+          "C": "Có độ dẫn điện cao.",
+          "D": "Có độ cứng tương đối thấp."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "Phát biểu nào sau đây không đúng? Tính dẻo của kim loại là do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "kim loại ở trạng thái rắn có cấu trúc tinh thể.",
+          "B": "sự trượt của các lớp nguyên tử trong mạng tinh thể kim loại.",
+          "C": "các electron tự do luôn chuyển động và giữ các nguyên tử kim loại liên kết với nhau.",
+          "D": "kim loại ở trạng thái rắn không có cấu trúc tinh thể."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 31,
+        "question": "Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Các nguyên tử có 1 hoặc 2 hoặc 3 electron ở lớp ngoài cùng đều là kim loại.",
+          "B": "Trong cùng chu kì, bán kính nguyên từ kim loại lớn hơn bán kính nguyên tử phi kim.",
+          "C": "Ở điều kiện thường, tính dẫn điện của Ag > Cu > Au > Al > Fe.",
+          "D": "Khi nhiệt độ tăng thì khả năng dẫn điện của kim loại giảm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 32,
+        "question": "Dãy so sánh tính chất vật lí của dãy kim loại nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nhiệt độ nóng cháy của Hg < Al < W.",
+          "B": "Khả năng dẫn điện và nhiệt của Ag > Cu > Au.",
+          "C": "Tính cứng của Fe > Cr > Cs.",
+          "D": "Khối lượng riêng của Li < Fe < Os."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 33,
+        "question": "Phát biểu nào sau đây là sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Nguyên tử kim loại thường có 1, 2 hoặc 3 electron ở lớp ngoài cùng.",
+          "B": "Các nhóm A bao gồm các nguyên tố s và nguyên tố p.",
+          "C": "Trong một chu kì, bán kính nguyên tử kim loại nhỏ hơn bán kính nguyên tử phi kim.",
+          "D": "Các kim loại thường có ánh kim do các electron tự do phản xạ ánh sáng nhìn thấy được."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "Khi nói về kim loại, phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kim loại dẫn điện tốt nhất là Cu.",
+          "B": "Kim loại có nhiệt độ nóng chảy cao nhất là W.",
+          "C": "Kim loại có khối lượng riêng nhỏ nhất là Li.",
+          "D": "Kim loại có độ cứng nhất là Cr."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "question": "Tính chất hoá học đặc trưng của kim loại là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tính oxi hoá và tính khử.",
+          "B": "tính base.",
+          "C": "tính oxi hoá.",
+          "D": "tính khử."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 36,
+        "question": "Kim loại nào sau đây tan hoàn toàn trong nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu.",
+          "B": "Ag.",
+          "C": "K.",
+          "D": "Au."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "Đốt một sợi dây kim loại X trong bình khí chlorine (Cl2) thấy tạo ra khói màu nâu đỏ. X là kim loại nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Al.",
+          "C": "Fe.",
+          "D": "Cu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 38,
+        "question": "Thuỷ ngân (Hg) là chất lỏng ở điều kiện thường, dễ bay hơi và hơi thuỷ ngân rất độc. Khi nhiệt kế thuỷ ngân bị vỡ, để tránh thuỷ ngân phân tán ra môi trường xung quanh, người ta gom thuỷ ngân lại rồi trộn với chất nào sau đây (ở dạng bột)?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Carbon (C).",
+          "B": "Magnesium (Mg).",
+          "C": "Iron (Fe).",
+          "D": "Sulfur (S)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 39,
+        "question": "Kim loại nào sau đây không phản ứng với dung dịch HCl loãng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đồng.",
+          "B": "Calcium.",
+          "C": "Magnesium.",
+          "D": "Kẽm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "Kim loại nào sau đây khi tác dụng với HCl và tác dụng với Cl2 (được nung nóng) tạo thành cùng một loại sản phẩm muối chloride?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "Ag.",
+          "C": "Zn.",
+          "D": "Cu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 41,
+        "question": "Phương trình hoá học nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2Na + 2H2O -> 2NaOH + H2.",
+          "B": "Ca + 2HCl -> CaCl2 + H2.",
+          "C": "Fe + CuSO4 -> FeSO4 + Cu.",
+          "D": "Cu + H2SO4 -> CuSO4 + H2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 42,
+        "question": "Đồ vật làm bằng bạc (silver) khi sử dụng lâu ngày trong không khí thường bị hoá đen ở bề mặt là do xảy ra phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4Ag + O2 -> 2Ag2O.",
+          "B": "2Ag + H2S -> Ag2S + H2.",
+          "C": "4Ag + 2H2S + O2 -> 2Ag2S + 2H2O.",
+          "D": "2Ag + 2H2O -> 2AgOH + H2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 43,
+        "question": "Trong nước nguyên chất khi phản ứng xảy ra sẽ có quá trình sau: 2H2O + 2e -> H2 + 2OH–; o 2H O/H 2OHE 0,42 V−+ =− . Cho o Na /NaE 2,71 V+ =− ; o Cu /CuE 0,34 V+ =+ ; o Mg /MgE 2,36 V+ =− ; o Al /AlE 1,68 V+ =− . Hãy cho biết kim loại nào sau đây không phản ứng được với nước ở điều kiện chuẩn.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu.",
+          "B": "Na.",
+          "C": "Mg.",
+          "D": "Al."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 44,
+        "question": "Lấy một đinh sắt đã được làm sạch bề mặt rồi ngâm vào dung dịch CuSO4 một thời gian. Hiện tượng nào sau đây không xuất hiện trong thí nghiệm trên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Có chất rắn màu đỏ bám lên đinh sắt.",
+          "B": "Màu xanh của dung dịch nhạt dần.",
+          "C": "Có bọt khí thoát ra mạnh trên bề mặt đinh sắt.",
+          "D": "Đinh sắt bị ăn mòn một phần."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "Nhóm những kim loại nào sau đây không phản ứng với dung dịch sulfuric acid đặc, nguội?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe, Al, Ag.",
+          "B": "Fe, Au, Cr.",
+          "C": "Fe, Al, Zn.",
+          "D": "Al, Cr, Zn."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 46,
+        "question": "Thí nghiệm nào sau đây không sinh ra đơn chất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cho CaCO3 vào lượng dư dung dịch HCl.",
+          "B": "Cho kim loại Cu vào dung dịch AgNO3.",
+          "C": "Cho kim loại Zn vào dung dịch CuSO4.",
+          "D": "Cho kim loại Mg vào dung dịch HCl."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 47,
+        "question": "Cho dãy các kim loại: Al, Cu, Fe, Ag. Số kim loại trong dãy phản ứng được với dd H2SO4 loãng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 48,
+        "question": "Cho kim loại Fe lần lượt phản ứng với các dung dịch: FeCl3, Cu(NO3)2, AgNO3, MgCl2. Số trường hợp xảy ra phản ứng hoá học là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 49,
+        "question": "Kẽm khử được các cation kim loại trong dãy muối nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu(NO3)2, Pb(NO3)2, Ni(NO3)2.",
+          "B": "AlCl3, MgCl2, Pb(NO3)2.",
+          "C": "AlCl3, Ni(NO3)2, Pb(NO3)2.",
+          "D": "MgCl2, NaCl, Cu(NO3)2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 50,
+        "question": "Cho bột Fe vào dung dịch gồm AgNO3 và Cu(NO3)2. Sau khi các phản ứng xảy ra hoàn toàn, thu được dung dịch X gồm hai muối và chất rắn Y gồm hai kim loại. Hai muối trong X và hai kim loại trong Y lần lượt là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu(NO3)2; Fe(NO3)2 và Cu; Fe.",
+          "B": "Cu(NO3)2; Fe(NO3)2 và Ag; Cu.",
+          "C": "Fe(NO3)2; Fe(NO3)3 và Cu; Ag.",
+          "D": "Cu(NO3)2; AgNO3 và Cu; Ag."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Các nguyên tố kim loại chiếm trên 80% tổng số các nguyên tố trong bảng tuần hoàn.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tố khối s (trừ hydrogen) đều là kim loại mạnh.",
+          "b": "Nguyên tử kim loại thường có 1 đến 3 electron ở lớp ngoài cùng.",
+          "c": "Số oxi hoá cao nhất của các nguyên tử kim loại trong hợp chất là +3.",
+          "d": "Nguyên tố khối d đều thuộc nhóm B trong bảng tuần hoàn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên từ kim loại thường có từ 1 đến 3 electron ở lớp ngoài cùng.",
+          "b": "Kim loại nhóm A bao gồm các nguyên tố s và nguyên tố p.",
+          "c": "Bán kính kim loại nhóm IA nhỏ hơn nhóm IIA ở cùng chu kì.",
+          "d": "Electron hoá trị của kim loại chỉ thuộc lớp ngoài cùng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại dẻo là nhờ lực hút tĩnh điện giữa các cation kim loại và các electron hoá trị tự do.",
+          "b": "Ở điều kiện thường, thuỷ ngân không có cấu trúc tinh thể nên không dẫn điện.",
+          "c": "Nhôm là kim loại vừa dẫn điện tốt vừa dẫn nhiệt tốt.",
+          "d": "Kim loại có vẻ sáng lấp lánh là do các cation trong tinh thể phản xạ phần lớn các tia sáng nhìn thấy được."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở điều kiện thường, tất cả các kim loại đều tồn tại ở thể rắn và có cấu tạo tinh thể.",
+          "b": "Các cation kim loại và nguyên tử kim loại được sắp xếp trật tự trong tinh thể kim loại.",
+          "c": "Electron hoá trị của nguyên tử kim loại chịu lực hút yếu của hạt nhân nguyên tử.",
+          "d": "Các electron hoá trị tự do di chuyển trong cấu trúc tinh thể kim loại tạo ra dòng điện."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Liên kết kim loại và liên kết cộng hoá trị đều có sự tham gia của các electron.",
+          "b": "Liên kết kim loại khác với liên kết cộng hoá trị ở số electron dùng chung, bản chất liên kết.",
+          "c": "Liên kết kim loại và liên kết ion đều sinh ra bởi lực hút tĩnh điện.",
+          "d": "Liên kết kim loại khác với liên kết ion ở loại hạt mang điện tham gia."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Liên kết kim loại được hình thành trong tinh thể kim loại bởi lực hút tĩnh điện giữa các electron hoá trị tự do với các ion dương kim loại ở các nút mạng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Liên kết kim loại càng mạnh thì độ bền cơ học của kim loại càng cao.",
+          "b": "Bán kính nguyên tử lớn và số electron hoá trị ít thì liên kết kim loại yếu.",
+          "c": "Trong một nhóm, độ bền liên kết kim loại tăng dần từ trên xuống dưới.",
+          "d": "Điện tích ion nút mạng lớn, số electron tự do nhiều thì liên kết kim loại mạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Phát biểu nào sau đây về tinh thể kim loại là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chứa các cation kim loại và các electron hoá trị. Chúng cùng chuyển động tự do trong tinh thể.",
+          "b": "Chứa các cation kim loại và nguyên tử kim loại có tương tác tĩnh điện với nhau.",
+          "c": "Chứa các cation kim loại sắp xếp theo trật tự nhất định và các electron hoá trị chuyển động tự do.",
+          "d": "Bao gồm các cation kim loại và electron hoá trị tự do. Giữa chúng hình thành liên kết ion giúp tinh thể kim loại có cấu trúc bền vững."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Kim loại Cu có độ dẫn điện kém hơn Ag, kim loại Al có độ dẫn điện kém hơn Au nhưng dây dẫn điện chủ yếu làm bằng kim loại Cu và Al mà không phải là Ag và Au. Ứng dụng làm dây dẫn điện của Cu và Al là do chúng",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "đều dẫn điện tốt.",
+          "b": "có giá thành phù hợp với thị trường tiêu dùng.",
+          "c": "sản xuất được với quy mô công nghiệp.",
+          "d": "đều có khối lượng riêng nhỏ."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Electron tự do của kim loại phản xạ ánh sáng khả kiến tạo ánh kim.",
+          "b": "Các kim loại chromium, sắt, đồng đều là kim loại nhẹ.",
+          "c": "Ba kim loại dẫn điện tốt nhất là bạc, đồng, vàng đều thuộc nhóm IB.",
+          "d": "Các kim loại nhóm IA đều có nhiệt độ nóng chảy cao."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 10,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại có tính dẫn điện tốt nhất là bạc (Ag).",
+          "b": "Kim loại có nhiệt độ nóng chảy thấp nhất là lithium (Li).",
+          "c": "Kim loại có độ cứng lớn nhất là tungsten (W).",
+          "d": "Kim loại nhôm (Al) có thể kéo dài, dát mỏng tốt."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chromium thường được mạ bên ngoài một số đồ vật là do kim loại này cứng và có khả năng chống mài mòn tốt.",
+          "b": "Nhôm được sử dụng nhiều trong sản xuất máy bay là do nhôm có ánh kim phản xạ các tia cực tím từ mặt trời.",
+          "c": "Bạc được dùng phổ biến làm dây dẫn điện vì là kim loại có độ dẫn điện tốt nhất.",
+          "d": "Bạc được dùng để tráng gương là do bạc là kim loại dẫn nhiệt rất tốt."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 12,
+        "question": "Kim loại có nhiều ứng dụng trong thực tế nhờ các tính chất vật lí chung nổi trội của chúng như tính dẻo, tính dẫn điện, tính dẫn nhiệt và ánh kim.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại có ánh kim là do các electron hoá trị tự do trong tinh thể kim loại phản xạ hầu hết những ánh sáng mà mắt thường nhìn thấy.",
+          "b": "Do kim loại đồng dẫn điện tốt nhất trong các kim loại nên đồng thường được dùng để chế tạo dây dẫn điện.",
+          "c": "Kim loại dẫn nhiệt được là do trong tinh thể kim loại, các cation kim loại chuyển động mang năng lượng từ vùng có nhiệt độ cao tới vùng có nhiệt độ thấp.",
+          "d": "Kim loại có tính dẻo là do các cation trong tinh thể kim loại có thể trượt lên nhờ lực hút tĩnh điện giữa chúng với các electron hoá trị tự do."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 13,
+        "question": "Tùy thuộc vào tính chất vật lí riêng của mỗi kim loại mà chúng được sử dụng vào những mục đích khác nhau.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại chì (Pb) và cadmium (Cd) có nhiệt nóng chảy khá thấp nên được sử dụng làm dây chảy trong cầu chì.",
+          "b": "Kim loại tungsten (W) có độ bền nhiệt và nhiệt độ nóng chảy rất cao nên được sử dụng làm dây tóc bóng đèn, thiết bị sưởi.",
+          "c": "Do có tính dẻo và độ cứng phù hợp nên nhôm (Al) thường được gia công làm vật liệu như khung cửa, khung thiết bị.",
+          "d": "Do kim loại magnesium (Mg) có khối lượng riêng là 1,735 g/cm3 nên được dùng để chế tạo các hợp kim nặng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 14,
+        "question": "Mỗi phát biểu sau là đúng hay sai khi nói về tính chất của kim loại?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tử kim loại thường có 1, 2 hoặc 3 electron ở lớp ngoài cùng.",
+          "b": "Các nhóm A bao gồm các nguyên tố s và nguyên tố p.",
+          "c": "Trong một chu kì, bán kính nguyên tử kim loại nhỏ hơn bán kính nguyên tử phi kim.",
+          "d": "Các kim loại thường có ánh kim do các electron tự do phản xạ ánh sáng nhìn thấy được."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Mỗi phát biểu sau là đúng hay sai khi nói về tính chất của kim loại?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính chất lí học do electron tự do gây ra gồm: tính dẻo, ánh kim, độ dẫn điện, tính cứng.",
+          "b": "Trong nhóm IA tính kim loại tăng dần từ Cs đến Li.",
+          "c": "Ở điều kiện thường tất cả kim loại đều là chất rắn.",
+          "d": "Chromium là kim loại cứng nhất, Hg là kim loại có nhiệt độ nóng chảy thấp nhất."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Ở môi trường trung tính, quá trình 2H2O + 2e -> H2 + 2OH– có giá trị o 2H O/(H 2OH )E 0,413 V−+ =− . Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Những kim loại M có thế điện cực chuẩn n o M /ME 0,413 V+ − đều khử được nước ở điều kiện thường.",
+          "b": "Sodium khử được nước theo phương trình hoá học: 2Na + 2H2O -> 2NaOH + H2 nên o Na /NaE 0,413 V+ − .",
+          "c": "Nước đóng vai trò là chất khử khi phản ứng với kim loại M (như Na, K) có thể điện cực chuẩn n o M /ME 0,413 V+ − .",
+          "d": "Khí hydrogen là sản phẩm khử của nước khi nước phản ứng với kim loại mạnh như Na, K."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thông thường, kim loại M hoạt động càng mạnh thì giá trị thế điện cực chuẩn của cặp oxi hoá – khử M2+/M càng âm.",
+          "b": "Kim loại M càng kém hoạt động thì giá trị thế điện cực chuẩn của cặp oxi hoá – khử M2+/M càng dương.",
+          "c": "Trong cặp oxi hoá – khử 2H2O/(H2 + 2OH–) thì H2O là dạng khử, H2 là dạng oxi hoá.",
+          "d": "Magnesium là kim loại có độ hoạt động hoá học mạnh hơn nhôm (aluminium), giá trị thế điện cực chuẩn của cặp Mg2+/Mg âm hơn giá trị thế điện cực chuẩn của cặp Al3+/Al."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 18,
+        "question": "Thả một đinh sắt nặng m1 gam đã được đánh sạch bề mặt vào cốc chứa dung dịch copper(II) sulfate màu xanh. Sau một thời gian thấy toàn bộ lượng đồng sinh ra đã bám vào “đinh sắt” (thực chất là phần đinh sắt chưa phản ứng). Lấy “đinh sắt” ra khỏi cốc dung dịch, sấy khô, đem cân được m2 gam. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng diễn ra là: 2Fe(s) + 3Cu2+(aq) -> 2Fe3+(aq) + 3Cu(s).",
+          "b": "Màu xanh của dung dịch copper(II) sulfate nhạt dần.",
+          "c": "So sánh, thu được kết quả m2 < m1.",
+          "d": "Nếu thay đinh sắt ban đầu bằng thanh kẽm thì màu xanh của dung dịch không thay đổi."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 19,
+        "question": "Cho một ít bột nhôm vào muỗng đốt hoá chất rồi đốt trên ngọn lửa đèn cồn. Khi một phần bột nhôm trong muỗng cháy đỏ thì đưa nhanh muỗng vào bình chứa oxygen dư. Bột nhôm cháy nhanh và phát ra ánh sáng màu trắng rất mạnh, tạo thành hợp chất A. Mỗi phát biểu dưới đây đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhôm bị khử tạo thành hợp chất A.",
+          "b": "Số oxi hoá của nhôm trong hợp chất A là +3.",
+          "c": "Biến thiên enthalpy chuẩn của phản ứng giữa nhôm và oxygen có giá trị âm ( o r 298H0 ).",
+          "d": "Phản ứng trên liên quan đến 2 cặp oxi hoá – khử là Al3+/Al và O2/2O2–."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Cho 3 thí nghiệm sau: - Thí nghiệm 1: Cho một mẩu sodium vào nước đã thêm vài giọt dung dịch phenolphthalein. - Thí nghiệm 2: Cho một mẩu kẽm vào dung dịch hydrochloric acid loãng. - Thí nghiệm 3: Cho một mẩu đồng vào dung dịch sulfuric acid đặc. Mỗi phát biểu dưới đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại bị oxi hoá trong cả ba thí nghiệm trên.",
+          "b": "Cả ba dung dịch đều đổi màu trong quá trình phản ứng.",
+          "c": "Thí nghiệm 3 có sinh ra khí Z. Tỉ khối hơi của khí Z so với khí X thoát ra ở thí nghiệm l là 32.",
+          "d": "Tổng hệ số tối giản của các chất trong phương trình hoá học ở thí nghiệm 3 là 6."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 21,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1. Cho vào 3 ống nghiệm, mỗi ống 2 mL dung dịch H2SO4 0,5 M. Bước 2. Cho 3 lá kim loại có kích thước như nhau gồm lá nhôm (Al) đã làm sạch lớp bề mặt vào ống nghiệm (1), lá sắt (iron, Fe) vào ống nghiệm (2) và lá đồng (Cu) vào ống nghiệm (3). Biết: o Al /AlE 1,676 V+ =− ; o Fe /FeE 0,44 V+ =− ; o Cu /CuE 0,34 V+ =+ .",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở bước 2, ở cả ba ống nghiệm đều có khí thoát ra.",
+          "b": "Tốc độ thoát khỉ ở ống (1) nhanh hơn ống (2).",
+          "c": "Nếu thay H2SO4 loãng bằng H2SO4 đặc thì hiện tượng ở bước 2 sẽ không đổi.",
+          "d": "Ở bước 2, nếu thêm tiếp 2 mL dung dịch H2SO4 0,5 M vào cả 3 ống thì tốc độ thoát khí ở cả ba ống sẽ tăng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 22,
+        "question": "Đồng (Cu) là kim loại có tính khử yếu, không tan trong dung dịch H2SO4 loãng, nhưng tan được trong dung dịch H2SO4 đặc, nóng hoặc trong trong dung dịch H2SO4 loãng khi có mặt của O2 ngay ở nhiệt độ thường theo phương trình hoá học sau: Cu + 2H2SO4 đặc, nóng -> CuSO4 + SO2 + 2H2O (1) 2Cu + 2H2SO4 + O2 -> 2CuSO4 + 2H2O (2)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong hai phản ứng trên, H2SO4 đều đóng vai trò là chất oxi hoá.",
+          "b": "Cùng một lượng CuSO4 tạo ra thì phản ứng (1) tiêu tốn H2SO4 nhiều hơn phản ứng (2).",
+          "c": "Do có giá trị thế điện cực chuẩn dương nên Cu tác dụng được với dung dịch H2SO4 loãng ở (2).",
+          "d": "Từ phản ứng (2) chứng tỏ oo Cu /Cu O 4H /2H OEE+++ ."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Kim loại magnesium có khối lượng riêng là 1,74 g/cm3. Kim loại này phản ứng chậm với nước ở nhiệt độ thường tạo ra anion OH– và khí H2, phản ứng nhanh với sulfuric acid loãng và làm nhạt màu dung dịch copper(II) sulfate. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Những hợp kim mà magnesium đóng vai trò kim loại cơ bản là những hợp kim nặng.",
+          "b": "Giá trị thế điện cực chuẩn của Mg2+/Mg lớn hơn 0 V.",
+          "c": "Trong môi trường trung tính, có bán phản ứng: 2H2O + 2e   H2 + 2OH– với o 2H O/2OH HE 0,413 V−+ =− .",
+          "d": "Giá trị thế điện cực chuẩn của Cu2+/Cu lớn hơn giá trị thế điện cực chuẩn của Mg2+/Mg."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Sắt (Fe) có số hiệu nguyên tử là 26. Trong vỏ Trái Đất, sắt là nguyên tố kim loại phổ biến thứ 2 (sau nhôm). Ứng dụng chủ yếu của sắt là để tạo ra các hợp kim thép dùng trong xây dựng và chế tạo.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở trạng thái cơ bản, nguyên từ Fe có 6 electron ở lớp ngoài cùng.",
+          "b": "Trong vỏ Trái Đất, sắt tồn tại ở dạng hợp chất chủ yếu trong các quặng.",
+          "c": "Trong hợp chất, số oxi hoá của sắt chủ yếu là +2 và +3.",
+          "d": "Kim loại sắt tác dụng với chlorine dư tạo ra sản phẩm là FeCl2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Nhôm (Al) là kim loại phổ biến nhất trong vỏ Trái Đất. Nhôm được sử dụng để chế tạo hợp kim nhẹ, bền, được dùng trong kĩ thuật hàng không, trong xây dựng và làm nội thất. Nhôm có số hiệu nguyên tử là 13 và o Al /AlE 1,676 V+ =− .",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhôm và đồ vật làm bằng nhôm dễ bị ăn mòn trong không khí ẩm.",
+          "b": "Ở trạng thái cơ bản, nguyên tử Al có 1 electron ở lớp ngoài cùng.",
+          "c": "Nhôm phản ứng được với nước ngay ở điều kiện chuẩn.",
+          "d": "Nhôm có tính khử mạnh hơn Mg (biết o Mg /MgE 2,356 V+ =− )."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại sắt cháy trong khí chlorine (dư) chỉ tạo một muối.",
+          "b": "Kim loại nhôm có thể tan trong dung dịch kiềm.",
+          "c": "Nhúng thanh Zn vào dung dịch CuSO4 thì khối lượng thanh Zn tăng.",
+          "d": "Kim loại Al, Fe đều không tan trong dung dịch H2SO4 đặc, nguội."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 27,
+        "question": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở điều kiện thường, các kim loại đều có khối lượng riêng lớn hơn khối lượng riêng của nước.",
+          "b": "Tính chất hoá học đặc trưng của kim loại là tính khử.",
+          "c": "Các kim loại đều chỉ có một số oxi hoá duy nhất trong các hợp chất.",
+          "d": "Ở điều kiện thường, tất cả các kim loại đều ở trạng thái rắn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại Al, Fe, Cr đều tan tốt trong dung dịch HNO3 đặc, nguội.",
+          "b": "W là kim loại cứng nhất, Cr là kim loại có nhiệt độ nóng chảy cao nhất.",
+          "c": "Các kim loại Al, Fe đều không tan trong dung dịch H2SO4 loãng, nguội.",
+          "d": "oo Ag /Ag 2H /HEE++ nên Ag không tan trong dung dịch HCl 1 M dư."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Cho các phản ứng: Cu(s) + 2AgNO3(aq) -> Cu(NO3)2(aq) + 2Ag(s) (1) Fe(s) + Cu(NO3)2(aq) -> Fe(NO3)2(aq) + Cu(s) (2)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính oxi hoá của Fe2+ > Cu2+ > Ag+.",
+          "b": "Tính khử của kim loại Fe > Cu > Ag.",
+          "c": "Kim loại Fe oxi hoá được Cu2+ thành kim loại Cu.",
+          "d": "Ion Ag+ khử được kim loại Cu thành ion Cu2+."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 30,
+        "question": "Cho phản ứng hoá học: Cu + 2Ag+ -> Cu2+ + 2Ag.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tử Cu bị ion Ag+ oxi hoá thành ion Cu2+.",
+          "b": "Ion Cu2+ có tính oxi hoá mạnh hơn ion Ag+.",
+          "c": "Thế điện cực chuẩn của cặp Cu2+/Cu lớn hơn của cặp Ag+/Ag.",
+          "d": "Nguyên tử Cu là chất khử, ion Ag+ là chất oxi hoá."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 31,
+        "question": "Cho phản ứng hoá học: Sn2+ + 2Fe3+ -> Sn4+ + 2Fe2+.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ion Fe3+ bị ion Sn2+ khử thành ion Fe2+.",
+          "b": "Thế điện cực chuẩn của cặp Sn4+/Sn2+ lớn hơn của cặp Fe3+/Fe2+.",
+          "c": "Ion Sn4+ có tính oxi hoá mạnh hơn ion Fe3+.",
+          "d": "Ion Sn2+ là chất oxi hoá, ion Fe3+ là chất khử."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 32,
+        "question": "Cho 0,04 mol Fe vào 200 mL dung dịch hỗn hợp gồm có AgNO3 1 M và Cu(NO3)2 0,5 M, khuấy đều tới khi phản ứng xảy ra hoàn toàn thu được chất rắn A và dung dịch B.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thứ tự tính oxi hoá trong các phản ứng trên ta có: Ag+ < Cu2+ < Fe2+.",
+          "b": "Chất rắn A gồm 2 kim loại Ag và Cu.",
+          "c": "Khối lượng Ag có trong A là 2,16 gam.",
+          "d": "Nồng độ mol của dung dịch muối Fe(NO3)2 và Cu(NO3)2 lần lượt là 0,35 M và 0,2 M."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 33,
+        "question": "Cho thế điện cực chuẩn của một số cặp oxi hoá – khử ở bảng sau: Cặp oxi hóa – khử Na+/Na Zn2+/Zn Fe2+/Fe 2H+/H2 Cu2+/Cu Fe3+/Fe2+ Ag+/Ag o oxh/kE (V) –2,713 –0,763 –0,440 0,00 +0,340 +0,771 +0,799",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại Na, Fe, Zn đều tan được trong dung dịch HCl 1 M.",
+          "b": "Kim loại Cu khử được các ion Fe3+, Ag+, Zn2+ trong dung dịch thành kim loại.",
+          "c": "Trong dung dịch HCl 1 M, ion H+ oxi hoá được kim loại Fe thành Fe3+.",
+          "d": "Ở điều kiện chuẩn, tính khử của Na > Cu > Ag > Fe2+."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 34,
+        "question": "Cho các cặp oxi hoá – khử và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử 2H+/H2 Cu2+/Cu Fe2+/Fe Ag+/Ag Thế điện cực chuẩn, V 0 +0,34 –0,44 +0,799",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính oxi hoá tăng dần theo thứ tự Ag+, Cu2+, H+; Fe2+.",
+          "b": "Kim loại Fe khử được các ion H+; Cu2+; Ag+.",
+          "c": "Tính khử giảm dần theo thứ tự Fe; H2; Cu; Ag.",
+          "d": "Kim loại Cu khử được các ion H+; Fe2+."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 35,
+        "question": "Cho các cặp oxi hoá – khử và thế điện cực chuẩn tương ứng: Cặp oxi hóa – khử Sn2+/Sn Mg2+/Mg H2O/H2, OH– Hg2+/Hg Thế điện cực chuẩn, V –0,137 –2,356 –0,414 +0,853 Xét ở điều kiện chuẩn:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính oxi hoá tăng dần theo thứ tự Mg2+; Sn2+; Hg2+.",
+          "b": "Kim loại Mg tác dụng được với nước.",
+          "c": "Tính khử giảm dần theo thứ tự Sn; Mg; Hg.",
+          "d": "Kim loại Sn khử được các ion Mg2+; Hg2+."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Tổng số electron trên phân lớp 3d và 4s của nguyên tử nguyên tố Fe (Z = 26) ở trạng thái cơ bản là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "8"
+      },
+      {
+        "id": 2,
+        "question": "Cho các tính chất sau: (1) tính dẫn điện; (2) tính cứng; (3) tính dẫn nhiệt; (4) tính dẻo; (5) tính ánh kim. Số tính chất vật lí chung của kim loại là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Kim loại nhôm (Al) có một số tính chất: màu trắng bạc (1), dẫn điện tốt (2), tan trong dung dịch acid (3), kim loại nhẹ (4), độ cứng thấp (5), dễ bị oxi hoá bởi oxi trong không khí (6). Trong các tính chất trên, có bao nhiêu tính chất thuộc loại tính chất vật lí của nhôm?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Cho khối lượng riêng của một số kim loại sau Li (0,53 g/cm3), Na (0,97 g/cm3), Al (2,70 g/cm3), Fe (7,87 g/cm3), Cu (8,94 g/cm3), K (0,86 g/cm3), Mg (1,74 g/cm3). Hãy cho biết trong các kim loại trên có bao nhiêu kim loại thuộc loại kim loại nhẹ?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phát biểu sau về tinh thể kim loại M: (1) Trong tinh thể kim loại M có các cation Mn+ và các electron hoá trị tự do. (2) Trong tinh thể kim loại M có các electron hoá trị tự do chuyển động. (3) Các cation Mn+ chuyển động tự do trong mạng tinh thể kim loại. (4) Lực hút giữa cation Mn+ và electron hoá trị tự do trong tinh thể kim loại M phụ thuộc vào độ âm điện của kim loại M. (5) Tinh thể kim loại M trung hoà về điện. (6) Trong tinh thể kim loại M, các cation Mn+ và electron hoá trị tự do được phân bố theo trật tự nhất định. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Cho các phát biểu sau: (1) Nguyên tử của các nguyên tố kim loại thường có từ 1 electron đến 3 electron ở lớp electron ngoài cùng. (2) Tất cả các nguyên tố nhóm B đều là kim loại. (3) Ở trạng thái rắn, đơn chất kim loại có cấu tạo tinh thể. (4) Các kim loại đều có bán kính nguyên tử nhỏ hơn bán kính nguyên tử các phi kim thuộc cùng một chu kì. (5) Liên kết kim loại được hình thành do lực hút tĩnh điện giữa các electron tự do với các ion dương kim loại trong mạng tinh thể kim loại. Số phát biểu đúng là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 7,
+        "question": "Cho các nhận định sau: (1) Các kim loại thuộc nhóm IA và IIA bao gồm các nguyên tố s. (2) Nguyên tử của hầu hết các kim loại có từ 1 đến 3 electron ở lớp ngoài cùng. (3) Nguyên tử kim loại dễ nhường electron hơn so với các nguyên tử phi kim. (4) Trong mạng tinh thể kim loại, các electron chuyển động tự do theo nhiều hướng. Có bao nhiêu nhận định là đúng?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 8,
+        "question": "Cho các kim loại: Mg, Al, Zn, Fe. Có bao nhiêu kim loại đã cho tác dụng được với cả ba dung dịch: H2SO4 loãng, CuSO4 và H2SO4 (đặc, nguội)?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 9,
+        "question": "Trong các kim loại Na, Ca, K, Al, Fe, Cu và Zn, số kim loại tan tốt trong dung dịch KOH là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 10,
+        "question": "Cho các kim loại: Al, Cu, Na, Au, Ag, Mg. Có bao nhiêu kim loại tan được trong dung dịch HCl?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 11,
+        "question": "Cho các cặp oxi hoá – khử: Ag+/Ag; Al3+/Al; Au3+/Au; Cu2+/Cu; Fe2+/Fe; K+/K; Mg2+/Mg; Na+/Na, Pt2+/Pt; Zn2+/Zn và Pb2+/Pb. Có bao nhiêu cặp oxi hoá – khử có giá trị thế điện cực chuẩn lớn hơn 0 V?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 12,
+        "question": "Cho các thí nghiệm sau: (a) Cho kẽm (zinc) vào dung dịch tin(II) sulfate. (b) Cho sắt (iron) vào dung dịch magnesium nitrate. (c) Cho chì (lead) vào dung dịch hydrochloric acid. (d) Cho chì vào dung dịch zinc chloride. e) Cho đồng (copper) vào nước. Số phản ứng hóa học xảy ra ở điều kiện chuẩn là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 13,
+        "question": "Cho các thí nghiệm sau: (a) Kim loại đồng nhúng trong dung dịch zinc sulfate. (b) Kim loại kẽm nhúng trong dung dịch silver nitrate. (c) Thả một mẩu sodium vào dung dịch copper(II) sulfate. (d) Rắc bột lưu huỳnh lên phần thuỷ ngân chảy ra từ nhiệt kế bị vỡ. e) Thả một mẩu magnesium nóng đỏ vào nước. Số phản ứng hóa học xảy ra ở điều kiện chuẩn là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 14,
+        "question": "Phản ứng 2Al(s) + Fe2O3(s) -> Al2O3(s) + 2Fe(s) là phản ứng toả nhiệt lớn nên hh gồm bột Al và Fe2O3 (hỗn hợp tecmit) được ứng dụng để hàn đường ray. Tính biến thiên enthalpy chuẩn ( o r 298H ) của phản ứng trên. Biết: o1 f 298 2 3H (Al O ) 1 676,00 kJ.mol− =− ; o1 f 298 2 3H (Fe O ) 825,50 kJ.mol− =− . (Làm tròn kết quả đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "-851"
+      },
+      {
+        "id": 15,
+        "question": "Cho thế điện cực chuẩn của một số cặp oxi hoá – khử ở bảng sau: Cặp oxi hóa – khử Cu2+/Cu Ni2+/Ni Zn2+/Zn Fe2+/Fe Mg2+/Mg Fe3+/Fe2+ Ag+/Ag o oxh/kE (V) +0,340 –0,26 –0,73 –0,440 –2,36 +0,771 +0,799 Hãy cho biết trong số các kim loại Fe, Cu, Mg, Ag, Zn, Ni, Ag, có bao nhiêu kim loại tác dụng được với dung dịch Fe(NO3)3 ở điều kiện chuẩn?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      }
+    ]
+  }
+}

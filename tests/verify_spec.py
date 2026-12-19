@@ -274,10 +274,19 @@ def test_tl09_to_tl13_quiz_engine() -> None:
             f"Trường lesson_id trong quizzes/{expected_filename} phải khớp 1-1 với '{q_id}'.",
         )
         if not q_id.startswith("_demo"):
+            exact_ok = q_id in valid_hoa12_ids
+            prefix_ok = any(q_id.startswith(f"{lid}_") for lid in valid_hoa12_ids)
             assert_true(
-                q_id in valid_hoa12_ids,
+                exact_ok or prefix_ok,
                 f"lesson_id '{q_id}' trong quizzes/index.json không khớp với bất kỳ bài học nào trong hoa12.json.",
             )
+        for lst in quiz_payload.get("parts", {}).values():
+            if not isinstance(lst, list):
+                continue
+            for q in lst:
+                img_rel = q.get("image")
+                if img_rel:
+                    assert_true((ROOT / img_rel).is_file(), f"Thiếu ảnh '{img_rel}' trong quizzes/{expected_filename}.")
 
     demo_exam = json.loads(demo_exam_path.read_text(encoding="utf-8"))
     assert_true(demo_exam.get("mode") == "exam" and demo_exam.get("scoring_mode") == "bgd", "_demo.json phải ở mode='exam', scoring_mode='bgd'.")

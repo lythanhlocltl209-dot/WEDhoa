@@ -1,0 +1,366 @@
+{
+  "lesson_id": "c6_213",
+  "section": "c6",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 01",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Đã kiểm tra Python (p3 q1: 31,0; p3 q5: 0,27; p3 q6: 2,91). Đã gắn đúng ảnh c6_213_p3_q3.png (tinh chế đồng) cho PHẦN II Câu 3; xoá ảnh gắn trùng ở PHẦN I/III Câu 3.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Phát biểu nào sau đây về tinh thể kim loại là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Chứa các cation kim loại và các electron hoá trị. Chúng cùng chuyển động tự do trong tinh thể.",
+          "B": "Chứa các cation kim loại và nguyên tử kim loại có tương tác tĩnh điện với nhau.",
+          "C": "Chứa các cation kim loại sắp xếp theo trật tự nhất định và các electron hoá trị chuyển động tự do.",
+          "D": "Bao gồm các cation kim loại và electron hoá trị tự do. Giữa chúng hình thành liên kết ion giúp tinh thể kim loại có cấu trúc bền vững."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Lực liên kết kim loại gây ra bởi",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tương tác tình điện giữa cation kim loại và electron hoá trị tự do trong tinh thể.",
+          "B": "sự góp chung các electron hoá trị giữa các nguyên tử kim loại trong tinh thể.",
+          "C": "tương tác van der Waals giữa các nguyên tử kim loại trong tinh thể.",
+          "D": "sự hình thành liên kết cho - nhận giữa các nguyên tử kim loại trong tinh thể."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Tính chất vật lí chung của kim loại được quyết định bởi",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "bán kính nguyên tử kim loại.",
+          "B": "các electron hoá trị tự do trong tinh thể kim loại.",
+          "C": "kiểu tinh thể kim loại.",
+          "D": "độ âm điện của nguyên tử kim loại."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Hai kim loại thường được dùng làm dây dẫn điện là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "đồng và nhôm.",
+          "B": "đồng và tungsten.",
+          "C": "nhôm và sắt.",
+          "D": "kẽm và nhôm."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "question": "Trong môi trường cỏ pH = 7, các kim loại tan trong nước thường có giá trị thế điện cực chuẩn",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "lớn hơn -0,413 V.",
+          "B": "nhỏ hơn -0,413 V.",
+          "C": "lớn hơn -0,826 V.",
+          "D": "nhỏ hơn -0,826 V."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Trong quá trình tái chế kim loại, ở công đoạn phân loại phế liệu, có thể dùng nam châm lớn để tách riêng phế liệu",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhôm.",
+          "B": "thép.",
+          "C": "đồng.",
+          "D": "kẽm."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Xỉ xuất hiện trong quá trình tách kim loại, luyện kim và tinh luyện để tái chế kim loại. Xỉ là hỗn hợp nhiều chất, hỗn hợp này thường",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "có khối lượng riêng nhỏ hơn so với khối lượng riêng của kim loại cần tách hoặc cần tái chế.",
+          "B": "dễ chảy lỏng.",
+          "C": "dễ bay hơi.",
+          "D": "có nhiều độc tính nên cần phải được chôn lấp sau khi được tháo ra khỏi lò."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Hợp kim là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "vật liệu kim loại thu được sau khi làm nóng chảy hỗn hợp gồm kim loại cơ bản và một sổ kim loại khác hoặc phi kim.",
+          "B": "vật liệu kim loại có chứa kim loại cơ bản và một số kim loại khác hoặc phi kim.",
+          "C": "là hỗn hợp kim loại nóng chảy, để nguội.",
+          "D": "là hỗn hợp kim loại và phi kim nóng chảy, để nguội."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Kim loại cơ bản trong dural và thép 304 lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhôm và magnesium.",
+          "B": "nhôm và sắt.",
+          "C": "magnesium và sắt.",
+          "D": "kẽm và sắt."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Thành phần quan trọng của inox là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sắt, chromium, carbon.",
+          "B": "nhôm, magnesium.",
+          "C": "đồng, kèm.",
+          "D": "sắt, magnesium, carbon."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "Sự ăn mòn kim loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "là sự phá hủy kim loại hoặc họp kim do các chất điện li trong môi trường.",
+          "B": "chính là sự ăn mòn điện hoá.",
+          "C": "diễn ra trong dung dịch chất điện li.",
+          "D": "là sự phá huỷ kim loại hoặc hợp kim do tác dụng của các chất trong môi trường, trong đó kim loại bị oxi hoá."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Phát biểu nào dưới đây là không đúng về chống ăn mòn kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phủ lên bề mặt của kim loại một lớp sơn, dầu, mỡ, chất dẻo hoặc tráng, mạ băng một kim loại khác là những các cách chông ăn mòn kim loại theo phương pháp phủ bề mặt.",
+          "B": "Nối kim loại cần bảo vệ với một kim loại hoạt động hoá học mạnh hơn là cách chống ăn mòn kim loại theo phương pháp điện hoá.",
+          "C": "Quấn một dây kẽm quanh đinh sắt là cách để chống ăn mòn kẽm trong môi trường có chất điện li.",
+          "D": "Để tránh ăn mòn đồ trang sức bằng Ag thì người ta thường phải đánh sách hoặc rửa sạch trong xà phòng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Ở phản ứng tách kim loại từ zinc oxide bằng phương pháp nhiệt luyện tạo ra",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "kẽm ở thể hơi.",
+          "B": "kẽm và hơi nước.",
+          "C": "kẽm ở thể rắn.",
+          "D": "hợp kim của zinc và carbon."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Phát biểu nào sau đây là đúng khi nói về phương pháp tách kim loại ra khỏi hợp chất của chúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kim loại Cu được tách ra khỏi tinh thể CuSO4 nhờ phản ứng với kim loại Fe.",
+          "B": "Kim loại Zn được tách ra khỏi ZnO bằng phương pháp nhiệt luyện.",
+          "C": "Kim loại Mg được tách ra khỏi dung dịch MgCl2 bằng phương pháp điện phân.",
+          "D": "Kim loại Al được tách ra khỏi A12O3 bởi CO bằng phương pháp nhiệt luyện."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây là không đúng về điều kiện xảy ra ăn mòn điện hoá?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Hai điện cực phải tiếp xúc trực tiếp hoặc thông qua dây dẫn.",
+          "B": "Hai điện cực cùng tiếp xúc với dung dịch chất điện li.",
+          "C": "Hai điện cực phải là hai kim loại khác loại.",
+          "D": "Thiếu một trong các điều kiện về điện cực, tiếp xúc, chất điện li sẽ không xảy ra ăn mòn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Trong lò luyện gang có phàn ứng sau: Fe2O3 + 3CO -> 2Fe + 3CO2 Để tăng hiệu suất phản ứng, có thể sử dụng các biện pháp nào sau đây ?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tăng diện tích bề mặt Fe2O3.",
+          "B": "Tăng lượng khí CO, giảm lượng khí CO2.",
+          "C": "Giảm áp suất chung của hệ phản ứng.",
+          "D": "Tăng áp suất chung của hệ phản ứng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Tách kim loại kẽm bởi carbon được thực hiện trên 900 °C theo phàn ứng: ZnO + C Zn + CO. Phát biểu nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ZnO đóng vai trò là chất khử trong phản ứng hoá học trên.",
+          "B": "Phản ứng xảy ra ở nhiệt độ rất cao, tạo ra kẽm ở dạng hơi.",
+          "C": "O2 được thêm vào để làm giảm nồng độ co giúp cân bằng dịch chuyển sang chiều thuận.",
+          "D": "Phương pháp này còn được dùng để tách kim loại Al khỏi hợp chất A12O3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Các tấm tôn (thép mạ kẽm) lợp nhà thường bị gỉ sét nhanh hơn tại các vị trí cố định bằng đinh thép. Nguyên nhân của hiện tượng này là do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "việc đóng đinh tạo điều kiện cho nước mưa tiếp xúc với các kim loại trong tấm tôn.",
+          "B": "đinh thép đóng vai trò như anode làm cho việc ăn mòn diễn ra nhanh hơn.",
+          "C": "do trong đinh thép có carbon, đóng vai trò như cathode thúc đẩy quá trình ăn mòn.",
+          "D": "do chất lượng thép của đinh và trong tấm tôn là không đồng nhất."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Kim loại magnesium có khối lượng riêng là 1,74 g.cm-3. Kim loại này phản ứng chậm với nước ở nhiệt độ thường tạo ra anion OH- và khí H2, phản ứng nhanh với sulfuric acid loãng và làm nhạt màu dung dịch copper(II) sulfate. Mỗi phát biểu sau đây là đúng hay sai ?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Những hợp kim mà magnesium đóng vai trò kim loại cơ bản là những hợp kim nặng.",
+          "b": "Giá trị thế điện cực chuẩn của Mg2+/Mg lớn hơn 0 V.",
+          "c": "Trong môi trường trung tính, có: 2H2O + 2e H2 + 2OH- với 222 /2 0,413H O OH HEV−+ =−",
+          "d": "Giá trị thế điện cực chuẩn của Cu2+/Cu lớn hơn giá trị thế điện cực chuẩn của Mg2+/Mg."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Cho lá kim loại kẽm (zinc) và ống nghiệm chứa lượng dư dung dịch copper(II) sulfate màu xanh, thấy: - Màu xanh của dung dịch nhạt dần. - Có hiện tượng sủi bọt khí quanh lá kim loại. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính oxi hoá của Zn2+ mạnh hơn tính oxi hoá của Cu2+.",
+          "b": "Trong ống nghiệm có diễn ra quá trình ăn mòn điện hoá.",
+          "c": "Muối ZnSO4 không tan trong nước.",
+          "d": "Trong ống nghiệm có diễn ra quá trình các ion H+ nhận electron."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Hình bên minh hoạ quá trình tinh chế đồng bằng phương pháp điện phân. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": "quizzes/images/c6_213_p3_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Thanh A là đồng nguyên chất, thanh B là đồng chứa tạp chất.",
+          "b": "C là dung dịch CuSO4.",
+          "c": "D là đồng tinh khiết.",
+          "d": "Thanh đồng B nổi vào cực âm của nguồn điện."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Trong vỏ Trái đất, sắt và nhôm là hai nguyên tố kim loại có hàm lượng cao hơn so với các nguyên tố kim loại khác. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sắt hoặc nhôm đều được sử dụng với vai trò là kim loại cơ bản trong sản xuất các hợp kim nặng.",
+          "b": "Từ quặng bauxite sẽ tách được sắt bằng phương pháp nhiệt luyện, từ quặng hematite sẽ tách được nhôm bằng phương pháp điện phân.",
+          "c": "Khi tráng một lớp kẽm lên đinh thép sẽ hạn chế được sự ăn mòn sắt trong thép theo phương pháp điện hoá.",
+          "d": "Nhiệt độ cần để tái chế thép cao hơn nhiệt độ cần để tái chế nhôm. A B C D"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho quá trình sau: 4Al(s) + 3O2(g) -> 2A12O3(S) 298 3351, 4rH kJ =− Lượng nhiệt toả ra khi 1 gam nhôm bị oxi hoá hoàn toàn ở điều kiện chuẩn là bao nhiêu kJ? Làm tròn kết quà đến hàng phần mười. Đáp án:……………..",
+        "image": null,
+        "table_html": null,
+        "answer": "31,0"
+      },
+      {
+        "id": 2,
+        "question": "Cho các kim loại Ag, Al, Au, Cu, Cr, Fe, Mg, Pt, Zn. Có bao nhiêu kim loại phản ứng được với dung dịch sulfuric acid đặc, nguội ? Đáp án:……………..",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Cho các cặp oxi hoá - khử: Ag+/Ag, Al3+/Al, Au3+/Au, Cu2+/Cu, Fe2+/Fe, K+/K, Mg2+/Mg, Na+/Na, Pt2+/Pt, Zn2+/Zn và Pb2+/Pb. Có bao nhiêu cặp oxi hoá - khử có giá trị thế điện cực chuẩn lớn hơn 0 V? Đáp án:……………..",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Có bao nhiêu trường hợp xảy ra ăn mòn điện hoá trong các quá trình sau? (a) Vỏ tàu bằng thép có gắn các khối kẽm, neo đậu tại một cảng biển. (b) Vật dụng bằng bạc bị sẫm màu khi tiếp xúc với không khí có lẫn H2S. (c) Tấm tôn trầy xước trên mái nhà tiếp xúc với nước mưa. (d) Hợp kim Na - K nóng đỏ, bốc cháy khi tiếp xúc với khí chlorine. (e) Một cổ vật làm bằng đồng thau (hợp kim Cu - Zn) chìm trong nước biển. (g) Dây chảy cầu chì làm bằng hợp kim Pb - Sn đứt khi cường độ dòng điện tăng đột ngột. Đáp án:……………..",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Trong quá trình sản xuất nhôm bằng phương pháp điện phân nóng chảy aluminium oxide, điện cực dương bằng than chì bị ăn mòn liên tục do phản ứng giữa carbon và oxygen tạo thành hỗn hợp khí O2, CO, CO2. Giả sử các khí trong hỗn hợp trên có tỉ lệ mol bằng nhau, các phản ứng xảy ra hoàn toàn, mỗi kg nhôm sinh ra tương ứng với bao nhiêu kg than chì bị đốt cháy ở cực dương ? (Kết quả được làm tròn đến hàng phần trăm). Đáp án:……………..",
+        "image": null,
+        "table_html": null,
+        "answer": "0,27"
+      },
+      {
+        "id": 6,
+        "question": "Trong phòng thí nghiệm, có thể điều chế lượng nhỏ H2 và O2 bằng phương pháp điện phân nước. Một dòng điện 1,04 A đi qua dung dịch sulfuric acid loãng trong 6,00 phút trong một thiết bị điện phân. Tổng số mol H2 và O2 thu được là (a.10-3). Cho biết số mol electron đi qua hệ tính theo công thức n(e) với I là cường độ dòng điện (A), t là thời gian (giây), F = 96 500 (C mol-1) là số Faraday và biểu thức theo định luật Faraday là: AItm nF= Giá trị của a là bao nhiêu? (Kết quả được làm tròn đến hàng phần trăm). Đáp án:……………..",
+        "image": null,
+        "table_html": null,
+        "answer": "2,91"
+      }
+    ]
+  }
+}

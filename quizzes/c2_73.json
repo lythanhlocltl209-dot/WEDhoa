@@ -1,0 +1,361 @@
+{
+  "lesson_id": "c2_73",
+  "section": "c2",
+  "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 04",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Phát biểu nào sau đây đúng?",
+        "table_html": null,
+        "options": {
+          "A": "Saccharose cấu tạo từ hai đơn vị α-glucose qua liên kết α-1,2-glycoside.",
+          "B": "Mỗi đơn vị glucose trong phân tử cellulose có 3 nhóm hydroxy nên cellulose tác dụng với hỗn hợp HNO3 đặc và H2SO4 đặc.",
+          "C": "Glucose, maltose và saccharose đều có nhóm -OH hemiacetal.",
+          "D": "Tinh bột và cellulose đều có phản ứng màu với dung dịch iodine."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho khoảng 2 mL dung dịch NaOH 10% vào ống nghiệm. Sau đó, thêm khoảng 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ. Bước 2: Cho tiếp khoảng 3 mL dung dịch glucose 2% vào ống nghiệm và lắc đều ở nhiệt độ thường. Thí nghiệm trên chứng tỏ glucose có tính chất của",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Polyalcohol.",
+          "B": "Aldehyde.",
+          "C": "Carboxylic acid.",
+          "D": "Amine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Dung dịch glucose không có tính chất hoá học nào sau đây?",
+        "table_html": null,
+        "options": {
+          "A": "Phản ứng với Cu(OH)2.",
+          "B": "Phản ứng với nước bromine.",
+          "C": "Phản ứng thuỷ phân.",
+          "D": "Phản ứng với thuốc thử Tollens."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào sau đây đúng khi nói về cấu trúc của phân tử amylopectin?",
+        "table_html": null,
+        "options": {
+          "A": "Mạch không phân nhánh, xoắn lại thành hình lò xo.",
+          "B": "Các gốc α-glucose chỉ liên kết với nhau bằng liên kết α-1,4-glycoside.",
+          "C": "Mạch phân nhánh, có cả liên kết α-1,4-glycoside và α-1,6-glycoside.",
+          "D": "Chứa các gốc β-glucose liên kết bằng liên kết β-1,4-glycoside."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Công thức cấu tạo của đoạn mạch dưới đây mô tả cấu tạo của chất nào?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Amylose.",
+          "D": "Amylopectin."
+        },
+        "answer": "B",
+        "key_note": "Hình đoạn mạch trong PDF không được trích tự động; kiểm tra đối chiếu PDF gốc nếu cần."
+      },
+      {
+        "id": 6,
+        "question": "Polymer thiên nhiên X được sinh ra trong quá trình quang hợp của cây xanh. Ở nhiệt độ thường, X tạo với dung dịch iodine hợp chất có màu xanh tím. Polymer X là",
+        "table_html": null,
+        "options": {
+          "A": "tinh bột.",
+          "B": "cellulose.",
+          "C": "saccharose.",
+          "D": "glycogen."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Cho maltose có công thức cấu tạo như hình bên. Phát biểu nào sau đây về maltose là đúng?",
+        "image": "quizzes/images/c2_73_p1_q7.png",
+        "table_html": null,
+        "options": {
+          "A": "Được cấu tạo từ 1 đơn vị -glucose và 1 đơn vị -fructose.",
+          "B": "Có nhiều trong cây mía, hoa thốt nốt, củ cải đường.",
+          "C": "Không chứa nhóm -OH hemiacetal.",
+          "D": "Là chất rắn ở điều kiện thường."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Chất X trong hình bên là chất nào sau đây?",
+        "image": "quizzes/images/c2_73_p1_q8.png",
+        "table_html": null,
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Cellulose.",
+          "D": "Tinh bột."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Trong mật ong, carbohydrate có hàm lượng nhiều nhất (chiếm khoảng 40%) và làm cho mật ong có vị ngọt sắc là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "saccharose.",
+          "B": "cellulose.",
+          "C": "fructose.",
+          "D": "tinh bột."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Cho các chất: maltose, saccharose, glucose, fructose, ethyl formate, formic acid và acetic aldehyde. Trong các chất trên, có bao nhiêu chất vừa có khả năng tham gia phản ứng tráng bạc vừa có khả năng phản ứng với Cu(OH)2 ở điều kiện thường?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Chỉ số đường huyết (đóng vai trò quan trọng trong dự báo và điều trị bệnh tiểu đường). Chỉ số này liên quan đến chất nào sau đây có trong máu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Triglyceride.",
+          "B": "Glucose.",
+          "C": "Uric acid.",
+          "D": "Saccharose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Fructose có công thức phân tử C6H12O6. Tương tự glucose, fructose tồn tại đồng thời ở dạng mạch hở và dạng mạch vòng (α-fructose và β-fructose) chuyển hóa qua lại lẫn nhau như hình dưới: Cho các phát biểu sau: (1) Ở dạng mạch hở, phân tử fructose có năm nhóm hydroxy và một nhóm aldehyde. (2) Nhóm –OH ở vị trí số 2 trong fructose dạng mạch vòng gọi là –OH hemiketal. (3) Từ công thức cấu tạo ta thấy, fructose có tính chất của polyalcohol và ketone. (4) Fructose không có nhóm –CH=O, vì vậy fructose không bị oxi hóa bởi thuốc thử Tollens và bởi Cu(OH)2 trong môi trường kiềm. (5) Tương tự như glucose, fructose chủ yếu đóng vai trò cung cấp năng lượng cho tế bào. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Cấu tạo dạng mạch vòng của hai disaccharide: lactose và saccharose được biểu diễn như hình bên. Phát biểu nào sau đây không đúng?",
+        "image": "quizzes/images/c2_73_p2_q13.png",
+        "table_html": null,
+        "options": {
+          "A": "Liên kết giữa 2 đơn vị monosaccharide trong phân tử lactose và saccharose đều là liên kết 1,2-glycoside.",
+          "B": "Lactose và saccharose là đồng phân cấu tạo của nhau.",
+          "C": "Ở điều kiện thường, hai dung dịch lactose và saccharose đều hòa tan được Cu(OH)2 trong môi trường kiềm.",
+          "D": "Lactose và saccharose đều có khả năng tham gia phản ứng thủy phân trong môi trường acid."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "question": "Cho 1 mL dung dịch AgNO3 1% vào ống nghiệm, sau đó nhỏ từng giọt dung dịch NH3 cho đến khi kết tủa vừa xuất hiện lại tan hết. Thêm tiếp vào 1 mL dung dịch glucose 1%, đun nóng nhẹ, thấy thành ống nghiệm sáng bóng như gương. Vai trò của glucose trong thí nghiệm là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chất oxi hoá.",
+          "B": "acid.",
+          "C": "chất khử.",
+          "D": "base."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Carbohydrate là nhóm hợp chất hữu cơ quan trọng, đóng vai trò cung cấp năng lượng chủ yếu cho cơ thể và có nhiều trong các thực phẩm hằng ngày như tinh bột, saccharose, glucose… Xét các phát biểu sau: (a) Glucose và fructose không tham gia phản ứng thủy phân. (b) Có thể phân biệt glucose và fructose bằng nước bromine. (c) Amylopectin được cấu tạo từ các đơn vị α-glucose liên kết với nhau qua liên kết α-1,4-glycoside và α-1,6- glycoside, tạo cấu trúc mạch phân nhánh. (d) Phân tử saccharose có thể mở vòng tạo nhóm aldehyde, do đó có phản ứng với thuốc thử Tollens. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "4.",
+          "B": "2.",
+          "C": "3.",
+          "D": "1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Cho các thực phẩm: thịt bò, trứng, cơm, bánh mì, kẹo (đường mía), dầu ăn, mỡ heo, rau xà lách, dưa leo, chuối chín tự nhiên. Hỏi khi ăn riêng lẻ, có bao nhiêu thực phẩm nêu trên không làm tăng nhanh và rõ rệt nồng độ đường trong máu trong thời gian ngắn sau khi ăn?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "6.",
+          "C": "4.",
+          "D": "7."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Phát biểu nào sau đây không đúng khi nói về tinh bột và cellulose?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đều tạo ra từ quá trình quang hợp của cây xanh.",
+          "B": "Đều được tạo từ các đơn vị α-glucose.",
+          "C": "Đều thuộc loại polysaccharide.",
+          "D": "Đều bị thủy phân trong môi trường acid khi đun nóng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho các phát biểu sau về carbohydrate: (a) Glucose và saccharose đều là chất rắn có vị ngọt, dễ tan trong nước. (b) Tinh bột và cellulose đều là polysaccharide. (c) Trong dung dịch, glucose và saccharose đều hoà tan Cu(OH)2, tạo phức màu xanh lam. (d) Khi thuỷ phân hoàn toàn hỗn hợp gồm tinh bột và saccharose trong môi trường acid, chỉ thu được một loại monosaccharide duy nhất. (e) Khi đun nóng glucose (hoặc fructose) với dung dịch AgNO3 trong NH3 thu được Ag. (g) Glucose và saccharose đều có phản ứng với thuốc thử Tollens. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "5.",
+          "B": "6.",
+          "C": "4.",
+          "D": "3."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Fructose là loại monosaccharide phổ biến trong đời sống, fructose được tìm thấy trong mật ong, hoa, quả, và hầu hết các loại rau củ. Fructose tồn tại chủ yếu ở hai dạng mạch vòng là -fructose và -fructose. Các đồng phân dạng mạch vòng và mạch hở có thể chuyển hóa lẫn nhau như hình sau:",
+        "image": "quizzes/images/c2_73_p3_q1.png",
+        "table_html": null,
+        "items": {
+          "a": "Nhóm –OH (*) ở -fructose được gọi là nhóm –OH hemiacetal và –OH (**) ở -fructose được gọi là nhóm –OH hemiketal.",
+          "b": "Ở điều kiện thường hoặc khi đun nóng, fructose đều bị oxi hóa bởi Cu(OH)2 trong môi trường kiềm.",
+          "c": "Fructose có phản ứng tráng bạc do cả hai dạng -fructose và -fructose đều phản ứng trực tiếp với thuốc thử Tollens.",
+          "d": "Dạng -fructose và -fructose có sự khác nhau về hướng trong không gian của các nhóm liên kết ở vị trí C2."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Thí nghiệm thủy phân tinh bột trong phòng thí nghiệm được tiến hành theo các bước sau: • Bước 1: Cho khoảng 5 mL dung dịch hồ tinh bột 1%. Sau đó thêm khoảng 1 mL dung dịch HCl 1M vào lắc đều. • Bước 2: Đặt ống nghiệm trong cốc nước nóng, đun cách thủy trong vòng 10 phút. Sau đó để nguội. • Bước 3: Thêm từ từ NaHCO3 vào đến khi ngừng sủi bọt khí. • Bước 4: Cho 2 mL dung dịch thu được vào ống nghiệm chứa Cu(OH)2 (được điều chế bằng cách cho 0,5 mL dung dịch CuSO4 5% vào 2 mL dung dịch NaOH 10% lắc nhẹ). Sau đó đặt ống nghiệm trong cốc thủy tinh chứa nước nóng khoảng 5 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 2 nếu cho dung dịch iodine vào ống nghiệm thấy xuất hiện màu xanh tím chứng tỏ tinh bột chưa bị thủy phân.",
+          "b": "Sau bước 3 trong ống nghiệm xuất hiện kết tủa đỏ gạch do glucose khử Cu(OH)2/OH- thành Cu2O.",
+          "c": "Vai trò của NaHCO3 trong bước 3 là phản ứng với dung dịch HCl.",
+          "d": "Sản phẩm hữu cơ thu được sau bước 2 là α-glucose."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Glucose là loại đường monosaccharide phổ biến nhất và được sử dụng để tráng gương trong công nghiệp. Trong dung dịch, glucose tồn tại chủ yếu ở hai dạng mạch vòng và chuyển hóa lẫn nhau thông qua dạng mạch hở như hình sau:",
+        "image": "quizzes/images/c2_73_p4_q3.png",
+        "table_html": null,
+        "items": {
+          "a": "Khi phản ứng với Cu(OH)2/NaOH ở nhiệt độ thường và Cu(OH)2/NaOH đun nóng thì glucose đều bị oxi hóa.",
+          "b": "Để sản xuất 2400 tấm gương, kích thước 1 tấm gương 40 cm x 60 cm và có độ dày lớp bạc là 10-5 cm cần dung dịch chứa 524,5 gam glucose (biết khối lượng riêng của bạc là 10,49 g/cm3 với hiệu suất của phản ứng tráng gương là 96% và toàn bộ bạc sinh ra bám hết vào gương).",
+          "c": "Người bị bệnh tiểu đường thường có hàm lượng glucose trong máu cao hơn bình thường.",
+          "d": "Dạng -glucose và -glucose đều phản ứng trực tiếp với thuốc thử Tollens."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Cho carbohydrate X có cấu tạo như hình bên. Thủy phân hoàn toàn X, thu được Y. Chất Y có trong máu người trưởng thành, khỏe mạnh vào lúc đói với nồng độ khoảng 4,4 – 7,2 mmol/L (hay 80 – 130 mg/dL). Cho các phát biểu sau:",
+        "image": "quizzes/images/c2_73_p4_q4.png",
+        "table_html": null,
+        "items": {
+          "a": "X có công thức phân tử (C₆H₁₀O₅)ₙ, mỗi mắt xích của X chứa 5 nhóm – OH.",
+          "b": "Chất Y có phản ứng lên men tạo thành ethanol hoặc lactic acid.",
+          "c": "Chất X có khả năng phản ứng với methanol khi có mặt HCl khan làm xúc tác.",
+          "d": "Ethanol có thể được sản xuất từ carbohydrate X. Loại ethanol này được dùng để sản xuất xăng E5 (chứa 5% ethanol về thể tích). Lượng ethanol thu được từ 1 tấn mùn cưa (chứa 81% chất X, phần còn lại là chất trơ) có thể pha chế được 9200 lít xăng E5. Biết hiệu suất quá trình sản xuất ethanol từ X là 80% và ethanol có khối lượng riêng là 0,8 gam/mL."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Cho các phát biểu sau đây: (a) Glucose được gọi là đường nho do có nhiều trong quả nho chín. (b) Chất béo là diester của glycerol với acid béo. (c) Phân tử amylopectin có cấu trúc mạch phân nhánh. (d) Ở nhiệt độ thường, triolein ở trạng thái rắn. (e) Fructose có nhiều trong mật ong. (f) Tinh bột là một trong những lương thực cơ bản của con người. Số phát biểu đúng là",
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 2,
+        "question": "Cho các phát biểu sau về glucose và fructose: (a) Cả glucose và fructose đều là chất rắn, dễ tan trong nước, có vị ngọt. (b) Glucose có nhiều trong quả chín, fructose có nhiều trong mật ong. (c) Dạng vòng của glucose chứa nhóm -OH hemiketal và dạng vòng của fructose chứa nhóm -OH hemiacetal. (d) Glucose và fructose chuyển hóa qua lại lẫn nhau trong môi trường acid. (e) Cho glucose và fructose vào thuốc thử Tollens đều thu được sản phẩm như nhau. Số phát biểu đúng là",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Cho các phát biểu sau: (1) Glucose phản ứng với thuốc thử Tollens tạo ra gluconic acid. (2) Ở điều kiện thường, glucose và saccharose đều là những chất rắn, dễ tan trong nước. (3) Cellulose trinitrate là nguyên liệu để sản xuất tơ nhân tạo và chế tạo thuốc súng không khói. (4) Amylopectin trong tinh bột chỉ có các liên kết α-1,4-glycoside. (5) Saccharose bị hóa đen trong H2SO4 đặc. (6) Trong công nghiệp thực phẩm, saccharose được dùng để tạo ngọt cho bánh, kẹo, nước giải khát. Hãy sắp xếp các phát biểu đúng theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "table_html": null,
+        "answer": "256"
+      },
+      {
+        "id": 4,
+        "question": "Một nhóm học sinh tiến hành thí nghiệm thủy phân hoàn toàn tinh bột để điều chế glucose, sau đó thử tính chất của glucose bằng thuốc thử Fehling. Do quá trình xảy ra các hiện tượng không thể quan sát được nên để biết tiến trình của phản ứng thủy phân có thể sử dụng thêm iodine làm chất nhận biết. Các bước trong thí nghiệm này như sau : (1) Sau khoảng 20 phút, hút lấy 1 – 2 giọt dung dịch trong ống nghiệm (a) nhỏ vào ống nghiệm (b) để kiểm tra tiến trình thủy phân. (2) Cho vào ống nghiệm (a) dung dịch hồ tinh bột 2% và dung dịch H2SO4 10% lắc đều rồi đặt ống nghiệm trong nồi nước sôi. Cho vào ống nghiệm (b) dung dịch I2 trong KI. (3) Thêm tiếp vào ống nghiệm (c) vài giọt dung dịch CuSO4 5%, lắc đều rồi đun nóng ống nghiệm. (4) Lấy khoảng 1 mL dung dịch đã thủy phân hoàn toàn sang ống nghiệm (c), thêm dần từng giọt dung dịch NaOH 10% cho đến môi trường kiềm. Hãy sắp xếp số thứ tự các bước theo trình tự thành dãy bốn số để thực hiện thí nghiệm ở trên.",
+        "table_html": null,
+        "answer": "2143"
+      },
+      {
+        "id": 5,
+        "question": "Có một số nhận xét về carbohydrate như sau: (1) Trong dung dịch, glucose tồn tại chủ yếu ở dạng vòng 6 cạnh (dạng α và β). (2) Có thể phân biệt glucose và fructose bằng phản ứng với dung dịch AgNO3 trong NH3. (3) Trong dung dịch, saccharose và maltose đều hoà tan Cu(OH)2 ở nhiệt độ thường cho dung dịch màu xanh lam. (4) Phân tử cellulose được cấu tạo bởi nhiều đơn vị β-glucose. (5) Tinh bột được tạo thành trong cây xanh nhờ quá trình quang hợp. Trong các nhận xét trên, có bao nhiêu nhận xét đúng?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 6,
+        "question": "Glucosamine hydrochloride được sản suất từ chitin trong vỏ tôm. Glucosamine hydrochloride là sản phẩm hỗ trợ giảm các triệu chứng viêm, đau thoái hóa khớp, mạnh gân cốt, tăng tiết chất nhờn khớp, giúp bảo vệ sụn khớp. Glucosamine hydrochloride được chuyển hóa từ chitin (C8H13O5N)n trong vỏ tôm theo sơ đồ (hình dưới). Nếu tận dụng vỏ tôm (đã được sơ chế) từ các nhà máy chế biến thủy, hải sản để sản xuất 500 hộp thuốc, mỗi hộp có chứa 60 viên, mỗi viên có hàm lượng glucosamine hydrochloride là 1000 mg/1 viên, thì cần sử dụng bao nhiêu kg vỏ tôm? Biết vỏ tôm chứa 28% chitin, hiệu suất điều chế glucosamine hydrochloride từ chitin đạt 40%. (Chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng đơn vị).",
+        "image": "quizzes/images/c2_73_p5_q6.png",
+        "table_html": null,
+        "answer": "252"
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

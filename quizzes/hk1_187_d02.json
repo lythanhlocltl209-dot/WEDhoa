@@ -1,0 +1,302 @@
+{
+  "lesson_id": "hk1_187_d02",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO HƯNG YÊN — ¯¯¯¯¯¯¯¯¯¯",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Carbohydrate là những hơp chất hữu cơ tạp chức hầu hết có công thức chung là",
+        "options": {
+          "A": "R(OH) (CHO)xy .",
+          "B": "2 2 2C H O .",
+          "C": "( )n2mC H O .",
+          "D": "2C H On ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Có bao nhiêu dipeptide mạch hở khi thủy phân hoàn toàn thu được hỗn hợp chỉ gồm glycine và alanine?",
+        "options": {
+          "A": "4.",
+          "B": "2.",
+          "C": "3.",
+          "D": "1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Chất nào sau đây là amine bậc một?",
+        "options": {
+          "A": "6 5 2C H NH .",
+          "B": "( )3 3CH N .",
+          "C": "3 2 5CH NHC H .",
+          "D": "( )3 2CH NH ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Giá trị thế điện cực chuẩn của cặp oxi hoá - khử nào được quy ước bằng 0 V ?",
+        "options": {
+          "A": "Na / Na+ .",
+          "B": "2Cu / Cu+ .",
+          "C": "22H / H+ .",
+          "D": "3Al / Al+ ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Cho một số tính chất: có dạng sợi (1); tan trong nước (2); tan trong nước Schweizer (3); phản ứng với nitric acid đặc (xúc tác sulfuric acid đặc) (4); tham gia phản ứng với thuốc thử Tollens (5); bị thủy phân trong dung dịch acid đun nóng (6). Các tính chất của cellulose là",
+        "options": {
+          "A": "(1), (3), (4) và (6).",
+          "B": "(3), (4), (5) và (6).",
+          "C": "(1), (2), (3) và (4).",
+          "D": "(2), (3), (4) và (5)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Cho các chất sau: saccharose, glycine, acetic acid, ethyl formate, aniline. Số chất tác dụng với dung dịch NaOH trong điều kiện thích hợp là",
+        "options": {
+          "A": "3.",
+          "B": "2.",
+          "C": "4.",
+          "D": "1."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Tơ nào sau đây thuộc loại tơ thiên nhiên?",
+        "options": {
+          "A": "Tơ nitron (hay olon).",
+          "B": "Tơ visco",
+          "C": "Tơ tằm.",
+          "D": "Tơ nylon-6,6."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Kí hiệu cặp oxi hoá – khử ứng với quá trình khử: 32Fe le Fe+++  là",
+        "options": {
+          "A": "23Fe / Fe++ .",
+          "B": "3Fe / Fe+ .",
+          "C": "32Fe / Fe++ .",
+          "D": "2Fe / Fe+ ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Thủy phân ester X trong dung dịch acid, thu được sản phẩm gồm 3CH COOH và 3CH OH . Công thức cấu tạo của X là",
+        "options": {
+          "A": "3 2 5CH COOC H .",
+          "B": "33CH COOCH .",
+          "C": "25HCOOC H .",
+          "D": "2 5 3C H COOCH ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Hợp chất nào dưới đây thuộc loại ester?",
+        "options": {
+          "A": "3 2 2CH CH CH COOH .",
+          "B": "3 2 3CH CH COOCH .",
+          "C": "32CH CH OH .",
+          "D": "32CH CH CHO ."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Hợp chất 22H NCH COOH có tên gọi thông thường là",
+        "options": {
+          "A": "glycine.",
+          "B": "lysine.",
+          "C": "valine.",
+          "D": "alanine."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Cho biết: Fe /Fe Cu /CuE 0, 440 V;E 0,340 V++= − = + . Sức điện động chuẩn của pin điện hoá Fe − Cu là",
+        "options": {
+          "A": "0,780 V .",
+          "B": "0,920 V .",
+          "C": "0,100 V .",
+          "D": "1,660 V ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Phát biểu nào sau đây là không đúng?",
+        "options": {
+          "A": "Amylopectin (có trong tinh bột) có cấu trúc mạch phân nhánh.",
+          "B": "Tơ nitron (hay olon) thường được dùng đề dệt vải may quần áo ấm hoặc bện thành sợi \"len\" đan áo rét.",
+          "C": "Tơ nylon-6 được điều chế bằng phản ứng trùng ngưng  -aminocaproic acid.",
+          "D": "Cao su buna-N có tính đàn hồi tốt hơn và bên với dầu mỡ hơn cao su buna thường."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Khi nghiên cứu về carbohydrate X, nhận thấy: - X thủy phân hoàn toàn trong dung dịch acid thu được hai sản phẩm hữu cơ. - X không có phản ứng với thuốc thử Tollens; Vây X có thể là",
+        "options": {
+          "A": "fructose.",
+          "B": "cellulose.",
+          "C": "saccharose.",
+          "D": "tinh bột."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d02_p2_part1_q14.png"
+      },
+      {
+        "id": 15,
+        "question": "Glucose là một loại monosaccharide có nhiều trong quả nho chín. Công thức phân tử của glucose là",
+        "options": {
+          "A": "( )6 10 5C H O n .",
+          "B": "2 4 2C H O .",
+          "C": "6 12 6C H O .",
+          "D": "12 22 11C H O ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 16,
+        "question": "Tính chất vât lý chung của chất béo là",
+        "options": {
+          "A": "Dễ tan trong nước và nhẹ hơn nước.",
+          "B": "Dễ tan trong nước và nặng hơn nước.",
+          "C": "Ít tan trong nước và nhẹ hơn nước.",
+          "D": "Ít tan trong nước và nặng hơn nước. Cân 17: Chất nào sau đây có khả năng tham gia phản ứng trùng hợp tạo thành polymer? A. 33CH CH− . B. 32CH CH OH−− . C. 22CH CH= . D. 3CH COOH−"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Trong các chất sau đây, chất nào có nhiệt độ sôi cao nhất?",
+        "options": {
+          "A": "3CH CHO .",
+          "B": "3CH COOH .",
+          "C": "32CH CH OH .",
+          "D": "3 2 5CH COOC H ."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Trong một loại pin cúc áo được sừ dụng rộng rãi trong đồng hồ và các thiết bị xảy ra phản úng: 2 2 2Zn( s) Ag O( s) 2OH (aq) ZnO (aq) 2Ag( s) H O(l)−−+ + -> + + Cho biết: - Các giá trị thế điện cực chuẩn: ZnO 2H O 2e Zn 4OH E 1, 216 V Ag O H O 2e 2Ag 2OH E 0,342 V − −  − + + + = − + + + = +   - Pin chứa 0,49 gam kẽm và có khả năng chạy được cho đến khi 80% lượng kẽm được tiêu thụ ở cường độ dòng điện là 0,03 mA. -Điện lượng q . . ; 96500 / .eI t n F F C mol= = =",
+        "items": {
+          "a": "Thế điện cực chuẩn của pin là 1,558 V.",
+          "b": "Zn là điện cực âm, Ag2O là điện cực dương.",
+          "c": "Khi pin hoạt động, tại cathode xảy ra quá trình: 22Zn 4OH ZnO 2H O 2e−−++⎯ + ->",
+          "d": "Thời gian pin có thể chạy được tối đa là 446,76 ngày (Kết quả làm tròn đến hàng phần trăm)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "key_note": "d) Tính theo M(Zn)=65 được 448,62 ngày (hoặc M(Zn)=65,38 được 446,01 ngày), khác 446,76 ngày -> False."
+      },
+      {
+        "id": 2,
+        "question": "Điều chế ethyl acetate trong phòng thí nghiệm được tiến hành như sau: - Bước 1: Cho khoảng 5 mL ethanol và 5 mL acetic acid tuyệt đối vào ống nghiệm, lắc đều hỗn hợp. - Bước 2: Thêm khoảng 2 mL dung dịch 24H SO đặc, lắc nhẹ để các chất trộn đều với nhau. - Buớc 3: Đặt ống nghiệm vào cốc nước nóng (khoảng 60 C 70 C− ) trong khoảng 5 phút, thỉnh thoảng lắc đều hỗn hợp. Sau đó lấy ống nghiệm ra khỏi cốc nước nóng, để nguội hỗn hợp rồi rót sang ống nghiệm khác chứa 10 mL dung dịch muối ăn bão hòa thì thấy chất lỏng trong ống nghiệm tách thành hai lớp, lớp trên có mùi thơm đặc trưng. Phản ứng xảy ra trong thí nghiệm theo phương trình hoá học sau: 3 2 5 3 2 5 2 CCH COOH( ) C H OH( ) CH COOC H ( ) H O( ) K 4+ + = l l l l Cho phổ IR của hai hợp chất hữu cơ trong phản ứng trên như hình dưới đây. Hình 1: Hình 2: Số sóng (cm-1) Số sóng (cm-1) Cho biết số sóng hấp thụ đặc trung của một số liên kết trên phổ hồng ngoại như sau: Liên kết OH− (alcohol) OH− (carboxylic acid) CO= (ester, carboxylic Acid ) CO− (ester) Số sóng ( ) 1cm− 3650 3200− 3300 2500− 1780 1650− 1300 1000−",
+        "items": {
+          "a": "Phổ IR trong hình 1 là của C2H5OH, hình 2 là của CH3COOH",
+          "b": "Sulfuric acid đặc vừa là chất xúc tác, vừa có tác dụng hút nước, làm tăng hiệu suất tạo ester.",
+          "c": "Ban đâu, nếu cho 0,625 mol acetic acid tác dụng với 1 mol ethanol thì khi đạt đến trạng thái cân bằng, hiệu suất phản ứng ester hóa là 75%.",
+          "d": "Dung dịch NaCl bão hoà giúp ester tạo thành tách lớp nổi lên trên tốt hơn."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "key_note": "a) Thiếu hình phổ IR trong JSON; c) Giải K=4 được H=80%, không phải 75%."
+      },
+      {
+        "id": 3,
+        "question": "Tơ nylon-6,6 là loại tơ có tính dai, bền, mềm mại, óng mượt, ít thấm nước, giặt mau khô và được sử dụng để dệt vải may mặc, làm dây dù, đan lưới. Tơ nylon-6,6 được tổng hợp theo phương trình hóa học sau:",
+        "items": {
+          "a": "Tơ nylon-6,6 được điều chế từ hexamethylenediamine và adipic acid.",
+          "b": "Phản ứng tổng hợp tơ nylon- 6,6 thuộc loại phản ứng trùng hợp.",
+          "c": "Tơ nylon-6,6 thường được dùng để dệt vải may mặc, bện dây dù, đan lưới do có tính dai và bền.",
+          "d": "Tơ nylon-6,6 và tơ tằm đều kém bền trong môi trương kiềm nóng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Amine thơm X (C6H7N), ở điều kiện thường là chất lỏng, dễ bị oxi hóa khi để ngoài không khí.",
+        "items": {
+          "a": "X làm chuyển màu quỳ tím sang màu xanh.",
+          "b": "X tác dụng với nước bromine tạo kết tủa trắng.",
+          "c": "X tác dụng với nitrous acid ở nhiệt độ thấp (0-5OC) tạo thành muối diazonium, là phản ứng quan trọng trong sản xuất thuốc nhuộm azo.",
+          "d": "Tên thay thế của X là phenylamine."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Indigo dye (hình 1) là một loại thuốc nhuộm, cụ thề là một thuốc nhuộm màu xanh lam đậm có nguồn gốc tự nhiên từ một số loài thực vật, hoặc có thể được sản xuất tổng hợp. Hình 1. Indigo dye Phần trăm khối lượng của nguyên tố nitrogen trong phân tử Indigo dye là bao nhiêu phần trăm (Kết quả làm tròn đến hàng phần mười)?",
+        "answer": "10,7",
+        "image": "quizzes/images/hk1_187_d02_p3_part3_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Poly(vinyl chloride) (PVC) được điều chế từ khí thiên nhiên theo sơ đồ sau: 332H 16% H 85%H 95% 4 2 2 2 3CH C H C H Cl PVC−−− -> -> -> Cần bao nhiêu 3m khí thiên nhiên (đo ở điều kiện chuẩn: 250C, 1 bar) để điều chế được 450 kg PVC ? Biết khí thiên nhiên chứa 92% methane về thể tích, còn lại là tạp chất trơ. (Không làm tròn các phép tính trung gian, chỉ làm tròn phép tính cuối cùng đến hàng đơn vị).",
+        "answer": "3003"
+      },
+      {
+        "id": 3,
+        "question": "Cho các cặp oxi hoá – khử và giá trị thế điện cực chuẩn tương ứng: Cặp oxi hoá khử 2Cu / Cu+ 32Fe / Fe++ Ag / Ag+ Thế điện cưc chuẩn (V) 0,34+ 0,771+ 0,799+ Cho các phát biểu sau ở điều kiện chuẩn: (1) Ion Cu2+ có tính oxi hoá mạnh hơn ion Fe3+. (2) Dãy sắp xếp theo chiều tăng dần tính khử: Ag, Cu, Fe2+. (3) Ion Fe2+ khử được ion Ag + thành Ag kim loại. (4) lon Fe3+ và ion Ag+ đều oxi hoá được Cu thành ion Cu2+. Viết số thứ tự của các phát biểu đúng theo thứ tự tăng dần từ trái sang phải (ví dụ: 12 hoặc 123 hoặc 23...).",
+        "answer": "34",
+        "image": "quizzes/images/hk1_187_d02_p4_part3_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Cho các ester sau: 6 5 6 5C H COOC H (phenyl benzoate);  3 2 2 32CH COO CH OOCCH CH−− ; 3 6 5CH COOC H (phenyl acetate); 3 3 2 6 5CH OOC COOCH ;HCOO CH C H− − − . Số ester khi tác dụng với dung dịch NaOH dư thu được alcohol là bao nhiêu?",
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Cho các phát biểu sau: (1) Mỡ lợn hoặc dầu dừa có thể dùng làm nguyên liệu để tái chế thành xà phòng. (2) Nước ép quả nho chín có khả năng tham gia phản ứng với thuốc thử Tollens. (3) Trong phân tử peptide mạch hở Gly-Ala-Gly, có 3 nguyên tử oxygen. (4) Tơ nylon-6,6 và tơ nitron (hay olon) đều thuộc loại tơ polyamide. (5) Aniline (C6H5NH2) phản ứng với nước bromine tạo thành kết tủa trắng. (6) Cao su lưu hóa có cấu trúc mạng lưới không gian nên đàn hồi tốt hơn cao su thường. Liệt kê các phát biểu đúng theo thứ tự tăng dần. (Vi du 12, 124, 2345...)",
+        "answer": "1256"
+      },
+      {
+        "id": 6,
+        "question": "Dung dịch saccharose không phản ứng với thuốc thử Tollens, nhưng khi đun nóng với dung dịch acid loãng thì tạo thành dung dịch phản ứng với thuốc thử Tollens. Thủy phân hoàn toàn 0,5 mol saccharose thu được dung dịch X. X tác dụng hoàn toàn với dung dịch 33AgNO / NH dư thu được a mol Ag. Giá trị của a là bao nhiêu?",
+        "answer": "2"
+      }
+    ]
+  }
+}

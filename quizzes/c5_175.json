@@ -323,7 +323,7 @@
       {
         "id": 26,
         "question": "Hình ảnh nào dưới đây được dùng cho loại pin điện có thể tái sử dụng nhiều lần bằng cách sạc điện?",
-        "image": null,
+        "image": "quizzes/images/c5_175_p3_q26.png",
         "table_html": null,
         "options": {
           "A": "Acquy chì.",
@@ -362,7 +362,7 @@
       {
         "id": 29,
         "question": "Phương pháp điện phân được sử dụng trong mạ điện, dưới đây là hình mô tả quá trình mạ đồng lên bề mặt chìa khóa. Cho các phát biểu về quá trình mạ đồng như sau: (a) Mạ điện lên bề mặt chìa khóa nhằm trang trí bề mặt và chống sự ăn mòn kim loại. (b) Chìa khóa gắn vào cathode, thanh đồng gắn vào anode, các điện cực cùng nhúng vào dung dịch CuSO4. (c) Độ dày của lớp mạ tỉ lệ nghịch với cường độ dòng điện, tỉ lệ thuận với thời gian điện phân. (d) Màu xanh của dung dịch CuSO4 không đổi (giả sử nước không bay hơi). Số phát biểu đúng là",
-        "image": null,
+        "image": "quizzes/images/c5_175_p4_q29.png",
         "table_html": null,
         "options": {
           "A": "2.",
@@ -596,7 +596,7 @@
       {
         "id": 47,
         "question": "Một pin điện hoá Ni - H2 được thiết lập ở điều kiện chuẩn (vôn kế có điện trở rất lớn) như hình sau: Biết thế điện cực chuẩn của cặp oxi hóa – khử Ni2+/Ni bằng -0,257 V. Cho các nhận định sau khi pin hoạt động: (a) Dung dịch NiSO4 và HCl đều có nồng độ ban đầu bằng 1 M. (b) Ở anode xảy ra quá trình oxi hoá Ni, ở cathode xảy ra quá trình khử cation H+. (c) Từ cầu muối, ion K+ đi vào dung dịch NiSO4, ion Cl- đi vào dung dịch HCl. (d) Khối lượng điện cực Ni giảm dần, khối lượng điện cực Pt không đổi. (e) Giá trị hiện thị trên vôn kế là 0,257 V. Trong các nhận định trên, có bao nhiêu nhận định đúng?",
-        "image": null,
+        "image": "quizzes/images/c5_175_p6_q47.png",
         "table_html": null,
         "options": {
           "A": "4.",
@@ -622,7 +622,7 @@
       {
         "id": 49,
         "question": "Acquy chì có cấu tạo như hình vẽ dưới đây: Cực dương là thanh than chì (C) được phủ PbO2 và cực âm là tấm chì (Pb), cùng nhúng vào dung dịch H2SO4 nồng độ 28%. Quá trình phóng điện (xả điện) : diễn ra nếu giữa hai cực ắc quy có một thiết bị tiêu thụ điện năng, khi này quá trình phản ứng hóa học xảy ra như sau: Pb(s) + PbO2(s) + 2H2SO4 (aq) → 2PbSO4(s) + 2H2O(l) - Quá trình này sẽ kết thúc khi PbO2 ở cực dương và Pb ở cực âm chuyển hoàn toàn thành PbSO4. Biết rằng PbSO4 sinh ra từ điện cực nào đều bám hết vào điện cực đó. Quá trình nạp điện cho bình ắc quy. Xảy ra quá trình sau - 2PbSO4 (s) + 2H2O (l) → Pb(s) + PbO2(s) + 2H2SO4 (aq) - Khi quá trình nạp kết thúc thì ắc quy trở lại trạng thái ban đầu. Phát biểu nào sau đây sai.",
-        "image": null,
+        "image": "quizzes/images/c5_175_p6_q49.png",
         "table_html": null,
         "options": {
           "A": "Khi acquy xả điện, khối lượng các điện cực tăng lên.",
@@ -635,7 +635,7 @@
       {
         "id": 50,
         "question": "Một em học sinh thiết lập thí nghiệm như hình vẽ: Biết thể điện cực chuẩn : Mn2+(aq) + 2e ⇋ Mn(s) E° = -1,18V Zn2+(aq) + 2e ⇋ Zn(s) E° = -0,76V Co2+(aq) + 2e ⇋ Co(s) E° = -0,28V Em đó đưa ra các phát biểu sau : (1) Phản ứng xảy ra giữa Zn(s) và Co2+(aq) tạo được 1 pin điện có thế là 0,48V. (2) Năng lượng hóa học dự trữ trong các chất phản ứng chủ yếu được chuyển hóa thành năng lượng điện khi phản ứng xảy ra. (3) Nồng độ của các ion tăng bởi vì Zn(s) nhường 2e. (4) Sau một thời gian xảy ra phản ứng, thanh Zn(s) bị ăn mòn dần ở phần nhúng trong dung dịch do xảy ra phản ứng Zn(s) + Mn2+(aq) → Zn2+(aq) + Mn(s). Có bao nhiêu phát biểu sai ?",
-        "image": null,
+        "image": "quizzes/images/c5_175_p7_q50.png",
         "table_html": null,
         "options": {
           "A": "1.",
@@ -650,7 +650,7 @@
       {
         "id": 51,
         "question": "Cho pin điện hoá có cấu tạo như sau:",
-        "image": null,
+        "image": "quizzes/images/c5_175_p7_q51.png",
         "table_html": null,
         "items": {
           "a": "Thế điện cực chuẩn E°Zn2+/Zn = −0,76V",
@@ -686,7 +686,7 @@
       {
         "id": 53,
         "question": "Pin nhiên liệu hydrogen là một nguồn sản xuất điện sạch với hiệu suất cao. Pin hoạt động thông qua phản ứng điện hoá giữa nhiên liệu là hydrogen và chất oxi hoá là oxygen. Khi pin hoạt động, hydrogen có vai trò tương tự như kim loại mạnh hơn trong pin Galvani; ở cathode, oxygen nhận electron và kết hợp với ion H+ để tạo thành nước. Dòng electron di chuyển qua mạch ngoài tạo ra dòng điện, cung cấp năng lượng cho các thiết bị hoặc động cơ.",
-        "image": null,
+        "image": "quizzes/images/c5_175_p8_q53.png",
         "table_html": null,
         "items": {
           "a": "Tại cực dương xảy ra quá trình khử: O2 + 4H+ + 4e → 2H2O.",
@@ -722,7 +722,7 @@
       {
         "id": 55,
         "question": "Tiến hành thí nghiệm như sau: Thí nghiêm 1: Cho thanh kẽm vào dung dịch ZnSO41 M. Nối thanh kẽm với điện cực hydrogen tiêu chuẩn thông qua vôn kế (voltmeter). Điện áp đo được là 0,76 V. Thí nghiêm 2: Cho thanh đồng vào dung dịch CuSO4 1 M. Nối thanh đồng với điện cực hydrogen tiêu chuẩn thông qua vôn kế (voltmeter). Điện áp đo được là 0,34 V.",
-        "image": null,
+        "image": "quizzes/images/c5_175_p9_q55.png",
         "table_html": null,
         "items": {
           "a": "Trong Thí nghiệm 1, tại cực âm, Zn nhường electron và tại cực dương ion H+ nhận electron tạo thành khí H2. Dòng điện chuyển dời từ điện cực kẽm sang điện cực chuẩn hydrogen.",
@@ -740,7 +740,7 @@
       {
         "id": 56,
         "question": "Tiến hành thí nghiệm điện phân dung dịch CuSO4 theo các bước sau : • Bước 1: Lắp thiết bị thí nghiệm điện phân dung dịch CuSO4 như hình bên dưới : • Bước 2: Rót dung dịch CuSO4 0,5 M vào ống thuỷ tinh hình chữ U rồi nhúng hai điện cực than chì vào dung dịch. • Bước 3: Nối hai điện cực than chì với hai cực của nguồn điện và tiến hành điện phân. • Bước 4: Khi có khí thoát ra ở cả hai điện cực thì dừng điện phân, ngắt nguồn điện.",
-        "image": null,
+        "image": "quizzes/images/c5_175_p9_q56.png",
         "table_html": null,
         "items": {
           "a": "Trong quá trình điện phân, pH dung dịch tăng dần.",
@@ -776,7 +776,7 @@
       {
         "id": 58,
         "question": "Ở 25°C, nhúng một thanh Zn vào cốc đựng dung dịch ZnSO4 1M, nhúng một thanh Cu vào cốc đựng dung dịch CuSO4 1M. Nối thanh Zn và thanh Cu bằng dây dẫn, lắp một vôn kế để đo hiệu điện thế. Đóng kín mạch bằng cầu muối chứa dung dịch bão hoà KNO3. Biết E°Zn2+/Zn = -0,672 V",
-        "image": null,
+        "image": "quizzes/images/c5_175_p10_q58.png",
         "table_html": null,
         "items": {
           "a": "Tại cathode xảy ra quá trình oxi hoá: Cu → Cu2+ + 2e.",
@@ -810,7 +810,7 @@
       {
         "id": 61,
         "question": "Trong công nghiệp chlorine-kiềm, công nghệ sử dụng phổ biến để điều chế khí Cl2 và NaOH là điện phân dung dịch NaCl bão hòa có màng ngăn. Mô hình thiết bị điện phân được thể hiện trong hình vẽ sau: (1) Khí X là hydrogen và khí Y là chlorine. (2) Để thu được dung dịch NaOH tinh khiết hơn (nồng độ 50%) có thể tăng nồng độ dung dịch NaCl ban đầu. (3) Ở cathode, nước bị khử thay cho Na+ do thế điện cực của cặp 2H+/H2 nhỏ hơn Na+/Na. (4) Dung dịch NaCl được đưa vào từ anode và được duy trì ở mức cao hơn bên cathode giúp chất lỏng chảy từ trái sang phải, ngăn không cho dung dịch NaOH chảy sang anode. Liệt kê các phát biểu đúng (theo thứ tự tăng dần)?",
-        "image": null,
+        "image": "quizzes/images/c5_175_p11_q61.png",
         "table_html": null,
         "answer": "14"
       },
@@ -845,7 +845,7 @@
       {
         "id": 66,
         "question": "Thực hiện thí nghiệm sau: Buớc 1: Cho dung dịch NaCl 5% vào ống thuỷ tinh hình chữ U như hình bên. Buớc 2: Nhúng một thanh đồng và một thanh kẽm đã làm sạch, hai thanh kim loại nối với nhau bằng dây dẫn vào hai đầu của ống chữ U. Biết rằng chiều dòng điện đi từ Y sang X. (1) Chiều của dòng electron di chuyển từ X sang Y và giá trị thế điện cực chuẩn của cặp oxi hoá – khử nX / X+ lớn hơn mY / Y+ . (2) Thanh kim loại X đóng vai trò là anode và bị ăn mòn điện hoá học. (3) Sau khoảng vài phút, nhỏ vài giọt phenolphthalein vào nhánh dung dịch nhúng thanh kim loại Y quan thấy dung dịch dần chuyển màu hồng. (4) Nếu bỏ dây dẫn thì cả thanh kim loại X và Y đều không bị ăn mòn. Số phát biểu đúng viết theo thứ tự tăng dần?",
-        "image": null,
+        "image": "quizzes/images/c5_175_p12_q66.png",
         "table_html": null,
         "answer": "23"
       },
@@ -859,7 +859,7 @@
       {
         "id": 68,
         "question": "Nguyên lí hoạt động của tế bào điện phân sinh học sử dụng vi khuẩn oxi hóa NH4+ kị khí để xử lý nước thải có hàm lượng nitrogen cao, đồng thời sản xuất khí hydrogen cho năng lượng tái tạo được minh họa như hình vẽ. Cho các phát biểu dưới đây: (1) Điện cực được kết nối với vải carbon là điện cực âm của nguồn điện. (2) Trong quá trình hoạt động, có sự di chuyển của ion H+ từ phía anode về phía cathode. (3) Về mặt lí thuyết, cứ 2 mol NH4+ chuyển thành N2 thì khối lượng dung dịch anode giảm đi 28 g. (4) Nếu tế bào điện phân hoạt động ở nhiệt độ cao thì hiệu quả xử lý nước thải sẽ tăng lên. Liệt kê phát biểu đúng theo thứ tự tăng dần:",
-        "image": null,
+        "image": "quizzes/images/c5_175_p13_q68.png",
         "table_html": null,
         "answer": "23"
       }

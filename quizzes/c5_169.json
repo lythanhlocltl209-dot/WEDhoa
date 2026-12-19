@@ -11,7 +11,7 @@
       {
         "id": 1,
         "question": "Kí hiệu nào sau đây biểu diễn đúng với cặp oxi hoá - khử?",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q1.png",
         "table_html": null,
         "options": {
           "A": "Cu/Cu2+.",
@@ -37,7 +37,7 @@
       {
         "id": 3,
         "question": "Khi pin Galvani Zn–Cu hoạt động, quá trình nào sau đây xảy ra ở cathode?",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q3.png",
         "table_html": null,
         "options": {
           "A": "Zn²⁺ + 2e ⟶ Zn.",
@@ -50,7 +50,7 @@
       {
         "id": 4,
         "question": "Thế điện cực chuẩn của cặp oxi hoá - khử Fe3+/Fe2+ và Cu2+/Cu lần lượt là 0,771 V và 0,340 V. Nhận định nào sau đây là đúng?",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q4.png",
         "table_html": null,
         "options": {
           "A": "Tính khử của Cu yếu hơn tính khử của ion Fe2+.",
@@ -76,7 +76,7 @@
       {
         "id": 6,
         "question": "Hiện tượng xảy ra khi cho một lượng nhỏ bột đồng vào ống nghiệm chứa dung dịch MgC2 là gì?",
-        "image": null,
+        "image": "quizzes/images/c5_169_p5_q6.png",
         "table_html": null,
         "options": {
           "A": "Dung dịch chuyển sang màu xanh.",
@@ -234,7 +234,7 @@
       {
         "id": 1,
         "question": "Trong công nghiệp, nhôm được điều chế bằng cách điện phân nóng chảy hỗn hợp alumina (Al2O3) và cryolite (Na3AlF6) còn gọi là quy trình Hall-Héroul như hình dưới đây: Nhiệt độ nóng chảy của hỗn hợp alumina và cryolite khoảng 950 oC, thấp hơn nhiều so với nhiệt độ nóng chảy của alumina (> 2000 oC); ngoài ra cryolite còn làm tăng độ dẫn điện của hỗn hợp nóng chảy. Trong quá trình điện phân, cực dương làm bằng graphite bị ăn mòn và liên tục bị nhúng xuống bể điện phân. Sau một thời gian, các thanh graphite này sẽ được thay mới.",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q1.png",
         "table_html": null,
         "items": {
           "a": "Nhôm kim loại được tách ra tại cathode.",
@@ -270,7 +270,7 @@
       {
         "id": 3,
         "question": "Pin Galvani được coi là nguồn điện hoá học đầu tiên mà con người phát minh ra. Pin Galvani Zn-Cu được biểu diễn ở hình bên.",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q3.png",
         "table_html": null,
         "items": {
           "a": "Khi pin hoạt động, khối lượng thanh Zn giảm dần.",
@@ -288,7 +288,7 @@
       {
         "id": 4,
         "question": "Quá trình điện phân để mạ đồng lên tấm huy chương hình trụ, đáy tròn với bán kính 2,5 cm, chiều cao hình trụ 0,3 cm với lớp mạ dày 0,05 cm được mô tả như hình sau: Tiến hành điện phân dung dịch CuSO4 0,5M với cường độ dòng điện không đổi 1,5A, khi kết thúc điện phân (quá trình mạ hoàn thành) thì thời gian là t giây. Biết khối lượng riêng của copper là 8,95 g/cm³ và hiệu suất điện phân là 100%, giả thiết lớp mạ huy chương dày như nhau, toàn bộ lượng copper tạo ra đều bám hết vào tấm huy chương. Cho hằng số Faraday F = 96500, π = 3,14.",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q4.png",
         "table_html": null,
         "items": {
           "a": "Trong quá trình mạ điện tại điện cực anode không có khí thoát ra.",
@@ -308,7 +308,7 @@
       {
         "id": 1,
         "question": "Thế điện cực chuẩn của cặp oxi hoá–khử Zn²⁺/Zn và Sn²⁺/Sn lần lượt là –0,762 V và –0,137 V. Tính sức điện động chuẩn (theo V) của pin tạo bởi hai cặp oxi hoá–khử đã cho (làm tròn kết quả đến hàng phần trăm).",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q1.png",
         "table_html": null,
         "answer": "0,63"
       },
@@ -322,14 +322,14 @@
       {
         "id": 3,
         "question": "Một pin điện hoá được thiết lập từ hai điện cực tạo bởi hai cặp oxi hoá/khử là M2+/M và Ag+/Ag. Cho biết: Cặp oxi hoá-khử Fe2+/Fe Ni2+/Ni Sn2+/Sn Cu2+/Cu Ag+/Ag Thế điện cực chuẩn (V) -0,44 -0,257 -0,137 +0,340 +0,799 Nếu M là một trong số các kim loại:Fe, Ni, Sn, Cu thì sức điện động chuẩn lớn nhất của pin bằng bao nhiêu vôn? (Làm tròn kết quả đến hàng phần trăm).",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q3.png",
         "table_html": null,
         "answer": "1,24"
       },
       {
         "id": 4,
         "question": "Pin X–Y có suất điện động chuẩn là 1,10 volt với hai cặp oxi hóa – khử là X²⁺/X và Y²⁺/Y. Pin Y–Z có suất điện động chuẩn là 0,82 volt với hai cặp oxi hóa – khử là Y²⁺/Y và Z²⁺/Z. Pin X–Z (với hai cặp oxi hóa – khử là X²⁺/X và Z²⁺/Z) có suất điện động chuẩn là bao nhiêu volt? (Làm tròn kết quả đến hàng phần trăm).",
-        "image": null,
+        "image": "quizzes/images/c5_169_p3_q4.png",
         "table_html": null,
         "answer": "1,92"
       },
@@ -343,7 +343,7 @@
       {
         "id": 6,
         "question": "Trong công nghiệp, kim loại magnesium (Mg) được sản xuất từ quặng carnalite (có thành phần chính là KCl.MgCl2.6H2O) bằng phương pháp điện phân nóng chảy. Trước khi điện phân, carnalite được nung nóng để loại bỏ nước. Khi điện phân, KCl có vai trò hạ nhiệt độ nóng chảy của hỗn hợp, giúp giảm chi phí sản xuất. Sơ đồ thiết bị quá trình điện phân được mô tả như hình bên: Cho các phát biểu sau: (a) Tại cathode xảy ra quá trình: Mg2+ + 2e -> Mg. (b) Tại anode xảy ra quá trình: 2H2O -> O2 + 4e + 4H+. (c) Khí trơ được sử dụng trong quá trình điện phân trên là khí nitrogen. (d) Khối lượng riêng của kim loại Mg nóng chảy nhỏ hơn khối lượng riêng của hỗn hợp MgCl2 và KCl nóng chảy. (e) Bằng phương pháp trên, nếu dùng 1 tấn quặng carnalite (chứa 43% KCl.MgCl2.6H2O về khối lượng, còn lại là tạp chất không chứa magnesium) với hiệu suất cả quá trình sản xuất là 75% thì thu được 27,9 kg magnesium. (Kết quả làm tròn đến hàng phần mười). Số phát biểu đúng là",
-        "image": null,
+        "image": "quizzes/images/c5_169_p5_q6.png",
         "table_html": null,
         "answer": "4"
       }

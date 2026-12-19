@@ -1,0 +1,360 @@
+{
+  "lesson_id": "c6_216",
+  "section": "c6",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 04",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Đã kiểm tra Python (p1 q15: 8,9g; p1 q16: 300 mL; p1 q17: 3,8g; p3 q5: t=5,00h => 4 phát biểu đúng; p3 q6: 655 tấn; câu 18 %CuO=32%). Đã tách PHẦN III câu 5 đúng vị trí.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Trong mạng tinh thể kim loại chứa các cation kim loại được sắp xếp theo một trật tự nhất định cùng với các electron chuyển động",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "theo một quỹ đạo xác định.",
+          "B": "xung quanh một vị trí xác định.",
+          "C": "tự do trong toàn bộ mạng tinh thể.",
+          "D": "trong một khu vực không gian nhất định."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "question": "Kim loại X được sử dụng trong nhiệt kế, áp kế và một số thiết bị khác. Ở điều kiện thường, X là chất lỏng. Kim loại X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "W.",
+          "B": "Cr.",
+          "C": "Hg.",
+          "D": "Pb."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Kim loại nào sau đây tan hoàn toàn trong nước?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu.",
+          "B": "Ag.",
+          "C": "K.",
+          "D": "Au."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "Kim loại nào sau đây khi tác dụng với HCl và tác dụng với Cl2 (được nung nóng) tạo thành cùng một loại sản phẩm muối chloride?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "Ag.",
+          "C": "Zn.",
+          "D": "Cu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Cho dãy các kim loại: Al, Cu, Fe, Ag. Số kim loại trong dãy phản ứng được với dung dịch H2SO4 loãng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Cho bột Fe vào dung dịch gồm AgNO3 và Cu(NO3)2. Sau khi các phản ứng xảy ra hoàn toàn, thu được dung dịch X gồm hai muối và chất rắn Y gồm hai kim loại. Hai muối trong X và hai kim loại trong Y lần lượt là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu(NO3)2; Fe(NO3)2 và Cu; Fe.",
+          "B": "Cu(NO3)2; Fe(NO3)2 và Ag; Cu.",
+          "C": "Fe(NO3)2; Fe(NO3)3 và Cu; Ag.",
+          "D": "Cu(NO3)2; AgNO3 và Cu; Ag."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Nhôm (Al) là nguyên tố phổ biến thứ ba (sau oxyen và silicon) và là kim loại phổ biến nhất trong vỏ Trái Đất. Nhôm chiếm khoảng 17% khối lớp rắn của Trái Đất. Trong tự nhiên, quặng chính chứa nhôm là bauxite và quặng này là nguyên liệu chính để sản xuất nhôm trong công nghiệp. Thành phần chính của quặng bauxite là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na3AlF6.",
+          "B": "Al2O3.2H2O.",
+          "C": "KAl(SO4)2.12H2O.",
+          "D": "K2O.Al2O3.6SiO2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "Phương pháp chung để điều chế các kim loại Na, Ca, Al trong công nghiệp là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "điện phân dung dịch.",
+          "B": "điện phân nóng chảy.",
+          "C": "nhiệt luyện.",
+          "D": "thuỷ luyện."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Trong công nghiệp, kim loại nào sau đây được điều chế bằng phương pháp nhiệt luyện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Fe.",
+          "C": "Na.",
+          "D": "Al."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Một hỗn hợp kim loại gồm bạc, sắt và kẽm. Dung dịch nào sau đây có thể dùng để loại bỏ sắt và kẽm trong hỗn hợp nên với mục đích thu được bạc?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Dung dịch CuSO4.",
+          "B": "Dung dịch FeCl2.",
+          "C": "Dung dịch ZnSO4.",
+          "D": "Dung dịch HCl."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Thêm chromium vào thép thì tính chất nào sau đây được tăng cường?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Chống ăn mòn.",
+          "B": "Tính dẫn điện.",
+          "C": "Tính chất từ.",
+          "D": "Tính dễ kéo sợi."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "question": "Sự phá huỷ kim loại hay hợp kim do kim loại tác dụng trực tiếp với các chất oxi hoá trong môi trường được gọi là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sự khử kim loại.",
+          "B": "sự tác dụng của kim loại với nước.",
+          "C": "sự ăn mòn hoá học.",
+          "D": "sự ăn mòn điện hoá học."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Quấn sợi dây kim loại X quanh một đinh sắt rồi nhúng vào ống nghiệm đựng dung dịch HCl loãng. Biết rằng thí nghiệm xảy ra sự ăn mòn điện hoá của đinh sắt. Kim loại X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Al.",
+          "C": "Cu.",
+          "D": "Zn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Cho các cặp kim loại nguyên chất tiếp xúc trực tiếp với nhau: Fe và Pb; Fe và Zn; Fe và Sn; Fe và Ni. Khi nhúng các cặp kim loại trên vào dung dịch acid, số cặp kim loại trong đó Fe bị phá huỷ trước là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "3.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Đốt cháy hoàn toàn m gam hỗn hợp X gồm Zn, Mg cần 4,958 lít khí Cl2 (đkc). Sau khi các phản ứng xảy ra hoàn toàn, thu được 23,1 gam hỗn hợp muối. Giá trị m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "8,9 gam.",
+          "B": "6,5 gam.",
+          "C": "2,4 gam.",
+          "D": "16 gam."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Nung 6 gam hỗn hợp Al và Fe trong không khí, thu được 8,4 gam hỗn hợp X chỉ chứa các oxide. Hòa tan hoàn toàn X cần vừa đủ V mol dung dịch HCl 1 M. Giá trị của V là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "300.",
+          "B": "200.",
+          "C": "150.",
+          "D": "400."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Cho 15 gam hỗn hợp bột kim loại Fe và Cu vào dung dịch HCl dư, sau khi phản ứng xảy ra hoàn toàn thu được 4,958 lít khí H2 và m gam chất rắn không tan. Giá trị của m là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "6,4.",
+          "B": "3,8.",
+          "C": "3,2.",
+          "D": "4,0."
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Tùy thuộc vào tính chất vật lí riêng của mỗi kim loại mà chúng được sử dụng vào những mục đích khác nhau.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại chì (Pb) và cadmium (Cd) có nhiệt nóng chảy khá thấp nên được sử dụng làm dây chảy trong cầu chì.",
+          "b": "Kim loại tungsten (W) có độ bền nhiệt và nhiệt độ nóng chảy rất cao nên được sử dụng làm dây tóc bóng đèn, thiết bị sưởi.",
+          "c": "Do có tính dẻo và độ cứng phù hợp nên nhôm (Al) thường được gia công làm vật liệu như khung cửa, khung thiết bị.",
+          "d": "Do kim loại magnesium (Mg) có khối lượng riêng là 1,735 g/cm3 nên được dùng để chế tạo các hợp kim nặng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Thả một đinh sắt nặng m1 gam đã được đánh sạch bề mặt vào cốc chứa dung dịch copper(II) sulfate màu xanh. Sau một thời gian thấy toàn bộ lượng đồng sinh ra đã bám vào “đinh sắt” (thực chất là phần đinh sắt chưa phản ứng). Lấy “đinh sắt” ra khỏi cốc dung dịch, sấy khô, đem cân được m2 gam. Mỗi phát biểu sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng diễn ra là: 2Fe(s) + 3Cu2+(aq) -> 2Fe3+(aq) + 3Cu(s).",
+          "b": "Màu xanh của dung dịch copper(II) sulfate nhạt dần.",
+          "c": "So sánh, thu được kết quả m2 < m1.",
+          "d": "Nếu thay đinh sắt ban đầu bằng thanh kẽm thì màu xanh của dung dịch không thay đổi."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Trong quá trình điện phân nóng chảy MgCl2, mỗi phát biểu nào sau đây là đúng hay sai?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở cathode xảy ra quá trình khử ion Mg2+.",
+          "b": "Mg2+ di chuyển về cực dương, ion Cl– di chuyển về cực âm.",
+          "c": "Ở anode xảy ra quá trình oxi hóa ion Cl–.",
+          "d": "Anode nối với cực dương, cathode nối với cực âm của nguồn điện."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Trong không khí ẩm, các vật dụng, thiết bị làm bằng gang, thép rất dễ bị ăn mòn và bị phá huỷ ở điều kiện thường. Phát biểu sau đây đúng hay sai khi nói về sự ăn mòn của gang, thép carbon trong không khi ẩm?",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Gang, thép carbon bị phá huỷ chủ yếu do ăn mòn điện hoá học.",
+          "b": "Chất oxi hoá trong quá trình ăn mòn là oxygen trong không khí.",
+          "c": "Khi để trong không khí ẩm, trên bề mặt gang và thép xuất hiện vô số pin điện hoá.",
+          "d": "Các electron của sắt (iron) được chuyển trực tiếp cho oxygen trong không khí."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 18,
+        "question": "Cho khí CO (dư) đi qua ống sứ đựng 1,0 g hỗn hợp X gồm Al2O3 và CuO tới khi phản ứng xảy ra hoàn toàn. Dẫn khí đi ra vào nước vôi trong dư, tạo thành 0,4 g kết tủa. Thành phần phần trăm khối lượng CuO trong X là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "32"
+      },
+      {
+        "id": 1,
+        "question": "Cho khối lượng riêng của một số kim loại sau Li (0,53 g/cm3), Na (0,97 g/cm3), Al (2,70 g/cm3), Fe (7,87 g/cm3), Cu (8,94 g/cm3), K (0,86 g/cm3), Mg (1,74 g/cm3). Hãy cho biết trong các kim loại trên có bao nhiêu kim loại thuộc loại kim loại nhẹ?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 2,
+        "question": "Cho thế điện cực chuẩn của một số cặp oxi hoá – khử ở bảng sau: Cặp oxi hóa – khử Cu2+/Cu Ni2+/Ni Zn2+/Zn Fe2+/Fe Mg2+/Mg Fe3+/Fe2+ Ag+/Ag o oxh/kE (V) +0,340 –0,26 –0,73 –0,440 –2,36 +0,771 +0,799 Hãy cho biết trong số các kim loại Fe, Cu, Mg, Ag, Zn, Ni, Ag, có bao nhiêu kim loại tác dụng được với dung dịch Fe(NO3)3 ở điều kiện chuẩn?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành các thí nghiệm sau: (a) Cho kim loại Cu vào dung dịch FeCl3 dư. (b) Điện phân dung dịch AgNO3 (điện cực trơ). (c) Cho kim loại Ba vào dung dịch CuSO4 dư. (d) Điện phân Al2O3 nóng chảy. (e) Nung nóng hỗn hợp bột Al và FeO (không có không khí). Số thí nghiệm tạo thành kim loại là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Thực hiện các thí nghiệm sau Thí nghiệm 1: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn sạch. Thí nghiệm 2: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn sạch, sau đó thêm vài giọt dung dịch CuSO4. Thí nghiệm 3: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một mẩu dây đồng. Thí nghiệm 4: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn và một mẩu dây Cu tiếp xúc với nhau. Số thí nghiệm xuất hiện ăn mòn điện hóa là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 5,
+        "question": "Trong công nghiệp, nhôm được sản xuất bằng cách điện phân nóng chảy hỗn hợp alumina (Al2O3) và cryolite (Na3AlF6): 2Al2O3(l) -> 4Al(l) + 3O2(g). Cho các phát biểu sau: (a) Nhôm kim loại được tách ra tại cathode. (b) Cryolite được thêm vào bể điện phân giúp tiết kiệm năng lượng, giảm chi phí sản xuất. (c) Bên cạnh nhôm, oxygen tinh khiết cũng có thể thu được trực tiếp từ quy trình này. (d) Vì anode và cathode đều làm bằng graphite, nên nếu đổi chiều dòng điện thì quy trình điện phân vẫn diễn ra bình thường. (e) Duy trì điện áp của bình điện phân khoảng 5V để tránh hiện tượng Na+ của cryolite cũng bị khử. (f) Điện phân nóng chảy Al2O3 với I = 150000 A, H = 100% trong t giờ thu được 252 kg Al => t bằng khoảng 5 giờ. Số phát biểu đúng là?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 6,
+        "question": "Quặng sắt là các khoáng vật chứa các hợp chất của sắt mà chủ yếu ở dạng các oxide. Hematite là một loại quặng chứa hàm lượng sắt cao và được dùng để trực tiếp sản xuất gang bằng cách nạp thẳng vào lò cao. Giả thiết 90% sắt trong quặng được chuyển vào gang. Từ 1 000 tấn quặng hematite (có hàm lượng 69,9% Fe) có thể sản xuất được bao nhiêu tấn gang loại 96% Fe? (Làm tròn kết quả đến hàng đơn vị).",
+        "image": null,
+        "table_html": null,
+        "answer": "655"
+      }
+    ]
+  }
+}

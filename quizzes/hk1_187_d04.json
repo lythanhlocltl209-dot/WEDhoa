@@ -1,0 +1,222 @@
+{
+  "lesson_id": "hk1_187_d04",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO ĐÀ NẴNG — TRƯỜNG THPT PHAN CHÂU TRINH",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Benzyl acetate có mùi thơm hoa nhài, thường dùng làm chất tạo hương trong công nghiệp thực phẩm. Benzyl acetate có thể được điều chế từ hai chất nào sau đây?",
+        "options": {
+          "A": "Acetic acid và phenol.",
+          "B": "Acetic acid và benzyl alcohol.",
+          "C": "Benzoic acid và methyl alcohol.",
+          "D": "Acetic acid và benzene."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "question": "Polysaccharide X là chất rắn, dạng sợi, màu trắng, không tan trong nước ngay cả khi đun nóng. X là",
+        "options": {
+          "A": "saccharose.",
+          "B": "tinh bột.",
+          "C": "cellulose.",
+          "D": "maltose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Cho các phát biểu sau: (a) Phân tử protein được cấu tạo từ một hay nhiều chuỗi polypeptide. (b) Thịt, cá, trứng, sữa, đậu nành... là những nguồn thực phẩm cung cấp dồi dào protein cho cơ thể. (c) Tốc độ phản ứng có xúc tác enzyme thường chậm hơn rất nhiều lần so với xúc tác hóa học của cùng quá trình hóa học. (d) Vắt chanh vào một cốc sữa thì có hiện tượng đông tụ protein. (e) Cho dung dịch lòng trắng trứng vào 2Cu(OH) / OH− , xuất hiện phức chất màu vàng. Số phát biểu đúng là",
+        "options": {
+          "A": "3 .",
+          "B": "4 .",
+          "C": "2 .",
+          "D": "1 ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Cao su thiên nhiên có thành phần chính là",
+        "options": {
+          "A": "polypropylene.",
+          "B": "polyethylene.",
+          "C": "polybutadiene.",
+          "D": "polyisoprene."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Chất nào sau đây không dùng làm xà phòng?",
+        "options": {
+          "A": "3CH COOK .",
+          "B": "17 35C H COONa .",
+          "C": "17 33C H COONa .",
+          "D": "15 31C H COOK ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 6,
+        "question": "Sản phẩm thu được ở anode khi điện phân dung dịch NaCl có màng ngăn, điện cực trơ (graphite)",
+        "options": {
+          "A": "Na.",
+          "B": "NaOH .",
+          "C": "2Cl .",
+          "D": "2H ."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Cho các thế điện cực chuẩn: Zn /Zn Cu /CuE 0,762 V, E 0,340 V++= − = + . Nhận xét nào sau đây đúng ở điều kiện chuẩn?",
+        "options": {
+          "A": "2Zn + có tính oxi hóa yếu hơn 2Cu + .",
+          "B": "Zn oxi hóa được 2Cu + thành Cu .",
+          "C": "Cu khử được ion 2Zn + thành Zn .",
+          "D": "Cu có tính khử mạnh hơn Zn ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Quá trình thủy phân tinh bột thuộc loại phản ứng",
+        "options": {
+          "A": "tăng mạch polymer.",
+          "B": "giữ nguyên mạch polymer.",
+          "C": "trùng ngưng polymer.",
+          "D": "cắt mạch polymer."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Thủy phân hoàn toàn 51,3 g saccharose trong môi trường acid. Cho sản phẩm thu được phản ứng hoàn toàn với với lượng dư dung dịch 3AgNO trong môi trường 3NH thì thu được x g Ag . Giá trị x là",
+        "options": {
+          "A": "53,2.",
+          "B": "16,2.",
+          "C": "64,8 .",
+          "D": "79,7."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Dung dịch của chất nào sau đây tạo được kết tủa trắng với nước bromine?",
+        "options": {
+          "A": "Dimethylamine.",
+          "B": "Ethylamine.",
+          "C": "Aniline.",
+          "D": "Trimethylamine."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Polymer X được sử dụng để sản xuất thủy tinh hữu cơ dùng làm kính máy bay, kính xây dựng, kính bảo hiểm, bể cá. X là",
+        "options": {
+          "A": "Polypropylene.",
+          "B": "Poly(vinyl chloride).",
+          "C": "Poly(phenol formaldehyde).",
+          "D": "Poly(methyl methacrylate)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Công thức phân tử của glucose và fructose là",
+        "options": {
+          "A": "( )6 10 5C H O n .",
+          "B": "12 22 11C H O .",
+          "C": "6 12 6C H O .",
+          "D": "2 4 2C H O ."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Tiến hành điện phân dung dịch 4CuSO với điện cực trơ (graphite) theo sơ đồ như hình bên.",
+        "items": {
+          "a": "Nếu thay cathode bằng Cu thì quá trình trên có thể sử dụng để mạ điện.",
+          "b": "Tại anode xảy ra quá trình oxi hóa: 222H O O 4H 4e+→ + + .",
+          "c": "Tại cathode xảy ra quá trình oxi hóa 2Cu + tạo kim loại Cu .",
+          "d": "Màu xanh của dung dịch 4CuSO nhạt dần."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d04_p2_part2_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Glutamic acid (X) là một trong các amino acid cần thiết cho cơ thể, giữ vai trò quan trọng trong quá trình trao đổi chất, xây dựng cấu trúc protein và các biến đổi sinh hóa của hệ thần kinh trung ương. Công thức của X được cho ở hình bên.",
+        "items": {
+          "a": "X có công thức phân tử là 5 11 4C H NO .",
+          "b": "X tác dụng với dung dịch NaOH thu được muối monosodium glutamate (chiếm 99% thành phần của mì chính), hiệu suất phản ứng tính theo X là 90% . Để sản xuất 500 gói mì chính trọng lượng 400 g / gói thì khối lượng chất X cần dùng là 191,36 kg .",
+          "c": "X là một  -amino acid.",
+          "d": "Dung dịch của X có pH 7 ."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "a) Glutamic acid có CTPT C5H9NO4 (không phải C5H11NO4)."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Trong một nhà máy sản xuất cồn công nghiệp, để sản xuất được 31,0 m ethanol 90 (khối lượng riêng của ethanol nguyên chất là 30,789 g / cm , hiệu suất của quá trình sản xuất là 70% ) thì cần x tấn tinh bột sắn (chứa trung bình 25,5% tạp chất trơ). Giá trị của x bằng bao nhiêu? (Kết quả làm tròn đến hàng phần mười)",
+        "answer": "2,4"
+      },
+      {
+        "id": 2,
+        "question": "Cho dãy các polymer: amylopectin, polypropylene, polybutadiene, cellulose triacetate, poly(phenol formaldehyde), protein. Số polymer tổng hợp trong dãy trên là bao nhiêu?",
+        "answer": "3"
+      },
+      {
+        "id": 3,
+        "question": "Cho các thế điện cực chuẩn: oo Cu /Cu Ag /AgE 0,340 V, E 0,799 V++= + = + . Tính sức điện động (V) của pin Cu - Ag. (Kết quả làm tròn đến hàng phần trăm)",
+        "answer": "0,46"
+      },
+      {
+        "id": 4,
+        "question": "Cho các phát biểu sau: (a) Thủy phân ester trong môi trường acid luôn tạo sản phẩm là carboxylic acid và alcohol. (b) Ester thường nhẹ hơn nước và ít tan trong nước. (c) Khi trong phân tử chất béo chứa nhiều gốc acid béo không no thì chất béo thường ở trạng thái rắn. (d) Một số loại bơ thực vật được tạo ra bởi quá trình hydrogen hóa dầu thực vật. Số phát biểu đúng là bao nhiêu? PHẦN IV. Tự luận (03 câu - 3,0 điểm)",
+        "answer": "2",
+        "key_note": "Cuối câu 4 bị gộp tiêu đề PHẦN IV. Tự luận (3 câu)."
+      },
+      {
+        "id": 5,
+        "question": "a) Lụa tơ tằm tự nhiên (thành phần chính là fibroin chiếm tỉ lệ khoảng 75%) là loại vải cao cấp, có độ bóng cao, tính bền và độ thẩm mỹ vượt trội. Giải thích vì sao người ta khuyến cáo không nên giặt vải lụa tơ tằm với chất giặt rửa có độ kiềm cao. b) Tiến hành thí nghiệm theo các bước sau: - Cho khoảng 2 mL dung dịch 2CuCl 0,1M vào ống nghiệm. - Thêm từ từ đến dư dung dịch methylamine 0,1M vào ống nghiệm, lắc đều. Em hãy nêu hiện tượng và giải thích bằng phương trình hóa học của các phản ứng xảy ra.",
+        "answer": "Tự luận",
+        "key_note": "Đổi id trùng từ 1 -> 5 (Tự luận Câu 1)."
+      },
+      {
+        "id": 6,
+        "question": "a) Viết phương trình hóa học của phản ứng điều chế polymer trong nhựa PVC và tơ nylon-6 từ monomer tương ứng. b) Nguyên tắc 3R là khẩu hiệu thường được sử dụng để tuyên truyền giảm thiểu ảnh hưởng của rác thải (trong đó chủ yếu là polymer) đến môi trường, 3R bao gồm Reduce (tiết giảm), Reused (tái sử dụng) và Recycle (tái chế). Em hãy nêu những tồn tại trong quá trình thực hiện nguyên tắc 3R ở khu vực nơi em sinh sống và đề xuất giải pháp cho những tồn tại trên.",
+        "answer": "Tự luận",
+        "image": "quizzes/images/hk1_187_d04_p3_part3_q2.png",
+        "key_note": "Đổi id trùng từ 2 -> 6 (Tự luận Câu 2)."
+      },
+      {
+        "id": 7,
+        "question": "a) Viết các quá trình xảy ra tại các điện cực và phương trình hóa học của phản ứng xảy ra trong pin Galvani Zn – Cu. b) Trong công nghiệp, nhôm được sản xuất từ quặng bauxite (thành phần chính là Al2O3.2H2O, còn lại là 25% các tạp chất khác) qua hai bước sau: (1) Tinh chế Al2O3, (2) Điện phân Al2O3 nóng chảy (Al2O3 được trộn cùng với cryolite Na3AlF6). Từ 500 tấn quặng bauxite sản xuất được bao nhiêu km dây cáp nhôm hạ thế với toàn bộ lượng nhôm điều chế được, biết rằng khối lượng nhôm trong 1 km dây cáp là 1074 kg, hiệu suất điện phân đạt 90%? (Học sinh không được sử dụng bảng tuần hoàn các nguyên tố hóa học)",
+        "answer": "123",
+        "key_note": "Đổi id trùng từ 3 -> 7 (Tự luận Câu 3b: ~123 km dây cáp nhôm)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "lesson_id": "c3_104",
+  "section": "c3",
+  "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 01",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Các phát biểu về amine:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Aniline thuộc loại arylamine.",
+          "b": "Có ba đồng phân amine cùng công thức phân tử C3H9N.",
+          "c": "Tên gốc – chức của CH3NH2 là methanamine.",
+          "d": "N,N-dimethylethanamine là một amine bậc ba."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Xét các phát biểu về amine.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Methylamine và ethylamine là những chất khí ở điều kiện thường.",
+          "b": "Aniline là chất lỏng ở điều kiện thường.",
+          "c": "Methylamine tan tốt trong nước, còn aniline ít tan.",
+          "d": "Trimethyl amine có mùi tanh đặc trưng của cá."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Các phát biểu về tính chất hoá học của dung dịch aniline:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Dung dịch aniline làm quỳ tím chuyển sang màu xanh.",
+          "b": "Dung dịch aniline tạo kết tủa trắng khi thêm vào nước bromine.",
+          "c": "Aniline phản ứng với HCl tạo phenylammonium chloride.",
+          "d": "Aniline phản ứng với HNO2 tạo muối phenyldiazonium."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Các phát biểu về tính chất hoá học của dung dịch methylamine:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng với HCl tạo thành CH3NH3Cl.",
+          "b": "Hoà tan Cu(OH)2 tạo thành [Cu(CH3NH2)4](OH)2.",
+          "c": "Phản ứng với FeCl3 tạo thành kết tủa Fe(OH)3.",
+          "d": "Phản ứng với HNO2 tạo thành CH3N2+Cl−."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 5,
+        "question": "Các phát biểu về điều chế và ứng dụng của amine:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Một số amine có thể được điều chế bằng cách alkyl hoá ammonia.",
+          "b": "Một số amine có thể được điều chế bằng cách khử hợp chất nitro.",
+          "c": "Amine được sử dụng để tổng hợp một số loại dược phẩm.",
+          "d": "Amine được sử dụng để tổng hợp một số loại polymer."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Cho các amine có công thức cấu tạo dưới đây:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong số các amine trên, có 4 amine bậc một.",
+          "b": "Trong số các amine trên, có 2 amine bậc hai.",
+          "c": "Chất (4) là amine thơm.",
+          "d": "Trong số các amine trên, có 1 amine bậc ba."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 7,
+        "question": "Xét các phát biểu về amine.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trong phân tử amine, nguyên tử N liên kết với ít nhất một gốc hydrocarbon.",
+          "b": "Amine có tính base gây ra bởi cặp electron tự do trên nguyên tử N.",
+          "c": "Amine có tính khử do nguyên tử N trong nhóm chức amine có số oxi hóa -3.",
+          "d": "Trong phân tử amine bậc một có một nguyên tử N liên kết với chỉ một nguyên tử H."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 8,
+        "question": "Vị tanh của cá, đặc biệt là cá mè, là do các amine gây ra, trong đó có amine X. Phân tích nguyên tố đối với X thu được kết quả: %C = 61,02%; %H = 15,25%; %N = 23,73% (về khối lượng). Từ phổ khối lượng, xác định được phân tử khối của X bằng 59. Bằng các phương pháp khác, thấy phân tử X có cấu trúc đối xứng cao.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Công thức phân tử của X là C3H9N.",
+          "b": "Tên của X là propylamine.",
+          "c": "Công thức cấu tạo của X là (CH3)3N.",
+          "d": "Khi cho dung dịch nitrous acid vào dung dịch X thấy có khí nitrogen thoát ra."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 9,
+        "question": "Xét các thí nghiệm thể hiện tính chất hóa học của amine.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhỏ từ từ đến dư dung dịch methylamine 5% vào ống nghiệm chứa dung dịch CuSO4 1%, thấy trong ống nghiệm xuất hiện dung dịch màu xanh tím.",
+          "b": "Nhỏ nước bromine vào ống nghiệm chứa dung dịch nước của aniline thấy có kết tủa trắng xuất hiện.",
+          "c": "Cho từ từ dung dịch ethylamine vào ống nghiệm chứa dung dịch hỗn hợp acid HCI và NaNO2, ở nhiệt độ thấp (0 - 5°C), thấy có khí không màu bay lên.",
+          "d": "Cho từ từ dung dịch ethylamine vào ống nghiệm chứa dung dịch hỗn hợp acid HCl và NaNO2, ở nhiệt độ thường, thu được ethanol."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Xét các phát biểu về amino acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Khi thay nguyên tử H trong phân tử hydrocarbon bằng nhóm amino và nhóm carboxyl, thu được hợp chất amino acid.",
+          "b": "Trong phân tử amino acid có đồng thời nhóm amino và nhóm carboxyl.",
+          "c": "Ứng với công thức phân tử C4H9NO2 có 2 -amino acid là đồng phân cấu tạo của nhau.",
+          "d": "Alanine và glycine là các amino acid thiên nhiên."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Xét các phát biểu về amino acid.",
+        "image": "quizzes/images/c3_104_p2_q11.png",
+        "table_html": null,
+        "items": {
+          "a": "Trong dung dịch, các amino acid tồn tại theo cân bằng:",
+          "b": "Đa số các amino acid tinh khiết tồn tại ở trạng thái rắn.",
+          "c": "Các amino acid thường tan kém trong nước.",
+          "d": "Các amino acid có nhiệt độ nóng chảy cao hơn các chất hữu cơ có khối lượng mol phân tử tương đương."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Xét các phát biểu về amino acid.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các amino acid đều có thể tham gia phản ứng trùng ngưng tạo ra polypeptide.",
+          "b": "Dung dịch của glycine không làm đổi màu quỳ tím.",
+          "c": "Ở trạng thái tinh khiết, các amino acid tồn tại ở dạng muối 3H N RCOO+− .",
+          "d": "Khi đặt dung dịch glycine trong một điện trường, glycine chuyển dịch về phía cực âm."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Các phát biểu về cấu tạo của amino acid",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chúng luôn chứa đồng thời nhóm amino và carboxyl",
+          "b": "Số nhóm carboxyl luôn nhiều hơn amino",
+          "c": "Luôn tồn tại chủ yếu dạng ion lưỡng cực",
+          "d": "Trong Glu, số nhóm carboxyl nhiều hơn số nhóm amino"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Các phát biểu về tính chất của amino acid",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đều là chất rắn ở điều kiện thường",
+          "b": "Thường tan tốt trong nước",
+          "c": "Vừa phản ứng với acid mạnh vừa phản ứng với base mạnh",
+          "d": "Có thể phản ứng với carboxylic acid tạo thành ester"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 15,
+        "question": "Một học sinh viết các PTHH minh họa tính chất của các amino acid:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "H2NCH2COOH + CH3CH2OH o 24H SO ,t -> H2NCH2CH2COOCH3 + H2O",
+          "b": "HCl + H2NCH(CH3)COOH → ClH3NCH(CH3)COOH",
+          "c": "H2NCH(CH3)COOH + NaOH → H2NCH(CH3)COONa + H2O",
+          "d": "nH2N[CH2]5COOH oxt,t ,p -> -(-NH – [CH2]5 – CO -)n- + nH2O"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Xét các phát biểu về peptide.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các peptide đều có thể tạo phức chất màu tím với 2Cu(OH) / NaOH .",
+          "b": "Dung dịch của dipeptide Ala-Gly không làm đổi màu quỳ tím.",
+          "c": "Từ 3α-amino acid khác nhau có thể tạo được tối đa 3 tripeptide chứa đồng thời cả 3α-amino acid.",
+          "d": "Khi thuỷ phân hoàn toàn polypeptide thu được hỗn hợp các  -amino acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 17,
+        "question": "Các phát biểu về cấu tạo của peptide",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Peptide được cấu thành từ các đơn vị α và β - amino acid",
+          "b": "Tetrapeptide thường chứa 4 liên kết peptide trong phân tử",
+          "c": "Trong phân tử Gly-Ala-Val thì Gly là amino acid đầu N",
+          "d": "Có thể điều chế 4 dipeptide khác nhau từ Gly và Val"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Các phát biểu về tính chất của peptide",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thủy phân hoàn toàn Gly-Ala-Val thì thu được Gly, Ala và Val",
+          "b": "Thủy phân không hoàn toàn Gly-Ala-Val có thể thu được Gly-Ala và Ala-Val",
+          "c": "Gly-Ala-Val phản ứng với Cu(OH)2 trong môi trường kiềm tạo thành dung dịch màu tím",
+          "d": "Gly-Gly phản ứng hoàn toàn với NaOH thu được H2NCH2COONa"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 19,
+        "question": "Các phát biểu về protein:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Protein phản ứng với nitric acid tạo chất rắn màu đỏ.",
+          "b": "Protein phản ứng với copper(II) hydroxide tạo sản phẩm màu tím.",
+          "c": "Phản ứng đông tụ của protein có thể xảy ra dưới tác động của nhiệt độ.",
+          "d": "Quá trình thuỷ phân hoàn toàn protein đơn giản tạo thành các α- amino acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 20,
+        "question": "Các phát biểu về enzyme:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phần lớn enzyme là những protein xúc tác cho các phản ứng hoá học và sinh hoá.",
+          "b": "Mỗi enzyme chỉ xúc tác cho một hoặc một số phản ứng nhất định.",
+          "c": "Enzyme có hoạt tính xúc tác cao hơn xúc tác hoá học của cùng quá trình.",
+          "d": "Enzyme có nhiều ứng dụng trong công nghệ sinh học."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 21,
+        "question": "Xét các phát biểu về protein.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các loại protein đều không tan trong nước.",
+          "b": "Có thể sử dụng phản ứng màu biuret để nhận biết sự có mặt của protein.",
+          "c": "Protein có thể tạo hợp chất màu vàng khi tác dụng với nitric acid.",
+          "d": "Khi thuỷ phân hoàn toàn protein thu được hỗn hợp các  -amino acid."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 22,
+        "question": "Cho các phát biểu về amine, peptide, enzyme.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả amine đều là dẫn xuất của ammonia.",
+          "b": "Phản ứng của amine với HCl tạo ra muối ammonium chloride.",
+          "c": "Peptide là chuỗi liên kết của nhiều amino acid thông qua liên kết peptide.",
+          "d": "Tất cả enzyme đều là protein."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 23,
+        "question": "Cho các phát biểu về amine, amino acid, protein.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Amino acid không thể phản ứng với carboxylic acid.",
+          "b": "Tất cả amine đều phản ứng được với Cu(OH)2 để tạo phức màu xanh.",
+          "c": "Tất cả các amino acid thiên nhiên đều có ít nhất một nhóm amino và một nhóm carboxyl.",
+          "d": "Protein tham gia vào tất cả các quá trinh sinh hoá diễn ra trong cơ thể."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Protein là thành phần thiết yếu của sinh vật. Một số protein đóng vai trò là enzyme xúc tác cho nhiều phản ứng sinh hoá, vận chuyển oxygen, chất dinh dưỡng nuôi tế bào. Đối với loại protein đơn giản, thành phần cấu tạo gồm các đơn vị α-amino acid. Em hãy cho biết phát biểu sau đúng hay sai bằng cách đánh dấu x vào bảng theo mẫu sau:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thành phần cấu tạo của protein đơn giản gồm các nguyên tố carbon, hydrogen, oxygen và nitrogen.",
+          "b": "Phần lớn enzyme trong cơ thể thuộc loại protein.",
+          "c": "Hầu hết các loại amino acid được tìm thấy trong protein.",
+          "d": "Protein là thành phần thiết yếu cho người và động vật, không cần thiết ở thực vật."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 25,
+        "question": "Cho các phát biểu về peptide, protein, enzyme.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Protein không thể đóng vai trò như một xúc tác trong các phản ứng hoá học.",
+          "b": "Peptide và protein có cùng cấu tạo hoá học cơ bản.",
+          "c": "Tất cả peptide đều có khả năng tạo phức màu tím trong phản ứng màu biuret.",
+          "d": "Mỗi enzyme chỉ xúc tác cho một phản ứng hoặc một số phản ứng nhất định."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

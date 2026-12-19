@@ -1,0 +1,740 @@
+{
+  "lesson_id": "c2_74",
+  "section": "c2",
+  "title": "BÀI TẬP ĐÚNG SAI CARBOHYDRATE",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "needs_key",
+  "key_note": "",
+  "parts": {
+    "part2": [
+      {
+        "id": 1,
+        "question": "Xét các phát biểu về carbohydrate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose là những đường không thể bị thuỷ phân.",
+          "b": "Fructose có cấu tạo hoá học hoàn toàn giống với glucose.",
+          "c": "Saccharose và maltose là những disaccharide.",
+          "d": "Tinh bột và cellulose là những polysaccharide."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Xét các phát biểu về glucose và fructose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose đều có công thức phân tử là C6H12O6.",
+          "b": "Glucose và fructose đều tồn tại dạng mạch hở và mạch vòng.",
+          "c": "Glucose và fructose đều là pentahydroxy aldehyde.",
+          "d": "Dạng vòng của glucose và fructose đều là vòng sáu cạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Cho các phát biểu về carbohydrate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tất cả các loại carbohydrate đều tan hoàn toàn trong nước.",
+          "b": "Một số đường đơn (monosaccharide) có vị ngọt.",
+          "c": "Carbohydrate chỉ được tìm thấy trong thực phẩm có nguồn gốc thực vật.",
+          "d": "Glucose và fructose đều là chất rắn, vị ngọt, tan tốt trong nước."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu về tính chất hoá học của glucose và fructose:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đều phản ứng được với thuốc thử Tollens.",
+          "b": "Đều làm mất màu nước bromine.",
+          "c": "Dung dịch mỗi chất đều hoà tan được Cu(OH)2.",
+          "d": "Đều phản ứng được với Cu(OH)2 trong kiềm nóng tạo kết tủa đỏ gạch."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 5,
+        "question": "Cho các phát biểu về glucose và fructose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Fructose phản ứng với thuốc thử Tollens sinh ra ammonium gluconate.",
+          "b": "Glucose phản ứng với Cu(OH)2 trong dung dịch NaOH nóng tạo sodium gluconate.",
+          "c": "Glucose phản ứng với nước bromine tạo gluconic acid.",
+          "d": "Lên men rượu glucose sinh ra ethanol và carbon dioxide."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 6,
+        "question": "Các phát biểu về cấu tạo của saccharose và maltose:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Maltose được tạo thành từ hai đơn vị fructose.",
+          "b": "Maltose có liên kết a-1,4-glycoside giữa hai đơn vị glucose.",
+          "c": "Phân từ saccharose chứa một liên kết β-1,2-glycoside.",
+          "d": "Phân từ saccharose chỉ tồn tại dạng mạch vòng."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 7,
+        "question": "Các phát biểu về tính chất của saccharose và maltose:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Saccharose không thể tạo dung dịch màu xanh lam khi phản ứng với Cu(OH)2.",
+          "b": "Saccharose không phản ứng với thuốc thử Tollens.",
+          "c": "Saccharose có thể bị thuỷ phân thành glucose và fructose.",
+          "d": "Maltose có thể phản ứng với thuốc thử Tollens và làm mất màu nước bromine."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 8,
+        "question": "Các phát biểu về trạng thái tự nhiên và ứng dụng của saccharose và maltose:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Saccharose và maltose thường được sử dụng trong sản xuất bánh kẹo.",
+          "b": "Saccharose là nguồn cung cấp năng lượng quan trọng cho con người.",
+          "c": "Saccharose có nhiều trong cây mía, củ cải đường và hoa thốt nốt.",
+          "d": "Maltose có trong một số hạt nảy mầm từ quá trình thuỷ phân tính bột."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 9,
+        "question": "Cho các phát biểu về tinh bột và cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tinh bột và cellulose đều là polysaccharide.",
+          "b": "Phân tử amlose có cấu tạo không phân nhánh.",
+          "c": "Cellulose có cấu trúc phân nhánh.",
+          "d": "Cellulose được tạo từ các đơn vị 𝛽-glucose."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 10,
+        "question": "Cho các phát biểu về tinh bột và cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tinh bột và cellulose đều có công thức phân tử là (C6H10O5)n.",
+          "b": "Amylopectin chứa liên kết 𝛼-1,6-glycoside tại các điểm nhánh.",
+          "c": "Tinh bột có trong củ, quả và hạt của thực vật.",
+          "d": "Cellulose là thành phần chính của thành tế bào thực vật."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 11,
+        "question": "Cho các phát biểu về tinh bột và cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tinh bột tạo màu xanh tím khi phản ứng với dung dịch iodine.",
+          "b": "Cellulose tan tốt trong nước nóng.",
+          "c": "Tinh bột không tan trong nước lạnh.",
+          "d": "Cellulose không phản ứng màu với dung dịch iodine."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 12,
+        "question": "Cho các phát biểu về cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cellulose có thể tạo thành cellulose nitrate khi phản ứng với HNO3.",
+          "b": "Phản ứng thuỷ phân của cellulose tạo ra fructose.",
+          "c": "Thuỷ phân hoàn toàn tinh bột và cellulose đều tạo thành glucose.",
+          "d": "Cellulose tạo ra màu xanh lam khi phản ứng với nước Schweizer."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 13,
+        "question": "Cho các phát biểu về tinh bột và cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tinh bột được sử dụng làm chất kết dính trong công nghiệp giấy.",
+          "b": "Tinh bột là nguồn lương thực chính của con người.",
+          "c": "Cellulose có thể được sử dụng làm nguyên liệu trong sản xuất ethanol.",
+          "d": "Tinh bột được tiêu hoá bởi enzyme 𝛼-amylase trong nước."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 14,
+        "question": "Cho các phát biểu về carbohydrate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose và fructose đều là monosaccharide.",
+          "b": "Saccharose được tạo thành từ hai phân tử glucose.",
+          "c": "Tinh bột và cellulose đều có cấu trúc mạch không phân nhánh.",
+          "d": "Glucose có thể tồn tại ở cả dạng mạch hở và dạng mạch vòng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 15,
+        "question": "Cho các phát biểu về carbohydrate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cellulose không tan trong nước.",
+          "b": "Tất cả carbohydrate đều tan trong nước.",
+          "c": "Cellulose và tinh bột có cấu tạo giống nhau.",
+          "d": "Tinh bột được cấu tạo từ nhiều đơn vị a-glucose liên kết với nhau."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 16,
+        "question": "Cho các phát biểu về saccharose và tinh bột.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Saccharose không tham gia phản ứng màu với dung dịch iodine.",
+          "b": "Saccharose thuỷ phân tạo ra glucose và fructose.",
+          "c": "Tinh bột phản úng màu với dung dịch iodine tạo màu xanh tím.",
+          "d": "Tinh bột thuỷ phân hoàn toàn tạo ra maltose."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 17,
+        "question": "Cho các phát biểu về carbohydrate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cellulose là thành phàn chính của cấu trúc tế bào thực vật.",
+          "b": "Tinh bột là nguồn cung cấp năng lượng quan trọng cho con người.",
+          "c": "Fructose là đường có nhiều trong mật ong và trái cây.",
+          "d": "Glucose là sản phẩm duy nhất của quá trình quang hợp."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 18,
+        "question": "Cho các phát biểu về fructose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Fructose có công thức phân tử là C6H10O5.",
+          "b": "Trong phân tử fructose có 5 nhóm -OH (alcohol) và một nhóm =CO (ketone).",
+          "c": "Fructose có khả năng tham gia phản ứng tráng bạc.",
+          "d": "Fructose được tạo thành trong phản ứng thuỷ phân tinh bột."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 19,
+        "question": "Tinh bột là một polysaccharide gồm nhiều gốc  - glucose liên kết với nhau tạo ra hai dạng mạch amylose và amylopectin, dưới đây là cấu tạo của một trong hai dạng này. OH OH 1 OH OH 1 1OH OH OH O O OH O O OH O O",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đoạn mạch trên là cấu tạo của dạng amylose trong tinh bột.",
+          "b": "Các gốc  -glucose trong đoạn mạch trên liên với nhau bởi liên kết  -1,6-glycoside.",
+          "c": "Công thức mỗi gốc  - glucose là C6H10O5.",
+          "d": "Đoạn mạch trên có cấu tạo phân nhánh ở liên kết  -1,6-glycoside."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "key_note": "Hình đoạn mạch trong PDF không được trích tự động; đối chiếu PDF gốc nếu cần."
+      },
+      {
+        "id": 20,
+        "question": "Tinh bột là một polysaccharide gồm nhiều gốc  - glucose liên kết với nhau tạo ra hai dạng mạch amylose và amylopectin, dưới đây là cấu tạo của một trong hai dạng này. OH OH 1 OH OH 1 1OH OH OH O O O O O OH O O O OH OH O OH O",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đoạn mạch trên là cấu tạo của dạng amylose trong tinh bột.",
+          "b": "Các gốc  -glucose trong đoạn mạch trên liên kết với nhau bởi một kiểu liên kết  -1,6-glycoside.",
+          "c": "Các gốc  -glucose trong đoạn mạch trên liên kết với nhau bởi liên kết  -1,4-glycoside không tạo nhánh.",
+          "d": "Đoạn mạch trên có cả hai loại liên kết là: liên kết  -1,4-glycoside và liên kết -1,6-glycoside."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "key_note": "Hình đoạn mạch trong PDF không được trích tự động; đối chiếu PDF gốc nếu cần."
+      },
+      {
+        "id": 21,
+        "question": "Tinh bột là một polysaccharide gồm nhiều gốc  - glucose liên kết với nhau tạo ra hai dạng mạch amylose và amylopectin, dưới đây là cấu tạo của một trong hai dạng này.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đoạn mạch trên là cấu tạo của dạng amylose trong tinh bột.",
+          "b": "Các gốc  -glucose trong đoạn mạch trên liên với nhau bởi liên kết  -1,6-glycoside.",
+          "c": "Công thức mỗi gốc  - glucose là C6H10O5.",
+          "d": "Đoạn mạch trên có cấu tạo phân nhánh ở liên kết  -1,6-glycoside.  OH OH 1 OH OH 1 1OH OH OH O O OH O O OH O O"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "key_note": "Hình đoạn mạch trong PDF không được trích tự động; đối chiếu PDF gốc nếu cần."
+      },
+      {
+        "id": 22,
+        "question": "Cellulose là một polysaccharide gồm nhiều gốc  - glucose liên kết với nhau tạo ra dạng mạch không nhánh, kéo dài thành dạng sợi có cấu tạo như sau: OH OH 1 O OH O O OH OH 6 OH O OH OH O OH O O4",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đoạn mạch trên có cả hai loại liên kết là: liên kết  -1,4-glycoside và liên kết  -1,6-glycoside.",
+          "b": "Các gốc  -glucose trong đoạn mạch trên liên với nhau bởi liên kết  -1,4-glycoside.",
+          "c": "Công thức mỗi gốc  - glucose là C6H10O5.",
+          "d": "Đoạn mạch trên có cấu tạo phân nhánh ở liên kết  -1,6-glycoside."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "key_note": "Hình đoạn mạch trong PDF không được trích tự động; đối chiếu PDF gốc nếu cần."
+      },
+      {
+        "id": 23,
+        "question": "Cellulose trinitrate dùng làm thuốc súng không khói được tạo thành từ phản ứng của cellulose với dung dịch nitric acid đặc khi có mặt dung dịch sulfuric acid đặc. Bước 1: Cho lần lượt 4 ml HNO3, 8 ml H2SO4 đặc vào cốc thủy tinh, lắc đều và làm lạnh. Bước 2: Thêm tiếp vào cốc một nhúm bông. Đặt cốc chứa hỗn hợp phản ứng vào nồi nước nóng (khoảng 60- 70oC. khuấy nhẹ trong 5 phút. Bước 3: Lọc lấy chất rắn rửa sạch bằng nước, ép khô bằng giấy lọc sau đó sấy khô (tránh lửa).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 3, sản phẩm thu được có màu vàng.",
+          "b": "Có thể thay thế nhúm bông bằng hồ tinh bột.",
+          "c": "Sau bước 3, lấy sản phẩm đem đi đốt, sản phẩm cháy nhanh, không khói, không tàn.",
+          "d": "Thí nghiệm trên chứng minh trong phân tử cellulose có nhiều nhóm OH tự do."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 24,
+        "question": "Để chế tạo gương soi, ruột phích, người ta phủ lên thuỷ tinh một lớp bạc mỏng. Lớp bạc này thường được tạo thành từ phản ứng tráng bạc của glucose. Bước 1: Cho 1 ml dung dịch AgNO3 1% vào ống nghiệm sạch. Bước 2: Thêm từ từ từng giọt dung dịch NH3, lắc đều cho đến khi kết tủa tan hết. Bước 3: Thêm tiếp khoảng 1 ml dung dịch glucose 1% vào ống nghiệm; đun nóng nhẹ.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sản phẩm hữu cơ thu được sau bước 3 là ammonium gluconate.",
+          "b": "Thí nghiệm trên chứng minh glucose có tính chất của polyalcohol.",
+          "c": "Sau bước 3, có lớp bạc kim loại bám trên thành ống nghiệm.",
+          "d": "Trong phản ứng ở bước 3, glucose đóng vai trò là chất khử."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 25,
+        "question": "Hiện nay phương pháp nấu rượu truyền thống bằng cách lên men tinh bột vẫn được nhiều người dân sử dụng. Tinh bột sau khi thủy phân, lên men thì được chưng cất để thu lấy ethanol. Trong quá trình chưng cất, chất lỏng ban đầu thu được có vị rất nồng, sau đó nhạt dần và cuối cùng có vị chua. Để rượu ngon, khi chưng cất người ta thường bỏ đi khoảng 100 - 200 ml chất lỏng chảy ra đầu tiên.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hỗn hợp đem chưng cất có C2H5OH, H2O, CH3COOH.",
+          "b": "Nhiệt độ sôi xếp theo thứ tự tăng dần như sau C2H5OH, CH3COOH, H2O.",
+          "c": "Bỏ đi khoảng 100 - 200 mL chất lỏng chảy ra đầu tiên là để loại bỏ chất độc như CH3OH, CH3CHO.",
+          "d": "Có tối thiểu 4 phản ứng hóa học xảy ra trong quá trình trên."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 26,
+        "question": "Phản ứng thuỷ phân cellulose trong môi trường acid Chuẩn bị: Hoá chất: cellulose (bông), dung dịch H2SO4 70%, dung dịch NaOH 10%, dung dịch CuSO4 5%, NaHCO3 rắn, nước nóng. Dụng cụ: ống nghiệm, cốc thuỷ tinh 250 mL, đũa thuỷ tinh, đèn cồn, giá đựng ống nghiệm. Tiến hành: Bước 1: Cho 10 mL dung dịch H2SO4 70% vào cốc thuỷ tinh, thêm một lượng nhỏ cellulose (bông) vào cốc và dùng đũa thuỷ tinh khuấy đều. Sau đó, đặt cốc thuỷ tinh vào cốc nước nóng và khuấy trong khoảng 3 phút để cellulose tan hết tạo dung dịch đồng nhất. Bước 2: Trung hoà dung dịch bằng cách thêm từ từ NaHCO3 đến khi dừng sủi bọt khí, sau đó thêm tiếp 5 mL dung dịch NaOH 10%, Bước 3: Cho 5 mL dung dịch thu được ở trên vào ống nghiệm chứa Cu(OH)2 (được điều chế bằng cách cho 0,5 mL dung dịch CuSO4 5% vào 2 mL dung dịch NaOH 10%, lắc nhẹ). Đun nóng đều ống nghiệm khoảng 2 phút, sau đó để ống nghiệm trên giá khoảng 3 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1, sản phẩm thu được có glucose.",
+          "b": "Ở bước 2 thêm từ từ NaHCO3 để phản ứng diễn ra nhanh hơn.",
+          "c": "Sau bước 3, lấy sản phẩm thu được có kết tủa màu đỏ gạch.",
+          "d": "Thí nghiệm trên chứng minh trong cellulose có thể bị thủy phân trong môi trường acid tạo glucose."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 27,
+        "question": "Tính tan của cellulose trong nước Schweizer Chuẩn bị: Hoá chất: cellulose (bông), dung dịch CuSO4 1 M, dung dịch NaOH 20%, dung dịch NH3 đặc. Dụng cụ: giấy lọc, cốc thuỷ tinh 250 mL, đũa thuỷ tinh, ống hút. Tiến hành: Bước 1: Cho khoảng 50 mL dung dịch CuSO4 1 M vào cốc 250 mL. Thêm 20 mL dung dịch NaOH 20% vào, khuấy đều. Bước 2: Lọc tách kết tủa, cho vào cốc thuỷ tinh 250 mL. Thêm khoảng 50 mL dung dịch NH3 đặc, khuấy đều đến khi kết tủa tan hết thu được nước Schweizer. Bước 3: Thêm một lượng nhỏ bông vào khoảng 30 mL nước Schweizer và khuấy đều trong khoảng 3 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1, sản phẩm thu được là kết tủa Cu(OH)2 có màu xanh.",
+          "b": "Ở bước 2 xảy ra phương trình tạo nước schweizer như sau: Cu(OH)2 + 4NH3 -> [Cu(NH3)4](OH)2 : (Tetraamminecopper(II) hydroxide)",
+          "c": "Sau bước 3, dung dịch thu được có sự phân lớp.",
+          "d": "Thí nghiệm trên chứng minh trong cellulose có 3 nhóm OH tự do."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 28,
+        "question": "Saccharose có trong nhiều loài thực vật, có nhiều nhất trong cây mía, củ cải đường và hoa thốt nốt. Công thức cấu tạo của saccharose được cho ở hình dưới đây.",
+        "image": "quizzes/images/c2_74_p5_q28.png",
+        "table_html": null,
+        "items": {
+          "a": "Saccharose cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose.",
+          "b": "Trong phân tử saccharose có chứa liên kết α-1,4-glycoside.",
+          "c": "Phân tử saccharose thuộc vào disaccharide.",
+          "d": "Phân tử saccharose thể hiện tính chất của polyalcohol."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 29,
+        "question": "Melibiose là một disaccharide có vị ngọt gấp 30 lần saccharose có công thức cấu tạo như sau:",
+        "image": "quizzes/images/c2_74_p6_q29.png",
+        "table_html": null,
+        "items": {
+          "a": "Melibiose được cấu tạo nên từ hai đơn vị monosaccharide liên kết với nhau qua liên kết α-1,4- glycoside.",
+          "b": "Melibiose được cấu tạo nên từ một đơn vị glucose và một đơn vị fructose.",
+          "c": "Melibiose tham gia phản ứng với Cu(OH)2 cho dung dịch có màu xanh lam.",
+          "d": "Ở dạng mạch hở, melibiose có chứa nhóm chức aldehyde."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 30,
+        "question": "Carbohydrate là những hợp chất hữu cơ tạp chức và thường có công thức chung là Cn(H2O)m. Carbohydrate được chia thành 3 nhóm chính gồm monosaccharide, disaccharide, polysaccharide. Công thức của một số carbohydrate được cho dưới đây: Chất (1) Chất (2) Chất (3)",
+        "image": "quizzes/images/c2_74_p6_q30.png",
+        "table_html": null,
+        "items": {
+          "a": "Chất (2) và (3) thuộc vào polysaccharide.",
+          "b": "Chất (2) và (3) có cùng công thức dạng Cn(H2O)m.",
+          "c": "Chất (2) được cấu tạo nên từ 2 đơn vị của chất số (1).",
+          "d": "Chất (2), (3) được tạo nên từ các đơn vị monosaccharide thông qua liên kết α-1,4-glycoside."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 31,
+        "question": "Ngoài các tính chất hóa học của alcohol đa chức và aldehyde, glucose còn có các tính chất khác.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Glucose có khả năng phản ứng với methanol khi có mặt HCl khan tạo thành ethyl glucoside.",
+          "b": "Phản ứng của methanol với glucose khi có mặt HCl khan xảy ra tại nhóm -OH hemiacetal.",
+          "c": "Glucose có khả năng lên men tạo thành ethanol theo phản ứng C6H12O6 enzyme -> 2C2H5OH + 2CO2.",
+          "d": "Glucose có khả năng lên men tạo thành lactic acid có công thức CH2OHCH2COOH."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 32,
+        "question": "Cho các carbohydrate: glucose, fructose, saccharose, tinh bột, cellulose.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Có 3 chất có khả năng tham gia phản ứng thủy phân trong môi trường acid hoặc xúc tác enzyme.",
+          "b": "Có 2 chất có khả năng tham gia phản ứng với thuốc thử Tollens.",
+          "c": "Có 3 chất có khả năng hòa tan Cu(OH)2 trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam.",
+          "d": "Có 2 chất có khả năng làm mất màu nước bromine."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 33,
+        "question": "X, Y, Z, T là một trong các chất sau: (không theo thứ tự): Tinh bột, glucose, fructose, saccharose. Kết quả thí nghiệm của các dung dịch X, Y, Z, T là mộvới thuốc thử được ghi ở bảng sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch I2 Có màu xanh tím Y Cu(OH)2 trong môi trường kiềm Dung dịch xanh lam Z Dung dịch AgNO3 trong NH3 dư, đun nóng Kết tủa Ag trắng sáng T Nước bromine Mất màu",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X là tinh bột, Z là fructose.",
+          "b": "Chất X, T tham gia phản ứng thủy phân trong môi trường acid hoặc enzyme thích hợp.",
+          "c": "Thủy phân hoàn toàn chất Y trong môi trường acid, thu được sản phẩm có chứa Z, T.",
+          "d": "Cho 2,7 gam chất Z phản ứng với dung dịch AgNO3 trong NH3 dư, đun nóng thu được 2,16 gam Ag."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 34,
+        "question": "Tinh bột là một polysaccharide gồm nhiều gốc α-glucose liên kết với nhau tạo ra hai dạng mạch như hình dưới đây: OH OH 1 OH OH 1 1OH OH OH O O OH O O OH O O (A) OH OH 1 OH OH 1 1OH OH OH O O O O O OH O O O OH OH O OH O (B)",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Hình (A) biểu diễn cấu tạo của đoạn mạch amylopectin.",
+          "b": "Đoạn mạch ở hình B có chứa hai loại liên kết là α-1,4-glycoside và α-1,6-glycoside.",
+          "c": "Khi thủy phân hai đoạn mạch trên trong môi trường acid đều thu được α-glucose.",
+          "d": "Hai đoạn mạch trên đều tồn tại dạng mạch hở, phân nhánh."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "key_note": "Hình đoạn mạch trong PDF không được trích tự động; đối chiếu PDF gốc nếu cần."
+      },
+      {
+        "id": 35,
+        "question": "Polysaccharide X là chất rắn(có phản ứng màu với I2), được tạo thành trong cây xanh nhờ quá trình quang hợp.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "X là cellulose.",
+          "b": "X tham gia phản ứng thủy phân trong môi trường acid.",
+          "c": "X được dùng làm chất kết dính trong công nghiệp.",
+          "d": "X được cấu tạo nên từ các đơn vị β – glucose."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 36,
+        "question": "Cho công thức cấu tạo của polysaccharide như sau:",
+        "image": "quizzes/images/c2_74_p7_q36.png",
+        "table_html": null,
+        "items": {
+          "a": "Hình trên biểu diễn đoạn mạch amylose.",
+          "b": "Các đơn vị cấu tạo nên đoạn mạch trên là α-glucose.",
+          "c": "Các đơn vị trong đoạn mạch trên liên kết với nhau bằng liên kết β-1,4-glycoside.",
+          "d": "Công thức phân tử của đoạn mạch trên là (C6H10O5)n"
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 37,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho khoảng 5 mL dung dịch hồ tinh bột 1 % vào ống nghiệm. Sau đó thêm khoảng 1 mL dung dịch HCl 1 M vào, lắc đều. Bước 2: Đặt ống nghiệm trong một cốc thuỷ tinh chứa nước nóng, đun cách thuỷ trong 10 phút. Sau đó để nguội. Bước 3: Thêm từ từ NaHCO3 vào đến khi ngừng sủi bọt khí. Bước 4: Cho khoảng 2 mL dung dịch thu được vào ống nghiệm chứa Cu(OH)2 (được điều chế bằng cách cho 0,5 mL dung dịch CuSO4 5% vào 2 mL dung dịch NaOH 10%, lắc nhẹ). Sau đó đặt ống nghiệm trong cốc thuỷ tinh chứa nước nóng khoảng 5 phút.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thí nghiệm trên chứng minh tinh bột bị thủy phân trong môi trường acid.",
+          "b": "Thêm NaHCO3 để trung hòa acid còn dư.",
+          "c": "Sau bước 4, thấy xuất hiện kết tủa có màu xanh.",
+          "d": "Có thể thay dung dịch HCl bằng dung dịch H2SO4 loãng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 38,
+        "question": "Fructose có cấu tạo cả dạng mở hở và mạch vòng.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Fructose là đồng phân của glucose.",
+          "b": "Dạng mạch hở fructose có 5 nhóm -OH cạnh nhau và 1 nhóm -CO-.",
+          "c": "Dạng mạch vòng fructose có 2 dạng α và β đều là vòng 6 cạnh.",
+          "d": "Trong dung dịch dạng mạch hở và mạch vòng có thể chuyển hóa qua lại lẫn nhau trong đó dạng tồn tại chủ yếu của fructose là dạng mạch vòng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 39,
+        "question": "Tiến hành thí nghiệm thử tính chất của saccharose như sau: Bước 1: Cho khoảng 2 mL dung dịch NaOH 10% vào ống nghiệm. Sau đó, thêm khoảng 0,5 mL dung dịch CuSO4 5% vào, lắc nhẹ. Bước 2: Cho khoảng 3 mL dung dịch saccharose 5% vào ống nghiệm, lắc đều.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sau bước 1 thu được kết tủa có màu xanh.",
+          "b": "Sau bước 2 kết tủa hòa tan, cho dung dịch có màu xanh lam.",
+          "c": "Khi thay CuSO4 bằng dung dịch FeSO4 thì hiện tượng xảy ra là tương tự.",
+          "d": "Tiến hành đun nóng sau bước 2, thấy xuất hiện kết tủa màu đỏ gạch."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 40,
+        "question": "Cho các phát biểu về carbohydrate.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Cellulose có thể được sử dụng để sản xuất ethanol qua quá trình lên men.",
+          "b": "Cellulose và tinh bột đều có thể cung cấp năng lượng cho con người.",
+          "c": "Glucose cần cho quá trình hô hấp tế bào.",
+          "d": "Cellulose không được coi là nguồn năng lượng tiêu hoá được bởi con người."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ]
+  },
+  "answer_source": "solved_pass1_python_verified"
+}

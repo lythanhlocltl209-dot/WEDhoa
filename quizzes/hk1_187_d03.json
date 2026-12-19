@@ -1,0 +1,316 @@
+{
+  "lesson_id": "hk1_187_d03",
+  "title": "Cu2+ /Cu — SỞ GIÁO DỤC VÀ ĐÀO TẠO BẮC NINH",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Phản ứng điều chế ethanol từ glucose theo phương trình hóa học C6H12O6 -> 2C2H5OH + 2CO2 là phản ứng",
+        "options": {
+          "A": "lên men.",
+          "B": "trùng ngưng.",
+          "C": "ester hoá.",
+          "D": "thủy phân."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_187_d03_p1_part1_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào ống nghiệm 1 mL dung dịch hồ tinh bột, thêm vài giọt dung dịch I2 trong KI. Lắc đều ống nghiệm. Bước 2: Đun nóng nhẹ dung dịch trên ngọn lửa đèn cồn khoảng 2 phút. Bước 3: Để dung dịch nguội dần ở nhiệt độ thường. Phát biểu nào sau đây không đúng?",
+        "options": {
+          "A": "Sau bước 2, dung dịch trong ống nghiệm mất màu xanh tím.",
+          "B": "Sau bước 3, ống nghiệm xuất hiện kết tủa màu vàng.",
+          "C": "Từ kết quả của thí nghiệm trên, có thể dùng iodine để nhận biết hồ tinh bột.",
+          "D": "Sau bước 1, thu được dung dịch có màu xanh tím."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "\"Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm chức ... (1) ... và nhóm chức ... (2) ...\". Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+        "options": {
+          "A": "carboxyl (-COOH), amino (-NH2).",
+          "B": "carbonyl (-CO-), carboxyl (-COOH).",
+          "C": "hydroxy (-OH), amino (-NH2).",
+          "D": "carboxyl (-COOH), hydroxy (-OH)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "question": "Biết 0 Al3+ / Al = −1,68V ; E0 = +0, 34V . Sức điện động chuẩn của pin điện hoá Al–Cu là",
+        "options": {
+          "A": "1,34 V.",
+          "B": "2,20 V.",
+          "C": "0,22 V.",
+          "D": "2,02 V."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Phần trăm khối lượng carbon trong glycine (H2N-CH2-COOH) là",
+        "options": {
+          "A": "42,7%.",
+          "B": "16,0%.",
+          "C": "18,7%.",
+          "D": "32,0%."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Cellulose trinitrate được điều chế từ phản ứng giữa nitric acid với cellulose (hiệu suất phản ứng 60% tính theo cellulose). Nếu dùng 1,62 tấn cellulose thì khối lượng cellulose trinitrate điều chế được là (Làm tròn kết quả đến hàng phần trăm)",
+        "options": {
+          "A": "2,97 tấn.",
+          "B": "0,97 tấn.",
+          "C": "4,95 tấn.",
+          "D": "1,78 tấn."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "question": "Chất nào sau đây là amine bậc một?",
+        "options": {
+          "A": "(C2H5)3N.",
+          "B": "(CH3)2NH.",
+          "C": "C6H5NH2.",
+          "D": "CH3NHC2H5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Chất nào sau đây không tham gia phản ứng thủy phân?",
+        "options": {
+          "A": "Glucose.",
+          "B": "Tristearin.",
+          "C": "Methyl acetate.",
+          "D": "Gly-Ala."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "Phát biểu nào sau đây là đúng khi nói về pin Galvani?",
+        "options": {
+          "A": "Cathode là điện cực âm.",
+          "B": "Ở điện cực âm xảy ra quá trình oxi hoá.",
+          "C": "Anode là điện cực dương.",
+          "D": "Dòng electron di chuyển từ cathode sang anode."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "question": "Vật liệu nào sau đây được chế tạo từ polymer trùng ngưng?",
+        "options": {
+          "A": "Tơ nitron.",
+          "B": "Tơ nylon-6,6.",
+          "C": "Polystyrene.",
+          "D": "Cao su buna."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 11,
+        "question": "Cho nhiệt độ sôi của các chất trong bảng sau: Chất CH3COOCH3 CH3CH2CH2CH3 C2H5OH CH3COOH Nhiệt độ (0C) 57,0 -0,5 78,3 118 Ở điều kiện thường (250C), chất nào sau đây ở trạng thái khí?",
+        "options": {
+          "A": "CH3COOCH3.",
+          "B": "CH3COOH.",
+          "C": "C2H5OH.",
+          "D": "CH3CH2CH2CH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Chất nào sau đây thuộc loại ester no, đơn chức, mạch hở?",
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "CH2=CHCOOC2H5. E",
+          "C": "HCOOCH=CH2.",
+          "D": "C6H5COOCH3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "question": "Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Cellulose là polymer có cấu trúc mạch phân nhánh.",
+          "B": "Tơ nylon-6,6 thuộc loại tơ polyamide nên bền trong môi trường kiềm.",
+          "C": "Cao su lưu hóa có tính đàn hồi, chịu nhiệt tốt hơn cao su không lưu hóa.",
+          "D": "Poly(urea-formaldehyde) được sử dụng làm chất dẻo."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Chất dẻo nào sau đây chứa chlorine?",
+        "options": {
+          "A": "PP.",
+          "B": "PVC.",
+          "C": "PE.",
+          "D": "PS."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Tơ nào sau đây thuộc loại tơ tự nhiên?",
+        "options": {
+          "A": "Tơ capron.",
+          "B": "Tơ tằm.",
+          "C": "Tơ visco.",
+          "D": "Tơ nylon-6."
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_187_d03_p2_part1_q15.png"
+      },
+      {
+        "id": 16,
+        "question": "Phát biểu nào sau đây về xà phòng và chất giặt rửa tổng hợp không đúng?",
+        "options": {
+          "A": "Xà phòng khó bị phân hủy sinh học bởi các vi sinh vật, do đó gây ô nhiễm môi trường.",
+          "B": "Đặc điểm chung của xà phòng và chất giặt rửa là phân tử luôn có phần ưa nước và phần kị nước.",
+          "C": "Ưu điểm của chất giặt rửa tự nhiên là lành tính với da kể cả với da nhạy cảm của trẻ em.",
+          "D": "Có thể sử dụng chất giặt rửa tổng hợp với nước cứng, do chất giặt rửa tổng hợp không tạo muối khó tan với Ca2+, Mg2+. Sử dụng thông tin ở bảng dưới đây để trả lời các câu số 17 - 18: Cặp oxi hoá-khử Mg2+/Mg Zn2+/Zn 2H+/H2 Cu2+/Cu Ag+/Ag Thế điện cực chuẩn (E0oxh/kh), V -2,356 -0,763 0 +0,340 +0,799"
+        },
+        "answer": "A",
+        "key_note": "Bảng thế điện cực câu 17-18 bị parser gộp vào cuối phương án D câu 16."
+      },
+      {
+        "id": 17,
+        "question": "Số kim loại khử được ion H+ thành khí H2 ở điều kiện chuẩn là",
+        "options": {
+          "A": "3.",
+          "B": "4.",
+          "C": "1.",
+          "D": "2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Ở điều kiện chuẩn, kim loại có tính khử mạnh nhất trong dãy trên là",
+        "options": {
+          "A": "Mg.",
+          "B": "Ag.",
+          "C": "Zn.",
+          "D": "Cu."
+        },
+        "answer": "A"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Cho hợp chất X có công thức như sau:",
+        "items": {
+          "a": "Ở điều kiện thường, X là chất khí.",
+          "b": "X là hợp chất tạp chức, X có tính chất lưỡng tính.",
+          "c": "Cho 1 mol X tác dụng với dung dịch NaOH dư thu được 101 gam muối của -amino acid.",
+          "d": "Công thức phân tử của X là C3H7NO2."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_187_d03_p2_part2_q1.png",
+        "key_note": "c) 1 mol Ala (89) tác dụng NaOH dư tạo 111 g muối (không phải 101 g)."
+      },
+      {
+        "id": 2,
+        "question": "Cho bảng thế điện cực chuẩn của một số cặp oxi hóa – khử như sau: Cặp oxi hóa – khử Al3+/Al Ni2+/Ni Sn2+/Sn Ag+/Ag Thế điện cực chuẩn (E0oxh/kh), V -1,676 -0,257 -0,138 +0,799",
+        "items": {
+          "a": "Trong các ion: Al3+, Ni2+, Sn2+, Ag+, ion có tính oxi hóa mạnh nhất là Ag+.",
+          "b": "Ion Ni2+(aq) có thể oxi hoá được kim loại Al.",
+          "c": "Kim loại Sn khử được ion Ag+(aq).",
+          "d": "Phương trình phản ứng giữa Ag+/Ag và Ni2+/Ni là: Ni2+(aq) + 2Ag(s) → 2Ag+ (aq) + Ni(s)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Tơ capron là loại tơ có tính dai, độ đàn hồi và độ bóng cao, ít thấm nước và được sử dụng để dệt vải may mặc. Tơ capron được tổng hợp từ caprolactam theo phương trình hóa học sau:",
+        "items": {
+          "a": "Trong phản ứng (1), các phân tử monomer bị mở vòng.",
+          "b": "Phân tử khối trung bình của một đoạn mạch tơ capron là 17176. Số mắt xích của đoạn mạch capron trên là 152 (kết quả làm tròn đến hàng đơn vị).",
+          "c": "Tơ capron là tơ tổng hợp.",
+          "d": "Do tơ capron có các nhóm –CO–NH– nên tơ capron là peptide."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d03_p2_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Glucose có công thức phân tử C6H12O6. Glucose tồn tại đồng thời ở dạng mạch hở và dạng mạch vòng (α-glucose và β-glucose), giữa các dạng này chuyển hóa qua lại lẫn nhau như hình dưới:",
+        "items": {
+          "a": "Ở dạng mạch hở, phân tử glucose có 5 nhóm hydroxy và 1 nhóm aldehyde, với công thức cấu tạo thu gọn là HOCH2[CHOH]4CH=O.",
+          "b": "Ở dạng mạch vòng, nhóm –OH ở vị trí carbon số 6 trong glucose gọi là –OH hemiacetal.",
+          "c": "Từ công thức cấu tạo ta thấy, glucose có tính chất của polyalcohol và aldehyde.",
+          "d": "Glucose thuộc loại disaccharide."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "image": "quizzes/images/hk1_187_d03_p3_part2_q4.png"
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Thực hiện các thí nghiệm hóa học được đánh số thứ tự từ 1 đến 4 như sau: (1) Cho 2 mL dung dịch glucose vào ống nghiệm chứa Cu(OH)2. Lắc đều ống nghiệm. (2) Cho vào ống nghiệm 1 mL dung dịch hồ tinh bột, thêm vài giọt dung dịch I2 trong KI. Lắc đều ống nghiệm. (3) Cho vào ống nghiệm 1 mL dung dịch aniline. Thêm tiếp từ từ 0,5 mL nước bromine, vừa thêm vừa lắc. (4) Cho vài giọt dung dịch HNO3 đặc vào ống nghiệm chứa 2 mL dung dịch lòng trắng trứng. Gán số thứ tự thí nghiệm theo hiện tượng quan sát được sau thí nghiệm: xuất hiện kết tủa vàng, xuất hiện kết tủa trắng, xuất hiện dung dịch màu xanh lam, xuất hiện dung dịch màu xanh tím và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 3124, 1234, ...).",
+        "answer": "4312"
+      },
+      {
+        "id": 2,
+        "question": "Hemoglobin (huyết cầu tố) có phân tử khối là 14000. Mỗi phân tử hemoglobin chỉ chứa 1 nguyên tử sắt. Phần trăm khối lượng sắt trong hemoglobin là a%. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+        "answer": "0,4"
+      },
+      {
+        "id": 3,
+        "question": "Trong các tơ sau: tơ tằm, tơ nitron, tơ capron, len lông cừu, tơ nylon – 6,6. Có bao nhiêu tơ thuộc loại tơ tự nhiên?",
+        "answer": "2"
+      },
+      {
+        "id": 4,
+        "question": "Cho bảng thế điện cực chuẩn của một số cặp oxi hóa – khử như sau: Cặp oxi hóa – khử Na+/Na Mg2+/Mg Ni2+/Ni Sn2+/Sn Cu2+/Cu Ag+/Ag E0oxh/kh (V) -2,713 -2,356 -0,257 -0,138 +0,340 +0,799 Cho dãy các kim loại sau: Na, Mg, Ni, Sn, Cu, Ag. Có bao nhiêu kim loại trong dãy khử được ion Cu2+ trong dung dịch thành kim loại Cu?",
+        "answer": "4"
+      },
+      {
+        "id": 5,
+        "question": "Cho các chất hữu cơ được đánh số thứ tự từ 1 đến 7 như sau: (1) methyl acetate, (2) glycerol, (3) acetic acid, (4) methyl acrylate, (5) vinyl acetate, (6) alanine, (7) tripanmitin. Liệt kê các chất thuộc loại ester theo thứ tự từ số nhỏ đến số lớn (ví dụ: 124, 35...).",
+        "answer": "1457",
+        "key_note": "Lỗi chính tả PDF: 'tripanmitin' (tripalmitin)."
+      },
+      {
+        "id": 6,
+        "question": "Cho thế điện cực chuẩn của Zn2⁺/Zn và Cu2+/Cu và lần lượt Zn /Zn Cu /CuE 0,762 V, E 0,340 V++= − = + . Sức điện động chuẩn của pin Galvani tạo bởi hai cặp oxi hóa – khử Cu2+/Cu và Zn2⁺/Zn là Eo (V)? (Làm tròn kết quả đến hàng phần mười).",
+        "answer": "1,1"
+      }
+    ]
+  }
+}

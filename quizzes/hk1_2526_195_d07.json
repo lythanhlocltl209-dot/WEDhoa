@@ -1,0 +1,316 @@
+{
+  "lesson_id": "hk1_2526_195_d07",
+  "title": "ĐỀ 07-ĐỀ THI HỌC KỲ I-SỞ BÌNH DƯƠNG — PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Th",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Tiến hành thí nghiệm phản ứng màu biuret của lòng trắng trứng (protein) theo các bước sau đây: Bước 1: Cho vào ống nghiệm 2 giọt dung dịch CuSO4 2% + 1 ml dung dịch NaOH 30%. Bước 2: Lắc nhẹ, gạn lớp dung dịch để giữ kết tủa. Bước 3: Thêm 4 ml dung dịch lòng trắng trứng vào ống nghiệm, lắc đều. Phát biểu nào dưới đây không đúng?.",
+        "options": {
+          "A": "Có thể thay thế dung dịch lòng trắng trứng bằng dung dịch Gly-Ala.",
+          "B": "Sau bước 2, kết tủa trong ống nghiệm có màu xanh.",
+          "C": "Sau bước 3, kết tủa bị hoà tan và dung dịch trong ống nghiệm có màu tím đặc trưng.",
+          "D": "Sau bước 1, trong ống nghiệm xuất hiện kết tủa màu xanh."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d07_p1_part1_q1.png"
+      },
+      {
+        "id": 2,
+        "question": "Cho các phát biểu sau: (a) Thủy phân chất béo trong môi trường kiềm, thu được muối của acid béo và glycerol. (b) Thủy phân hoàn toàn 1 mol trilinolein trong dung dịch NaOH dư (đun nóng), thu được 1 mol glycerol và 3 mol muối của linoleic acid (c) Để chuyển chất béo lỏng thành chất béo rắn người ra dùng phản ứng hydrogen hóa. (d) Ở điều kiện thích hợp, triolein tác dụng với H2 theo tỉ lệ mol 1 : 6. Số phát biểu đúng là",
+        "options": {
+          "A": "3.",
+          "B": "1.",
+          "C": "2.",
+          "D": "4."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Ester ethyl propionate có mùi thơm của quả dứa chín. Công thức của ethyl propionate là",
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "C2H3COOC2H5.",
+          "C": "C2H5COOC6H5",
+          "D": "C2H5COOC2H5."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Trong các phản ứng sau, phản ứng tăng mạch polymer là",
+        "options": {
+          "A": "Chlorine hoá cao su thiên nhiên",
+          "B": "Thuỷ phân Poly(vinyl acetate) trong môi trường kiềm.",
+          "C": "Phân huỷ Poly(styrene) ở 3000C",
+          "D": "Lưu hoá cao su thiên nhiên."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Thành phần chính của xà phòng là",
+        "options": {
+          "A": "muối sodium hoặc potassium của acid.",
+          "B": "muối của acid béo.",
+          "C": "muối của acid vô cơ.",
+          "D": "muối sodium hoặc potassium của acid béo."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Chất nào sau đây thuộc loại amine bậc ba?",
+        "options": {
+          "A": "CH3-NH2.",
+          "B": "(CH3)3N.",
+          "C": "CH3-NH-CH3.",
+          "D": "C2H5-NH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "question": "Ở điều kiện thường, amine X là chất lỏng, dễ bị oxi hóa khi để ngoài không khí. Dung dịch X không làm đổi màu quỳ tím nhưng tác dụng với nước bromine tạo kết tủa trắng. Amine nào sau đây thỏa mãn tính chất của X?",
+        "options": {
+          "A": "Methylamine.",
+          "B": "Dimethylamine.",
+          "C": "Benzylamine.",
+          "D": "Aniline."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "question": "Phản ứng của acquy chì khi xả điện là: Pb(s) + PbO2(s) + 2H2SO4(aq) → 2PbSO4(s) + 2H2O(l) Khi đó, Pb sẽ bị oxi hoá và tạo thành PbSO4 bám vào điện cực và PbO2 bị khử thành PbSO4 bám vào điện cực. Phát biểu nào sau đây đúng trong quá trình acquy xả điện?",
+        "options": {
+          "A": "Khối lượng cực dương giảm dần.",
+          "B": "Nồng độ H2SO4 trong dung dịch giảm dần.",
+          "C": "Khối lượng acquy giảm dần.",
+          "D": "Khối lượng cực âm giảm dần."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Trong công thức cấu tạo dạng mạch vòng α - glucose như sau:  - glucose Nhóm –OH hemiacetal là –OH gắn ở carbon số mấy?",
+        "options": {
+          "A": "1.",
+          "B": "4.",
+          "C": "3.",
+          "D": "2."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d07_p1_part1_q9.png"
+      },
+      {
+        "id": 10,
+        "question": "Cho pin điện hoá Al-Pb. Quá trình xảy ra ở cực âm của pin là",
+        "options": {
+          "A": "Al3+ + 3e -> Al.",
+          "B": "Pb -> Pb2+ + 2e.",
+          "C": "Al -> Al3+ + 3e.",
+          "D": "Pb2+ + 2e -> Pb."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Các động vật ăn cỏ như trâu, bò, dê, cừu,... có thể chuyển hoá cellulose trong thức ăn thành glucose bằng enzyme cellulase để cung cấp năng lượng cho cơ thể. Phản ứng chuyển hoá cellulose thành glucose thuộc loại phản ứng nào sau đây?",
+        "options": {
+          "A": "Tăng mạch polymer.",
+          "B": "Trùng ngưng.",
+          "C": "Giữ nguyên mạch polymer.",
+          "D": "Cắt mạch polymer."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Pin quả chanh được thiếp lập gồm một dây Cu và dây Zn ghim vào một quả chanh và nối với bóng điện như hình bên. Bóng điện sáng đồng nghĩa với sự xuất hiện dòng điện. Bán phản ứng nào sau đây xảy ra ở cực dương?",
+        "options": {
+          "A": "2H+(aq) + 2e → H2(g).",
+          "B": "Cu2+(aq) + 2e → Cu(s).",
+          "C": "Cu(s) → Cu2+(aq) + 2e.",
+          "D": "Zn(s) → Zn2+(aq) + 2e."
+        },
+        "answer": "A",
+        "image": "quizzes/images/hk1_2526_195_d07_p2_part1_q12.png"
+      },
+      {
+        "id": 13,
+        "question": "Phát biểu nào sau đây không đúng?",
+        "options": {
+          "A": "Phân tử chất béo chứa nhiều gốc acid béo no thì chất béo đó thường ở thể rắn.",
+          "B": "Chất béo là đồng đẳng với dầu, mỡ dùng để bôi trơn động cơ.",
+          "C": "Chất béo bị thủy phân không hoàn toàn trong môi trường acid.",
+          "D": "Các chất béo không tan trong nước và nhẹ hơn nước."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "question": "Chlorine hoá PVC thu được tơ chlorine. Trung bình 5 mắt xích PVC thì có một nguyên tử H bị chlorine hoá. % khối lượng chlorine trong tơ chlorine là :",
+        "options": {
+          "A": "63,96%.",
+          "B": "60,33%.",
+          "C": "61,38%.",
+          "D": "70,45%."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "question": "Một pin Galvani Mg-Cu có sức điện động chuẩn bằng 2,696 V. Biết Cu /CuE + = 0,340 V, Mg /MgE + là",
+        "options": {
+          "A": "2,300 V.",
+          "B": "-3,260 V.",
+          "C": "3,260 V.",
+          "D": "-2,356 V."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Saccharose được cấu tạo từ một gốc glucose và một gốc fructose liên kết với nhau qua loại liên kết nào sau đây?",
+        "options": {
+          "A": "α-1,4-glycoside.",
+          "B": "β-1,2-glycoside.",
+          "C": "α-1,2-glycoside.",
+          "D": "β-1,4-glycoside"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Khi nấu món canh làm từ thịt cua, tôm, tép có nhiều mảng thịt đóng rắn lại. Hiện tượng trên gây ra bởi tính chất nào sau đây?",
+        "options": {
+          "A": "Kết tủa carbonate của các chất khoáng có trong vỏ.",
+          "B": "Sự đông tụ protein bởi nhiệt độ.",
+          "C": "Sự thuỷ phân protein bởi nhiệt độ.",
+          "D": "Sự đông tụ protein bởi sự thay đổi pH."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Cho các polymer: ( 22CH CH )− n ; ( 22CH CH CH CH )−=− n và (HN[ 2CH ] 5CO ) n . Công thức các monomer tạo nên các polymer trên lần lượt là",
+        "options": {
+          "A": "CH2=CH2; CH3-CH=CH-CH3; H2N-CH2 -CH2- COOH.",
+          "B": "CH2=CH2; CH3-CH=C=CH2; H2N-[CH2]5-COOH.",
+          "C": "CH2=CH2; CH2=CH-CH=CH2; H2N-[CH2]5-COOH.",
+          "D": "CH2=CHCl; CH3-CH=CH-CH3; H2N-CH(NH2)-COOH."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Enzyme amylase là một protein có khả năng xúc tác cho phản ứng thủy phân tinh bột. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân tinh bột diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,… Một nhóm học sinh dự đoán “pH càng tăng thì hoạt tính xúc tác của enzyme amylase càng cao”. Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra dự đoán trên như sau: • Bước 1: Thêm 2,0 mL dung dịch một loại enzyme amylase vào một ống nghiệm chứa 5,0 mL dung dịch có vai trò duy trì ổn định pH bằng 5. • Bước 2: Thêm tiếp 2,0 mL dung dịch tinh bột vào ống nghiệm trên, lắc đều. • Bước 3: Sau khoảng mỗi 10 giây, dùng ống hút lấy 1-2 giọt hỗn hợp phản ứng trong ống nghiệm và cho vào đĩa sứ chứa sẵn dung dịch iodine, quan sát để từ đó xác định thời gian tinh bột thủy phân hết. Lặp lại thí nghiệm theo ba bước trên, chỉ thay đổi pH dung dịch trong Bước 1 lần lượt là 6; 7; 8; 9. Nhóm học sinh ghi lại kết quả thời gian t (giây) mà tinh bột thủy phân hết trong môi trường pH = 5; 6; 7; 8; 9 và vẽ đồ thị như hình bên.",
+        "items": {
+          "a": "Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme amylase cao nhất tại pH = 7.",
+          "b": "Theo số liệu thu được, phản ứng thủy phân tinh bột ở pH = 9 diễn ra nhanh hơn ở pH = 8.",
+          "c": "Ở Bước 3, nếu dung dịch iodine chuyển sang màu xanh tím nghĩa là tinh bột thủy phân hết.",
+          "d": "Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme amylase tăng khi pH tăng."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "key_note": "Đồ thị pH amylase ở cùng bộ đề (d08): t = 140s (pH 5), 80s (pH 6), 60s (pH 7), 100s (pH 8), 180s (pH 9)."
+      },
+      {
+        "id": 2,
+        "question": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử như sau: Cặp oxi hóa – khử Fe2+/Fe Cu2+/Cu Zn2+/Zn Ag+/Ag Pb2+/Pb 2H+/H2 Thế điện cực chuẩn (V) -0,44 +0,34 -0,76 +0,80 -0,13 0",
+        "items": {
+          "a": "Kim loại trong cặp oxi hoá - khử có thế điện cực chuẩn âm có thể khử được hydrogen ion (H+) trong dung dịch acid ở điều kiện chuẩn.",
+          "b": "Có 2 ion kim loại trong bảng trên, ở điều kiện chuẩn có tính oxi hóa yếu hơn Ag+, nhưng mạnh hơn Pb2+.",
+          "c": "Sức điện động chuẩn lớn nhất của pin Galvani thiết lập từ hai cặp oxi hóa – khử trong số các cặp trên là 1,56 V.",
+          "d": "Dựa vào bảng trên ta có thể dự đoán chiều hướng xảy ra phản ứng giữa hai cặp oxi hoá - khử"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Giá trị pH mà khi đó amino acid có nồng độ ion lưỡng cực là cực đại được gọi là điểm đẳng điện (kí hiệu là pI). Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, còn khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion. Khi đặt trong một điện trường dạng anion sẽ di chuyển về cực (+) còn dạng cation sẽ di chuyển về cực (-). Tính chất này được gọi là tính điện di và được dùng để tách, tinh chế amino acid ra khỏi hỗn hợp của chúng. Cho bảng thông tin sau: Amino acid Công thức cấu tạo pI Glycine H2NCH2COOH 6 Aspartic acid HOOCCH2CH(NH2)COOH 2,77 Lysine H2NCH2(CH2)3CH(NH2)COOH 9,7 Dung dịch X gồm: glycine, aspartic acid và lysine. Đặt X vào nguồn điện một chiều, thấy hỗn hợp tách thành ba vết chất (trong đó có một vết chất không di chuyển) như hình sau:",
+        "items": {
+          "a": "Vị trí (1) tương ứng với chất aspartic acid.",
+          "b": "Dung dịch X có pH = 2,77.",
+          "c": "Giá trị pH thích hợp để tách các chất trên ra khỏi hỗn hợp là 9,7.",
+          "d": "Dung dịch X có pH = 6."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d07_p3_part2_q3.png"
+      },
+      {
+        "id": 4,
+        "question": "Quan sát cấu trúc phân tử maltose",
+        "items": {
+          "a": "Với cấu trúc phân tử trên, thuỷ phân maltose chỉ thu được glucose.",
+          "b": "Trong phân tử maltose, đơn vị glucose có khả năng mở vòng là đơn vị còn nhóm -OH hemiacetal.",
+          "c": "Trong phân tử maltose, hai đơn vị glucose liên kết với nhau bằng liên kết α-1,4-glycoside",
+          "d": "Maltose là một disaccharide."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        },
+        "key_note": "Thiếu hình cấu tạo maltose trong JSON; giải theo cấu tạo chuẩn α-1,4-glycoside."
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Thực hiện phản ứng ester hóa giữa HOCH2CH2OH với hỗn hợp CH3COOH và C2H5COOH thu được tối đa bao nhiêu ester hai chức?",
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 3 - 4 ml dung dịch AgNO3 2% vào hai ống nghiệm (1) và (2). Thêm vài giọt dung dịch NaOH loãng, cho ammonia (NH3) loãng 3% cho tới khi kết tủa tan hết (vừa cho vừa lắc). Bước 2: Rót 2 ml dung dịch saccharose 5% vào ống nghiệm (3) và rót tiếp vào đó 1 ml dung dịch H2SO4 20%. Đun nóng dung dịch trong 3 - 5 phút. Bước 3: Để nguội dung dịch, cho từ từ NaHCO3 tinh thể vào ống nghiệm (3) và khuấy đều bằng đũa thủy tinh cho đến khi ngừng thoát khí CO2. Bước 4: Rót nhẹ tay 2 ml dung dịch saccharose 5% theo thành ống nghiệm (1). Đặt ống nghiệm (1) vào cốc nước nóng (khoảng 60 - 70°C). Sau vài phút, lấy ống nghiệm (1) ra khỏi cốc. Bước 5: Rót nhẹ tay dung dịch trong ống nghiệm (3) vào ống nghiệm (2). Đặt ống nghiệm (2) vào cốc nước nóng (khoảng 60 - 70°C). Sau vài phút, lấy ống nghiệm (2) ra khỏi cốc. Cho các phát biểu sau: a) Mục đích chính của việc dùng NaHCO3 là nhằm loại bỏ H2SO4 có trong dung dịch. b) Sau bước 2, dung dịch trong ống nghiệm (3) chứa một monosaccarit duy nhất. c) Ở bước 1, có thể thay NaOH loãng bằng KOH loãng. d) Sau bước 4, thành ống nghiệm (1) có lớp bạc sáng bóng như gương bám vào. e) Sau bước 5, thành ống nghiệm (2) có lớp bạc sáng bóng như gương bám vào. g) Sau bước 2, dung dịch trong ống nghiệm tạo thành dung dịch đồng nhất Có bao nhiêu phát biểu đúng?",
+        "answer": "4",
+        "image": "quizzes/images/hk1_2526_195_d07_p4_part3_q2.png",
+        "key_note": "Các phát biểu đúng: a, c, e, g (4 phát biểu)."
+      },
+      {
+        "id": 3,
+        "question": "Ứng với công thức phân tử C4H11N. Có bao nhiêu amine đồng phân cấu tạo khi tác dụng với nitrous acid (HNO2) ở nhiệt độ thường giải phóng khí không màu?",
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Tiến hành các thí nghiệm điện phân với điện cực trơ sau: (a) Điện phân sodium chloride (NaCl) nóng chảy. (b) Điện phân aluminium oxide (Al2O3) nóng chảy. (c) Điện phân dung dịch sodium chloride (NaCl) với màng ngăn xốp. (d) Điện phân dung dịch copper(II) sulfate (CuSO4) (e) Điện phân dung dịch nickel sulfate (NiSO4) Có bao nhiêu quá trình điện phân tạo được kim loại?",
+        "answer": "4"
+      },
+      {
+        "id": 5,
+        "question": "Cần mạ một lớp Ag lên một mặt của một chiếc đĩa tròn có bán kính 12 cm. Với độ dày lớp mạ là 0,01 mm, nếu được cung cấp nguồn điện một chiều có cường độ dòng điện I = 2 A trong thời gian bao nhiêu phút thì có đủ lượng Ag để mạ theo yêu cầu trên ? Biết rằng khối lượng riêng của Ag là 10,5 g/cm3, hiệu suất điện phân là 100%. (Làm tròn kết quả đến phần chục) Cho biết các công thức: q = n.F = I.t, trong đó: q là điện lượng (C), n là số mol electron đi qua dây dẫn, I là cường độ dòng điện (A), t là thời gian (giây), F là hằng số Faraday (F=96500 c.mol-1). Thể tích lớp mạ: V= S.d (d là độ dày) Diện tích hình tròn: S= π.R2 (R là bán kính) Quá trình khử tại cathode: Ag+ + le —> Ag",
+        "answer": "35,4"
+      },
+      {
+        "id": 6,
+        "question": "Trong công nghiệp, PVC dùng làm chất dẻo được sản xuất từ ethylene với hiệu suất giả định cho từng bước theo sơ đồ sau: 85% 68% 79% 2 4 2 4 2 2C H C H Cl CH =CHCl PVC -> -> -> Cần bao nhiêu tấn ethylene để sản xuất 1 tấn PVC theo sơ đồ và hiệu suất trên? (Làm tròn kết quả đến phần trăm).",
+        "answer": "0,98"
+      }
+    ]
+  }
+}

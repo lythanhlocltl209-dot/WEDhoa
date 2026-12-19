@@ -128,7 +128,7 @@
       {
         "id": 10,
         "question": "Thiết lập pin Galvani như hình ảnh sau đây: Khi pin hoạt động, tại anode xảy ra quá trình",
-        "image": null,
+        "image": "quizzes/images/c5_174_p1_q10.png",
         "table_html": null,
         "options": {
           "A": "Cu2+ + 2e → Cu.",
@@ -453,7 +453,7 @@
       {
         "id": 35,
         "question": "Thí nghiệm điện phân dung dịch copper (II) sulfate với các điện cực trơ (graphite) được mô phỏng như hình vẽ sau đây: Nhận định nào sau đây không đúng?",
-        "image": null,
+        "image": "quizzes/images/c5_174_p4_q35.png",
         "table_html": null,
         "options": {
           "A": "Tại anode, xuất hiện bọt khí oxygen trên bề mặt điện cực.",
@@ -479,7 +479,7 @@
       {
         "id": 37,
         "question": "Cho bảng thế điện cực chuẩn của các cặp oxi hóa – khử như sau: Cặp oxi hóa – khử Fe2+/Fe Cu2+/Cu Zn2+/Zn Ag+/Ag Pb2+/Pb Thế điện cực chuẩn (V) -0,44 +0,34 -0,76 +0,8 -0,13 Thiết lập một pin Galvani nối với bóng đèn như sơ đồ hình vẽ bên dưới. Trong đó 2 dung dịch A và B sử dụng các cặp trên. Giả sử một bóng đèn cần tối thiểu 1,5V để hoạt động. Có bao nhiêu cách tạo ra pin Galvani được thiết lập từ hai cặp oxi hóa - khử để bóng đèn hoạt động?",
-        "image": null,
+        "image": "quizzes/images/c5_174_p5_q37.png",
         "table_html": null,
         "options": {
           "A": "2.",
@@ -609,7 +609,7 @@
       {
         "id": 49,
         "question": "Cho sơ đồ điện phân mạ đồng lên chiếc chìa khóa (hình dưới). Điện cực làm anode là",
-        "image": null,
+        "image": "quizzes/images/c5_174_p6_q49.png",
         "table_html": null,
         "options": {
           "A": "Anode chỉ có thể là kim loại copper (đồng).",
@@ -655,7 +655,7 @@
       {
         "id": 52,
         "question": "Acquy là loại pin có thể được tái sử dụng nhiều lần bằng cách sạc điện. Acquy thường được phân loại dựa theo bản chất vật liệu làm điện cực)",
-        "image": null,
+        "image": "quizzes/images/c5_174_p7_q52.png",
         "table_html": null,
         "items": {
           "a": "Các loại acquy này được sử dụng rộng rãi trong ô tô, xe máy trong giai đoạn khởi động ban đầu hoặc làm nguồn cung cấp năng lượng trực tiếp để chạy động cơ trong xe máy điện, ô tô điện.",
@@ -673,7 +673,7 @@
       {
         "id": 53,
         "question": "Pin nhiên liệu là loại pin biến đổi trực tiếp năng lượng hoá học thành điện năng nhờ quá trình oxi hoá gián tiếp nhiên liệu diễn ra trong pin. Trong pin nhiên liệu hydrogen, quá trình xảy ra ở hai điện cực như sau:",
-        "image": null,
+        "image": "quizzes/images/c5_174_p7_q53.png",
         "table_html": null,
         "items": {
           "a": "Anode xảy ra quá trình khử: H2 → 2H+ +2e; cathode xảy ra quá trình oxi hoá: O2 + 4e → 2O2-.",
@@ -691,7 +691,7 @@
       {
         "id": 54,
         "question": "Pin mặt trời là pin chuyển đổi trực tiếp quang năng thành điện năng, pin mặt trời phổ biến hiện nay là pin silicon.",
-        "image": null,
+        "image": "quizzes/images/c5_174_p7_q54.png",
         "table_html": null,
         "items": {
           "a": "Pin năng lượng mặt trời sử dụng nguồn năng lượng vô tận là ánh sáng mặt trời và không tạo ra sản phẩm hoá học nên thân thiện với môi trường.",
@@ -709,7 +709,7 @@
       {
         "id": 55,
         "question": "Năm 1786, giáo sư Luigi Galvani đã dùng hai thanh kim loại khác nhau được kết nối và sau đó cả hai cùng chạm vào hai phần khác nhau của dây thần kinh của 1 con ếch thì chân con ếch co rút. Sau đó, Alessando Volta đã thử lại thí nghiệm của Galvani và phát hiện ra rằng cơ thể con ếch chỉ là “một chất dẫn điện”. Năm 1800, Volta đã thực hiện một loạt các thí nghiệm dùng Zinc làm anode; copper làm cathode. Sau đó ông xếp các tấm trái cực xen kẽ nhau, ngăn cách bởi miếng giấy xóp tẩm dung dịch muối ăn. Cuối cùng ông nối điểm đầu và điểm cuối với một sợi dây dẫn thì nhận thấy có một dòng điện chạy qua) Những khám phá này đã mở đường cho pin điện sau này.",
-        "image": null,
+        "image": "quizzes/images/c5_174_p8_q55.png",
         "table_html": null,
         "items": {
           "a": "Trong thí nghiệm của Volta thì dung dịch muối ăn có vai trò như dung dịch điện li.",
@@ -727,7 +727,7 @@
       {
         "id": 56,
         "question": "Cho cấu tạo của pin Galvani Zn−Cu như sau: Biết rằng thể tích của các dung dịch đều là 0,50 L và nồng độ chất tan trong dung dịch là 1,00 M. Cho biết / 0,340Cu CuEV+ =+ ; / 0,763Zn ZnEV+ =−",
-        "image": null,
+        "image": "quizzes/images/c5_174_p8_q56.png",
         "table_html": null,
         "items": {
           "a": "Sức điện động chuẩn của pin là 0,423V.",
@@ -745,7 +745,7 @@
       {
         "id": 57,
         "question": "Trong công nghiệp, kim loại magnesium (Mg) được sản xuất từ carnalite (công thức hóa học là KCl.MgCl2.6H2O) bằng phương pháp điện phân nóng chảy. Trước khi điện phân, carnalite được nung nóng để loại bỏ bớt hơi nước. Khi điện phân nóng chảy, KCl có tác dụng hạ nhiệt độ nóng chảy của MgCl2 giúp giảm chi phí sản xuất. Sơ đồ thiết bị mô tả quá trình điện phân như sau:",
-        "image": null,
+        "image": "quizzes/images/c5_174_p9_q57.png",
         "table_html": null,
         "items": {
           "a": "Bằng phương pháp trên, từ 1,0 tấn carnalite (chỉ chứa KCl.MgCl2.6H2O) thu được 82 kg kim loại magnesium khi hiệu suất của quá trình sản xuất đạt 95% (kết quả làm tròn đến hàng đơn vị).",
@@ -846,7 +846,7 @@
       {
         "id": 68,
         "question": "Thực hiện thí nghiệm theo các bước sau: - Bước 1: Lắp thiết bị thí nghiệm điện phân dung dịch NaCl với điện cực trơ như Hình 16.3. - Bước 2: Rót khoảng 80 mL dung dịch NaCl bão hoà vào cốc rồi nhúng hai điện cực than chì vào dung dịch. - Bước 3: Nối hai điện cực than chì với hai cực của nguồn điện và tiến hành điện phân trong khoảng 5 phút. - Bước 4: Cho một 1 giọt màu thực phẩm (màu đỏ) vào cốc chứa khoảng 10 mL dung dịch sau điện phân. Cho các nhận định sau: (1) Ở điện cực anode xảy ra quá trình oxi hóa. (2) Sau bước 3, dung dịch thu được chỉ chứa sodium hydroxide. (3) Sau bước 4, màu thực phẩm bị nhạt màu (hoặc mất màu). (4) Khí thoát ra ở cathode là khí H2. Liệt kê phát biểu đúng theo thứ tự tăng dần",
-        "image": null,
+        "image": "quizzes/images/c5_174_p11_q68.png",
         "table_html": null,
         "answer": "134"
       }

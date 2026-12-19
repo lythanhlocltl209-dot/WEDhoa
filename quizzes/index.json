@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:35:31",
+  "updated_at": "2026-12-19T01:11:46",
   "quizzes": {
     "_demo": {
       "file": "_demo.json",
@@ -16,6 +16,1144 @@
       "duration_minutes": null,
       "scoring_mode": "scale_10",
       "question_count": 6
+    },
+    "c1_13": {
+      "file": "c1_13.json",
+      "title": "THÍ NGHIỆM THỦY PHÂN, ĐIỀU CHẾ ESTER VDC",
+      "lesson_id": "c1_13",
+      "mode": "practice",
+      "total_questions": 25,
+      "parts": {
+        "part1": 0,
+        "part2": 25,
+        "part3": 0
+      },
+      "images": 13,
+      "key_notes": 0,
+      "question_count": 25
+    },
+    "c1_14": {
+      "file": "c1_14.json",
+      "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 1",
+      "lesson_id": "c1_14",
+      "mode": "practice",
+      "total_questions": 11,
+      "parts": {
+        "part1": 6,
+        "part2": 0,
+        "part3": 5
+      },
+      "images": 3,
+      "key_notes": 0,
+      "question_count": 11
+    },
+    "c1_15": {
+      "file": "c1_15.json",
+      "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 2 (NÂNG CAO)",
+      "lesson_id": "c1_15",
+      "mode": "practice",
+      "total_questions": 28,
+      "parts": {
+        "part1": 0,
+        "part2": 18,
+        "part3": 10
+      },
+      "images": 13,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "c1_16": {
+      "file": "c1_16.json",
+      "title": "BÀI TẬP THỰC TẾ ĐIỀU CHẾ ESTER PHẦN 3 (NÂNG CAO)",
+      "lesson_id": "c1_16",
+      "mode": "practice",
+      "total_questions": 33,
+      "parts": {
+        "part1": 30,
+        "part2": 2,
+        "part3": 1
+      },
+      "images": 13,
+      "key_notes": 0,
+      "question_count": 33
+    },
+    "c1_17": {
+      "file": "c1_17.json",
+      "title": "BÀI TẬP SƠ ĐỒ BIẾN HÓA LIÊN QUAN ĐẾN ESTER-ĐỀ",
+      "lesson_id": "c1_17",
+      "mode": "practice",
+      "total_questions": 40,
+      "parts": {
+        "part1": 19,
+        "part2": 11,
+        "part3": 10
+      },
+      "images": 3,
+      "key_notes": 7,
+      "question_count": 40
+    },
+    "c1_21": {
+      "file": "c1_21.json",
+      "title": "BÀI TẬP VDC CHỈ SỐ CHẤT BÉO",
+      "lesson_id": "c1_21",
+      "mode": "practice",
+      "total_questions": 21,
+      "parts": {
+        "part1": 0,
+        "part2": 0,
+        "part3": 21
+      },
+      "images": 0,
+      "key_notes": 0,
+      "question_count": 21
+    },
+    "c1_26": {
+      "file": "c1_26.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 02",
+      "lesson_id": "c1_26",
+      "mode": "practice",
+      "total_questions": 101,
+      "parts": {
+        "part1": 60,
+        "part2": 20,
+        "part3": 21
+      },
+      "images": 6,
+      "key_notes": 0,
+      "question_count": 101
+    },
+    "c1_27": {
+      "file": "c1_27.json",
+      "title": "ĐIỀN ĐÁP ÁN NHANH CHỦ ĐỀ ESTER-LIPID",
+      "lesson_id": "c1_27",
+      "mode": "practice",
+      "total_questions": 30,
+      "parts": {
+        "part1": 0,
+        "part2": 1,
+        "part3": 29
+      },
+      "images": 5,
+      "key_notes": 3,
+      "question_count": 30
+    },
+    "c1_28": {
+      "file": "c1_28.json",
+      "title": "ĐỀ LUYỆN TẬP ESTER SỐ 01",
+      "lesson_id": "c1_28",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 1,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "c1_29": {
+      "file": "c1_29.json",
+      "title": "ĐỀ LUYỆN TẬP ESTER SỐ 02",
+      "lesson_id": "c1_29",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 5,
+        "part3": 5
+      },
+      "images": 5,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "c1_30": {
+      "file": "c1_30.json",
+      "title": "ĐỀ LUYỆN TẬP ESTER SỐ 03",
+      "lesson_id": "c1_30",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 5,
+      "key_notes": 2,
+      "question_count": 28
+    },
+    "c1_31": {
+      "file": "c1_31.json",
+      "title": "ĐỀ LUYỆN TẬP ESTER SỐ 04",
+      "lesson_id": "c1_31",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 5,
+      "key_notes": 1,
+      "question_count": 28
+    },
+    "c1_32": {
+      "file": "c1_32.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 01",
+      "lesson_id": "c1_32",
+      "mode": "practice",
+      "total_questions": 68,
+      "parts": {
+        "part1": 48,
+        "part2": 11,
+        "part3": 9
+      },
+      "images": 12,
+      "key_notes": 3,
+      "question_count": 68
+    },
+    "c1_33": {
+      "file": "c1_33.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 02",
+      "lesson_id": "c1_33",
+      "mode": "practice",
+      "total_questions": 67,
+      "parts": {
+        "part1": 43,
+        "part2": 15,
+        "part3": 9
+      },
+      "images": 10,
+      "key_notes": 0,
+      "question_count": 67
+    },
+    "c1_34": {
+      "file": "c1_34.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 03",
+      "lesson_id": "c1_34",
+      "mode": "practice",
+      "total_questions": 68,
+      "parts": {
+        "part1": 49,
+        "part2": 10,
+        "part3": 9
+      },
+      "images": 14,
+      "key_notes": 7,
+      "question_count": 68
+    },
+    "c1_35": {
+      "file": "c1_35.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT ESTER SÔ 04",
+      "lesson_id": "c1_35",
+      "mode": "practice",
+      "total_questions": 68,
+      "parts": {
+        "part1": 48,
+        "part2": 12,
+        "part3": 8
+      },
+      "images": 18,
+      "key_notes": 5,
+      "question_count": 68
+    },
+    "c1_36": {
+      "file": "c1_36.json",
+      "title": "BÀI TẬP VDC CHỈ SỐ CHẤT BÉO phần 2",
+      "lesson_id": "c1_36",
+      "mode": "practice",
+      "total_questions": 20,
+      "parts": {
+        "part1": 0,
+        "part2": 3,
+        "part3": 17
+      },
+      "images": 3,
+      "key_notes": 0,
+      "question_count": 20
+    },
+    "c1_37": {
+      "file": "c1_37.json",
+      "title": "68 CÂU ĐÚNG SAI CHỦ ĐỀ ESTER-CHẤT BÉO-CHẤT GIẶT RỬA",
+      "lesson_id": "c1_37",
+      "mode": "practice",
+      "total_questions": 68,
+      "parts": {
+        "part1": 0,
+        "part2": 68,
+        "part3": 0
+      },
+      "images": 18,
+      "key_notes": 3,
+      "question_count": 68
+    },
+    "c1_38": {
+      "file": "c1_38.json",
+      "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 1",
+      "lesson_id": "c1_38",
+      "mode": "practice",
+      "total_questions": 101,
+      "parts": {
+        "part1": 59,
+        "part2": 17,
+        "part3": 25
+      },
+      "images": 8,
+      "key_notes": 6,
+      "question_count": 101
+    },
+    "c1_40": {
+      "file": "c1_40.json",
+      "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 1",
+      "lesson_id": "c1_40",
+      "mode": "practice",
+      "total_questions": 60,
+      "parts": {
+        "part1": 0,
+        "part2": 60,
+        "part3": 0
+      },
+      "images": 6,
+      "key_notes": 24,
+      "question_count": 60
+    },
+    "c1_41": {
+      "file": "c1_41.json",
+      "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 2",
+      "lesson_id": "c1_41",
+      "mode": "practice",
+      "total_questions": 33,
+      "parts": {
+        "part1": 0,
+        "part2": 33,
+        "part3": 0
+      },
+      "images": 12,
+      "key_notes": 5,
+      "question_count": 33
+    },
+    "c1_42": {
+      "file": "c1_42.json",
+      "title": "BÀI TẬP ĐÚNG SAI ESTER-CHẤT BÉO-CHẤT GIẶT RỬA PHẦN 3",
+      "lesson_id": "c1_42",
+      "mode": "practice",
+      "total_questions": 33,
+      "parts": {
+        "part1": 0,
+        "part2": 18,
+        "part3": 15
+      },
+      "images": 5,
+      "key_notes": 3,
+      "question_count": 33
+    },
+    "c1_43": {
+      "file": "c1_43.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER SỐ 03",
+      "lesson_id": "c1_43",
+      "mode": "practice",
+      "total_questions": 99,
+      "parts": {
+        "part1": 69,
+        "part2": 15,
+        "part3": 15
+      },
+      "images": 27,
+      "key_notes": 3,
+      "question_count": 99
+    },
+    "c1_44": {
+      "file": "c1_44.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 01",
+      "lesson_id": "c1_44",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 7,
+      "key_notes": 3,
+      "question_count": 28
+    },
+    "c1_45": {
+      "file": "c1_45.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 02",
+      "lesson_id": "c1_45",
+      "mode": "exam",
+      "total_questions": 50,
+      "parts": {
+        "part1": 0,
+        "part2": 0,
+        "part3": 50
+      },
+      "images": 11,
+      "key_notes": 4,
+      "question_count": 50
+    },
+    "c1_46": {
+      "file": "c1_46.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ SỐ 03",
+      "lesson_id": "c1_46",
+      "mode": "exam",
+      "total_questions": 50,
+      "parts": {
+        "part1": 0,
+        "part2": 0,
+        "part3": 50
+      },
+      "images": 16,
+      "key_notes": 1,
+      "question_count": 50
+    },
+    "c1_54": {
+      "file": "c1_54.json",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 1 SỐ 05 (bổ sung)",
+      "lesson_id": "c1_54",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 7,
+      "key_notes": 1,
+      "question_count": 28
+    },
+    "c1_55": {
+      "file": "c1_55.json",
+      "title": "TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 1-KHÓA ĐOM ĐÓM",
+      "lesson_id": "c1_55",
+      "mode": "practice",
+      "total_questions": 80,
+      "parts": {
+        "part1": 79,
+        "part2": 0,
+        "part3": 1
+      },
+      "images": 7,
+      "key_notes": 5,
+      "question_count": 80
+    },
+    "c1_56": {
+      "file": "c1_56.json",
+      "title": "TỔNG ÔN ESTER LIPID CHẤT GIẶT RỬA PHẦN 2-KHÓA ĐOM ĐÓM",
+      "lesson_id": "c1_56",
+      "mode": "practice",
+      "total_questions": 88,
+      "parts": {
+        "part1": 88,
+        "part2": 0,
+        "part3": 0
+      },
+      "images": 3,
+      "key_notes": 3,
+      "question_count": 88
+    },
+    "c1_8": {
+      "file": "c1_8.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ESTER",
+      "lesson_id": "c1_8",
+      "mode": "practice",
+      "total_questions": 100,
+      "parts": {
+        "part1": 70,
+        "part2": 20,
+        "part3": 10
+      },
+      "images": 4,
+      "key_notes": 0,
+      "question_count": 100
+    },
+    "c2_61": {
+      "file": "c2_61.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ CARBOHYDRATE 01",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 100,
+      "image_count": 5,
+      "parts": {
+        "part1": 59,
+        "part2": 25,
+        "part3": 16
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c2_67": {
+      "file": "c2_67.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ CARBOHYDRATE 02",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 100,
+      "image_count": 31,
+      "parts": {
+        "part1": 50,
+        "part2": 30,
+        "part3": 20
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "copied_from_output_c2_67_json"
+    },
+    "c2_68": {
+      "file": "c2_68.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ CARBOHYDRATE 03",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 100,
+      "image_count": 8,
+      "parts": {
+        "part1": 60,
+        "part2": 30,
+        "part3": 10
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c2_70": {
+      "file": "c2_70.json",
+      "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 01",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 1,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_71": {
+      "file": "c2_71.json",
+      "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 02",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 3,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_72": {
+      "file": "c2_72.json",
+      "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 03",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 4,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_73": {
+      "file": "c2_73.json",
+      "title": "ĐỀ LUYỆN TẬP CARBOHYDRATE SỐ 04",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 7,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_74": {
+      "file": "c2_74.json",
+      "title": "BÀI TẬP ĐÚNG SAI CARBOHYDRATE",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 40,
+      "image_count": 4,
+      "parts": {
+        "part2": 40
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_75": {
+      "file": "c2_75.json",
+      "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 2",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 81,
+      "image_count": 6,
+      "parts": {
+        "part1": 41,
+        "part2": 15,
+        "part3": 25
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c2_76": {
+      "file": "c2_76.json",
+      "title": "Dạng toán chương 2-DẠNG TOÁN PHẢN ỨNG TRÁNG BẠC",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 18,
+      "image_count": 0,
+      "parts": {
+        "part1": 18
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_77": {
+      "file": "c2_77.json",
+      "title": "Dạng toán chương 2-DẠNG TOÁN PHẢN ỨNG LÊN MEN GLUCOSE",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 18,
+      "image_count": 0,
+      "parts": {
+        "part1": 18
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_78": {
+      "file": "c2_78.json",
+      "title": "Dạng toán chương 2-BÀI TOÁN VẬN DỤNG CAO CARBOHYDRATE",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 41,
+      "image_count": 18,
+      "parts": {
+        "part3": 41
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_79": {
+      "file": "c2_79.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ CARBOHYDRATE-PHẦN 1",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 68,
+      "image_count": 14,
+      "parts": {
+        "part1": 50,
+        "part2": 10,
+        "part3": 8
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c2_80": {
+      "file": "c2_80.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ CARBOHYDRATE-PHẦN 2",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 67,
+      "image_count": 17,
+      "parts": {
+        "part1": 47,
+        "part2": 12,
+        "part3": 8
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c2_81": {
+      "file": "c2_81.json",
+      "title": "ĐỀ LUYỆN TẬP ESTER-CARBOHYDRATE",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 2,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_83": {
+      "file": "c2_83.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 4",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 4,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_84": {
+      "file": "c2_84.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 5",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 50,
+      "image_count": 7,
+      "parts": {
+        "part2": 1,
+        "part3": 49
+      },
+      "key_status": "needs_key",
+      "null_answers": 0,
+      "answer_source": "solved_pass1_python_verified"
+    },
+    "c2_85": {
+      "file": "c2_85.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 6",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 30,
+      "image_count": 9,
+      "parts": {
+        "part3": 30
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c2_89": {
+      "file": "c2_89.json",
+      "title": "TỔNG ÔN CARBOHYDRATE PHẦN 1-KHÓA ĐOM ĐÓM",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 60,
+      "image_count": 7,
+      "parts": {
+        "part1": 54,
+        "part3": 6
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c2_90": {
+      "file": "c2_90.json",
+      "title": "TỔNG ÔN CARBOHYDRATE PHẦN 2-KHÓA ĐOM ĐÓM",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 60,
+      "image_count": 9,
+      "parts": {
+        "part1": 60
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c2_91": {
+      "file": "c2_91.json",
+      "title": "TỔNG ÔN CARBOHYDRATE PHẦN 3-KHÓA ĐOM ĐÓM",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 60,
+      "image_count": 13,
+      "parts": {
+        "part1": 57,
+        "part3": 3
+      },
+      "key_status": "complete",
+      "null_answers": 0,
+      "answer_source": "solved_pass2_python_verified"
+    },
+    "c3_101": {
+      "file": "c3_101.json",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 01",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "question_count": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "image_count": 0,
+      "status": "solved_pass1"
+    },
+    "c3_102": {
+      "file": "c3_102.json",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 02",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "question_count": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "image_count": 1,
+      "status": "solved_pass1"
+    },
+    "c3_103": {
+      "file": "c3_103.json",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 03",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "question_count": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "image_count": 6,
+      "status": "solved_pass1"
+    },
+    "c3_104": {
+      "file": "c3_104.json",
+      "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 01",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 25,
+      "parts": {
+        "part2": 25
+      },
+      "image_count": 1,
+      "status": "solved_pass1"
+    },
+    "c3_105": {
+      "file": "c3_105.json",
+      "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 02",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 30,
+      "parts": {
+        "part2": 30
+      },
+      "image_count": 8,
+      "status": "solved_pass1"
+    },
+    "c3_106": {
+      "file": "c3_106.json",
+      "title": "BÀI TẬP ĐÚNG SAI CHƯƠNG 3 SỐ 03",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 30,
+      "parts": {
+        "part2": 30
+      },
+      "image_count": 13,
+      "status": "solved_pass1"
+    },
+    "c3_108": {
+      "file": "c3_108.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 01",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 68,
+      "parts": {
+        "part1": 50,
+        "part2": 9,
+        "part3": 9
+      },
+      "image_count": 18,
+      "status": "solved_pass1"
+    },
+    "c3_109": {
+      "file": "c3_109.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 02",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 68,
+      "parts": {
+        "part1": 50,
+        "part2": 8,
+        "part3": 10
+      },
+      "image_count": 19,
+      "status": "solved_pass1"
+    },
+    "c3_110": {
+      "file": "c3_110.json",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 3 SỐ 04 (bổ sung)",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "question_count": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "image_count": 6,
+      "status": "solved_pass1"
+    },
+    "c3_112": {
+      "file": "c3_112.json",
+      "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 3",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 115,
+      "parts": {
+        "part1": 70,
+        "part2": 20,
+        "part3": 25
+      },
+      "image_count": 3,
+      "status": "solved_pass1"
+    },
+    "c3_113": {
+      "file": "c3_113.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 01",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 100,
+      "parts": {
+        "part1": 55,
+        "part2": 30,
+        "part3": 15
+      },
+      "image_count": 9,
+      "status": "solved_pass1"
+    },
+    "c3_114": {
+      "file": "c3_114.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 02",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 100,
+      "parts": {
+        "part1": 50,
+        "part2": 30,
+        "part3": 20
+      },
+      "image_count": 24,
+      "status": "solved_pass1"
+    },
+    "c3_115": {
+      "file": "c3_115.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ HỢP CHẤT NITROGEN SỐ 03",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "question_count": 111,
+      "parts": {
+        "part1": 61,
+        "part2": 30,
+        "part3": 20
+      },
+      "image_count": 11,
+      "status": "solved_pass1"
+    },
+    "c3_116": {
+      "file": "c3_116.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 7",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "question_count": 40,
+      "parts": {
+        "part3": 40
+      },
+      "image_count": 16,
+      "status": "solved_pass1"
+    },
+    "c3_117": {
+      "file": "c3_117.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 8",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "question_count": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "image_count": 2,
+      "status": "solved_pass1"
+    },
+    "c4_144": {
+      "file": "c4_144.json",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 01",
+      "lesson_id": "c4_144",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "total": 28,
+      "question_count": 28
+    },
+    "c4_145": {
+      "file": "c4_145.json",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 02",
+      "lesson_id": "c4_145",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "total": 28,
+      "question_count": 28
+    },
+    "c4_146": {
+      "file": "c4_146.json",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 03",
+      "lesson_id": "c4_146",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "total": 28,
+      "question_count": 28
+    },
+    "c4_147": {
+      "file": "c4_147.json",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 04",
+      "lesson_id": "c4_147",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "total": 28,
+      "question_count": 28
+    },
+    "c4_148": {
+      "file": "c4_148.json",
+      "title": "68 CÂU LÝ THUYẾT CHUYÊN BIỆT VỀ POLYMER",
+      "lesson_id": "c4_148",
+      "counts": {
+        "part1": 49,
+        "part2": 9,
+        "part3": 10
+      },
+      "total": 68,
+      "question_count": 68
+    },
+    "c4_149": {
+      "file": "c4_149.json",
+      "title": "BÀI TẬP ĐÚNG SAI POLYMER",
+      "lesson_id": "c4_149",
+      "counts": {
+        "part2": 37
+      },
+      "total": 37,
+      "question_count": 37
+    },
+    "c4_151": {
+      "file": "c4_151.json",
+      "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 4-POLYMER",
+      "lesson_id": "c4_151",
+      "counts": {
+        "part1": 47,
+        "part2": 9,
+        "part3": 11
+      },
+      "total": 67,
+      "question_count": 67
+    },
+    "c4_152": {
+      "file": "c4_152.json",
+      "title": "ĐỀ LUYỆN TẬP HỢP CHẤT NITROGEN-POLYMER",
+      "lesson_id": "c4_152",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "total": 28,
+      "question_count": 28
+    },
+    "c4_153": {
+      "file": "c4_153.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ POLYMER",
+      "lesson_id": "c4_153",
+      "counts": {
+        "part1": 50,
+        "part2": 30,
+        "part3": 20
+      },
+      "total": 100,
+      "question_count": 100
+    },
+    "c4_154": {
+      "file": "c4_154.json",
+      "title": "ĐỀ LUYỆN TẬP POLYMER SỐ 05 (BỔ SUNG ĐỀ NÂNG CAO)",
+      "lesson_id": "c4_154",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "total": 28,
+      "question_count": 28
+    },
+    "c4_155": {
+      "file": "c4_155.json",
+      "title": "ĐỀ TỔNG KIỂM TRA HÓA HỮU CƠ LẦN 9 (TRẢ LỜI NGẮN)",
+      "lesson_id": "c4_155",
+      "counts": {
+        "part2": 0,
+        "part3": 40
+      },
+      "total": 40,
+      "question_count": 40
     },
     "c5_165": {
       "file": "c5_165.json",
@@ -245,6 +1383,800 @@
         "part3": 9
       },
       "key_status": "solved_pass1"
+    },
+    "c6_213": {
+      "lesson_id": "c6_213",
+      "section": "c6",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 01",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 1,
+      "file": "c6_213.json",
+      "question_count": 28
+    },
+    "c6_214": {
+      "lesson_id": "c6_214",
+      "section": "c6",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 02",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 1,
+      "file": "c6_214.json",
+      "question_count": 28
+    },
+    "c6_215": {
+      "lesson_id": "c6_215",
+      "section": "c6",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 03",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 0,
+      "file": "c6_215.json",
+      "question_count": 28
+    },
+    "c6_216": {
+      "lesson_id": "c6_216",
+      "section": "c6",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 6 SỐ 04",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 17,
+        "part2": 4,
+        "part3": 7
+      },
+      "images": 0,
+      "file": "c6_216.json",
+      "question_count": 28
+    },
+    "c6_217": {
+      "lesson_id": "c6_217",
+      "section": "c6",
+      "title": "BÀI TẬP ĐÚNG SAI ĐẠI CƯƠNG KIM LOẠI PHẦN 1",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part2": 35
+      },
+      "images": 6,
+      "file": "c6_217.json",
+      "question_count": 35
+    },
+    "c6_218": {
+      "lesson_id": "c6_218",
+      "section": "c6",
+      "title": "BÀI TẬP ĐÚNG SAI ĐẠI CƯƠNG KIM LOẠI PHẦN 2",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part2": 50
+      },
+      "images": 2,
+      "file": "c6_218.json",
+      "question_count": 50
+    },
+    "c6_219": {
+      "lesson_id": "c6_219",
+      "section": "c6",
+      "title": "BÀI TẬP ĐÚNG SAI ĐẠI CƯƠNG KIM LOẠI PHẦN 3",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part2": 50
+      },
+      "images": 4,
+      "file": "c6_219.json",
+      "question_count": 50
+    },
+    "c6_220": {
+      "lesson_id": "c6_220",
+      "section": "c6",
+      "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 6.",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 57,
+        "part2": 14,
+        "part3": 13
+      },
+      "images": 3,
+      "file": "c6_220.json",
+      "question_count": 84
+    },
+    "c6_222": {
+      "lesson_id": "c6_222",
+      "section": "c6",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ĐẠI CƯƠNG KIM LOẠI PHẦN 01",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 50,
+        "part2": 35,
+        "part3": 15
+      },
+      "images": 0,
+      "file": "c6_222.json",
+      "question_count": 100
+    },
+    "c6_223": {
+      "lesson_id": "c6_223",
+      "section": "c6",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ ĐẠI CƯƠNG KIM LOẠI PHẦN 02",
+      "mode": "practice",
+      "duration_minutes": null,
+      "scoring_mode": "scale_10",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 60,
+        "part2": 30,
+        "part3": 10
+      },
+      "images": 2,
+      "file": "c6_223.json",
+      "question_count": 100
+    },
+    "c7_233": {
+      "file": "c7_233.json",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 7 SỐ 01",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 3,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "solved_pass1"
+    },
+    "c7_234": {
+      "file": "c7_234.json",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 7 SỐ 02",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 0,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "solved_pass1"
+    },
+    "c7_235": {
+      "file": "c7_235.json",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 7 SỐ 03",
+      "mode": "exam",
+      "scoring_mode": "bgd",
+      "duration_minutes": 50,
+      "question_count": 28,
+      "image_count": 0,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "key_status": "solved_pass1"
+    },
+    "c7_236": {
+      "file": "c7_236.json",
+      "title": "BÀI TẬP ĐÚNG SAI KIM LOẠI NHÓM IA VÀ IIA",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 30,
+      "image_count": 1,
+      "parts": {
+        "part2": 30
+      },
+      "key_status": "solved_pass1"
+    },
+    "c7_238": {
+      "file": "c7_238.json",
+      "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 7.",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 65,
+      "image_count": 0,
+      "parts": {
+        "part1": 48,
+        "part2": 9,
+        "part3": 8
+      },
+      "key_status": "solved_pass1"
+    },
+    "c7_239": {
+      "file": "c7_239.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ KIM LOẠI NHÓM IA VÀ IIA PHẦN 01",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 100,
+      "image_count": 2,
+      "parts": {
+        "part1": 65,
+        "part2": 25,
+        "part3": 10
+      },
+      "key_status": "solved_pass1"
+    },
+    "c7_240": {
+      "file": "c7_240.json",
+      "title": "100 CÂU HỎI CHUYÊN BIỆT VỀ KIM LOẠI NHÓM IA VÀ IIA PHẦN 02",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 100,
+      "image_count": 0,
+      "parts": {
+        "part1": 60,
+        "part2": 25,
+        "part3": 15
+      },
+      "key_status": "solved_pass1"
+    },
+    "c7_241": {
+      "file": "c7_241.json",
+      "title": "BÀI TẬP TRẮC NGHIỆM BỔ SUNG VỀ KIM LOẠI NHÓM IA VÀ IIA",
+      "mode": "practice",
+      "scoring_mode": "scale_10",
+      "duration_minutes": null,
+      "question_count": 140,
+      "image_count": 2,
+      "parts": {
+        "part1": 140
+      },
+      "key_status": "solved_pass1"
+    },
+    "c8_254": {
+      "lesson_id": "c8_254",
+      "section": "c8",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 01",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 2,
+      "file": "c8_254.json",
+      "question_count": 28
+    },
+    "c8_255": {
+      "lesson_id": "c8_255",
+      "section": "c8",
+      "title": "ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 02",
+      "mode": "exam",
+      "duration_minutes": 50,
+      "scoring_mode": "bgd",
+      "key_status": "solved_pass1",
+      "counts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 1,
+      "file": "c8_255.json",
+      "question_count": 28
+    },
+    "hk1_187_d01": {
+      "file": "hk1_187_d01.json",
+      "title": "TUYỂN TẬP 18 ĐỀ THI HỌC KỲ 1 HÓA 12 MỚI NHẤT — SỞ GIÁO DỤC VÀ ĐÀO TẠO NINH BÌNH",
+      "lesson_id": "hk1_187_d01",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 5,
+      "key_notes": 3,
+      "question_count": 28
+    },
+    "hk1_187_d02": {
+      "file": "hk1_187_d02.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO HƯNG YÊN — ¯¯¯¯¯¯¯¯¯¯",
+      "lesson_id": "hk1_187_d02",
+      "mode": "exam",
+      "total_questions": 27,
+      "parts": {
+        "part1": 17,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 3,
+      "key_notes": 2,
+      "question_count": 27
+    },
+    "hk1_187_d03": {
+      "file": "hk1_187_d03.json",
+      "title": "Cu2+ /Cu — SỞ GIÁO DỤC VÀ ĐÀO TẠO BẮC NINH",
+      "lesson_id": "hk1_187_d03",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 5,
+      "key_notes": 3,
+      "question_count": 28
+    },
+    "hk1_187_d04": {
+      "file": "hk1_187_d04.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO ĐÀ NẴNG — TRƯỜNG THPT PHAN CHÂU TRINH",
+      "lesson_id": "hk1_187_d04",
+      "mode": "exam",
+      "total_questions": 21,
+      "parts": {
+        "part1": 12,
+        "part2": 2,
+        "part3": 7
+      },
+      "images": 2,
+      "key_notes": 5,
+      "question_count": 21
+    },
+    "hk1_187_d05": {
+      "file": "hk1_187_d05.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO CÀ MAU — TRƯỜNG THPT CHUYÊN BẠC LIÊU",
+      "lesson_id": "hk1_187_d05",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 4,
+      "key_notes": 3,
+      "question_count": 28
+    },
+    "hk1_187_d06": {
+      "file": "hk1_187_d06.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO GIA LAI — TRƯỜNG THPT CHUYÊN HÙNG VƯƠNG",
+      "lesson_id": "hk1_187_d06",
+      "mode": "exam",
+      "total_questions": 25,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 3
+      },
+      "images": 4,
+      "key_notes": 2,
+      "question_count": 25
+    },
+    "hk1_187_d07": {
+      "file": "hk1_187_d07.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO NINH BÌNH — TRƯỜNG THPT GIA VIỄN C",
+      "lesson_id": "hk1_187_d07",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 8,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "hk1_187_d08": {
+      "file": "hk1_187_d08.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO TPHCM — TRƯỜNG THPT LÊ TRỌNG TẤN",
+      "lesson_id": "hk1_187_d08",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 2,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "hk1_187_d09": {
+      "file": "hk1_187_d09.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO CÀ MAU — THPT CHUYÊN PHAN NGỌC HIỂN",
+      "lesson_id": "hk1_187_d09",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 4,
+      "key_notes": 2,
+      "question_count": 28
+    },
+    "hk1_187_d10": {
+      "file": "hk1_187_d10.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO TPHCM — TRƯỜNG THPT NGUYỄN TRÃI",
+      "lesson_id": "hk1_187_d10",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 1,
+      "key_notes": 2,
+      "question_count": 28
+    },
+    "hk1_187_d11": {
+      "file": "hk1_187_d11.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO HƯNG YÊN — TRƯỜNG THPT QUỲNH THỌ",
+      "lesson_id": "hk1_187_d11",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 2,
+      "key_notes": 2,
+      "question_count": 28
+    },
+    "hk1_187_d12": {
+      "file": "hk1_187_d12.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO NINH BÌNH — TRƯỜNG THPT KIM BẢNG A",
+      "lesson_id": "hk1_187_d12",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 6,
+      "key_notes": 1,
+      "question_count": 28
+    },
+    "hk1_187_d13": {
+      "file": "hk1_187_d13.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO NINH BÌNH — TRƯỜNG THPT NGHĨA HƯNG B",
+      "lesson_id": "hk1_187_d13",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 7,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "hk1_187_d14": {
+      "file": "hk1_187_d14.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO CẦN THƠ — ¯¯¯¯¯¯¯¯¯¯",
+      "lesson_id": "hk1_187_d14",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 6,
+      "key_notes": 1,
+      "question_count": 28
+    },
+    "hk1_187_d15": {
+      "file": "hk1_187_d15.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO QUẢNG NGÃI — TRƯỜNG THPT VÕ NGUYÊN GIÁP",
+      "lesson_id": "hk1_187_d15",
+      "mode": "exam",
+      "total_questions": 26,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 4
+      },
+      "images": 6,
+      "key_notes": 2,
+      "question_count": 26
+    },
+    "hk1_187_d16": {
+      "file": "hk1_187_d16.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO KHÁNH HÒA — TRƯỜNG THPT PHAN BỘI CHÂU",
+      "lesson_id": "hk1_187_d16",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 8,
+      "key_notes": 5,
+      "question_count": 28
+    },
+    "hk1_187_d17": {
+      "file": "hk1_187_d17.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO ĐỒNG THÁP — TRƯỜNG THPT VĨNH KIM",
+      "lesson_id": "hk1_187_d17",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 6,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "hk1_187_d18": {
+      "file": "hk1_187_d18.json",
+      "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO ĐÀ NẴNG — TRƯỜNG THPT TRẦN CAO VÂN",
+      "lesson_id": "hk1_187_d18",
+      "mode": "exam",
+      "total_questions": 21,
+      "parts": {
+        "part1": 12,
+        "part2": 2,
+        "part3": 7
+      },
+      "images": 3,
+      "key_notes": 3,
+      "question_count": 21
+    },
+    "hk1_2526_195_d01": {
+      "file": "hk1_2526_195_d01.json",
+      "title": "ĐỀ 01-ĐỀ THI HỌC KỲ I-THPT SỞ NAM ĐỊNH — PHẦN I. Thí sinh trả lời từ câu 1 đến câu 18 . Mỗ",
+      "lesson_id": "hk1_2526_195_d01",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 5,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "hk1_2526_195_d02": {
+      "file": "hk1_2526_195_d02.json",
+      "title": "ĐỀ 02-ĐỀ THI HỌC KỲ I-THPT SỞ BẮC GIANG — PHẦN I. Học sinh trả lời từ câu 1 đến câu 18. Mỗ",
+      "lesson_id": "hk1_2526_195_d02",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 4,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "hk1_2526_195_d03": {
+      "file": "hk1_2526_195_d03.json",
+      "title": "ĐỀ 03-ĐỀ THI HỌC KỲ I-SỞ BẮC NINH — PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí ",
+      "lesson_id": "hk1_2526_195_d03",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 4,
+      "key_notes": 1,
+      "question_count": 28
+    },
+    "hk1_2526_195_d04": {
+      "file": "hk1_2526_195_d04.json",
+      "title": "ĐỀ 04-ĐỀ THI HỌC KỲ I-THPT CHUYÊN BẾN TRE — PHẦN I. Câu trắc nghiệm nhiều phương án lựa ch",
+      "lesson_id": "hk1_2526_195_d04",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 4,
+      "key_notes": 1,
+      "question_count": 28
+    },
+    "hk1_2526_195_d05": {
+      "file": "hk1_2526_195_d05.json",
+      "title": "ĐỀ 05-ĐỀ THI HỌC KỲ I-THPT CHUYÊN HÙNG VƯƠNG-GIA LAI — PHẦN I. Câu trắc nghiệm nhiều phươn",
+      "lesson_id": "hk1_2526_195_d05",
+      "mode": "exam",
+      "total_questions": 25,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 3
+      },
+      "images": 4,
+      "key_notes": 1,
+      "question_count": 25
+    },
+    "hk1_2526_195_d06": {
+      "file": "hk1_2526_195_d06.json",
+      "title": "ĐỀ 06-ĐỀ THI HỌC KỲ I-THPT NGUYỄN KHUYẾN-NAM ĐỊNH — PHẦN I. Câu trắc nghiệm nhiều phương á",
+      "lesson_id": "hk1_2526_195_d06",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 8,
+      "key_notes": 3,
+      "question_count": 28
+    },
+    "hk1_2526_195_d07": {
+      "file": "hk1_2526_195_d07.json",
+      "title": "ĐỀ 07-ĐỀ THI HỌC KỲ I-SỞ BÌNH DƯƠNG — PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Th",
+      "lesson_id": "hk1_2526_195_d07",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 5,
+      "key_notes": 3,
+      "question_count": 28
+    },
+    "hk1_2526_195_d08": {
+      "file": "hk1_2526_195_d08.json",
+      "title": "ĐỀ 08-ĐỀ THI HỌC KỲ I-THPT NGUYỄN CHÍ THANH — PHẦN I. Câu trắc nghiệm nhiều phương án lựa ",
+      "lesson_id": "hk1_2526_195_d08",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 7,
+      "key_notes": 4,
+      "question_count": 28
+    },
+    "hk1_2526_195_d09": {
+      "file": "hk1_2526_195_d09.json",
+      "title": "ĐỀ 09-ĐỀ THI HỌC KỲ I-THPT PHAN ĐÌNH PHÙNG HÀ NỘI — PHẦN I. (4,5 điểm) Câu trắc nghiệm nhi",
+      "lesson_id": "hk1_2526_195_d09",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 12,
+      "key_notes": 3,
+      "question_count": 28
+    },
+    "hk1_2526_195_d10": {
+      "file": "hk1_2526_195_d10.json",
+      "title": "ĐỀ 10-ĐỀ THI HỌC KỲ I-SỞ CẦN THƠ (Tham khảo) — Phần I: Câu trắc nghiệm nhiều phương án lựa",
+      "lesson_id": "hk1_2526_195_d10",
+      "mode": "exam",
+      "total_questions": 44,
+      "parts": {
+        "part1": 28,
+        "part2": 8,
+        "part3": 8
+      },
+      "images": 17,
+      "key_notes": 6,
+      "question_count": 44
+    },
+    "hk1_2526_200_d1": {
+      "file": "hk1_2526_200_d1.json",
+      "title": "BỘ ĐỀ ÔN THI HỌC KỲ 1 HÓA 12 NĂM HỌC 2025-2026 (Số 01) — PHẦN I. Câu trắc nghiệm nhiều phư",
+      "lesson_id": "hk1_2526_200_d1",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 10,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "hk1_2526_200_d2": {
+      "file": "hk1_2526_200_d2.json",
+      "title": "BỘ ĐỀ ÔN THI HỌC KỲ 1 HÓA 12 NĂM HỌC 2025-2026 (Số 02) — PHẦN I. Câu trắc nghiệm nhiều phư",
+      "lesson_id": "hk1_2526_200_d2",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 8,
+      "key_notes": 0,
+      "question_count": 28
+    },
+    "hk1_2526_200_d3": {
+      "file": "hk1_2526_200_d3.json",
+      "title": "BỘ ĐỀ ÔN THI HỌC KỲ 1 HÓA 12 NĂM HỌC 2025-2026 (Số 03) — PHẦN I. Câu trắc nghiệm nhiều phư",
+      "lesson_id": "hk1_2526_200_d3",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 7,
+      "key_notes": 2,
+      "question_count": 28
+    },
+    "hk1_2526_200_d4": {
+      "file": "hk1_2526_200_d4.json",
+      "title": "BỘ ĐỀ ÔN THI HỌC KỲ 1 HÓA 12 NĂM HỌC 2025-2026 (Số 04) — PHẦN I. Câu trắc nghiệm nhiều phư",
+      "lesson_id": "hk1_2526_200_d4",
+      "mode": "exam",
+      "total_questions": 28,
+      "parts": {
+        "part1": 18,
+        "part2": 4,
+        "part3": 6
+      },
+      "images": 11,
+      "key_notes": 2,
+      "question_count": 28
     }
   }
 }

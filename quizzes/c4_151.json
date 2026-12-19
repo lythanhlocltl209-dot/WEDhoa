@@ -1,0 +1,868 @@
+{
+  "lesson_id": "c4_151",
+  "section": "c4",
+  "title": "TỔNG ÔN KIẾN THỨC CƠ BẢN CHƯƠNG 4-POLYMER",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã giải toàn bộ 67 câu lý thuyết; giữ nguyên 4 ảnh (p1 q16, q17, q42, q45); câu 38 phương án A chứa công thức styrene bị ảnh hóa.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "[MH2 - 2025] Polychloroprene có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "( 22CH CH )− n",
+          "B": "( 22CH CH CH H )C−=− n",
+          "C": "( 2CH CH )Cl− n",
+          "D": "( 22CH CCl CH H )C− = − n ♦ Phát triển đề minh họa Trắc nghiệm nhiều phương án lựa chọn ➢ Mức độ BIẾT"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Tên gọi của polymer có công thức ( 22CH CH )− n là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "poly(vinyl chloride).",
+          "B": "polyethylene.",
+          "C": "poly(methyl methacrylate).",
+          "D": "polystyrene."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "question": "Tên gọi của polymer có công thức cho dưới đây là CH2 CH nCl",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "poly(metyl metacrylate).",
+          "B": "poly(vinyl chloride).",
+          "C": "polyethylene.",
+          "D": "polystyrene."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Tên gọi của polyme có công thức cho dưới đây là CH CH2 n",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "poly(metyl metacrylat).",
+          "B": "poly(vinyl chloride).",
+          "C": "polyethylene.",
+          "D": "polystyrene."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Polybuta – 1, 3 – diene có công thức là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "( 22CH CH )− n",
+          "B": "( 22CH CH CH H )C−=− n",
+          "C": "( 2CH CH )Cl− n",
+          "D": "( 22CH CCl CH H )C− = − n"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Tên gọi của polyme có công thức cho dưới đây là N H [CH2]6 N H C O [CH2]4 C O n",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nylon-6.",
+          "B": "nylon-7.",
+          "C": "nylon-6,6.",
+          "D": "olon."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Monomer tạo nên mắt xích của polypropylene (PP) là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH4.",
+          "B": "CH2=CH2.",
+          "C": "CH3 – CH=CH2.",
+          "D": "CH≡CH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "(C.07): Polymer dùng để chế tạo thuỷ tinh hữu cơ (plexiglas) được điều chế bằng phản ứng trùng hợp",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=C(CH3)COOCH3.",
+          "B": "CH2 =CHCOOCH3.",
+          "C": "C6H5CH=CH2.",
+          "D": "CH3COOCH=CH2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "question": "[KNTT - SBT] Trùng hợp chất nào sau đây thu được cao su buna?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH–CH=CH2.",
+          "B": "CH2=CCl–CH=CH2.",
+          "C": "CH2=C(CH3)–CH=CH2.",
+          "D": "CH2=C(CH3)–CCl=CH2."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "question": "[CD - SBT] Cao su isoprene được tổng hợp từ monomer nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "( )2 3 2CH C CH CH CH== .",
+          "B": "32CH CH C CH== .",
+          "C": "( )322CH C C CH== .",
+          "D": "22CH CHCH CH== ."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 11,
+        "question": "[CD - SBT] Cao su buna-N được tổng hợp bằng cách trùng hợp buta-1,3-diene với chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Isoprene.",
+          "B": "Natri.",
+          "C": "Acrylonitrile.",
+          "D": "Styrene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "[CD - SBT] Loại polymer nào sau đây có chứa nguyên tố nitrogen?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Polystyrene.",
+          "B": "Poly(vinyl chloride).",
+          "C": "Polyisoprene.",
+          "D": "Nylon-6,6."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 13,
+        "question": "[KNTT - SBT] Polymer nào sau đây trong thành phần hoá học chỉ có hai nguyên tố carbon và hydrogen?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Poly(methyl methacrylate).",
+          "B": "Poly(vinyl chloride).",
+          "C": "Poly(phenol formaldehyde).",
+          "D": "Polystyrene."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "Phản ứng thủy phân capron xảy ra theo phương trình hóa học sau: + nH2O oxt,t -> nH2N – [CH2]5 – COOH Phản ứng trên thuộc loại phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "giữ nguyên mạch polymer.",
+          "C": "tăng mạch polymer.",
+          "D": "trùng hợp polymer."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Phản ứng thủy phân tinh bột xảy ra theo phương trình hóa học sau: (C6H10O5)n + nH2O oH ,t+ -> nC6H12O6 Phản ứng trên thuộc loại phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "giữ nguyên mạch polymer.",
+          "C": "tăng mạch polymer.",
+          "D": "trùng hợp polymer."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 16,
+        "question": "Phản ứng phân hủy polystyrene xảy ra theo phương trình hóa học sau: Phản ứng trên thuộc loại phản ứng",
+        "image": "quizzes/images/c4_151_p2_q16.png",
+        "table_html": null,
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "giữ nguyên mạch polymer.",
+          "C": "tăng mạch polymer.",
+          "D": "trùng hợp polymer."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "question": "Phản ứng của polyisoprene với bromine xảy ra theo phương trình hóa học sau: Phản ứng trên thuộc loại phản ứng",
+        "image": "quizzes/images/c4_151_p2_q17.png",
+        "table_html": null,
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "giữ nguyên mạch polymer.",
+          "C": "tăng mạch polymer.",
+          "D": "trùng hợp polymer."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "[KNTT - SBT] Quá trình lưu hoá cao su thuộc loại phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "cắt mạch polymer.",
+          "B": "tăng mạch polymer.",
+          "C": "giữ nguyên mạch polymer.",
+          "D": "phân huỷ polymer."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "question": "[KNTT - SBT] Các động vật ăn cỏ như trâu, bò, dê, cừu,... có thể chuyển hoá cellulose trong thức ăn thành glucose bằng enzyme cellulase để cung cấp năng lượng cho cơ thể. Phản ứng chuyển hoá cellulose thành glucose thuộc loại phản ứng nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cắt mạch polymer.",
+          "B": "Giữ nguyên mạch polymer.",
+          "C": "Tăng mạch polymer.",
+          "D": "Trùng ngưng."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "question": "[CD - SBT] Quá trình cộng hợp liên tiếp nhiều phân tử nhỏ giống nhau hoặc tương tự nhau (monomer) tạo thành phân tử lớn (polymer) được gọi là phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "thuỷ phân.",
+          "B": "trùng hợp.",
+          "C": "trùng ngưng.",
+          "D": "xà phòng hoá."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 21,
+        "question": "[KNTT - SBT] Polyethylene là sản phẩm của phản ứng trùng hợp của chất nào dưới đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH-Cl.",
+          "B": "CH2 = CH2.",
+          "C": "CH2=CH-C6H5.",
+          "D": "CH2 = CH – CH3"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "question": "[QG.22 - 201] Polymer thu được khi trùng hợp ethylene là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Polybuta-1,3-dien.",
+          "B": "Poly(vinyl chloride).",
+          "C": "Polyethylene.",
+          "D": "Polypropylene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "question": "Chất tham gia phản ứng trùng hợp tạo thành polymer là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH3 – CH2 – CH3.",
+          "B": "CH3 – CH2 – OH.",
+          "C": "CH2 = CH – Cl.",
+          "D": "CH3 – CH3."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 24,
+        "question": "[CD - SBT] Phản ứng nCH2=CH-CH=CH2 oxt,t ,p -> -(CH2-CH=CH-CH2)-n đùng đề điều chế polymer nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Polypropylene.",
+          "B": "Polyethylene.",
+          "C": "Polybuta-1,3-diene.",
+          "D": "Polystyrene."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "[CD - SBT] Quá trình kết hợp nhiều phân tử nhỏ (monomer) thành phân tử lớn (polymer), đồng thời giải phóng những phân tử nhỏ khác (thường là H2O) được gọi là phản ứng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "trùng hợp.",
+          "B": "thế.",
+          "C": "tách.",
+          "D": "trùng ngưng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 26,
+        "question": "Polymer được điều chế bằng phản ứng trùng ngưng là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nylon-6,6.",
+          "B": "poly(methyl methacrylate).",
+          "C": "poly(vinyl chloride).",
+          "D": "polyethylene."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 27,
+        "question": "[CD - SBT] Polymer nào sau đây được dùng để chế tạo chất dẻo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Polybuta-1,3-diene.",
+          "B": "Poly(phenol-formaldehyde).",
+          "C": "Polyisoprene.",
+          "D": "Poly(urea-formaldehyde)."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 28,
+        "question": "[KNTT - SBT] Polymer nào sau đây không thuộc loại chất dẻo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Poly(methyl methacrylate).",
+          "B": "Poly(vinyl chloride).",
+          "C": "Polystyrene.",
+          "D": "Polybuta-1,3-diene."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "question": "[KNTT - SBT] Trùng hợp chất nào sau đây thu được polyacrylonitrile dùng để sản xuất tơ nitron?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH–Cl.",
+          "B": "CH2=CH–CN.",
+          "C": "CH2=CH2.",
+          "D": "CH2=CH–CH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "question": "[KNTT - SBT] Tơ sợi nào sau đây thuộc loại tơ tự nhiên?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sợi bông.",
+          "B": "Nitron.",
+          "C": "Nylon-6,6.",
+          "D": "Cellulose acetate."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 31,
+        "question": "Polymer thuộc loại tơ thiên nhiên là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tơ nitron.",
+          "B": "tơ visco.",
+          "C": "tơ nylon-6,6.",
+          "D": "tơ tằm."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 32,
+        "question": "Tơ nào sau đây thuộc loại tơ nhân tạo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ capron.",
+          "B": "Tơ nitron.",
+          "C": "Tơ tằm.",
+          "D": "Tơ visco."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 33,
+        "question": "(C.13): Tơ nào dưới đây thuộc loại tơ nhân tạo?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ nylon-6,6.",
+          "B": "Tơ cellulose acetate.",
+          "C": "Tơ tằm.",
+          "D": "Tơ capron."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 34,
+        "question": "(QG.19 - 204). Tơ nào sau đây thuộc loại tơ tổng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ tằm.",
+          "B": "Tơ visco.",
+          "C": "Tơ cellulose acetate.",
+          "D": "Tơ nylon-6,6."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 35,
+        "question": "(QG.19 - 202). Tơ nào sau đây thuộc loại tơ tổng hợp?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ tằm.",
+          "B": "Tơ capron.",
+          "C": "Tơ cellulose acetate.",
+          "D": "Tơ visco."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "(C.08): Tơ nylon - 6,6 được điều chế bằng phản ứng trùng ngưng",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HOOC-(CH2)2-CH(NH2)-COOH.",
+          "B": "HOOC-(CH2)4-COOH và HO-(CH2)2-OH.",
+          "C": "HOOC-(CH2)4-COOH và H2N-(CH2)6-NH2.",
+          "D": "H2N-(CH2)5-COOH."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 37,
+        "question": "[CD - SBT] Polymer X là chất rắn trong suốt, có khả năng cho ánh sáng truyền qua tốt nên được dùng để chế tạo thuỷ tinh hữu cơ. Tên gọi của X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "poly(methyl methacrylate).",
+          "B": "poly(phenol-formaldehyde).",
+          "C": "polyethylene.",
+          "D": "poly(vinyl chloride)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 38,
+        "question": "[CD - SBT] Polystyrene (PS) là chất nhiệt dèo thường được sử dụng để sản xuất đồ nhựa như li, chén dùng một lần hoặc hộp đựng thức ăn mang về tại các cửa hàng. Ờ khoảng trên 80 C , PS bị biến đồi trờ nên mềm, dính. Do vậy, nên tránh hâm nóng thực phẩm chứa trong các loại hộp này. Monomer được dùng để điều chế PS là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "CH2=CHCH=CH2",
+          "C": "CH2=CH2",
+          "D": "CH2=CHCH3"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 39,
+        "question": "[KNTT - SBT] Cao su buna-S (hay còn gọi là cao su SBR) là loại cao su tổng hợp được sử dụng rất phổ biến, ước tính 50% lốp xe được làm từ SBR. Thực hiện phản ứng trùng hợp các chất nào dưới đây thu được sản phẩm là cao su buna-S?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CH2=CHCH=CH2 và C6H5CH=CH2.",
+          "B": "CH2=CHCH=CH2 và sulfur.",
+          "C": "CH2=CHCH=CH2 và CH2=CHCl.",
+          "D": "CH2=CHCH=CH2 và CH2=CHCN. ➢ Mức độ HIỂU"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 40,
+        "question": "[KNTT - SBT] Tính chất vật lí chung của polymer là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "chất lỏng, không màu, không tan trong nước.",
+          "B": "chất lỏng, không màu, tan tốt trong nước.",
+          "C": "chất rắn, không bay hơi, dễ tan trong nước.",
+          "D": "chất rắn, không bay hơi, không tan trong nước."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 41,
+        "question": "Nhận xét về tính chất vật lí chung của polymer nào dưới đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Hầu hết là những chất rắn, không bay hơi, không có nhiệt độ nóng chảy xác định.",
+          "B": "Khi nóng chảy, đa số polymer cho chất lỏng nhớt, để nguội sẽ rắn lại gọi là chất nhiệt dẻo.",
+          "C": "Một số polymer không nóng chảy khi đun mà bị mà phân hủy, gọi là chất nhiệt rắn.",
+          "D": "Polymer không tan trong nước và trong bất kỳ dung môi nào."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 42,
+        "question": "Hình dưới đây là ký hiệu của 6 polymer nhiệt dẻo phổ biến có thể tái chế: Các ký hiệu này thường được in trên bao bì, vỏ hộp, đồ dùng,… để giúp nhận biết vật liệu polymer cũng như thuận lợi cho việc thu gom, tái chế. Polymer có ký hiệu số 5 được điều chế bằng phản ứng trùng hợp monomer nào dưới đây?",
+        "image": "quizzes/images/c4_151_p4_q42.png",
+        "table_html": null,
+        "options": {
+          "A": "CH2=CH2.",
+          "B": "CH2=CH–CH3.",
+          "C": "CH2=CH–C6H5.",
+          "D": "CH2=CH–Cl."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 43,
+        "question": "[CTST - SBT] Phát biểu nào sau đây là bản chất của sự lưu hóa cao su?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Làm cao su dễ ăn khuôn.",
+          "B": "Giảm giá thành cao su",
+          "C": "Tạo cầu nối disulfide giữa các mạch phân tử cao su làm cho chúng tạo mạng không gian.",
+          "D": "Tạo loại cao su nhẹ hơn"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "[CD - SBT] Keo dán là vật liệu polymer",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "có khả năng kết dính hai mảnh vật liệu rắn với nhau.",
+          "B": "có khả năng tạo liên kết hydrogen giữa các vật liệu được kết dính.",
+          "C": "có thành phần gồm vật liệu cốt và vật liệu nền là chất kết dính.",
+          "D": "có khả năng kết dính khi thêm chất đóng rắn."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 45,
+        "question": "[KNTT - SBT] Cao su butyl có khả năng chống thấm tốt, chống chịu hóa chất nên được sử dụng làm lớp lót trong săm lốp, gang tay cao su,…Cao su butyl thường được sản xuất bằng cách trùng hợp 98% monomer X với 2% monomer Y. Dưới đây là một đoạn mạch của cao su butyl: X và Y lần lượt là các chất nào sau đây?",
+        "image": "quizzes/images/c4_151_p5_q45.png",
+        "table_html": null,
+        "options": {
+          "A": "C(CH3)2=CH-CH=CH2 và CH2=CH(CH3).",
+          "B": "CH2=C(CH3)2 và CH2=CH(CH3)-CH=CH2.",
+          "C": "CH2=CH(CH3)-CH=CH2 và CH2=C(CH3)2.",
+          "D": "CH2=C(CH3)2 và C(CH3)2=CH-CH=CH2."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 46,
+        "question": "(QG.19 - 201). Phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ tằm thuộc loại tơ nhân tạo.",
+          "B": "PVC được điều chế bằng phản ứng trùng hợp.",
+          "C": "Amylose có cấu trúc mạch phân nhánh.",
+          "D": "Tơ visco thuộc loại tơ tổng hợp."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 47,
+        "question": "(QG.19 - 203). Phát biểu nào sau đây sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tơ tằm thuộc loại tơ thiên nhiên.",
+          "B": "Tơ nylon-6,6 được điều chế bằng phản ứng trùng ngưng.",
+          "C": "Tơ nitron được điều chế bằng phản ứng trùng ngưng.",
+          "D": "Cao su lưu hóa có cấu trúc mạch không gian. Trắc nghiệm đúng sai"
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 48,
+        "question": "[KNTT - SBT] Cho các phát biểu về polymer:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Monomer là các phân tử nhỏ có khả năng kết hợp với nhau tạo nên polymer.",
+          "b": "Polymer là những chất có khối lượng phân tử nhỏ.",
+          "c": "Hầu hết polymer là những chất rắn, không bay hơi và không tan trong nước.",
+          "d": "Polymer là những chất có khối lượng phân tử rất lớn do nhiều mắt xích liên kết với nhau tạo nên."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 49,
+        "question": "Xét tính chất vật lí và ứng dụng của polymer:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Polymer thường tan tốt trong nước.",
+          "b": "Một polymer số tan được trong dung môi hữu cơ thích hợp.",
+          "c": "Polyisoprene có tính đàn hồi được dùng làm cao su.",
+          "d": "Các polymer PE, PVC có khả năng dẫn điện."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 50,
+        "question": "Các polymer có những tính chất cơ lí khác nhau được ứng dụng làm những vật liệu khác nhau.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "PE, PP, PVC, polyacrylonitrile có tính dẻo nên được dùng để chế tạo chất dẻo.",
+          "b": "Poly(methyl methacrylate) dẻo và trong suốt nên được dùng để chế tạo thủy tinh hữu cơ.",
+          "c": "Nylon-6,6, capron có thể kéo sợi dai, bền nên được dùng để chế tạo tơ.",
+          "d": "PPF có tính cách điện, chịu được nhiệt độ cao và chống cháy nên được dùng để chế tạo vật liệu cách điện, cách nhiệt."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 51,
+        "question": "Polymer có thể tham gia các phản ứng giữ nguyên mạch, cắt mạch hoặc tăng mạch.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phản ứng nhiệt phân polystyrene thuộc loại phản ứng cắt mạch.",
+          "b": "Phản ứng lưu hóa cao su thuộc loại phản ứng giữ nguyên mạch.",
+          "c": "Phản ứng thủy phân poly(vinyl acetate) thuộc loại phản ứng cắt mạch.",
+          "d": "Tất cả các phản ứng thủy phân polysaccharide trong môi trường acid hoặc enzyme đều thuộc loại phản ứng cắt mạch."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 52,
+        "question": "Xét các phát biểu về polymer:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Trùng hợp buta-l,3-dien thu được polybuta-l,3-dien.",
+          "b": "Amylopectin có cấu trúc mạch polymer phân nhánh.",
+          "c": "Tơ cellulose acetate và tơ visco đều là tơ tổng hợp.",
+          "d": "Polystyrene được điều chế bằng phản ứng trùng ngưng styrene."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 53,
+        "question": "Xét các phát biểu về polymer:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Amylose có cấu trúc mạch phân nhánh.",
+          "b": "Polyacrylonitrile được điều chế bằng phản ứng trùng ngưng.",
+          "c": "Polybuta–1, 3–dien được dùng để sản xuất cao su buna - N.",
+          "d": "Poly(vinyl chloride) được điều chế bằng phản ứng cộng HCl vào ethylene."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 54,
+        "question": "[CD - SBT] Tơ visco được sản xuất phổ biến từ đầu thế kỉ XX , là một loại chất liệu được làm từ bột gỗ của cây như tre, đậu nành, mía,..., qua quá trình xử lí hoá học được sợi visco. Sợi visco thấm hút mồ hôi và thoáng khi, mềm mại nên rất phổ biến trong việc sản xuất quần áo, đặc biệt là trang phục mùa hè vì nó giúp người mặc cảm thấy mát mẻ và thoải mái.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tơ visco thuộc loại tơ thiên nhiên.",
+          "b": "Tơ visco thuộc loại tơ bán tổng hợp.",
+          "c": "Sợi visco có thành phần chính là cellulose đã được xử lí hoá chất.",
+          "d": "Tơ là vật liệu polymer hình sợi, dài, mảnh, có độ bền nhất định, mạch không nhánh."
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      },
+      {
+        "id": 55,
+        "question": "[CD - SBT]. Keo dán dùng để kết dính các vật liệu và được sử dụng rộng rãi trong đời sống, sản xuất.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nhựa vá săm là dung dịch keo của cao su trong dung môi hữu cơ dùng để vá săm xe.",
+          "b": "Keo dán epoxy gồm hai thành phần là hợp chất có chứa hai nhóm epoxy ở hai đầu và chất đóng rắn.",
+          "c": "Bản chất của keo dán epoxy là tạo ra polymer có cấu trúc mạng không gian bền chắc, giúp gắn kết tốt hai vật liệu lại với nhau.",
+          "d": "Khi sử dụng keo dán poly(urea-formaldehyde) cần bổ sung chất đóng rắn để tạo polymer có mạch phân nhánh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 56,
+        "question": "[KNTT - SBT] Xét các phát biểu về polymer:",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các polymer nhiệt dẻo đều có thể tái chế do chúng bị nóng chảy ở nhiệt độ cao.",
+          "b": "Các polymer có mạch không phân nhánh đều có thể dùng làm tơ.",
+          "c": "Cao su lưu hoá có cấu trúc mạng lưới khống gian.",
+          "d": "Vật liệu nền đảm bảo cho composite có đặc tính cơ học cần thiết. Trắc nghiệm trả lời ngắn"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 57,
+        "question": "Trùng hợp ethylene thu được chất dẻo polyethylene được dùng để chế tạo nylon, màng mỏng, chai lọ nhựa, …. Phân tử khối của ethylene bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "28"
+      },
+      {
+        "id": 58,
+        "question": "Trùng hợp vinyl chloride thu được chất dẻo poly(vinyl chloride) được sử dụng làm ống dẫn nước, rèm nhựa, …. Phân tử khối của vinyl chloride bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "62,5"
+      },
+      {
+        "id": 59,
+        "question": "Trùng hợp styrene thu được chất dẻo polystyrene được sử dụng làm hộ xốp, …. Phân tử khối của styrene bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "104"
+      },
+      {
+        "id": 60,
+        "question": "Trùng hợp isoprene thu được cao su isoprene được sử dụng làm lốp xe, đệm giảm xóc, …. Phân tử khối của isoprene bằng bao nhiêu? ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "68"
+      },
+      {
+        "id": 61,
+        "question": "Cho các chất: (1) ethylene, (2) vinyl chloride, (3) tinh bột, (4) cellulose, (5) triolein, (6) polystyrene, (7) polyethylene. Hãy sắp xếp các chất là polymer theo số thứ tự tăng dần thành một bộ số (ví dụ: 24, 125, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "3467"
+      },
+      {
+        "id": 62,
+        "question": "Cho các chất: (1) CH2 = CH2, (2) CH3COOH, (3) CH3COOCH=CH2, (4) CH2=CH-CH=CH2, (5) C2H5OH, (6) CH3COOC2H5. Hãy sắp xếp các chất có khả năng trùng hợp tạo polymer theo số thứ tự tăng dần thành một bộ số (ví dụ: 14, 234, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 63,
+        "question": "Cho các chất: (1) C2H5OH, (2) C2H4(OH)2, (3) CH3COOCH=CH2, (4) HOOC–(CH2)4–COOH, (5) CH3COOH, (6) H2N–(CH2)5–COOH, (7) CH3NH2. Hãy sắp xếp các chất có khả năng trùng ngưng tạo polymer theo số thứ tự tăng dần thành một bộ số (ví dụ: 124, 2345, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "246"
+      },
+      {
+        "id": 64,
+        "question": "Cho các tơ sau: (1) visco, (2) cellulose acetate, (3) capron, (4) nylon-6,6. Hãy sắp xếp các tơ nhân tạo theo số thứ tự tăng dần thành một bộ số (ví dụ: 13, 134, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "12"
+      },
+      {
+        "id": 65,
+        "question": "[MH2 - 2020] Cho các tơ sau: (1) visco, (2) capron, (3) cellulose acetate, (4) olon. Hãy sắp xếp các tơ tổng hợp theo số thứ tự tăng dần thành một bộ số (ví dụ: 13, 134, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "24"
+      },
+      {
+        "id": 66,
+        "question": "(A.10): Cho các loại tơ: (1) bông, (2) tơ capron, (3) tơ cellulose acetate, (4) tơ tằm, (5) tơ nitron, (6) nylon-6,6. Hãy sắp xếp các tơ tổng hợp theo số thứ tự tăng dần thành một bộ số (ví dụ: 13, 134, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "256"
+      },
+      {
+        "id": 67,
+        "question": "(B.11): Cho các tơ sau: (1) tơ cellulose acetate, (2) tơ capron, (3) tơ nitron, (4) tơ visco, (5) tơ nylon- 6,6. Hãy sắp xếp các tơ polyamide theo số thứ tự tăng dần thành một bộ số (ví dụ: 13, 134, …) ĐÁP SỐ:.................",
+        "image": null,
+        "table_html": null,
+        "answer": "25"
+      }
+    ]
+  }
+}

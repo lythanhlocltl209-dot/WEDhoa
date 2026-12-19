@@ -1,0 +1,314 @@
+{
+  "lesson_id": "hk1_2526_195_d01",
+  "title": "ĐỀ 01-ĐỀ THI HỌC KỲ I-THPT SỞ NAM ĐỊNH — PHẦN I. Thí sinh trả lời từ câu 1 đến câu 18 . Mỗ",
+  "section": "hk1_2526",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Ester X (công thức phân tử C5H10O2) có mùi đặc trưng giống mùi dứa chín. Thuỷ phân X trong dung dịch NaOH, thu được sodium propionate và một alcohol. Công thức của X là",
+        "options": {
+          "A": "CH3CH2CH2COOCH3.",
+          "B": "(CH3)2CHCOOCH2CH3.",
+          "C": "CH3COOCH2CH2CH3.",
+          "D": "CH3CH2COOCH2CH3."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Ở điều kiện chuẩn, điện cực Zn2+/Zn được thiết lập bằng cách nhúng thanh Zn vào dung dịch",
+        "options": {
+          "A": "HCl 1M.",
+          "B": "H2SO4 1M.",
+          "C": "CuSO4 1M.",
+          "D": "ZnSO4 1M."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_2526_195_d01_p1_part1_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Chất nào sau đây thuộc loại amine bậc một?",
+        "options": {
+          "A": "(CH3)3N.",
+          "B": "CH3NH2.",
+          "C": "CH3CH2NHCH3.",
+          "D": "CH3NHCH3."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Poly(methyl methacrylate) (PMMA) cho ánh sáng truyền qua trên 90% nên được sử dụng làm thuỷ tinh hữu cơ. Thực hiện phản ứng trùng hợp monomer nào sau đây thu được PMMA?",
+        "options": {
+          "A": "CH2=C(CH3)-COOC2H5.",
+          "B": "CH3COOCH=CH2.",
+          "C": "CH2=C(CH3)-COOCH3.",
+          "D": "CH2=CH-COOC2H5."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "Thành phần chính của chất giặt rửa tổng hợp có công thức cấu tạo là",
+        "options": {
+          "A": "(C17H35COO-)2Ca2+.",
+          "B": "C17H35COO-K+.",
+          "C": "C15H31COO-Na+.",
+          "D": "CH3[CH2]11C6H4SO3 −Na+."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 6,
+        "question": "Chất nào sau đây thuộc loại polysaccharide?",
+        "options": {
+          "A": "Glucose.",
+          "B": "Fructose.",
+          "C": "Cellulose.",
+          "D": "Saccharose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Hợp chất nào sau đây chứa nhóm chức ester?",
+        "options": {
+          "A": "CH3COOC2H5.",
+          "B": "CH3COOH.",
+          "C": "H2N-CH2-COOH.",
+          "D": "CH3CHO."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "question": "Số liên kết peptide trong một phân tử peptide Gly-Ala-Val-Gly-Ala là",
+        "options": {
+          "A": "5.",
+          "B": "3.",
+          "C": "4.",
+          "D": "2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "question": "Để tạo ra một loại cao su có cấu trúc dạng mạch không gian, làm tăng cao tính bền cơ học, khả năng chịu được sự ma sát, va chạm người ta sử dụng phương pháp kết hợp giữa nguyên tố S (sulfur) với cao su ở điều kiện thích hợp. Loại cao su tạo thành có tên là",
+        "options": {
+          "A": "cao su buna-S.",
+          "B": "cao su buna-N.",
+          "C": "cao su buna.",
+          "D": "cao su lưu hóa."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "Trên một số vật dụng làm từ chất dẻo polypropylene (PP) có ký hiệu 3 mũi tên tạo thành tam giác, kí hiệu này giúp người sử dụng và thu gom vật liệu polymer biết được thông tin gì?",
+        "options": {
+          "A": "Vật liệu có thể đốt và không gây ô nhiễm môi trường.",
+          "B": "Vật liệu độc hại, cần tránh xa tầm tay trẻ em.",
+          "C": "Vật liệu dễ cháy, nên bảo quản ở nhiệt độ thấp.",
+          "D": "Vật liệu có thể tái chế được."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "Polysaccharide X là một trong những nguồn cung cấp dinh dưỡng chủ yếu của con người. Trong cơ thể người, X bị thuỷ phân thành monosaccharide Y nhờ enzyme. Hai chất X, Y lần lượt là",
+        "options": {
+          "A": "cellulose và fructose.",
+          "B": "tinh bột và glucose.",
+          "C": "saccharose và glucose.",
+          "D": "tinh bột và fructose."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "question": "Cho hình vẽ sau của amino acid X trong môi trường pH = 6 dưới tác dụng của điện trường: X không thể là",
+        "options": {
+          "A": "Alanine.",
+          "B": "Valine.",
+          "C": "Glycine.",
+          "D": "Lysine."
+        },
+        "answer": "D",
+        "image": "quizzes/images/hk1_2526_195_d01_p1_part1_q12.png"
+      },
+      {
+        "id": 13,
+        "question": "Trong quá trình pin Galvani Cu – Ag hoạt động",
+        "options": {
+          "A": "Điện cực Cu là cực cathode.",
+          "B": "Khối lượng điện cực Ag giảm.",
+          "C": "Dòng electron chuyển dời từ cực Cu sang Ag.",
+          "D": "Ở điện cực Ag xảy ra quá trình oxi hóa."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Khi nhỏ acid HNO3 đậm đặc vào ống nghiệm chứa lòng trắng trứng ta thấy …(1)…. Mặt khác, nêu đun nóng ống nghiệm chứa lòng trắng trứng ta thấy lòng trắng trứng hóa rắn đó là hiện tượng …(2)… Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+        "options": {
+          "A": "(1) kết tủa vàng; (2) thủy phân.",
+          "B": "(1) kết tủa vàng; (2) đông tụ.",
+          "C": "(1) kết tủa xanh; (2) đông tụ.",
+          "D": "(1) kết tủa trắng; (2) kết tủa."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào sau đây đúng?",
+        "options": {
+          "A": "Cấu trúc phân tử tinh bột gồm nhiều gốc β-Glucose liên kết với nhau thành mạch kéo dài.",
+          "B": "Saccharose không có phản ứng tráng bạc.",
+          "C": "Ở dạng mạch hở, glucose có 6 nhóm -OH liền kề.",
+          "D": "Có thể nhận biết glucose và fructose bằng thuốc thử Tollens. Sử dụng thông tin ở bảng dưới đây để trả lời các câu 16 – 17: Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử như sau: Cặp oxi hóa – khử Zn²⁺/Zn Fe²⁺/Fe Pb2+/Pb Cu²⁺/Cu Fe3⁺/Fe2⁺ Ag⁺/Ag Thế điện cực chuẩn (V) −0,76 −0,44 −0,13 +0,34 + 0,77 +0,80"
+        },
+        "answer": "B",
+        "image": "quizzes/images/hk1_2526_195_d01_p2_part1_q15.png"
+      },
+      {
+        "id": 16,
+        "question": "Trong số kim loại gồm Fe, Ag, Zn và Cu. Kim loại có tính khử yếu nhất là",
+        "options": {
+          "A": "Zn.",
+          "B": "Ag.",
+          "C": "Cu.",
+          "D": "Fe."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 17,
+        "question": "Dùng lượng dư kim loại nào sau đây có thể khử ion Fe3+ trong dung dịch thành Fe?",
+        "options": {
+          "A": "Pb.",
+          "B": "Ag.",
+          "C": "Cu.",
+          "D": "Zn."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "question": "Tên gọi của polymer có các mắt xích cho dưới đây là",
+        "options": {
+          "A": "Tơ nylon-6,6.",
+          "B": "Tơ nitron (hay tơ olon).",
+          "C": "Tơ capron.",
+          "D": "Tơ cellulose acetate."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Glutamic acid được sử dụng bởi hầu hết các sinh vật sống trong quá trình tổng hợp ra protein, được xác định trong DNA bằng mã di truyền GAA hay GAG. Nó không phải là hoạt chất thiết yếu trong cơ thể người, có nghĩa là cơ thể có thể tự tổng hợp nó. Glutamic acid có công thức cấu tạo như sau:",
+        "items": {
+          "a": "Glutamic acid là một α-amino acid.",
+          "b": "Glutamic acid có tính lưỡng tính, có thể tác dụng với acid mạnh cũng như base mạnh.",
+          "c": "Glutamic acid là một hợp chất hữu cơ đa chức có công thức phân tử là C4H9O4N.",
+          "d": "Đặt glutamic acid ở pH = 6,0 vào một điện trường, glutamic acid dịch chuyển về phía điện cực dương."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 2,
+        "question": "Cellulose được sử dụng để sản xuất giấy, tơ sợi, ethanol…Cellulose có cấu tạo như sau:",
+        "items": {
+          "a": "Phân tử cellulose được tạo thành từ nhiều đơn vị α -glucose liên kết với nhau bằng liên kết α-1,4- glycoside.",
+          "b": "Cellulose có công thức phân tử (C6H10O5)n, mỗi mắt xích của cellulose chứa 5 nhóm -OH.",
+          "c": "Khi cho cellulose tác dụng với hỗn hợp HNO3 đặc và H2SO4 đặc ở điều kiện thích hợp có thể thu được cellulose trinitrate là chất dễ cháy và nổ mạnh, dùng để chế tạo thuốc súng không khói.",
+          "d": "Cellulose không tan trong nước nóng nhưng tan được trong nước Schweizer."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "image": "quizzes/images/hk1_2526_195_d01_p2_part2_q2.png"
+      },
+      {
+        "id": 3,
+        "question": "Nhóm các bạn học sinh tiến hành làm thí nghiệm theo các bước sau: Bước 1: Cho vào cốc thủy tinh chịu nhiệt khoảng 5 gam dầu dừa và 10 mL dung dịch NaOH 40%. Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 10 phút. Thỉnh thoảng cho thêm vài giọt nước cất để tránh hỗn hợp bị cạn. Bước 3: Kết thúc phản ứng rót vào cốc thủy tinh trên 50 mL dung dịch NaCl bão hòa, khuấy nhẹ. Để nguội hỗn hợp, tách lấy khối xà phòng màu trắng nổi lên ở trên đem trộn với chất tạo hương rồi ép thành bánh.",
+        "items": {
+          "a": "Cấu tạo của phân tử xà phòng và chất giặt rửa phổ biến thường gồm 2 phần: Phần ưa nước và phần kị nước.",
+          "b": "Sau bước 3 thấy có lớp chất rắn màu trắng nổi lên chứa muối sodium của acid béo.",
+          "c": "Nếu thay dầu dừa bằng dầu mỡ bôi trơn máy (thành phần chính là hydrocarbon) thì hiện tượng cũng xảy ra tương tự.",
+          "d": "Sau khi thành công với mẫu ban đầu, nhóm các bạn học sinh cải tiến để sản xuất qui mô lớn hơn. Các bạn sử dụng một loại chất béo chứa 88,4% triolein về khối lượng còn lại là tạp chất trơ. Thực hiện phản ứng xà phòng hóa trên bằng dung dịch NaOH thu được một loại xà phòng chứa 82,08% muối sodium oleate về khối lượng. Giả thiết hiệu suất của cả quá trình là 80%. Qui cách đóng gói mỗi bánh xà phòng có khối lượng tịnh là 100 gam. Để sản xuất được một đơn hàng 1000 bánh xà phòng thì khối lượng chất béo tối thiểu cần sử dụng là 99,45 kg (kết quả làm tròn đến hàng phần trăm)."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 4,
+        "question": "Dopamine hay còn gọi là hormone “hạnh phúc” là một chất dẫn truyền thần kinh được tạo ra từ tyrosine (một α-amino acid) – có nhiều trong thực phẩm cá, thịt bò, thịt gà, trứng, sữa và các loại đậu. Trong cơ thể Dopamine giúp con người tăng cảm giác vui vẻ, hạnh phúc, tăng hứng thú, đồng thời tăng cường trí nhớ và khả năng tập trung. Công thức cấu tạo của dopamine là OH OH NH2 Dopamine Kết quả nghiên cứu nồng độ Dopamin cùng các chất chuyển hóa của Dopamin (DOPAC) trong dịch não tủy và mối liên quan với một số biểu hiện lâm sàng ở bệnh nhân mắc bệnh Parkinson được công bố trong tập 502, số 2 năm 2021 của Tạp chí Y học Viêt Nam như sau: Nhóm người Giá trị nồng độ Dopamine trung bình Giá trị nồng độ DOPAC trung bình Nhóm bệnh nhân Parkinson 20,10 ± 3,52 pg/mL 3,75 ± 3,00 pg/mL Nhóm chứng (không bị bệnh Parkinson) 31,85 ± 12,56 pg/mL 7,03 ± 4,14 ng/mL",
+        "items": {
+          "a": "Có sự giảm đáng kể nồng độ Dopamine, DOPAC trung bình trong dịch não tủy ở nhóm chứng so với nhóm bệnh nhân Parkinson.",
+          "b": "Dopamine là hợp chất hữu cơ tạp chức, chứa đồng thời nhóm chức phenol và amine bậc hai.",
+          "c": "Công thức phân tử của Dopamine là C8H11NO2.",
+          "d": "Trong các bữa ăn của người nên bổ sung một số thực phẩm có chứa nhiều tyrosine để có nguồn tổng hợp hormone “hạnh phúc”."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Acid béo omega-n là cách gọi phổ biến của các acid béo không no trong các thực phẩm dinh dưỡng. Trong đó n là vị trí xuất hiện liên kết đôi C=C đầu tiên trong mạch carbon (từ nhóm -CH3). Công thức khung phân tử của một acid béo không no được cho như sau: Giá trị n tương ứng với acid béo trên là bao nhiêu?",
+        "answer": "3"
+      },
+      {
+        "id": 2,
+        "question": "Có bao nhiêu polymer được điều chế bằng phản ứng trùng hợp trong các polymer: polyethylene, poly(vinyl chloride), poly(methyl methacrylate), polyacrylonitrile?",
+        "answer": "4"
+      },
+      {
+        "id": 3,
+        "question": "Cho các chất có công thức cấu tạo như sau: CH3 O OH NH2 (1) O NH2 CH3 OH (2) (3) H2N OH O (4) NH2 OH O Có bao nhiêu chất trong số các chất trên không phải là α–amino acid?",
+        "answer": "2"
+      },
+      {
+        "id": 4,
+        "question": "Tơ cellulose acetate có thành phần chủ yếu là cellulose triacetate và cellulose diacetate được sản xuất theo các phương trình sau: [C6H7O2(OH)3]n + 2n(CH3CO)2O -> [C6H7O2(OCOCH3)2(OH)]n + 2nCH3COOH. [C6H7O2(OH)3]n + 3n(CH3CO)2O -> [C6H7O2(OCOCH3)3]n + 3nCH3COOH. Phân tích thành phần nguyên tố của một mẫu tơ cellulose acetate người ta thấy carbon chiếm 49,785% theo khối lượng. Tính số gốc acetate trung bình trong một mắt xích cellulose (kết quả làm tròn đến hàng phần mười)?",
+        "answer": "2,8",
+        "image": "quizzes/images/hk1_2526_195_d01_p4_part3_q4.png"
+      },
+      {
+        "id": 5,
+        "question": "Cho sức điện động chuẩn của các pin sau: Pin điện hóa Ni - Sn Al - X Sn - X Sức điện động chuẩn (V) 0,12 2,016 0,477 Biết X là một kim loại. Sức điện động chuẩn của pin Al - Ni bằng bao nhiêu (kết quả làm tròn đến hàng phần trăm)?",
+        "answer": "1,42"
+      },
+      {
+        "id": 6,
+        "question": "Thuốc Methyldopa là một loại thuốc hạ huyết áp. Sau khi uống, Methyldopa được chuyển hóa ở gan và thần kinh trung ương để tạo thành α-Methylnorepinephrine có tác dụng hạ huyết áp. OH OH OH CH3 NH2 O OH OH CH3 OH NH2 Methyldopa α-Methylnorepinephrine Một bệnh nhân uống 2 viên thuốc Methyldopa, mỗi viên thuốc chứa 125 mg Methyldopa. Sau 5 giờ thì lượng Methyldopa trên đã chuyển hóa thành a (mg) α-Methylnorepinephrine. Biết hiệu suất quá trình chuyển hóa trên là 25%. Hãy cho biết giá trị của a là bao nhiêu (kết quả làm tròn đến hàng phần mười)?",
+        "answer": "54,2"
+      }
+    ]
+  },
+  "status": "solved_pass1"
+}

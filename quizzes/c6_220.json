@@ -1,0 +1,1102 @@
+{
+  "lesson_id": "c6_220",
+  "section": "c6",
+  "title": "TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 6.",
+  "mode": "practice",
+  "duration_minutes": null,
+  "scoring_mode": "scale_10",
+  "key_status": "solved_pass1",
+  "key_note": "Đã giải đủ 84/84 câu và kiểm tra 3 ảnh minh họa (q36, q56, q70). Lưu ý lỗi đánh máy từ PDF gốc: Câu 3 (hỏi Na=11 nhưng ghi Al -> chấm theo chữ Al = 3/C); Câu 74 (ghi \"nặng là nhẹ < bao nhiêu\" -> 5).",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "[MH2 - 2025] Liên kết kim loại là liên kết được hình thành giữa",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "các cation kim loại và các electron hóa trị tự do trong tinh thể kim loại.",
+          "B": "các cation và các anion trong tinh thể kim loại.",
+          "C": "các electron hoá trị trong tinh thể kim loại.",
+          "D": "các nguyên tử trong tinh thể kim loại."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "[MH2 - 2025] \"Ăn mòn hóa học là quá trình...(1)..., trong đó các electron của...(2)... chuyển trực tiếp đến các chất trong môi trường\". Nội dung phù hợp trong các ô trống (1), (2) lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "oxi hóa - khử, kim loại.",
+          "B": "khử, kim loại.",
+          "C": "oxi hoá, ion kim loại.",
+          "D": "oxi hóa - khử, ion kim loại. ♦ Phát triển đề minh họa Trắc nghiệm nhiều phương án lựa chọn ➢ Mức độ BIẾT"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Cho biết số thứ tự của Na trong bảng tuần hoàn là 11. Số electron lớp ngoài cùng của Al là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "3",
+          "D": "4"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "question": "[KNTT - SBT] Cho biết số thứ tự của Al trong bảng tuần hoàn là 13. Số electron lớp ngoài cùng của Al là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "3",
+          "D": "4"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "question": "[CTST - SBT] Kim loại có những tính chất vât lí chung nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tính dẻo, tính dẫn điện, nhiệt độ nóng chảy cao.",
+          "B": "Tính dẻo, tính dẫn điện, có khối lượng riêng lớn và có ánh kim.",
+          "C": "Tính dẻo, tính dẫn điện, tính dẫn nhiệt và có ánh kim.",
+          "D": "Tính dẻo, có ánh kim, rất cứng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 6,
+        "question": "[CTST - SBT] Kim loại X được sử dụng trong nhiệt kế, áp kế và một số thiết bị khác. Ở điều kiện thường, X là chất lỏng. Kim loại X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "W.",
+          "B": "Cr.",
+          "C": "Hg.",
+          "D": "Pb."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "[MH - 2023] Kim loại nào sau đây có khối lượng riêng nhỏ nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "Li.",
+          "C": "Pb.",
+          "D": "W."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "question": "[QG.21 - 201] Kim loại nào sau đây có nhiệt độ nóng chảy cao nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "W.",
+          "C": "Al.",
+          "D": "Na."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "[QG.21 - 202] Kim loại nào sau đây có nhiệt độ nóng chảy thấp nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Li.",
+          "B": "Cu.",
+          "C": "Ag.",
+          "D": "Hg."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "question": "[QG.21 - 203] Kim loại nào sau đây dẫn điện tốt nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Au.",
+          "B": "Cu.",
+          "C": "Fe.",
+          "D": "Ag."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 11,
+        "question": "[MH - 2022] X là kim loại cứng nhất, có thể cắt được thủy tinh. X là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "W.",
+          "C": "Cu.",
+          "D": "Cr."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "question": "Kim loại X là kim loại cứng nhất, được sử dụng để mạ các dụng cụ kim loại, chế tạo các loại thép chống gỉ, không gỉ…Kim loại X là?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "Ag.",
+          "C": "Cr.",
+          "D": "W."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Tính chất hoá học đặc trưng của kim loại là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "tính oxi hoá và tính khử.",
+          "B": "tính base.",
+          "C": "tính oxi hoá.",
+          "D": "tính khử."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "question": "(B.14): Kim loại nào sau đây tan hết trong nước dư ở nhiệt độ thường?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Fe.",
+          "C": "Al.",
+          "D": "Na."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "question": "[MH - 2021] Kim loại nào sau đây tác dụng với nước thu được dung dịch kiềm?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Al.",
+          "B": "K.",
+          "C": "Ag.",
+          "D": "Fe."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "[QG.21 - 201] Kim loại phản ứng với dung dịch HCl loãng sinh ra khí H2 là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Hg.",
+          "B": "Cu.",
+          "C": "Fe.",
+          "D": "Ag."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "[QG.21 - 204] Kim loại nào sau đây tác dụng với dung dịch H2SO4 loãng, thu được khí H2?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Au.",
+          "B": "Cu.",
+          "C": "Mg.",
+          "D": "Ag."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "[QG.22 - 202] Kim loại nào sau đây không phản ứng được với HCl trong dung dịch?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ni.",
+          "B": "Zn.",
+          "C": "Fe.",
+          "D": "Cu."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 19,
+        "question": "[CD - SBT] Trong vỏ Trái Đất, những kim loại nào sau đây tồn tại chủ yếu dưới dạng đơn chất.",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag, Au.",
+          "B": "Zn, Fe.",
+          "C": "Mg, Al.",
+          "D": "Na, Ba."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "question": "[CTST - SBT] Nguyên tắc tách kim loại là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "khử ion kim loại.",
+          "B": "oxi hóa ion kịm loại thành nguyên tử.",
+          "C": "khử nguyên tử kim loại thành ion.",
+          "D": "oxi hóa nguyên tử kim loại thành ion."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 21,
+        "question": "[CTST - SBT] Kim loại nào sau đây được điều chế bằng phương pháp thủy luyện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu.",
+          "B": "Na.",
+          "C": "Ca.",
+          "D": "Mg."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 22,
+        "question": "[QG.20 - 201] Kim loại nào sau đây được điều chế bằng phương pháp thủy luyện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na.",
+          "B": "Ba.",
+          "C": "Mg.",
+          "D": "Ag."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 23,
+        "question": "(QG.19 - 202) Kim loại nào sau đây được điều chế bằng phương pháp điện phân nóng chảy?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "Na.",
+          "C": "Cu.",
+          "D": "Ag."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 24,
+        "question": "(QG.17 - 201) Trong công nghiệp, kim loại nào sau đây chỉ được điều chế bằng phương pháp điện phân nóng chảy?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "Cu.",
+          "C": "Mg.",
+          "D": "Ag."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "question": "(QG.19 - 203) Kim loại nào sau đây được điều chế bằng phương pháp nhiệt luyện với chất khử là CO?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ca.",
+          "B": "K.",
+          "C": "Cu.",
+          "D": "Ba."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 26,
+        "question": "[MH1 - 2020] Trong công nghiệp, kim loại nào sau đây được điều chế bằng phương pháp nhiệt luyện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mg.",
+          "B": "Fe.",
+          "C": "Na.",
+          "D": "Al."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 27,
+        "question": "[QG.23 - 201] Kim loại Fe được điều chế trực tiếp từ Fe2O3 bằng phương pháp",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "thủy luyện.",
+          "B": "điện phân dung dịch.",
+          "C": "nhiệt luyện.",
+          "D": "điện phân nóng chảy."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 28,
+        "question": "[KNTT - SBT] Thêm chromium vào thép thì tính chất nào sau đây được tăng cường?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Chống ăn mòn.",
+          "B": "Tính dẫn điện.",
+          "C": "Tính chất từ.",
+          "D": "Tính dễ kéo sợi."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 29,
+        "question": "[KNTT - SBT] Duralumin là hợp kim của nhôm có thành phần chính là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "nhôm và đồng.",
+          "B": "nhôm và sắt.",
+          "C": "nhôm và carbon.",
+          "D": "nhôm và thuỷ ngân."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 30,
+        "question": "[CTST - SBT] Nhúng thanh kim loại Zn vào dung dịch chất nào sau đây thì xảy ra hiện tượng ăn mòn điện hoá?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "KCl.",
+          "B": "HCl.",
+          "C": "CuSO4.",
+          "D": "MgCl2."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 31,
+        "question": "Đinh sắt bị ăn mòn điện hóa trong không khí ẩm khi gắn với kim loại nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Magnesium.",
+          "B": "Nhôm.",
+          "C": "Kẽm.",
+          "D": "Đồng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 32,
+        "question": "[KNTT - SBT] Khi một vật bằng sắt tây (sát tráng thiếc) bị xây sát sâu tới lớp sắt bên trong để lâu trong không khí ẩm sẽ xảy ra quá trinh nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sn bị ăn mòn điện hoá.",
+          "B": "Fe bị ăn mòn điện hoá.",
+          "C": "Fe bị ăn mòn hoá học.",
+          "D": "Sn bị ăn mòn hoá học."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "question": "[KNTT - SBT] Để bảo vệ vỏ tàu biển làm bằng thép người ta thường gắn vào vỏ tàu (phần ngâm dưới nước) những tấm kim loại nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Sn.",
+          "B": "Pb.",
+          "C": "Zn.",
+          "D": "Cu. ➢ Mức độ HIỂU"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "question": "[KNTT - SBT] Trong tinh thể kim loại",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "các ion dương kim loại nằm ở các nút mạng tinh thể và các electron hóa trị chuyển động tự do xung quanh.",
+          "B": "các electron hóa trị ở các nút mạng và các ion dương kim loại chuyển động tự do.",
+          "C": "các electron hóa trị và các ion dương kim loại chuyển động tự do trong toàn bộ mạng tinh thể.",
+          "D": "các electron hóa trị nằm ở giữa các nguyên tử kim loại cạnh nhau."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "question": "[KNTT - SBT] Trong định nghĩa về liên kết kim loại: “ Liên kết kim loại là liên kết hình thành do lực hút tĩnh điện giữa các electron...(1)... với các ion...(2)... kim loại ở các nút mạng. Các từ cần điền vào vị trí (1), (2) là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "ngoài cùng, dương",
+          "B": "tự do, dương.",
+          "C": "hóa trị, lưỡng cực.",
+          "D": "hóa trị, âm."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 36,
+        "question": "[KNTT - SBT] Hình vẽ nào sau đây có thể được dùng để mô tả cấu trúc tinh thể kim loại?",
+        "image": "quizzes/images/c6_220_p5_q36.png",
+        "table_html": null,
+        "options": {
+          "A": "",
+          "B": "",
+          "C": "",
+          "D": ""
+        },
+        "answer": "A"
+      },
+      {
+        "id": 37,
+        "question": "[KNTT - SBT] Trong mạng tinh thể kim loại, liên kết kim loại được hình thành do",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "sự góp chung electron của các nguyên tử kim loại cạnh nhau.",
+          "B": "lực hút tĩnh điện giữa các electron hóa trị ở các nút mạng với các ion dương kim loại chuyển động tự do.",
+          "C": "lực hút tĩnh điện giữa các electron hóa trị tự do với các ion dương kim loại chuyển động tự do trong toàn bộ mạng tinh thể.",
+          "D": "lực hút tĩnh điện giữa các electron hóa trị tự do với các ion dương kim loại ở các nút mạng."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 38,
+        "question": "[KNTT - SBT] Dây điện cao thế thường được dùng làm bằng nhôm là do nhôm",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Là kim loại dẫn điện tốt và nhẹ.",
+          "B": "Là kim loại dẫn điện tốt nhất.",
+          "C": "Có giá thành rẻ.",
+          "D": "Có tính trơ về mặt hoá học."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 39,
+        "question": "[KNTT - SBT] Ứng dụng nào dưới đây là ứng dụng phổ biến của đồng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Làm những bộ phận cấy ghép vào cơ thể người.",
+          "B": "Chế tạo thân máy bay siêu nhanh.",
+          "C": "Làm đồ trang sức.",
+          "D": "Làm lõi dây điện."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 40,
+        "question": "(M.15) Phương trình hóa học nào sau đây là sai?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2Na + 2H2O → 2NaOH + H2.",
+          "B": "Ca + 2HCl → CaCl2 + H2.",
+          "C": "Fe + CuSO4 → FeSO4 + Cu.",
+          "D": "Cu + H2SO4 → CuSO4 + H2."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 41,
+        "question": "(B.14) Phương trình hóa học nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2Fe + 3H2SO4(loãng) → Fe2(SO4)3 + 3H2.",
+          "B": "Ca + 2H2O → Ca(OH)2 + H2.",
+          "C": "2Al + Fe2O3 ot -> Al2O3 + 2Fe.",
+          "D": "4Cr + 3O2 ot -> 2Cr2O3"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 42,
+        "question": "Thủy ngân dễ bay hơi và rất độc. Nếu chẳng may nhiệt kế thủy ngân bị vỡ thì dùng chất nào trong các chất sau để khử độc thủy ngân?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Bột sắt.",
+          "B": "Bột lưu huỳnh.",
+          "C": "Bột than.",
+          "D": "Nước."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 43,
+        "question": "[CTST - SBT] Kim loại nào sau đây khi tác dụng với HCl và tác dụng với Cl2 (được nung nóng) tạo thành cùng một sản phẩm muối chloride?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Fe.",
+          "B": "Ag.",
+          "C": "Zn.",
+          "D": "Cu."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "question": "Để hoà tan hoàn toàn hỗn hợp gồm hai kim loại Cu và Zn, ta có thể dùng một lượng dư dung dịch",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "HCl.",
+          "B": "AlCl3.",
+          "C": "AgNO3.",
+          "D": "CuSO4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 45,
+        "question": "[CTST - SBT] X là kim loại phản ứng được với dung dịch H2SO4 loãng, Y là kim loại tác dụng được với dung dịch Fe(NO3)3. Hai kim loại X, Y có thể là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ag, Mg.",
+          "B": "Cu, Fe.",
+          "C": "Fe, Cu.",
+          "D": "Mg, Ag."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 46,
+        "question": "[CTST - SBT] Phát biểu nào sau đây là đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ở điều kiện thường, các kim loại đều có khối lượng riêng lớn hơn khối lượng riêng của nước.",
+          "B": "Tính chất hoá học đặc trưng của kim loại là tính khử.",
+          "C": "Các kim loại đều chỉ có một oxi hoá duy nhất trong các hợp chất.",
+          "D": "Ở điều kiện thường, tất cả các kim loại đều ở trạng thái rắn."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 47,
+        "question": "[CD - SBT] Với quá trình tách natri (sodium) bằng phương pháp điện phân sodium chloride nóng chảy, phát biểu nào sau đây đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Tại anode xảy ra quá trình khử ion Na+.",
+          "B": "Tại cathode xảy ra quá trình khử ion Cl-.",
+          "C": "Tại cathode xảy ra quá trình khử ion Na+.",
+          "D": "Tại anode xảy ra quá trình khử ion Cl-."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 48,
+        "question": "[KNTT - SBT] Phản ứng nào sau đây không điều chế được kim loại Cu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cho Fe tác dụng với dung dịch CuSO4.",
+          "B": "Cho Na tác dụng với dung dịch CuSO4.",
+          "C": "Điện phân dung dịch CuSO4 (điện cực trơ).",
+          "D": "Cho H2 tác dụng với CuO, đun nóng."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 49,
+        "question": "[KNTT - SBT] Có thể thu được kim loại nào trong số các kim loại sau: Cu, Na, Ca, Al bằng cả ba phương pháp điều chế kim loại phổ biến?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Na.",
+          "B": "Ca.",
+          "C": "Cu.",
+          "D": "Al."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 50,
+        "question": "[CTST - SBT] Cho luồng khí CO dư qua hỗn hợp các oxide CuO, Fe2O3, Al2O3, MgO nung nóng ở nhiệt độ cao. Sau phản ứng, hỗn hợp chất rắn thu được gồm",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cu, Fe, Al, Mg.",
+          "B": "Cu, FeO, Al2O3, MgO.",
+          "C": "Cu, Fe, Al2O3, MgO.",
+          "D": "Cu, Fe, Al, MgO."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 51,
+        "question": "Cho dãy các kim loại sau: Al, Na, Fe, Cu, Zn, Ag, Mg. Các kim loại trong dãy trên chỉ có thể được điều chế theo phương pháp điện phân nóng chảy các hợp chất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Al, Na, Cu.",
+          "B": "Al, Na, Mg.",
+          "C": "Fe, Cu, Zn, Ag.",
+          "D": "Na, Fe, Zn."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 52,
+        "question": "Phản ứng điều chế kim loại nào sau đây thuộc phản ứng thủy luyện?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "CuO + CO → Cu + CO2.",
+          "B": "2Al + 3CuO → Al2O3 + 3Cu.",
+          "C": "Fe + CuSO4 → FeSO4 + Cu.",
+          "D": "2CuSO4 + 2H2O → 2Cu + O2 + 2H2SO4."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 53,
+        "question": "[CTST - SBT] Thí nghiệm nào sau đây không xảy ra ăn mòn điện hoá?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Đốt cháy dây sắt trong không khí khô.",
+          "B": "Cho hợp kim Fe – Cu vào dung dịch CuSO4.",
+          "C": "Đặt mẫu gang lâu ngày trong không khí ẩm.",
+          "D": "Cho kim loại Fe vào dung dịch AgNO3."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 54,
+        "question": "[CTST - SBT] Để các hợp kim: Fe – Cu; Fe – C; Zn – Fe; Mg – Fe lâu ngày trong không khí ẩm. Số hợp kim mà trong đó Fe bị ăn mòn điện hoá là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 55,
+        "question": "[KNTT - SBT] Hiện tượng nào sau đây không phải là hiện tượng ăn mòn kim loại?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ống thép bị gỉ sắt màu nâu đỏ.",
+          "B": "Vòng bạc bị xỉn màu.",
+          "C": "Công trình bằng đá bị ăn mòn bởi mưa acid.",
+          "D": "Chuông đồng bị gỉ đồng màu xanh."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 56,
+        "question": "[KNTT - SBT] Trong những ống nghiệm nào sau đây, đinh sắt sẽ bị gỉ sau vài ngày?",
+        "image": "quizzes/images/c6_220_p6_q56.png",
+        "table_html": null,
+        "options": {
+          "A": "chỉ có ống nghiệm a).",
+          "B": "chỉ có ống nghiệm b).",
+          "C": "ống nghiệm a) và c).",
+          "D": "ống nghiệm b) và c)."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 57,
+        "question": "[KNTT - SBT] Cho các trường hợp sau: (1) Bọc đinh sắt bằng dây đồng; (2) Bọc đinh sắt bằng dây kẽm; (3) Nhúng đinh sắt vào dung dịch acid. Trường hợp đinh sắt bị ri nhanh hơn là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "(1) và (2).",
+          "B": "(1) và (3).",
+          "C": "(2) và (3).",
+          "D": "(1), (2) và (3). Trắc nghiệm đúng sai"
+        },
+        "answer": "B"
+      }
+    ],
+    "part2": [
+      {
+        "id": 58,
+        "question": "Xét đặc điểm cấu tạo của nguyên tử kim loại.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tử kim loại thường có 1, 2 hoặc 3 electron ở lớp ngoài cùng.",
+          "b": "Bán kính nguyên tử kim loại thường nhỏ hơn bán kính nguyên tử phi kim.",
+          "c": "Độ âm điện của kim loại thường nhỏ hơn so với độ âm điện của phi kim.",
+          "d": "Các electron hóa trị ở lớp vỏ ngoài cùng của kim loại chịu lực đẩy yếu của hạt nhân."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 59,
+        "question": "Xét cấu tạo tinh thể và liên kết kim loại.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Ở điều kiện thường, tất cả các kim loại đều ở thể rắn và có cấu tạo mạng tinh thể.",
+          "b": "Ở điều kiện thường, thủy ngân có cấu tạo mạng tinh thể kim loại.",
+          "c": "Trong tinh thể kim loại, các ion dương kim loại nằm ở các nút mạng tinh thể và các electron hóa trị chuyển động tự do xung quanh.",
+          "d": "Liên kết kim loại được hình thành do lực hút tĩnh điện giữa nguyên tử kim loại và các electron hóa trị tự do trong tinh thể kim loại."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 60,
+        "question": "[CD - SBT] Dựa vào tính chất vật lí, kim loại có nhiều ứng dụng trong đời sống.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Chromium thường được mạ bên ngoài một số đồ vật là do kim loại này cứng và có khả năng chống mài mòn tốt.",
+          "b": "Nhôm được sử dụng nhiều trong sản xuất máy bay là do nhôm có ánh sáng kim loại phản xạ các tia cực tím từ mặt trời.",
+          "c": "Bạc được dùng phổ biến làm dây dẫn điện vì là kim loại có độ dẫn điện tốt nhất.",
+          "d": "Bạc được dùng để tráng gương là do bạc là kim loại dẫn nhiệt rất tốt."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 61,
+        "question": "Dựa vào tính chất vật lí, kim loại có nhiều ứng dụng trong đời sống.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Mỏ neo của tàu thuyền được chế tạo từ các kim loại nhẹ.",
+          "b": "Hợp kim của các kim loại nặng thường được dùng trong ngành công nghiệp vũ trụ.",
+          "c": "Tungsten được sử dụng làm dây tóc bóng đèn trong loại đèn sợi đốt do có nhiệt độ nóng chảy thấp.",
+          "d": "Có thể dùng đoạn dây đồng hoặc thép để làm dây chảy thay thế chì khi cầu chì bị đứt."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 62,
+        "question": "[KNTT- SBT] Cho các phát biểu về tính chất hóa học của kim loại.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Kim loại sắt (dư) cháy trong khí chlorine chỉ tạo một muối.",
+          "b": "Kim loại nhôm có thể tan trong dung dịch kiềm.",
+          "c": "Nhúng thanh Zn vào dung dịch CuSO4 thì khối lượng thanh Zn tăng.",
+          "d": "Kim loại Al, Fe đều không tan trong dung dịch H2SO4 đặc, nguội."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 63,
+        "question": "[CD - SBT] Xét các phát biểu về kim loại.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tính chất hoá học đặc trưng của kim loại là tính khử.",
+          "b": "Kim loại càng hoạt động hoá học thì tính khử càng mạnh.",
+          "c": "Những kim loại kém hoạt động hoá học (trơ) như vàng, platinum không thể hiện tính khử.",
+          "d": "Kim loại bạc có tính khử yếu trong khi cation Ag + có tính oxi hoá mạnh."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 64,
+        "question": "[CD - SBT] Ở môi trường trung tính, 222H O 2e H 2OH−+ → + có giá trị E(2H2O/2OH-+H2)= -0,413V.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Những kim loại M có thế điện cực chuẩn M MME 0, 413 V+ − đều khử được nước ở điều kiện thường.",
+          "b": "Sodium khử được nước theo phương trình hoá học: 22Na 2H O+→ 22NaOH H+ nên Na NaE 0, 413 V + −",
+          "c": "Nước đóng vai trò là chất khử khi phản ứng với kim loại M (như Na, K ) có thế điện cực chuẩn 0MM E 0, 413 V+  − .",
+          "d": "Khí hydrogen là sản phẩm khử của nước khi nước phản ứng với kim loại mạnh như Na, K ."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 65,
+        "question": "Cho một mẩu sodium nhỏ vào cốc nước có chứa vài giọt dung dịch phenolphtalein.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Sodium bị hoà tan nhanh chóng và xuất hiện bọt khí không màu.",
+          "b": "Cốc nước chuyển từ không màu sang màu xanh.",
+          "c": "Khí thoát ra trong thí nghiệm là một chất khí nhẹ hơn không khí; không cháy.",
+          "d": "Nếu thay mẩu sodium bằng mẩu potassium thì hiện tượng xảy ra tương tự."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 66,
+        "question": "[CD - SBT] Cho 3 thí nghiệm sau: - Thí nghiệm 1: Cho mẩu sodium vào nước đã thêm vài giọt dung dịch phenolphtalein. - Thí nghiệm 2: Cho một mẩu Aluminium ( nhôm) vào dung dịch hydrochloric acid loãng. - Thí nghiệm 3: Cho một mẩu đồng vào dung dịch sulfuric acid đặc.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Các kim loại bị oxi hoá trong cả ba thí nghiệm trên.",
+          "b": "Cả ba thí nghiệm trên đều thu được khí không màu, nhẹ hơn không khí.",
+          "c": "Thí nghiệm 3 có sinh ra khí Z. Tỉ khối hơi của Z so với khí X thoát ra ở thí nghiệm 1 là 32.",
+          "d": "Tổng hệ số tối giản của các chất trong phương trình hoá học ở thí nghiệm 3 là 8."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 67,
+        "question": "Magnesium được điều chế bằng cách điện phân magnesium chloride nóng chảy với điện cực than chì (graphite).",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tại anode (+) xảy ra quá trình: Mg2+ + 2e → Mg.",
+          "b": "Tại cathode (-) xảy ra quá trình: 2Cl- → Cl2 + 2e.",
+          "c": "Phương trình hóa học điện phân: 2MgCl2(l) ®pnc -> 2Mg + Cl2.",
+          "d": "Để điều chế aluminium ta có thể điện phân aluminium chloride nóng chảy với điện cực than chì như trên."
+        },
+        "answer": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 68,
+        "question": "Hiện nay, trữ lượng các mỏ quặng kim loại ngày càng cạn kiệt, trong khi nhu cầu sử dụng kim loại ngày càng tăng và lượng phế thải kim loại tạo ra ngày càng nhiều. Do đó, tái chế kim loại là công việc cần thiết, vừa đảm bảo nguồn cung, vừa gia tăng giá trị kinh tế, bảo vệ môi trường và thực hiện mục tiêu phát triển bền vững.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Tái chế kim loại góp phần giảm thải ô nhiễm môi trường.",
+          "b": "Nhôm là kim loại được tái chế nhiều nhất trên thế giới và có thể tái chế nhiều lần.",
+          "c": "Quy trình tái chế kim loại thường gồm các giai đoạn: thu gom, phân loại; xử lí sơ bộ; phối trộn phế liệu; nấu chảy; tinh chế; đúc, chế tạo, gia công.",
+          "d": "Việc tái chế nhôm, sắt, đồng tốn nhiều năng lượng hơn so với sản xuất từ quặng."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 69,
+        "question": "Tiến hành thí nghiệm với 3 chậu nước như hình vẽ sau: Cốc 1 Cốc 2 Cốc 3",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Đinh sắt trong cốc 1 bị ăn mòn chậm nhất.",
+          "b": "Đinh sắt trong cốc 2 bị ăn mòn nhanh nhất.",
+          "c": "Trong 3 cốc đều xảy ra ăn mòn điện hóa.",
+          "d": "Đinh sắt trong cốc 3 không bị ăn mòn"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 70,
+        "question": "Cho hình ảnh mô tả quá trình ăn mòn điện hóa:",
+        "image": "quizzes/images/c6_220_p8_q70.png",
+        "table_html": null,
+        "items": {
+          "a": "Thanh Zn đóng vai trò là anode, xảy ra quá trình oxi hóa. Đinh sắt Dây đồng Đinh sắt Đinh sắt Dây kẽm",
+          "b": "Thanh Cu đóng vai trò là cathode, xảy ra quá trình oxi hóa.",
+          "c": "Thanh Zn đóng vai trò là cathode, xảy ra quá trình quá khử.",
+          "d": "Thanh Cu đóng vai trò là anode, xảy ra quá trình khử."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 71,
+        "question": "Người ta có thể bảo vệ vỏ tàu biển bằng thép bằng cách gắn những tấm Zn vào vỏ tàu ở phần chìm trong nước biển.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thép là cực dương, không bị ăn mòn, Zn là cực âm, bị ăn mòn.",
+          "b": "Thép là cực âm, không bị ăn mòn, Zn là cực dương, bị ăn mòn.",
+          "c": "Đây là biện pháp chống ăn mòn kim loại bằng phương pháp ăn mòn điện hóa.",
+          "d": "Zn ngăn thép tiếp xúc với nước biển nên thép không tác dụng với nước và các chất có trong nước biển. Trắc nghiệm trả lời ngắn"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 72,
+        "question": "Nguyên tử của nguyên tố Mg (Z = 12) có bao nhiêu electron ở lớp ngoài cùng? ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "2"
+      },
+      {
+        "id": 73,
+        "question": "Nguyên tử của nguyên tố K (Z = 19) có bao nhiêu electron ở lớp ngoài cùng? ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "1"
+      },
+      {
+        "id": 74,
+        "question": "Kim loại nặng là kim loại nhẹ có khối lượng riêng nhỏ hơn bao nhiêu g/cm3? ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 75,
+        "question": "Cho dãy các kim loại: (1) Ba, (2) Zn, (3) K, (4) Cu, (5) Ag. Hãy sắp xếp các kim loại trong dãy phản ứng mạnh với nước ở điều kiện thường theo số thứ tự tăng dần (ví dụ 12, 134, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "13"
+      },
+      {
+        "id": 76,
+        "question": "Cho dãy các kim loại: (1) Al, (2) Cu, (3) Fe, (4) Ag, (5) Mg. Hãy sắp xếp các kim loại trong dãy phản ứng được với dung dịch H2SO4 loãng theo số thứ tự tăng dần (ví dụ 12, 134, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "135"
+      },
+      {
+        "id": 77,
+        "question": "Cho dãy các kim loại: (1) Fe, (2) Cu, (3) Mg, (4) Ag, (5) Al, (6) Na. Hãy sắp xếp các kim loại trong ĐÁP SỐ:………... dãy phản ứng được với dung dịch HCl theo số thứ tự tăng dần (ví dụ 12, 134, …)",
+        "image": null,
+        "table_html": null,
+        "answer": "1356"
+      },
+      {
+        "id": 78,
+        "question": "[CTST - SBT] Cho kim loại Fe lần lượt phản ứng với các dung dịch: (1) FeCl3, (2) Cu(NO3)2, (3) AgNO3, (4) MgCl2. Hãy sắp xếp các trường hợp xảy ra phản ứng hóa học theo số thứ tự tăng dần (ví dụ 12, 134, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "123"
+      },
+      {
+        "id": 79,
+        "question": "Cho các kim loại: (1) Cu; (2) Ag; (3) Na; (4) K và (5) Ba. Hãy sắp xếp các kim loại điều chế được bằng phương pháp thủy luyện theo số thứ tự tăng dần (ví dụ 15, 134, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "12"
+      },
+      {
+        "id": 80,
+        "question": "[CTST - SBT] Cho các kim loại sau: (1) K, (2) Ba, (3) Cu và (4) Ag. Hãy sắp xếp các kim loại có thể được điều chế bằng phương pháp điện phân dung dịch (với điện cực trơ) theo số thứ tự tăng dần (ví dụ 12, 134, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "34"
+      },
+      {
+        "id": 81,
+        "question": "Cho các phản ứng sau: (1) CuO + H2 → Cu + H2O; (2) 2CuSO4 + 2H2O → 2Cu + O2 + 2H2SO4; (3) Fe + CuSO4 → FeSO4 + Cu; (4) 2Al + Cr2O3 → Al2O3 + 2Cr. Hãy sắp xếp các phản ứng dùng để điều chế kim loại bằng phương pháp nhiệt luyện theo số thứ tự tăng dần (ví dụ 12, 134, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "14"
+      },
+      {
+        "id": 82,
+        "question": "Cho các hợp kim: (1) Fe–Cu; (2) Fe–C; (3) Zn–Fe; (4) Mg–Fe tiếp xúc với không khí ẩm. Hãy sắp xếp các hợp kim trong đó Fe bị ăn mòn điện hóa theo số thứ tự tăng dần (ví dụ 13, 134, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "12"
+      },
+      {
+        "id": 83,
+        "question": "Cho các cặp kim loại nguyên chất tiếp xúc trực tiếp với nhau và nhúng trong dung dịch HCl: (1) Fe và Pb; (2) Fe và Zn; (3) Fe và Sn; (4) Fe và Ni. Hãy sắp xếp các cặp kim loại trong đó Fe bị phá huỷ trước theo số thứ tự tăng dần (ví dụ 13, 124, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "134"
+      },
+      {
+        "id": 84,
+        "question": "Có 5 dung dịch riêng biệt là (1) CuCl2, (2) FeCl3, (3) AgNO3, (4) HCl và (5) HCl có lẫn CuCl2. Nhúng vào mỗi dung dịch một thanh Fe nguyên chất. Hãy sắp xếp trường hợp xuất hiện ăn mòn điện hóa theo số thứ tự tăng dần (ví dụ 15, 134, …) ĐÁP SỐ:………...",
+        "image": null,
+        "table_html": null,
+        "answer": "135"
+      }
+    ]
+  }
+}

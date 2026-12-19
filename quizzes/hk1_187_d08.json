@@ -1,0 +1,310 @@
+{
+  "lesson_id": "hk1_187_d08",
+  "title": "SỞ GIÁO DỤC VÀ ĐÀO TẠO TPHCM — TRƯỜNG THPT LÊ TRỌNG TẤN",
+  "section": "hk1",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd_2025",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Công thức phân tử chung của ester no, đơn chức, mạch hở là",
+        "options": {
+          "A": "CnH2n + 2O2 (n ≥ 2).",
+          "B": "CnH2n + 1O2 (n ≥ 2).",
+          "C": "CnH2n – 1O2 (n ≥ 2).",
+          "D": "CnH2nO2 (n ≥ 2)."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 2,
+        "question": "Thủy phân hoàn toàn 1 mol pentapeptide X, thu được 3 mol Gly, 1 mol Ala và 1 mol Val. Nếu thủy phân không hoàn toàn X thì thu được hỗn hợp sản phẩm trong đó có Ala – Gly, Gly – Ala, Gly – Gly – Ala nhưng không có Val – Gly. Amino acid đầu N và amino acid đầu C của peptide X lần lượt là",
+        "options": {
+          "A": "Ala và Val.",
+          "B": "Ala và Gly.",
+          "C": "Gly và Val.",
+          "D": "Gly và Gly."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "question": "Keo dán là vật liệu polymer",
+        "options": {
+          "A": "có thành phần gồm vật liệu cốt và vật liệu nền là chất kết dính.",
+          "B": "có khả năng tạo liên kết hydrogen giữa các vật liệu được kết dính.",
+          "C": "có khả năng kết dính khi thêm chất đóng rắn.",
+          "D": "có khả năng kết dính hai mảnh vật liệu rắn với nhau."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "question": "Trong phân tử tetrapeptide Gly-Glu-Ala-Val, amino acid đầu N là",
+        "options": {
+          "A": "Alanine.",
+          "B": "Glutamic acid.",
+          "C": "Valine.",
+          "D": "Glycine."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Vật liệu polymer tổng hợp E có hình sợi dài, mảnh và giữ nhiệt tốt nên thường được dùng để dệt vải may quần áo ấm hoặc bện thành sợi “len” đan áo rét. Biết E bền với nhiệt và bền trong môi trường acid và base. Vật liệu E là",
+        "options": {
+          "A": "Tơ nylon-6,6.",
+          "B": "Bông.",
+          "C": "Tơ nitron.",
+          "D": "Tơ tằm."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d08_p1_part1_q5.png"
+      },
+      {
+        "id": 6,
+        "question": "Khi thủy phân saccharose trong môi trường acid thu được sản phẩm là",
+        "options": {
+          "A": "glucose và fructose.",
+          "B": "glucose.",
+          "C": "ethanol.",
+          "D": "fructose."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "question": "Thủy phân hoàn toàn 3,33 gam CH3COOCH3 cần vừa đủ V mL dung dịch NaOH 0,5 M đun nóng. Giá trị của V là",
+        "options": {
+          "A": "120.",
+          "B": "180.",
+          "C": "90.",
+          "D": "60."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Polymer thiên nhiên X được sinh ra trong quá trình quang hợp của cây xanh. Ở nhiệt độ thường, X tạo với dung dịch iodine hợp chất có màu xanh tím. Polymer X là",
+        "options": {
+          "A": "saccharose.",
+          "B": "tinh bột.",
+          "C": "cellulose.",
+          "D": "glycogen."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "question": "Cho 12,1 gam hỗn hợp các amine gồm methylamine, dimethylamine, ethylamine tác dụng vừa đủ với 300 mL dung dịch HCl 1 M. Khối lượng muối khan thu được sau phản ứng là",
+        "options": {
+          "A": "23,50 gam.",
+          "B": "32,05 gam.",
+          "C": "23,05 gam.",
+          "D": "22,75 gam."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Một phân tử saccharose cấu tạo nên từ",
+        "options": {
+          "A": "một đơn vị β-glucose và một đơn vị β-fructose.",
+          "B": "hai đơn vị α-glucose.",
+          "C": "một đơn vị α-glucose và một đơn vị β-fructose.",
+          "D": "một đơn vị β-glucose và một đơn vị α-fructose."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Cho 31,4 gam hỗn hợp gồm glycine và alanine phản ứng vừa đủ với 400 mL dung dịch NaOH 1M. Cô cạn dung dịch sau phản ứng, thu được m gam muối khan. Giá trị m là",
+        "options": {
+          "A": "48,6.",
+          "B": "42,5.",
+          "C": "40,2.",
+          "D": "40,6."
+        },
+        "answer": "C",
+        "image": "quizzes/images/hk1_187_d08_p2_part1_q11.png"
+      },
+      {
+        "id": 12,
+        "question": "Loại dầu, mỡ nào dưới đây không phải là lipid?",
+        "options": {
+          "A": "Dầu thực vật.",
+          "B": "Mỡ động vật.",
+          "C": "Dầu sả.",
+          "D": "Dầu cá."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "question": "Phát biểu nào sau đây là đúng về bản chất của sự lưu hóa cao su?",
+        "options": {
+          "A": "Làm cao su dễ ăn khuôn.",
+          "B": "Giảm giá thành cao su.",
+          "C": "Tạo cầu nối disulfide giữa các mạch phân tử cao su làm cho chúng tạo mạng không gian.",
+          "D": "Tạo loại cao su nhẹ hơn."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Polymer nào sau đây không thuộc loại chất dẻo?",
+        "options": {
+          "A": "Polybuta-1,3-diene.",
+          "B": "Poly(methyl methacrylate).",
+          "C": "Poly(vinyl chloride).",
+          "D": "Polystyrene."
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Chất nào dưới đây không phải là amine?",
+        "options": {
+          "A": "(CH3)2NH.",
+          "B": "CH3CONHCH3.",
+          "C": "C6H5NH2.",
+          "D": "(CH3)3N."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 16,
+        "question": "Cho 180 gam dung dịch glucose 1% vào lượng dư dung dịch AgNO3 trong NH3, đun nóng nhẹ đến phản ứng hoàn toàn thu được m gam Ag. Giá trị của m là",
+        "options": {
+          "A": "1,20.",
+          "B": "2,40.",
+          "C": "2,16.",
+          "D": "1,08."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Hợp chất nào sau đây thuộc loại protein?",
+        "options": {
+          "A": "Saccharose.",
+          "B": "Cellulose.",
+          "C": "Albumin.",
+          "D": "Triglyceride."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 18,
+        "question": "Chất thuộc loại carbohydrate là",
+        "options": {
+          "A": "glycerol.",
+          "B": "protein.",
+          "C": "cellulose.",
+          "D": "poly(vinyl chloride)."
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Các phát biểu sau đúng hay sai?",
+        "items": {
+          "a": "Xà phòng, chất giặt rửa tổng hợp có cấu tạo gồm phần ưa nước và kị nước.",
+          "b": "Ethyl propionate là ester có mùi thơm của dứa, công thức của ethyl propionate là C3H7COOC2H5.",
+          "c": "Hydrogen hóa hoàn toàn triolein thu được sản phẩm có tên gọi là tripalmitin.",
+          "d": "Tiến hành thí nghiệm xà phòng hóa tristearin theo các bước sau: Bước 1: Cho vào bát sứ khoảng 1 gam tristearin và 2 – 2,5 mL dung dịch NaOH nồng độ 40%. Bước 2: Đun sôi nhẹ hỗn hợp khoảng 30 phút và khuấy liên tục bằng đũa thủy tinh, thỉnh thoảng thêm vài giọt nước cất để giữ cho thể tích của hỗn hợp không đổi. Bước 3: Rót thêm vào hỗn hợp 4 – 5 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ rồi để nguội. Phát biểu sau đúng hay sai? Sau bước 2, thu được 2 lớp chất lỏng không hòa tan vào nhau."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Ngành công nghiệp ô tô sử dụng rất nhiều vật liệu polymer để sản xuất các chi tiết của xe. Quan sát hình dưới đây và cho biết các phát biểu sau về các vật liệu polymer có trong hình là đúng hay sai?",
+        "items": {
+          "a": "Nylon-6,6 dai, bền và ít thấm nước, nhưng kém bền trong môi trường acid hoặc kiềm do xảy ra phản ứng cắt mạch (thuỷ phân).",
+          "b": "Thuỷ tinh hữu cơ PMMA dùng làm kính xe ô tô có độ trong suốt cao, được điều chế từ phản ứng trùng ngưng.",
+          "c": "Nylon-6,6 thuộc loại tơ polyamide, được điều chế bằng phản ứng trùng ngưng giữa hexamethylenediamine và adipic acid.",
+          "d": "Cao su buna-S được điều chế bằng phản ứng trùng hợp buta-1,3-diene với sulfur."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Khi ăn, enzyme amylase trong nước bọt phân giải tinh bột thành dextrin, maltose. Ở ruột, dextrin, maltose tiếp tục bị thủy phân thành glucose nhờ enzyme trong dịch ruột. Glucose được hấp thụ qua thành ruột vào máu, đi đến các tế bào trong cơ thể. Tại đây, glucose bị oxi hóa bởi enzyme tạo thành CO2 và H2O đồng thời giải phóng năng lượng để cơ thể hoạt động. Lượng glucose dư được lưu trữ dưới dạng glycogen trong gan và cơ. Khi cơ thể thiếu hụt dinh dưỡng sẽ xảy ra quá trình thủy phân glycogen để cung cấp glucose cho cơ thể.",
+        "items": {
+          "a": "Maltose chủ yếu được tạo thành từ quá trình thuỷ phân tinh bột và có nhiều trong mạch nha.",
+          "b": "Glucose đóng vai trò cung cấp năng lượng cho cơ thể.",
+          "c": "Tinh bột được tạo thành từ các đơn vị -glucose liên kết với nhau qua liên kết -1,2-glycoside.",
+          "d": "Khi cho dung dịch hồ tinh bột phản ứng với iodine thấy xuất hiện màu xanh tím là do các phân tử amylose trong tinh bột có dạng xoắn, tương tác với iodine tạo hợp chất màu xanh tím."
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Các phát biểu sau đúng hay sai?",
+        "items": {
+          "a": "Glutamic acid thuộc loại hợp chất hữu cơ tạp chức, có tính lưỡng tính.",
+          "b": "1 mol lysine tác dụng tối đa với 2 mol NaOH trong dung dịch.",
+          "c": "Enzyme có tính chọn lọc cao, mỗi enzyme chỉ xúc tác cho một hoặc một số phản ứng nhất định.",
+          "d": "Thực hiện thí nghiệm về phản ứng giữa peptide (A) có tên gọi như sau: Gly-Ala-Glu-Ala và Cu(OH)2. - Bước 1: Cho khoảng 1 mL dung dịch NaOH 30% vào ống nghiệm, nhỏ thêm 2-3 giọt dung dịch CuSO4 2%, lắc đều. - Bước 2: Cho khoảng 4 mL dung dịch lỏng của (A) vào ống nghiệm, lắc đều. Sau bước 1 thấy xuất hiện kết tủa xanh lam và sau bước 2 thu được dung dịch màu tím."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Một loại chất béo có chứa 75% tristearin về khối lượng. Để sản xuất 9,2 triệu chai nước rửa tay (có chứa chất dưỡng ẩm glycerol) cần dùng tối thiểu x tấn loại chất béo trên cho phản ứng với dung dịch NaOH, đun nóng. Biết rằng trong mỗi chai nước rửa tay có chứa 6 gam glycerol. Giá trị của x là bao nhiêu?",
+        "answer": "712"
+      },
+      {
+        "id": 2,
+        "question": "Cho cellulose tác dụng với dung dịch HNO3 60% (D = 1,15 g/mL) thu được 59,4 gam cellulose trinitrate với hiệu suất phản ứng 85%. Tính thể tích (mL) dung dịch HNO3 đã tham gia phản ứng. (Làm tròn kết quả đến phần mười)",
+        "answer": "64,5"
+      },
+      {
+        "id": 3,
+        "question": "Cho dãy các chất: C2H5NH2, CH3NH2, CH3COOH, CH3–NH–CH3. Số chất trong dãy phản ứng với HCl trong dung dịch là bao nhiêu?",
+        "answer": "3"
+      },
+      {
+        "id": 4,
+        "question": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho 5 giọt dung dịch CuSO4 0,5% vào ống nghiệm sạch. Bước 2: Thêm 1 mL dung dịch NaOH 10% vào ống nghiệm, lắc đều; gạn phần dung dịch, giữ lại kết tủa. Bước 3: Thêm tiếp 2 mL dung dịch glucose 1% vào ống nghiệm, lắc đều. a) Sau bước 3, kết tủa bị hòa tan, thu được dung dịch màu xanh lam. b) Ở bước 2, trong ống nghiệm xuất hiện kết tủa màu xanh. c) Ở bước 3, glucose bị oxygen hóa thành gluconic acid. d) Thí nghiệm trên chứng minh glucose có nhiều nhóm OH liền kề nhau. Số phát biểu đúng là bao nhiêu?",
+        "answer": "3"
+      },
+      {
+        "id": 5,
+        "question": "Thủy phân hoàn toàn 51,6 gam Gly-Ala-Val-Val cần vừa đủ m gam dung dịch NaOH 10%. Giá trị của m là bao nhiêu?",
+        "answer": "240"
+      },
+      {
+        "id": 6,
+        "question": "Một mẫu polystyrene (PS) được dùng làm hộp xốp bảo quản thực phẩm có chứa hỗn hợp gồm nhiều đoạn mạch PS có số mắt xích khác nhau và có phân tử khối trung bình là 264160. Tính số mắt xích trung bình của mẫu PS đó.",
+        "answer": "2540"
+      }
+    ]
+  }
+}

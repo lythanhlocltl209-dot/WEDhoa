@@ -1,0 +1,366 @@
+{
+  "lesson_id": "c8_255",
+  "section": "c8",
+  "title": "ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 02",
+  "mode": "exam",
+  "duration_minutes": 50,
+  "scoring_mode": "bgd",
+  "key_status": "solved_pass1",
+  "key_note": "Đã kiểm tra Python (p3 q6: muối Mohr = 86,1%). Đã gắn đúng c8_255_p3_q5.png cho PHẦN III Câu 5. Lưu ý: Đồ thị phần I câu 13 trong PDF gốc là vector/text nên đã giữ số liệu gốc.",
+  "parts": {
+    "part1": [
+      {
+        "id": 1,
+        "question": "Kim loại nào sau đây thuộc dãy kim loại chuyển tiếp thứ nhất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ti",
+          "B": "Al",
+          "C": "Ba",
+          "D": "Na"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "question": "Cấu hình electron của nguyên tử nguyên tố chromium là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[Ar]3d44s2.",
+          "B": "[Ar]4d55s1.",
+          "C": "[Ar]3d54s1.",
+          "D": "[Kr]3d54s1."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "question": "Nguyên tử Maanganese có số oxi hóa +6 trong hợp chất nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "KMnO4",
+          "B": "K2MnO4",
+          "C": "MnO2",
+          "D": "MnSO4"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "question": "Trong dung dịch muối sulfate, ion kim loại nào sau đây có màu xanh?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Mn2+",
+          "B": "Fe3+",
+          "C": "Ti3+",
+          "D": "Cu2+"
+        },
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "question": "Nhỏ vài giọt dung dịch NaOH vào dung dịch FeCl3 thu được kết tủa có màu?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "keo trắng",
+          "B": "nâu đỏ",
+          "C": "xanh lam",
+          "D": "tím đen"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 6,
+        "question": "Phối tử trong phức chất [PtCl4]2- và [Fe(CO)5] là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Cl và C",
+          "B": "Pt và Fe",
+          "C": "Cl– và CO",
+          "D": "Cl và CO"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "question": "Trong dãy kim loại chuyển tiếp thứ nhất, kim loại có độ cứng cao nhất là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ti",
+          "B": "Fe",
+          "C": "Cr",
+          "D": "Cu"
+        },
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "question": "Nguyên tử trung tâm của các phức chất [PtCl4]2- và [Fe(CO)5] lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Pt4+ và Fe2+.",
+          "B": "Pt2+ và Fe2+.",
+          "C": "Cl và CO.",
+          "D": "Pt2+ và Fe."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "question": "Phức chất [Cu(H2O)6] 2+ có dạng hình học là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Vuông phẳng.",
+          "B": "Tứ diện.",
+          "C": "Bát diện.",
+          "D": "Đường thẳng."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "question": "Trong phức chất, giữa phối tử và nguyên tử trung tâm có loại liên kết nào sau đây?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Ion.",
+          "B": "Hydrogen.",
+          "C": "Cho - nhận.",
+          "D": "Kim loại."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 11,
+        "question": "Phối tử H2O trong phức chất aqua [Cu(H2O)6]2+ có thể bị thế bởi 1 phối tử NH3 tạo thành phức chất",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[Cu(NH3)6]2+.",
+          "B": "[Cu(NH3)2(H2O)5].",
+          "C": "[Cu(NH3)(H2O)5]2+.",
+          "D": "[Cu(NH3)(H2O)5]."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "question": "Phức chất nào sau đây của Cu2+ có màu vàng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[Cu(H2O)6]2+.",
+          "B": "[CuCl4]2-.",
+          "C": "[Cu(NH3)4(H2O)2].",
+          "D": "[Cu(OH)2(H2O)4]"
+        },
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "question": "Đồ thị khối lượng riêng của các nguyên tố kim loại chu kì 4 (từ nhóm IA đến IB) Dựa vào đồ thị, nhận định nào đúng trong các nhận định sau:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Kim loại họ s có khối lượng riêng gần bằng kim loại chuyển tiếp.",
+          "B": "Kim loại họ s có khối lượng riêng lớn hơn kim loại chuyển tiếp.",
+          "C": "Kim loại họ s có khối lượng riêng bé hơn kim loại chuyển tiếp.",
+          "D": "Khối lượng riêng tăng dần theo chiều tăng của bán kính nguyên tử."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 14,
+        "question": "Cấu hình electron của các ion Cr3+, Co3+, Fe3+ lần lượt là",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "[Ar]3d3, [Ar]3d6, [Ar]3d5.",
+          "B": "[Ar]3d3, [Ar]3d5, [Ar]3d6.",
+          "C": "[Ar]3d5, [Ar]3d6, [Ar]3d3.",
+          "D": "[Ar]3d3, [Ar]3d7, [Ar]3d5. K Ca Sc Ti V Cr Mn Fe Co Ni Cu (g/cm3) 0.89 1.54 3 4.5 6 7.2 7.3 7.9 8.9 8.9 9 Khối lượng riêng (g/cm3)"
+        },
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "question": "Trong thí nghiệm xác định hàm lượng muối Fe(II) bằng dung dịch thuốc tím, nhận xét nào sau đây là không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "lon Fe2+ là chất bị oxi hóa.",
+          "B": "H2SO4 là chất tạo môi trường phản ứng.",
+          "C": "lon 4MnO− là chất bị khử.",
+          "D": "Dung dịch muối Fe(II) có màu vàng nhạt."
+        },
+        "answer": "D"
+      },
+      {
+        "id": 16,
+        "question": "Phát biểu nào sau đây không đúng về phức chất?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phức chất đơn giản thường có một nguyên tử trung tâm liên kết với các phối tử bao quanh.",
+          "B": "Phức chất có thể mang điện tích hoặc không mang điện tích.",
+          "C": "Liên kết giữa nguyên tử trung tâm và phối tử trong phức chất là liên kết ion.",
+          "D": "K[PtCl4] hoặc anion [PtCl4]- đều được xếp vào loại phức chất."
+        },
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "question": "Trong phức chất [Co(H2O)6]2+, 2 phối tử H2O có thể bị thế bởi 2 phối tử OH-. Phát biểu nào sau đây không đúng?",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "Phức chất tạo thành có 4 phối tử nước và 2 phối tử OH-.",
+          "B": "Phức chất tạo thành có điện tích +2.",
+          "C": "Phức chất tạo thành có nguyên tử trung tâm là Co2+.",
+          "D": "Phức chất tạo thành là [Co(OH)2(H2O)4]."
+        },
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "question": "Khi hòa tan zinc(II)chloride trong nước, diễn ra một số quá trình cơ bản sau: Zn2+(aq) + 6H2O(l) → [Zn(OH2)6]2+(aq) (I) [Zn(OH2)6]2+(aq) [Zn(OH)(OH2)5]+(aq) + H+(aq) KC=10-9 (II) H+(aq) + H2O(l) → H3O+(aq) (III) Cho các phát biểu sau: (1) Quá trình (I) và (III) có thể diễn ra yếu hơn quá trình (II). (2) Từ quá trình (II) có thể suy ra “[Zn(OH2)6]2+ là acid theo Arrhenius”. (3) Từ quá trình (III) có thể suy ra “H2O là base theo Bronsted - Lowry”. (4) Từ quá trình (I), (II) và (III) suy ra “trong nước, cation Zn2+ là acid theo Bronsted - Lowry”. (5) Dung dịch zinc(II) chloride có tính acid khá mạnh. (6) Trong dung dịch zinc(II) chloride, nước vừa là dung môi, vừa đóng vai trò base theo Bronsted - Lowry. Số phát biểu đúng là:",
+        "image": null,
+        "table_html": null,
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5"
+        },
+        "answer": "C"
+      }
+    ],
+    "part2": [
+      {
+        "id": 1,
+        "question": "Copper là nguyên tố thứ 29 trong bảng tuần hoàn hóa học. Copper là một kim loại có tính dẻo, khả năng dẫn nhiệt và dẫn điện tốt.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tử Cu có cấu hình electron là [Ar]3d94s2.",
+          "b": "Copper có khả năng dẫn điện tốt nên được sử dụng làm dây dẫn điện trong gia đình.",
+          "c": "Nguyên tử copper thường có số oxi hoá là +1 và +2.",
+          "d": "Cation Cu2+ có màu nâu đỏ"
+        },
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 2,
+        "question": "Tiến hành thí nghiệm xác định hàm lượng iron (II) sulfate bằng phương pháp chuẩn độ thuốc tím trong môi trường sulfuric acid loãng, dư.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Thuốc tím phải cho vào burette, không được cho vào bình tam giác",
+          "b": "Cần sử dụng chất chỉ thị để nhận biết điểm kết thúc chuẩn độ",
+          "c": "Iron (II) sulfate là chất khử, thuốc tím là chất oxi hóa.",
+          "d": "Phải đun nóng dung dịch trong bình tam giác trước khi chuẩn độ"
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      },
+      {
+        "id": 3,
+        "question": "Xét các phát biểu về phức chất bát diện [Cu(OH2)6]2+.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Nguyên tử trung tâm được hình thành từ quá trình cation Cu2+ sử dụng 6 orbital trống để nhận các cặp electron hoá trị riêng của các phân tử H2O.",
+          "b": "Số oxi hoá của nguyên tử trung tâm là +2.",
+          "c": "Số liên kết cho – nhận giữa phối tử và nguyên tử trung tâm cũng là hoá trị phổ biến của đồng.",
+          "d": "Mỗi phân tử nước chỉ sử dụng 1 trong 2 cặp electron hoá trị riêng của nó để tạo liên kết cho — nhận với cation Cu2+"
+        },
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        }
+      },
+      {
+        "id": 4,
+        "question": "Nhỏ muối thiocyanate (SCN-) vào dung dịch muối Fe3+ loãng, dung dịch từ màu vàng nhạt chuyển sang màu đỏ máu là do 1 phối tử nước trong phức chất aqua có dạng hình học bát diện của Fe3+ bị thay thế bởi 1 phối tử SCN-.",
+        "image": null,
+        "table_html": null,
+        "items": {
+          "a": "Phức chất aqua có công thức hoá học là [Fe(H2O)6]3+.",
+          "b": "Phức chất có màu đỏ máu là phức chất của Fe3+ có chứa 1 phối tử SCN- và 6 phối tử nước.",
+          "c": "Phức chất màu đỏ máu có công thức hoá học là [Fe(H2O)5(SCN)]2+.",
+          "d": "Phức chất màu đỏ máu có điện tích +3."
+        },
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        }
+      }
+    ],
+    "part3": [
+      {
+        "id": 1,
+        "question": "Số electron hoá trị của nguyên tử Cr (Z = 24) là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 2,
+        "question": "Số lượng phối tử trong phức chất [PtCl4(NH3) 2]2- là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "6"
+      },
+      {
+        "id": 3,
+        "question": "Phức chất [MAxB2] có dạng hình học bát diện. Ở đó M là nguyên tử trung tâm, x là số phối tử của A. Giá trị của x là bao nhiêu?",
+        "image": null,
+        "table_html": null,
+        "answer": "4"
+      },
+      {
+        "id": 4,
+        "question": "Cho các nguyên tố: Na, Mg, Fe, Cu, Co, Ag, Ni, Ba, Cr. Có bao nhiêu nguyên tố thuộc kim loại chuyển tiếp dãy thứ nhất?",
+        "image": null,
+        "table_html": null,
+        "answer": "5"
+      },
+      {
+        "id": 5,
+        "question": "Cho bảng số liệu sau: Xét các phát biểu: (a) Các kim loại chuyển tiếp thường cứng và khó nóng chảy. (b) Các kim loại chuyển tiếp được xếp vào nhóm kim loại nhẹ. (c) So với calcium (là kim loại thuộc nguyên tố s), các kim loại chuyển tiếp dãy thứ nhất có khối lượng riêng, độ cứng và nhiệt độ nóng chảy thấp hơn. (d) Nhờ có độ cứng cao, đồng thời bền trước tác động của các tác nhân ăn mòn nên chromium được dùng làm lớp bảo vệ chống ăn mòn cho các dụng cụ, máy móc, thiết bị, đồ gia dụng,... (e) Do có độ cứng vừa phải và dẫn điện tốt nên đồng được sử dụng làm da dẫn trong các thiết bị và mạng lưới điện gia dụng. Có bao nhiêu phát biểu đúng trong các phát biểu trên?",
+        "image": "quizzes/images/c8_255_p3_q5.png",
+        "table_html": null,
+        "answer": "3"
+      },
+      {
+        "id": 6,
+        "question": "Khi bảo quản trong phòng thí nghiệm, muối 4 4 2 4 2Mohr (FeSO NH SO .6H O).( ) hút ẩm và bị oxi hóa một phần bởi O2 trong không khí thành hỗn hợp X. Để xác định phần trăm khối lượng muối Mohr trong X, tiến hành hòa tan hoàn toàn 2,656 gam X trong nước rồi pha thành 100,0 mL dung dịch Y. Chuẩn độ 10,00 mL dung dịch Y (trong môi trường sulfuric acid loãng, dư) bằng dung dịch KMnO4 nồng độ 0,012M đến khi xuất hiện màu hồng nhạt thì dừng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần nữa. Thể tích trung bình của dung dịch KMnO4 sau 3 lần chuẩn độ là 9,72 mL . Phần trăm khối lượng của muối Mohr trong X là a %. Tính giá trị của a (làm tròn đến hàng phần mười).",
+        "image": null,
+        "table_html": null,
+        "answer": "86,1"
+      }
+    ]
+  }
+}
